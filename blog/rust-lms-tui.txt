@@ -173,39 +173,35 @@ suite was ported, not rewritten.
 
 [1;93mnumbers[0m
 
-[96mthing[0m
-  value
-  how
-[96mcommits[0m
-  3
-  git log --oneline
-[96mrust lines[0m
-  8,705 (library 2,046, library tests 812, tui 5,761 including its tests)
-  git ls-files '*.rs' with wc -l
-[96mtests[0m
-  105 (bromine: 6 unit, 11 auth, 18 client; tui: 69; 1 doctest)
-  cargo test --workspace
-[96mdependency crates[0m
-  255 unique in the tree
-  cargo tree --workspace --prefix none, deduplicated
-[96mbinary size[0m
-  debug 84,514,392 bytes, release 9,493,648 bytes
-  ls -l target/{debug,release}/bromine-tui
-[96mrelease build[0m
-  2 min 36 s cold on my machine
-  cargo's "Finished" line
-[96mstart to first content, cold[0m
-  0.41 s
-  a pty script on my live account with --clear-cache
-[96mstart to first content, warm[0m
-  0.07 s
-  same script, second run
-[96mfeed entries[0m
-  10 before, 60 after
-  same account
-[96mread threads, feed cap, detail cap, retry[0m
-  4, 600, 300, 60 s
-  READERS, MAX_FEED, MAX_DETAILS, RETRY_AFTER
++------------------------+------------------------+------------------------+
+| [1;93mthing                 [0m | [1;93mvalue                 [0m | [1;93mhow                   [0m |
++------------------------+------------------------+------------------------+
+| [96mcommits               [0m | 3                      | git log --oneline      |
+| [96mrust lines            [0m | 8,705 (library 2,046,  | git ls-files '*.rs'    |
+| [96m                      [0m | library tests 812, tui | with wc -l             |
+| [96m                      [0m | 5,761 including its    |                        |
+| [96m                      [0m | tests)                 |                        |
+| [96mtests                 [0m | 105 (bromine: 6 unit,  | cargo test --workspace |
+| [96m                      [0m | 11 auth, 18 client;    |                        |
+| [96m                      [0m | tui: 69; 1 doctest)    |                        |
+| [96mdependency crates     [0m | 255 unique in the tree | cargo tree --workspace |
+| [96m                      [0m |                        | --prefix none,         |
+| [96m                      [0m |                        | deduplicated           |
+| [96mbinary size           [0m | debug 84,514,392       | ls -l                  |
+| [96m                      [0m | bytes, release         | target/{debug,release} |
+| [96m                      [0m | 9,493,648 bytes        | /bromine-tui           |
+| [96mrelease build         [0m | 2 min 36 s cold on my  | cargo's "Finished"     |
+| [96m                      [0m | machine                | line                   |
+| [96mstart to first        [0m | 0.41 s                 | a pty script on my     |
+| [96mcontent, cold         [0m |                        | live account with      |
+| [96m                      [0m |                        | --clear-cache          |
+| [96mstart to first        [0m | 0.07 s                 | same script, second    |
+| [96mcontent, warm         [0m |                        | run                    |
+| [96mfeed entries          [0m | 10 before, 60 after    | same account           |
+| [96mread threads, feed    [0m | 4, 600, 300, 60 s      | READERS, MAX_FEED,     |
+| [96mcap, detail cap, retry[0m |                        | MAX_DETAILS,           |
+| [96m                      [0m |                        | RETRY_AFTER            |
++------------------------+------------------------+------------------------+
 
 the timings are single runs, no repeats and no variance.
 

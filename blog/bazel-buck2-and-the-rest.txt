@@ -250,18 +250,21 @@ each tool's docs.
 
 here's my honest cheat sheet, based entirely on my own opinions:
 
-[96msituation[0m
-  what i'd pick
-[96mglue, scripts, a small site, anything "run these commands in order"[0m
-  make
-[96ma pure c or c++ project, you control the dependencies[0m
-  meson (or cmake if it needs to be universally consumable)
-[96myou're stuck with godot or scons already[0m
-  keep scons, wrap it if you need to
-[96ma polyglot monorepo, cross-compiling, caring about correct caches[0m
-  bazel
-[96ma project that's mostly rust[0m
-  buck2
++------------------------------------+-------------------------------------+
+| [1;93msituation                         [0m | [1;93mwhat i'd pick                      [0m |
++------------------------------------+-------------------------------------+
+| [96mglue, scripts, a small site,      [0m | make                                |
+| [96manything "run these commands in   [0m |                                     |
+| [96morder"                            [0m |                                     |
+| [96ma pure c or c++ project, you      [0m | meson (or cmake if it needs to be   |
+| [96mcontrol the dependencies          [0m | universally consumable)             |
+| [96myou're stuck with godot or scons  [0m | keep scons, wrap it if you need to  |
+| [96malready                           [0m |                                     |
+| [96ma polyglot monorepo,              [0m | bazel                               |
+| [96mcross-compiling, caring about     [0m |                                     |
+| [96mcorrect caches                    [0m |                                     |
+| [96ma project that's mostly rust      [0m | buck2                               |
++------------------------------------+-------------------------------------+
 
 and the thing i'd tell my past self is: switching costs are real, so only
 switch when the shape of the project demands it. every migration costs you

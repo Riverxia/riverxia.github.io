@@ -27,36 +27,30 @@ The distinction has produced an entire industry.
 
 [1;93mI. The Major Departments[0m
 
-[96mCategory[0m
-  Description
-[96mWeb[0m
-  The developer trusted something.
-[96mCrypto[0m
-  The mathematician was correct. The implementation wasn't.
-[96mReverse engineering[0m
-  Somebody compiled a program. You would like them to uncompile it.
-[96mPwn[0m
-  Memory safety has become a competitive discipline.
-[96mForensics[0m
-  Digital archaeology with a deadline.
-[96mOSINT[0m
-  Competitive Googling with methodological rigor.
-[96mSteganography[0m
-  This PNG has no business being 47 MB.
-[96mMisc[0m
-  The challenge author has an unusual hobby. It is now your problem.
-[96mBlockchain[0m
-  The mistake has been permanently documented.
-[96mHardware[0m
-  The challenge exists physically.
-[96mRadio[0m
-  The packets have escaped the cables.
-[96mJail[0m
-  The author has established rules concerning what a program may do.
-[96mProgramming[0m
-  Competitive programming has entered the wrong building.
-[96mAI[0m
-  The challenge infrastructure has acquired nondeterministic opinions.
++---------------------+----------------------------------------------------+
+| [1;93mCategory           [0m | [1;93mDescription                                       [0m |
++---------------------+----------------------------------------------------+
+| [96mWeb                [0m | The developer trusted something.                   |
+| [96mCrypto             [0m | The mathematician was correct. The implementation  |
+| [96m                   [0m | wasn't.                                            |
+| [96mReverse engineering[0m | Somebody compiled a program. You would like them   |
+| [96m                   [0m | to uncompile it.                                   |
+| [96mPwn                [0m | Memory safety has become a competitive discipline. |
+| [96mForensics          [0m | Digital archaeology with a deadline.               |
+| [96mOSINT              [0m | Competitive Googling with methodological rigor.    |
+| [96mSteganography      [0m | This PNG has no business being 47 MB.              |
+| [96mMisc               [0m | The challenge author has an unusual hobby. It is   |
+| [96m                   [0m | now your problem.                                  |
+| [96mBlockchain         [0m | The mistake has been permanently documented.       |
+| [96mHardware           [0m | The challenge exists physically.                   |
+| [96mRadio              [0m | The packets have escaped the cables.               |
+| [96mJail               [0m | The author has established rules concerning what a |
+| [96m                   [0m | program may do.                                    |
+| [96mProgramming        [0m | Competitive programming has entered the wrong      |
+| [96m                   [0m | building.                                          |
+| [96mAI                 [0m | The challenge infrastructure has acquired          |
+| [96m                   [0m | nondeterministic opinions.                         |
++---------------------+----------------------------------------------------+
 
 The category is a preliminary classification.
 
@@ -73,29 +67,26 @@ The classification system has done its best.
 
 [1;93mII. The Competitive Institutions[0m
 
-[96mCompetition[0m
-  Description
-[96mDEF CON CTF[0m
-  Cybersecurity has acquired a world championship.
-[96mGoogle CTF[0m
-  The challenge author may have professional experience making your
-  afternoon difficult.
-[96mPlaidCTF[0m
-  Academic sophistication with competitive consequences.
-[96mSECCON[0m
-  Internationally distributed computational distrust.
-[96mHITCON[0m
-  The executable has acquired substantial investigative requirements.
-[96mSECCAI CTF[0m
-  Mathematics and infrastructure have entered a competitive partnership.
-[96mpicoCTF[0m
-  The gateway drug is hexadecimal.
-[96mCSAW[0m
-  Cybersecurity has acquired academic extracurricular infrastructure.
-[96mHack The Box CTFs[0m
-  The lab environment has acquired a leaderboard.
-[96mCTFtime[0m
-  The collective suffering has been indexed, ranked, and scheduled.
++-------------------+------------------------------------------------------+
+| [1;93mCompetition      [0m | [1;93mDescription                                         [0m |
++-------------------+------------------------------------------------------+
+| [96mDEF CON CTF      [0m | Cybersecurity has acquired a world championship.     |
+| [96mGoogle CTF       [0m | The challenge author may have professional           |
+| [96m                 [0m | experience making your afternoon difficult.          |
+| [96mPlaidCTF         [0m | Academic sophistication with competitive             |
+| [96m                 [0m | consequences.                                        |
+| [96mSECCON           [0m | Internationally distributed computational distrust.  |
+| [96mHITCON           [0m | The executable has acquired substantial              |
+| [96m                 [0m | investigative requirements.                          |
+| [96mSECCAI CTF       [0m | Mathematics and infrastructure have entered a        |
+| [96m                 [0m | competitive partnership.                             |
+| [96mpicoCTF          [0m | The gateway drug is hexadecimal.                     |
+| [96mCSAW             [0m | Cybersecurity has acquired academic extracurricular  |
+| [96m                 [0m | infrastructure.                                      |
+| [96mHack The Box CTFs[0m | The lab environment has acquired a leaderboard.      |
+| [96mCTFtime          [0m | The collective suffering has been indexed, ranked,   |
+| [96m                 [0m | and scheduled.                                       |
++-------------------+------------------------------------------------------+
 
 [1;93mThe CTFtime calendar[0m
 
@@ -125,27 +116,27 @@ They do not prevent individual incidents.
 
 [1;93mIII. Competition Formats[0m
 
-[96mFormat[0m
-  Description
-[96mJeopardy[0m
-  Select your preferred technical inconvenience from a menu.
-[96mAttack-defense[0m
-  Maintain your own deliberately vulnerable services while competing against
-  other teams in an authorized environment.
-[96mKing of the Hill[0m
-  Possession has become a temporary competitive achievement.
-[96mBoot-to-root[0m
-  A laboratory machine has acquired a hierarchy of objectives.
-[96mHardware CTF[0m
-  The challenge distribution system may require shipping.
-[96mOn-site finals[0m
-  The Discord server has become a physical room.
-[96mOnline qualifiers[0m
-  International competition conducted through several time zones.
-[96mIndividual CTF[0m
-  Every department is staffed by the same person.
-[96mTeam CTF[0m
-  The investigation has acquired distributed scheduling requirements.
++-------------------+------------------------------------------------------+
+| [1;93mFormat           [0m | [1;93mDescription                                         [0m |
++-------------------+------------------------------------------------------+
+| [96mJeopardy         [0m | Select your preferred technical inconvenience from a |
+| [96m                 [0m | menu.                                                |
+| [96mAttack-defense   [0m | Maintain your own deliberately vulnerable services   |
+| [96m                 [0m | while competing against other teams in an authorized |
+| [96m                 [0m | environment.                                         |
+| [96mKing of the Hill [0m | Possession has become a temporary competitive        |
+| [96m                 [0m | achievement.                                         |
+| [96mBoot-to-root     [0m | A laboratory machine has acquired a hierarchy of     |
+| [96m                 [0m | objectives.                                          |
+| [96mHardware CTF     [0m | The challenge distribution system may require        |
+| [96m                 [0m | shipping.                                            |
+| [96mOn-site finals   [0m | The Discord server has become a physical room.       |
+| [96mOnline qualifiers[0m | International competition conducted through several  |
+| [96m                 [0m | time zones.                                          |
+| [96mIndividual CTF   [0m | Every department is staffed by the same person.      |
+| [96mTeam CTF         [0m | The investigation has acquired distributed           |
+| [96m                 [0m | scheduling requirements.                             |
++-------------------+------------------------------------------------------+
 
 [1;93mJeopardy scoring[0m
 
@@ -168,24 +159,19 @@ cybersecurity.
 
 [1;93mIV. The Flag[0m
 
-[96mFormat[0m
-  Description
-[96mflag{...}[0m
-  The traditional administrative enclosure.
-[96mCTF{...}[0m
-  The competition has established its own branding.
-[96mevent_name{...}[0m
-  Branding has acquired additional characters.
-[96mCase-sensitive flag[0m
-  Typography has become consequential.
-[96mPer-team flag[0m
-  The answer has acquired individualized identity.
-[96mDynamic flag[0m
-  The answer has acquired temporal responsibilities.
-[96mFake flag[0m
-  The challenge author has introduced misinformation.
-[96mMultiple flags[0m
-  The investigation has acquired several milestones.
++---------------------+----------------------------------------------------+
+| [1;93mFormat             [0m | [1;93mDescription                                       [0m |
++---------------------+----------------------------------------------------+
+| [96mflag{...}          [0m | The traditional administrative enclosure.          |
+| [96mCTF{...}           [0m | The competition has established its own branding.  |
+| [96mevent_name{...}    [0m | Branding has acquired additional characters.       |
+| [96mCase-sensitive flag[0m | Typography has become consequential.               |
+| [96mPer-team flag      [0m | The answer has acquired individualized identity.   |
+| [96mDynamic flag       [0m | The answer has acquired temporal responsibilities. |
+| [96mFake flag          [0m | The challenge author has introduced                |
+| [96m                   [0m | misinformation.                                    |
+| [96mMultiple flags     [0m | The investigation has acquired several milestones. |
++---------------------+----------------------------------------------------+
 
 [1;93mIncorrect flag[0m
 
@@ -218,38 +204,39 @@ how those components interact.
 
 The assumptions are the interesting part.
 
-[96mConcept[0m
-  Description
-[96mSQL injection[0m
-  Data and database instructions have not been adequately separated.
-[96mXSS[0m
-  Untrusted content has acquired executable responsibilities.
-[96mCSRF[0m
-  The browser's existing authority has been used in an unintended context.
-[96mSSRF[0m
-  The server has been asked to communicate beyond its intended trust
-  boundary.
-[96mIDOR[0m
-  Object identity has been mistaken for authorization.
-[96mPath traversal[0m
-  The application's concept of directory boundaries requires investigation.
-[96mSSTI[0m
-  A presentation mechanism has acquired computational ambitions.
-[96mPrototype pollution[0m
-  Object inheritance has acquired unexpected historical information.
-[96mDeserialization vulnerability[0m
-  Reconstructing information has become more powerful than anticipated.
-[96mRequest smuggling[0m
-  Two HTTP-speaking institutions disagree about where a message ends.
-[96mCache poisoning[0m
-  Historical responses have become untrustworthy.
-[96mRace condition[0m
-  Two legitimate operations have interacted in an illegitimate order.
-[96mOpen redirect[0m
-  The application has become an unexpectedly cooperative travel agent.
-[96mMass assignment[0m
-  The application has accepted more administrative information than
-  intended.
++-------------------------------+------------------------------------------+
+| [1;93mConcept                      [0m | [1;93mDescription                             [0m |
++-------------------------------+------------------------------------------+
+| [96mSQL injection                [0m | Data and database instructions have not  |
+| [96m                             [0m | been adequately separated.               |
+| [96mXSS                          [0m | Untrusted content has acquired           |
+| [96m                             [0m | executable responsibilities.             |
+| [96mCSRF                         [0m | The browser's existing authority has     |
+| [96m                             [0m | been used in an unintended context.      |
+| [96mSSRF                         [0m | The server has been asked to communicate |
+| [96m                             [0m | beyond its intended trust boundary.      |
+| [96mIDOR                         [0m | Object identity has been mistaken for    |
+| [96m                             [0m | authorization.                           |
+| [96mPath traversal               [0m | The application's concept of directory   |
+| [96m                             [0m | boundaries requires investigation.       |
+| [96mSSTI                         [0m | A presentation mechanism has acquired    |
+| [96m                             [0m | computational ambitions.                 |
+| [96mPrototype pollution          [0m | Object inheritance has acquired          |
+| [96m                             [0m | unexpected historical information.       |
+| [96mDeserialization vulnerability[0m | Reconstructing information has become    |
+| [96m                             [0m | more powerful than anticipated.          |
+| [96mRequest smuggling            [0m | Two HTTP-speaking institutions disagree  |
+| [96m                             [0m | about where a message ends.              |
+| [96mCache poisoning              [0m | Historical responses have become         |
+| [96m                             [0m | untrustworthy.                           |
+| [96mRace condition               [0m | Two legitimate operations have           |
+| [96m                             [0m | interacted in an illegitimate order.     |
+| [96mOpen redirect                [0m | The application has become an            |
+| [96m                             [0m | unexpectedly cooperative travel agent.   |
+| [96mMass assignment              [0m | The application has accepted more        |
+| [96m                             [0m | administrative information than          |
+| [96m                             [0m | intended.                                |
++-------------------------------+------------------------------------------+
 
 These vulnerabilities arise from failures in boundaries, validation,
 authorization, or interpretation.
@@ -292,38 +279,31 @@ interface.
 
 [1;93mVI. HTTP: Passive-Aggressive, Revisited[0m
 
-[96mComponent[0m
-  Description
-[96mRequest method[0m
-  A statement of intended activity.
-[96mHeader[0m
-  Additional administrative information.
-[96mCookie[0m
-  The browser has remembered an affiliation.
-[96mSession[0m
-  The server has remembered an affiliation.
-[96mBearer token[0m
-  Possession has acquired authentication significance.
-[96mContent-Type[0m
-  The sender has announced an interpretation.
-[96mContent-Length[0m
-  The sender has announced a boundary.
-[96mTransfer-Encoding[0m
-  The boundary has acquired another representation.
-[96mOrigin[0m
-  The browser has identified the requesting security context.
-[96mReferer[0m
-  Historical navigation information, with an inherited spelling mistake.
-[96mCSP[0m
-  The document has been given a security policy.
-[96mCORS[0m
-  Cross-origin response access has acquired browser-enforced rules.
-[96mSameSite[0m
-  Cookie transmission has acquired contextual restrictions.
-[96mHttpOnly[0m
-  JavaScript has been denied direct access to a cookie.
-[96mSecure[0m
-  Cookie transmission has acquired a secure-transport requirement.
++-------------------+------------------------------------------------------+
+| [1;93mComponent        [0m | [1;93mDescription                                         [0m |
++-------------------+------------------------------------------------------+
+| [96mRequest method   [0m | A statement of intended activity.                    |
+| [96mHeader           [0m | Additional administrative information.               |
+| [96mCookie           [0m | The browser has remembered an affiliation.           |
+| [96mSession          [0m | The server has remembered an affiliation.            |
+| [96mBearer token     [0m | Possession has acquired authentication significance. |
+| [96mContent-Type     [0m | The sender has announced an interpretation.          |
+| [96mContent-Length   [0m | The sender has announced a boundary.                 |
+| [96mTransfer-Encoding[0m | The boundary has acquired another representation.    |
+| [96mOrigin           [0m | The browser has identified the requesting security   |
+| [96m                 [0m | context.                                             |
+| [96mReferer          [0m | Historical navigation information, with an inherited |
+| [96m                 [0m | spelling mistake.                                    |
+| [96mCSP              [0m | The document has been given a security policy.       |
+| [96mCORS             [0m | Cross-origin response access has acquired            |
+| [96m                 [0m | browser-enforced rules.                              |
+| [96mSameSite         [0m | Cookie transmission has acquired contextual          |
+| [96m                 [0m | restrictions.                                        |
+| [96mHttpOnly         [0m | JavaScript has been denied direct access to a        |
+| [96m                 [0m | cookie.                                              |
+| [96mSecure           [0m | Cookie transmission has acquired a secure-transport  |
+| [96m                 [0m | requirement.                                         |
++-------------------+------------------------------------------------------+
 
 [1;93mThe CORS misunderstanding[0m
 
@@ -341,28 +321,20 @@ The application has misunderstood them.
 
 [1;93mHTTP status codes, CTF edition[0m
 
-[96mCode[0m
-  Contest interpretation
-[96m200[0m
-  Interesting.
-[96m302[0m
-  Where are we going?
-[96m400[0m
-  The server has opinions about syntax.
-[96m401[0m
-  Identity required.
-[96m403[0m
-  Authority required.
-[96m404[0m
-  The resource may not exist.
-[96m429[0m
-  The infrastructure would appreciate fewer appointments.
-[96m500[0m
-  The application has encountered an incident.
-[96m502[0m
-  The challenge infrastructure may have encountered an incident.
-[96m503[0m
-  The organizers have encountered an incident.
++------+----------------------------------------------------------------+
+| [1;93mCode[0m | [1;93mContest interpretation                                        [0m |
++------+----------------------------------------------------------------+
+| [96m200 [0m | Interesting.                                                   |
+| [96m302 [0m | Where are we going?                                            |
+| [96m400 [0m | The server has opinions about syntax.                          |
+| [96m401 [0m | Identity required.                                             |
+| [96m403 [0m | Authority required.                                            |
+| [96m404 [0m | The resource may not exist.                                    |
+| [96m429 [0m | The infrastructure would appreciate fewer appointments.        |
+| [96m500 [0m | The application has encountered an incident.                   |
+| [96m502 [0m | The challenge infrastructure may have encountered an incident. |
+| [96m503 [0m | The organizers have encountered an incident.                   |
++------+----------------------------------------------------------------+
 
 A server error is not automatically evidence of a security vulnerability.
 
@@ -374,32 +346,25 @@ Distinguishing the two is part of the competition.
 
 [1;93mVII. Authentication: Who Are You, Allegedly?[0m
 
-[96mMechanism[0m
-  Description
-[96mPassword[0m
-  Knowledge of a secret.
-[96mSession cookie[0m
-  Possession of an established relationship.
-[96mJWT[0m
-  Claims have acquired a portable representation.
-[96mOAuth[0m
-  Delegated authorization has acquired an international specification.
-[96mOpenID Connect[0m
-  Identity has been introduced into the OAuth ecosystem.
-[96mSAML[0m
-  Corporate identity has become XML.
-[96mWebAuthn[0m
-  Authentication has acquired public-key responsibilities.
-[96mTOTP[0m
-  The secret has acquired a clock.
-[96mClient certificate[0m
-  Identity has acquired a signed document.
-[96mRBAC[0m
-  Authority has been organized into job descriptions.
-[96mABAC[0m
-  Authority has acquired contextual conditions.
-[96mMFA[0m
-  One piece of evidence was considered insufficient.
++--------------------+-----------------------------------------------------+
+| [1;93mMechanism         [0m | [1;93mDescription                                        [0m |
++--------------------+-----------------------------------------------------+
+| [96mPassword          [0m | Knowledge of a secret.                              |
+| [96mSession cookie    [0m | Possession of an established relationship.          |
+| [96mJWT               [0m | Claims have acquired a portable representation.     |
+| [96mOAuth             [0m | Delegated authorization has acquired an             |
+| [96m                  [0m | international specification.                        |
+| [96mOpenID Connect    [0m | Identity has been introduced into the OAuth         |
+| [96m                  [0m | ecosystem.                                          |
+| [96mSAML              [0m | Corporate identity has become XML.                  |
+| [96mWebAuthn          [0m | Authentication has acquired public-key              |
+| [96m                  [0m | responsibilities.                                   |
+| [96mTOTP              [0m | The secret has acquired a clock.                    |
+| [96mClient certificate[0m | Identity has acquired a signed document.            |
+| [96mRBAC              [0m | Authority has been organized into job descriptions. |
+| [96mABAC              [0m | Authority has acquired contextual conditions.       |
+| [96mMFA               [0m | One piece of evidence was considered insufficient.  |
++--------------------+-----------------------------------------------------+
 
 [1;93mAuthentication versus authorization[0m
 
@@ -440,36 +405,34 @@ One assumption turns out not to hold.
 
 The entire institution becomes considerably less sophisticated.
 
-[96mConstruction[0m
-  Description
-[96mRSA[0m
-  Multiplication is easy. Reversing the relevant operation should be
-  difficult.
-[96mAES[0m
-  Symmetric encryption has acquired an extremely respectable standard.
-[96mChaCha20[0m
-  The stream cipher has acquired additions, rotations, and XORs.
-[96mECC[0m
-  Geometry has acquired algebraic security responsibilities.
-[96mDiffie–Hellman[0m
-  Two parties would like a shared secret without directly transmitting it.
-[96mECDSA[0m
-  Signatures have acquired elliptic curves and delicate randomness
-  requirements.
-[96mSchnorr[0m
-  A mathematical relationship has acquired a compact proof.
-[96mHMAC[0m
-  A hash function has acquired a keyed authentication construction.
-[96mLattice cryptography[0m
-  Geometry has acquired high-dimensional computational difficulty.
-[96mZero-knowledge proof[0m
-  I know something. I decline to disclose the thing.
-[96mHomomorphic encryption[0m
-  Computation would like to operate without seeing the underlying
-  information.
-[96mSecret sharing[0m
-  The secret has been distributed across several administrative
-  jurisdictions.
++------------------------+-------------------------------------------------+
+| [1;93mConstruction          [0m | [1;93mDescription                                    [0m |
++------------------------+-------------------------------------------------+
+| [96mRSA                   [0m | Multiplication is easy. Reversing the relevant  |
+| [96m                      [0m | operation should be difficult.                  |
+| [96mAES                   [0m | Symmetric encryption has acquired an extremely  |
+| [96m                      [0m | respectable standard.                           |
+| [96mChaCha20              [0m | The stream cipher has acquired additions,       |
+| [96m                      [0m | rotations, and XORs.                            |
+| [96mECC                   [0m | Geometry has acquired algebraic security        |
+| [96m                      [0m | responsibilities.                               |
+| [96mDiffie–Hellman        [0m | Two parties would like a shared secret without  |
+| [96m                      [0m | directly transmitting it.                       |
+| [96mECDSA                 [0m | Signatures have acquired elliptic curves and    |
+| [96m                      [0m | delicate randomness requirements.               |
+| [96mSchnorr               [0m | A mathematical relationship has acquired a      |
+| [96m                      [0m | compact proof.                                  |
+| [96mHMAC                  [0m | A hash function has acquired a keyed            |
+| [96m                      [0m | authentication construction.                    |
+| [96mLattice cryptography  [0m | Geometry has acquired high-dimensional          |
+| [96m                      [0m | computational difficulty.                       |
+| [96mZero-knowledge proof  [0m | I know something. I decline to disclose the     |
+| [96m                      [0m | thing.                                          |
+| [96mHomomorphic encryption[0m | Computation would like to operate without       |
+| [96m                      [0m | seeing the underlying information.              |
+| [96mSecret sharing        [0m | The secret has been distributed across several  |
+| [96m                      [0m | administrative jurisdictions.                   |
++------------------------+-------------------------------------------------+
 
 [1;93mThe implementation[0m
 
@@ -487,34 +450,36 @@ The mathematician would like to be excluded from the incident report.
 
 [1;93mIX. Number Theory: Competitive Programming with Trust Issues[0m
 
-[96mConcept[0m
-  Description
-[96mGCD[0m
-  Two integers have been investigated for shared affiliations.
-[96mExtended Euclidean algorithm[0m
-  The shared affiliation has acquired a linear representation.
-[96mModular inverse[0m
-  Division requires appropriate mathematical credentials.
-[96mChinese remainder theorem[0m
-  Several modular jurisdictions have negotiated a shared solution.
-[96mEuler's totient[0m
-  Integers have been counted according to their coprimality.
-[96mFermat's little theorem[0m
-  Prime moduli have acquired convenient exponentiation properties.
-[96mDiscrete logarithm[0m
-  Exponentiation would prefer not to be reversed.
-[96mInteger factorization[0m
-  Multiplication would prefer not to be reversed either.
-[96mContinued fractions[0m
-  Rational approximations have acquired an organized hierarchy.
-[96mFinite fields[0m
-  Arithmetic has been relocated into a finite universe.
-[96mPolynomial interpolation[0m
-  A collection of points has acquired a polynomial identity.
-[96mResultant[0m
-  Two polynomials have been investigated for shared roots.
-[96mGröbner basis[0m
-  A polynomial system has undergone algebraic restructuring.
++------------------------------+-------------------------------------------+
+| [1;93mConcept                     [0m | [1;93mDescription                              [0m |
++------------------------------+-------------------------------------------+
+| [96mGCD                         [0m | Two integers have been investigated for   |
+| [96m                            [0m | shared affiliations.                      |
+| [96mExtended Euclidean algorithm[0m | The shared affiliation has acquired a     |
+| [96m                            [0m | linear representation.                    |
+| [96mModular inverse             [0m | Division requires appropriate             |
+| [96m                            [0m | mathematical credentials.                 |
+| [96mChinese remainder theorem   [0m | Several modular jurisdictions have        |
+| [96m                            [0m | negotiated a shared solution.             |
+| [96mEuler's totient             [0m | Integers have been counted according to   |
+| [96m                            [0m | their coprimality.                        |
+| [96mFermat's little theorem     [0m | Prime moduli have acquired convenient     |
+| [96m                            [0m | exponentiation properties.                |
+| [96mDiscrete logarithm          [0m | Exponentiation would prefer not to be     |
+| [96m                            [0m | reversed.                                 |
+| [96mInteger factorization       [0m | Multiplication would prefer not to be     |
+| [96m                            [0m | reversed either.                          |
+| [96mContinued fractions         [0m | Rational approximations have acquired an  |
+| [96m                            [0m | organized hierarchy.                      |
+| [96mFinite fields               [0m | Arithmetic has been relocated into a      |
+| [96m                            [0m | finite universe.                          |
+| [96mPolynomial interpolation    [0m | A collection of points has acquired a     |
+| [96m                            [0m | polynomial identity.                      |
+| [96mResultant                   [0m | Two polynomials have been investigated    |
+| [96m                            [0m | for shared roots.                         |
+| [96mGröbner basis               [0m | A polynomial system has undergone         |
+| [96m                            [0m | algebraic restructuring.                  |
++------------------------------+-------------------------------------------+
 
 The participant has opened SageMath.
 
@@ -533,28 +498,26 @@ The same lattice can have many different bases.
 
 Some bases are considerably more convenient than others.
 
-[96mConcept[0m
-  Description
-[96mBasis[0m
-  A collection of generators with organizational responsibilities.
-[96mGram–Schmidt[0m
-  The basis has been subjected to orthogonal accounting.
-[96mLLL[0m
-  The basis has been made more manageable through polynomial-time reduction.
-[96mBKZ[0m
-  Basis reduction has acquired more ambitious block-based responsibilities.
-[96mSVP[0m
-  Find a shortest nonzero vector.
-[96mCVP[0m
-  Find a lattice vector closest to a specified target.
-[96mBabai's algorithm[0m
-  Approximate proximity through organized rounding.
-[96mLWE[0m
-  Linear equations have acquired strategically inconvenient errors.
-[96mSIS[0m
-  A short integer relation is required.
-[96mDeterminant[0m
-  The lattice's fundamental volume has acquired an algebraic representation.
++-------------------+------------------------------------------------------+
+| [1;93mConcept          [0m | [1;93mDescription                                         [0m |
++-------------------+------------------------------------------------------+
+| [96mBasis            [0m | A collection of generators with organizational       |
+| [96m                 [0m | responsibilities.                                    |
+| [96mGram–Schmidt     [0m | The basis has been subjected to orthogonal           |
+| [96m                 [0m | accounting.                                          |
+| [96mLLL              [0m | The basis has been made more manageable through      |
+| [96m                 [0m | polynomial-time reduction.                           |
+| [96mBKZ              [0m | Basis reduction has acquired more ambitious          |
+| [96m                 [0m | block-based responsibilities.                        |
+| [96mSVP              [0m | Find a shortest nonzero vector.                      |
+| [96mCVP              [0m | Find a lattice vector closest to a specified target. |
+| [96mBabai's algorithm[0m | Approximate proximity through organized rounding.    |
+| [96mLWE              [0m | Linear equations have acquired strategically         |
+| [96m                 [0m | inconvenient errors.                                 |
+| [96mSIS              [0m | A short integer relation is required.                |
+| [96mDeterminant      [0m | The lattice's fundamental volume has acquired an     |
+| [96m                 [0m | algebraic representation.                            |
++-------------------+------------------------------------------------------+
 
 [1;93mThe lattice challenge[0m
 
@@ -590,29 +553,29 @@ It has not signed a contract promising to solve the entire challenge.
 
 [1;93mXI. Randomness: The Computer Is Pretending to Be Unpredictable[0m
 
-[96mGenerator or concept[0m
-  Description
-[96mPRNG[0m
-  Deterministic computation with statistically random-looking output.
-[96mCSPRNG[0m
-  Deterministic computation with additional cryptographic security
-  requirements.
-[96mLCG[0m
-  Arithmetic progression has acquired modular recurrence.
-[96mMT19937[0m
-  Statistical randomness has acquired an enormous period.
-[96mXorshift[0m
-  Random-looking output through inexpensive bitwise operations.
-[96mEntropy[0m
-  Uncertainty has acquired a quantitative representation.
-[96mSeed[0m
-  The deterministic universe has received its initial conditions.
-[96mInternal state[0m
-  The generator's historical information.
-[96mNonce[0m
-  A value whose reuse restrictions depend on the construction.
-[96mSalt[0m
-  Repeated inputs have been given individualized context.
++----------------------+---------------------------------------------------+
+| [1;93mGenerator or concept[0m | [1;93mDescription                                      [0m |
++----------------------+---------------------------------------------------+
+| [96mPRNG                [0m | Deterministic computation with statistically      |
+| [96m                    [0m | random-looking output.                            |
+| [96mCSPRNG              [0m | Deterministic computation with additional         |
+| [96m                    [0m | cryptographic security requirements.              |
+| [96mLCG                 [0m | Arithmetic progression has acquired modular       |
+| [96m                    [0m | recurrence.                                       |
+| [96mMT19937             [0m | Statistical randomness has acquired an enormous   |
+| [96m                    [0m | period.                                           |
+| [96mXorshift            [0m | Random-looking output through inexpensive bitwise |
+| [96m                    [0m | operations.                                       |
+| [96mEntropy             [0m | Uncertainty has acquired a quantitative           |
+| [96m                    [0m | representation.                                   |
+| [96mSeed                [0m | The deterministic universe has received its       |
+| [96m                    [0m | initial conditions.                               |
+| [96mInternal state      [0m | The generator's historical information.           |
+| [96mNonce               [0m | A value whose reuse restrictions depend on the    |
+| [96m                    [0m | construction.                                     |
+| [96mSalt                [0m | Repeated inputs have been given individualized    |
+| [96m                    [0m | context.                                          |
++----------------------+---------------------------------------------------+
 
 Statistical randomness and cryptographic unpredictability are different
 properties.
@@ -647,33 +610,26 @@ that statement.
 
 This is considerably more precise than merely hiding a password.
 
-[96mConcept[0m
-  Description
-[96mProver[0m
-  I possess the relevant mathematical knowledge.
-[96mVerifier[0m
-  Demonstrate that assertion.
-[96mWitness[0m
-  The information supporting the statement.
-[96mCommitment[0m
-  A preliminary mathematical obligation.
-[96mChallenge[0m
-  The verifier has requested an unpredictable response.
-[96mResponse[0m
-  The prover has fulfilled the protocol's next obligation.
-[96mCompleteness[0m
-  Honest participants should succeed.
-[96mSoundness[0m
-  False claims should not ordinarily receive approval.
-[96mZero knowledge[0m
-  Approval should not require disclosure of the underlying witness.
-[96mFiat–Shamir[0m
-  Interaction has been replaced with an appropriate hash-based construction.
-[96mSNARK[0m
-  Proofs have acquired succinct verification ambitions.
-[96mSTARK[0m
-  Proofs have acquired a different set of transparency and scalability
-  ambitions.
++----------------+---------------------------------------------------------+
+| [1;93mConcept       [0m | [1;93mDescription                                            [0m |
++----------------+---------------------------------------------------------+
+| [96mProver        [0m | I possess the relevant mathematical knowledge.          |
+| [96mVerifier      [0m | Demonstrate that assertion.                             |
+| [96mWitness       [0m | The information supporting the statement.               |
+| [96mCommitment    [0m | A preliminary mathematical obligation.                  |
+| [96mChallenge     [0m | The verifier has requested an unpredictable response.   |
+| [96mResponse      [0m | The prover has fulfilled the protocol's next            |
+| [96m              [0m | obligation.                                             |
+| [96mCompleteness  [0m | Honest participants should succeed.                     |
+| [96mSoundness     [0m | False claims should not ordinarily receive approval.    |
+| [96mZero knowledge[0m | Approval should not require disclosure of the           |
+| [96m              [0m | underlying witness.                                     |
+| [96mFiat–Shamir   [0m | Interaction has been replaced with an appropriate       |
+| [96m              [0m | hash-based construction.                                |
+| [96mSNARK         [0m | Proofs have acquired succinct verification ambitions.   |
+| [96mSTARK         [0m | Proofs have acquired a different set of transparency    |
+| [96m              [0m | and scalability ambitions.                              |
++----------------+---------------------------------------------------------+
 
 [1;93mThe baby ZKP[0m
 
@@ -697,29 +653,28 @@ form.
 
 The participant would nevertheless like to know what the program does.
 
-[96mArtifact[0m
-  Description
-[96mELF[0m
-  Executable and Linkable Format. The sections have stories.
-[96mPE[0m
-  Windows executables have acquired administrative paperwork.
-[96mMach-O[0m
-  Apple executables have acquired their own architectural traditions.
-[96mJVM bytecode[0m
-  Java has provided a relatively structured intermediate representation.
-[96mDEX[0m
-  Android has reorganized the Java ecosystem.
-[96mWebAssembly[0m
-  The browser has acquired a portable computational substrate.
-[96mPython bytecode[0m
-  The interpreter's responsibilities have become inspectable.
-[96m.NET IL[0m
-  Managed code has acquired substantial metadata.
-[96mNative library[0m
-  The implementation has moved beyond the original language's usual
-  boundaries.
-[96mFirmware[0m
-  Software has become closely affiliated with physical equipment.
++-----------------+--------------------------------------------------------+
+| [1;93mArtifact       [0m | [1;93mDescription                                           [0m |
++-----------------+--------------------------------------------------------+
+| [96mELF            [0m | Executable and Linkable Format. The sections have      |
+| [96m               [0m | stories.                                               |
+| [96mPE             [0m | Windows executables have acquired administrative       |
+| [96m               [0m | paperwork.                                             |
+| [96mMach-O         [0m | Apple executables have acquired their own              |
+| [96m               [0m | architectural traditions.                              |
+| [96mJVM bytecode   [0m | Java has provided a relatively structured intermediate |
+| [96m               [0m | representation.                                        |
+| [96mDEX            [0m | Android has reorganized the Java ecosystem.            |
+| [96mWebAssembly    [0m | The browser has acquired a portable computational      |
+| [96m               [0m | substrate.                                             |
+| [96mPython bytecode[0m | The interpreter's responsibilities have become         |
+| [96m               [0m | inspectable.                                           |
+| [96m.NET IL        [0m | Managed code has acquired substantial metadata.        |
+| [96mNative library [0m | The implementation has moved beyond the original       |
+| [96m               [0m | language's usual boundaries.                           |
+| [96mFirmware       [0m | Software has become closely affiliated with physical   |
+| [96m               [0m | equipment.                                             |
++-----------------+--------------------------------------------------------+
 
 [1;93mThe stripped binary[0m
 
@@ -738,41 +693,35 @@ chapter headings and replaced every character name with an integer.
 
 [1;93mXIV. Reverse Engineering Tools[0m
 
-[96mTool[0m
-  Description
-[96mGhidra[0m
-  The executable has been subjected to government-funded interpretation.
-[96mIDA[0m
-  The executable has been subjected to professionally licensed
-  interpretation.
-[96mBinary Ninja[0m
-  Binary analysis has acquired a sophisticated intermediate-language
-  architecture.
-[96mradare2[0m
-  The executable has been subjected to an extensive command vocabulary.
-[96mCutter[0m
-  Binary analysis has acquired a graphical interface.
-[96mobjdump[0m
-  The instructions have been printed.
-[96mreadelf[0m
-  The executable's administrative paperwork has been inspected.
-[96mstrings[0m
-  The artifact has been asked whether it contains anything readable.
-[96mGDB[0m
-  The program has been summoned for questioning.
-[96mLLDB[0m
-  The program has been summoned through LLVM infrastructure.
-[96mx64dbg[0m
-  Windows execution has acquired interactive supervision.
-[96mFrida[0m
-  Runtime behavior has become instrumentable.
-[96mJADX[0m
-  Android bytecode has acquired a source-like representation.
-[96mangr[0m
-  Program behavior has acquired symbolic computational ambitions.
-[96mZ3[0m
-  The participant would like the mathematics department to resolve several
-  constraints.
++--------------+-----------------------------------------------------------+
+| [1;93mTool        [0m | [1;93mDescription                                              [0m |
++--------------+-----------------------------------------------------------+
+| [96mGhidra      [0m | The executable has been subjected to government-funded    |
+| [96m            [0m | interpretation.                                           |
+| [96mIDA         [0m | The executable has been subjected to professionally       |
+| [96m            [0m | licensed interpretation.                                  |
+| [96mBinary Ninja[0m | Binary analysis has acquired a sophisticated              |
+| [96m            [0m | intermediate-language architecture.                       |
+| [96mradare2     [0m | The executable has been subjected to an extensive command |
+| [96m            [0m | vocabulary.                                               |
+| [96mCutter      [0m | Binary analysis has acquired a graphical interface.       |
+| [96mobjdump     [0m | The instructions have been printed.                       |
+| [96mreadelf     [0m | The executable's administrative paperwork has been        |
+| [96m            [0m | inspected.                                                |
+| [96mstrings     [0m | The artifact has been asked whether it contains anything  |
+| [96m            [0m | readable.                                                 |
+| [96mGDB         [0m | The program has been summoned for questioning.            |
+| [96mLLDB        [0m | The program has been summoned through LLVM                |
+| [96m            [0m | infrastructure.                                           |
+| [96mx64dbg      [0m | Windows execution has acquired interactive supervision.   |
+| [96mFrida       [0m | Runtime behavior has become instrumentable.               |
+| [96mJADX        [0m | Android bytecode has acquired a source-like               |
+| [96m            [0m | representation.                                           |
+| [96mangr        [0m | Program behavior has acquired symbolic computational      |
+| [96m            [0m | ambitions.                                                |
+| [96mZ3          [0m | The participant would like the mathematics department to  |
+| [96m            [0m | resolve several constraints.                              |
++--------------+-----------------------------------------------------------+
 
 [1;93mThe decompiler[0m
 
@@ -809,36 +758,30 @@ The naming system has preserved a historical misconception.
 
 [1;93mXV. Assembly: The Programming Language Has Removed Its Interior Decoration[0m
 
-[96mInstruction family[0m
-  Description
-[96mMOV[0m
-  Information has changed accommodation.
-[96mADD[0m
-  Two numerical obligations have been consolidated.
-[96mSUB[0m
-  One obligation has been deducted from another.
-[96mXOR[0m
-  Two bit patterns have been subjected to disagreement analysis.
-[96mAND[0m
-  Only shared set bits have retained representation.
-[96mOR[0m
-  Either participant may establish a set bit.
-[96mCMP[0m
-  Two values have been investigated without preserving the arithmetic result
-  as an ordinary destination.
-[96mTEST[0m
-  Bitwise conditions have been evaluated.
-[96mJMP[0m
-  The program has reconsidered its geographical location.
-[96mCALL[0m
-  Another function has been assigned responsibilities.
-[96mRET[0m
-  The current function has concluded its appointment.
-[96mLEA[0m
-  Address calculation has acquired surprising arithmetic utility.
-[96mNOP[0m
-  The processor has received an instruction to accomplish approximately
-  nothing.
++--------------------+-----------------------------------------------------+
+| [1;93mInstruction family[0m | [1;93mDescription                                        [0m |
++--------------------+-----------------------------------------------------+
+| [96mMOV               [0m | Information has changed accommodation.              |
+| [96mADD               [0m | Two numerical obligations have been consolidated.   |
+| [96mSUB               [0m | One obligation has been deducted from another.      |
+| [96mXOR               [0m | Two bit patterns have been subjected to             |
+| [96m                  [0m | disagreement analysis.                              |
+| [96mAND               [0m | Only shared set bits have retained representation.  |
+| [96mOR                [0m | Either participant may establish a set bit.         |
+| [96mCMP               [0m | Two values have been investigated without           |
+| [96m                  [0m | preserving the arithmetic result as an ordinary     |
+| [96m                  [0m | destination.                                        |
+| [96mTEST              [0m | Bitwise conditions have been evaluated.             |
+| [96mJMP               [0m | The program has reconsidered its geographical       |
+| [96m                  [0m | location.                                           |
+| [96mCALL              [0m | Another function has been assigned                  |
+| [96m                  [0m | responsibilities.                                   |
+| [96mRET               [0m | The current function has concluded its appointment. |
+| [96mLEA               [0m | Address calculation has acquired surprising         |
+| [96m                  [0m | arithmetic utility.                                 |
+| [96mNOP               [0m | The processor has received an instruction to        |
+| [96m                  [0m | accomplish approximately nothing.                   |
++--------------------+-----------------------------------------------------+
 
 [1;93mThe architecture[0m
 
@@ -858,29 +801,30 @@ The architecture department has become a creative writing exercise.
 
 [1;93mXVI. Obfuscation: The Program Has Declined to Explain Itself[0m
 
-[96mTechnique[0m
-  Description
-[96mSymbol stripping[0m
-  Names have been removed.
-[96mString obfuscation[0m
-  Readable information has acquired a transformation.
-[96mControl-flow flattening[0m
-  Structured execution has been reorganized into centralized dispatch.
-[96mOpaque predicate[0m
-  A predictable condition has been made difficult to recognize.
-[96mDead code[0m
-  Instructions have been included without meaningful contribution to the
-  intended result.
-[96mInstruction substitution[0m
-  Equivalent computation has acquired alternative syntax.
-[96mPacking[0m
-  The executable has been placed inside another representation.
-[96mVirtualization[0m
-  The original computation has acquired a custom instruction set.
-[96mNative compilation[0m
-  Managed-language behavior has relocated into machine code.
-[96mAnti-debugging[0m
-  The program has opinions about being observed.
++--------------------------+-----------------------------------------------+
+| [1;93mTechnique               [0m | [1;93mDescription                                  [0m |
++--------------------------+-----------------------------------------------+
+| [96mSymbol stripping        [0m | Names have been removed.                      |
+| [96mString obfuscation      [0m | Readable information has acquired a           |
+| [96m                        [0m | transformation.                               |
+| [96mControl-flow flattening [0m | Structured execution has been reorganized     |
+| [96m                        [0m | into centralized dispatch.                    |
+| [96mOpaque predicate        [0m | A predictable condition has been made         |
+| [96m                        [0m | difficult to recognize.                       |
+| [96mDead code               [0m | Instructions have been included without       |
+| [96m                        [0m | meaningful contribution to the intended       |
+| [96m                        [0m | result.                                       |
+| [96mInstruction substitution[0m | Equivalent computation has acquired           |
+| [96m                        [0m | alternative syntax.                           |
+| [96mPacking                 [0m | The executable has been placed inside another |
+| [96m                        [0m | representation.                               |
+| [96mVirtualization          [0m | The original computation has acquired a       |
+| [96m                        [0m | custom instruction set.                       |
+| [96mNative compilation      [0m | Managed-language behavior has relocated into  |
+| [96m                        [0m | machine code.                                 |
+| [96mAnti-debugging          [0m | The program has opinions about being          |
+| [96m                        [0m | observed.                                     |
++--------------------------+-----------------------------------------------+
 
 [1;93mThe custom virtual machine[0m
 
@@ -924,39 +868,39 @@ The block game has acquired a threat model.
 Binary exploitation challenges examine how implementation errors can violate
 assumptions about memory, control flow, and process isolation.
 
-[96mConcept[0m
-  Description
-[96mStack[0m
-  Function calls have hierarchical temporary accommodation.
-[96mHeap[0m
-  Dynamically allocated objects have less predictable accommodation.
-[96mBuffer overflow[0m
-  An operation has exceeded its assigned territory.
-[96mUse after free[0m
-  An object has been consulted after its lifetime ended.
-[96mDouble free[0m
-  An allocation has been relinquished more than once.
-[96mInteger overflow[0m
-  Arithmetic has exceeded its representable jurisdiction.
-[96mFormat-string vulnerability[0m
-  Data has been mistaken for formatting instructions.
-[96mType confusion[0m
-  An object has been interpreted under the wrong administrative
-  classification.
-[96mStack canary[0m
-  A tamper-evident seal has been placed near sensitive stack information.
-[96mNX[0m
-  Data accommodation has been denied ordinary execution privileges.
-[96mASLR[0m
-  Memory locations have acquired uncertainty.
-[96mPIE[0m
-  The executable has become relocatable.
-[96mRELRO[0m
-  Relocation-related memory has acquired additional protection.
-[96mCFI[0m
-  Control transfers have acquired validity requirements.
-[96mShadow stack[0m
-  Return addresses have received independent accounting.
++-----------------------------+--------------------------------------------+
+| [1;93mConcept                    [0m | [1;93mDescription                               [0m |
++-----------------------------+--------------------------------------------+
+| [96mStack                      [0m | Function calls have hierarchical temporary |
+| [96m                           [0m | accommodation.                             |
+| [96mHeap                       [0m | Dynamically allocated objects have less    |
+| [96m                           [0m | predictable accommodation.                 |
+| [96mBuffer overflow            [0m | An operation has exceeded its assigned     |
+| [96m                           [0m | territory.                                 |
+| [96mUse after free             [0m | An object has been consulted after its     |
+| [96m                           [0m | lifetime ended.                            |
+| [96mDouble free                [0m | An allocation has been relinquished more   |
+| [96m                           [0m | than once.                                 |
+| [96mInteger overflow           [0m | Arithmetic has exceeded its representable  |
+| [96m                           [0m | jurisdiction.                              |
+| [96mFormat-string vulnerability[0m | Data has been mistaken for formatting      |
+| [96m                           [0m | instructions.                              |
+| [96mType confusion             [0m | An object has been interpreted under the   |
+| [96m                           [0m | wrong administrative classification.       |
+| [96mStack canary               [0m | A tamper-evident seal has been placed near |
+| [96m                           [0m | sensitive stack information.               |
+| [96mNX                         [0m | Data accommodation has been denied         |
+| [96m                           [0m | ordinary execution privileges.             |
+| [96mASLR                       [0m | Memory locations have acquired             |
+| [96m                           [0m | uncertainty.                               |
+| [96mPIE                        [0m | The executable has become relocatable.     |
+| [96mRELRO                      [0m | Relocation-related memory has acquired     |
+| [96m                           [0m | additional protection.                     |
+| [96mCFI                        [0m | Control transfers have acquired validity   |
+| [96m                           [0m | requirements.                              |
+| [96mShadow stack               [0m | Return addresses have received independent |
+| [96m                           [0m | accounting.                                |
++-----------------------------+--------------------------------------------+
 
 [1;93mThe pwn specialist[0m
 
@@ -996,34 +940,31 @@ Digital forensics investigates evidence preserved by computer systems.
 The systems were not necessarily designed to make that evidence easy to
 understand.
 
-[96mArtifact[0m
-  Description
-[96mDisk image[0m
-  A storage device has been preserved as an investigable representation.
-[96mMemory dump[0m
-  The computer's temporary thoughts have been documented.
-[96mPCAP[0m
-  Network communication has acquired historical records.
-[96mEvent log[0m
-  The operating system has maintained administrative correspondence.
-[96mBrowser history[0m
-  Navigation has acquired historical documentation.
-[96mRegistry hive[0m
-  Windows configuration has acquired archaeological significance.
-[96mEXIF metadata[0m
-  A photograph has retained additional information.
-[96mFilesystem journal[0m
-  Storage operations have acquired historical traces.
-[96mSQLite database[0m
-  Application state has been organized into portable bureaucracy.
-[96mWAL file[0m
-  Recent database activity may exist outside the main database file.
-[96mDeleted file[0m
-  The filesystem has withdrawn an ordinary reference, not necessarily every
-  underlying artifact.
-[96mTimeline[0m
-  Several independent historical records have been placed into chronological
-  order.
++--------------------+-----------------------------------------------------+
+| [1;93mArtifact          [0m | [1;93mDescription                                        [0m |
++--------------------+-----------------------------------------------------+
+| [96mDisk image        [0m | A storage device has been preserved as an           |
+| [96m                  [0m | investigable representation.                        |
+| [96mMemory dump       [0m | The computer's temporary thoughts have been         |
+| [96m                  [0m | documented.                                         |
+| [96mPCAP              [0m | Network communication has acquired historical       |
+| [96m                  [0m | records.                                            |
+| [96mEvent log         [0m | The operating system has maintained administrative  |
+| [96m                  [0m | correspondence.                                     |
+| [96mBrowser history   [0m | Navigation has acquired historical documentation.   |
+| [96mRegistry hive     [0m | Windows configuration has acquired archaeological   |
+| [96m                  [0m | significance.                                       |
+| [96mEXIF metadata     [0m | A photograph has retained additional information.   |
+| [96mFilesystem journal[0m | Storage operations have acquired historical traces. |
+| [96mSQLite database   [0m | Application state has been organized into portable  |
+| [96m                  [0m | bureaucracy.                                        |
+| [96mWAL file          [0m | Recent database activity may exist outside the main |
+| [96m                  [0m | database file.                                      |
+| [96mDeleted file      [0m | The filesystem has withdrawn an ordinary reference, |
+| [96m                  [0m | not necessarily every underlying artifact.          |
+| [96mTimeline          [0m | Several independent historical records have been    |
+| [96m                  [0m | placed into chronological order.                    |
++--------------------+-----------------------------------------------------+
 
 [1;93mThe disk image[0m
 
@@ -1055,32 +996,29 @@ The participant has not yet established what time it is.
 
 [1;93mXIX. Forensic Tools[0m
 
-[96mTool[0m
-  Description
-[96mWireshark[0m
-  The packets have been invited to testify.
-[96mtshark[0m
-  The packets have been invited to testify without graphical infrastructure.
-[96mVolatility[0m
-  Memory has acquired archaeological tooling.
-[96mAutopsy[0m
-  Disk artifacts have been organized into an investigative environment.
-[96mThe Sleuth Kit[0m
-  Filesystems have been subjected to independent examination.
-[96mExifTool[0m
-  Metadata has been asked to identify itself.
-[96mbinwalk[0m
-  Embedded binary structures have been investigated.
-[96mfile[0m
-  The artifact has been asked what it really is.
-[96mxxd[0m
-  The bytes have been displayed without interpretive ambitions.
-[96mCyberChef[0m
-  Data transformations have acquired a culinary interface.
-[96mSQLite[0m
-  The application database has been opened for inspection.
-[96mjq[0m
-  JSON has been subjected to selective administrative processing.
++----------------+---------------------------------------------------------+
+| [1;93mTool          [0m | [1;93mDescription                                            [0m |
++----------------+---------------------------------------------------------+
+| [96mWireshark     [0m | The packets have been invited to testify.               |
+| [96mtshark        [0m | The packets have been invited to testify without        |
+| [96m              [0m | graphical infrastructure.                               |
+| [96mVolatility    [0m | Memory has acquired archaeological tooling.             |
+| [96mAutopsy       [0m | Disk artifacts have been organized into an              |
+| [96m              [0m | investigative environment.                              |
+| [96mThe Sleuth Kit[0m | Filesystems have been subjected to independent          |
+| [96m              [0m | examination.                                            |
+| [96mExifTool      [0m | Metadata has been asked to identify itself.             |
+| [96mbinwalk       [0m | Embedded binary structures have been investigated.      |
+| [96mfile          [0m | The artifact has been asked what it really is.          |
+| [96mxxd           [0m | The bytes have been displayed without interpretive      |
+| [96m              [0m | ambitions.                                              |
+| [96mCyberChef     [0m | Data transformations have acquired a culinary           |
+| [96m              [0m | interface.                                              |
+| [96mSQLite        [0m | The application database has been opened for            |
+| [96m              [0m | inspection.                                             |
+| [96mjq            [0m | JSON has been subjected to selective administrative     |
+| [96m              [0m | processing.                                             |
++----------------+---------------------------------------------------------+
 
 [1;93mThe magic number[0m
 
@@ -1096,32 +1034,26 @@ The filesystems installment has already explained the distinction.
 
 [1;93mXX. Network Forensics: Protocols, but Under Oath[0m
 
-[96mProtocol or artifact[0m
-  Investigative significance
-[96mDNS[0m
-  Historical name-resolution activity.
-[96mHTTP[0m
-  Application-layer communication.
-[96mTLS[0m
-  Encrypted communication with observable surrounding metadata.
-[96mTCP[0m
-  A connection-oriented byte stream with transport-level history.
-[96mUDP[0m
-  Independent datagrams with fewer transport-level guarantees.
-[96mDHCP[0m
-  Historical address-allocation activity.
-[96mARP[0m
-  Local address-resolution activity.
-[96mICMP[0m
-  Network diagnostics and control information.
-[96mSMTP[0m
-  Mail-transfer activity.
-[96mFTP[0m
-  File-transfer activity.
-[96mBluetooth[0m
-  Nearby devices have attempted to establish communication.
-[96mUSB captures[0m
-  The cables installment has acquired evidence.
++----------------------+---------------------------------------------------+
+| [1;93mProtocol or artifact[0m | [1;93mInvestigative significance                       [0m |
++----------------------+---------------------------------------------------+
+| [96mDNS                 [0m | Historical name-resolution activity.              |
+| [96mHTTP                [0m | Application-layer communication.                  |
+| [96mTLS                 [0m | Encrypted communication with observable           |
+| [96m                    [0m | surrounding metadata.                             |
+| [96mTCP                 [0m | A connection-oriented byte stream with            |
+| [96m                    [0m | transport-level history.                          |
+| [96mUDP                 [0m | Independent datagrams with fewer transport-level  |
+| [96m                    [0m | guarantees.                                       |
+| [96mDHCP                [0m | Historical address-allocation activity.           |
+| [96mARP                 [0m | Local address-resolution activity.                |
+| [96mICMP                [0m | Network diagnostics and control information.      |
+| [96mSMTP                [0m | Mail-transfer activity.                           |
+| [96mFTP                 [0m | File-transfer activity.                           |
+| [96mBluetooth           [0m | Nearby devices have attempted to establish        |
+| [96m                    [0m | communication.                                    |
+| [96mUSB captures        [0m | The cables installment has acquired evidence.     |
++----------------------+---------------------------------------------------+
 
 [1;93mThe packet capture[0m
 
@@ -1153,28 +1085,23 @@ Steganography attempts to conceal its presence.
 
 The techniques can coexist.
 
-[96mMedium[0m
-  Description
-[96mPNG[0m
-  The image has acquired additional numerical responsibilities.
-[96mJPEG[0m
-  The image's compression representation has become relevant.
-[96mWAV[0m
-  The samples may have responsibilities beyond audible sound.
-[96mMP3[0m
-  The audio has acquired compression-related complexity.
-[96mGIF[0m
-  Several images have negotiated temporal presentation.
-[96mPDF[0m
-  The document has acquired an internal object ecosystem.
-[96mZIP[0m
-  The archive may contain more organizational history than expected.
-[96mText[0m
-  Typography and representation have become investigable.
-[96mUnicode[0m
-  Visually similar characters may have distinct numerical identities.
-[96mMetadata[0m
-  Information about the information has acquired information of its own.
++----------+---------------------------------------------------------------+
+| [1;93mMedium  [0m | [1;93mDescription                                                  [0m |
++----------+---------------------------------------------------------------+
+| [96mPNG     [0m | The image has acquired additional numerical responsibilities. |
+| [96mJPEG    [0m | The image's compression representation has become relevant.   |
+| [96mWAV     [0m | The samples may have responsibilities beyond audible sound.   |
+| [96mMP3     [0m | The audio has acquired compression-related complexity.        |
+| [96mGIF     [0m | Several images have negotiated temporal presentation.         |
+| [96mPDF     [0m | The document has acquired an internal object ecosystem.       |
+| [96mZIP     [0m | The archive may contain more organizational history than      |
+| [96m        [0m | expected.                                                     |
+| [96mText    [0m | Typography and representation have become investigable.       |
+| [96mUnicode [0m | Visually similar characters may have distinct numerical       |
+| [96m        [0m | identities.                                                   |
+| [96mMetadata[0m | Information about the information has acquired information of |
+| [96m        [0m | its own.                                                      |
++----------+---------------------------------------------------------------+
 
 [1;93mThe suspicious image[0m
 
@@ -1206,35 +1133,30 @@ The cables installment would like to know why sound is now text.
 
 [1;93mXXII. Encoding: Not Cryptography[0m
 
-[96mRepresentation[0m
-  Description
-[96mASCII[0m
-  Characters have acquired small integer identities.
-[96mUTF-8[0m
-  Characters have acquired variable-length byte representations.
-[96mUTF-16[0m
-  Unicode has acquired a different code-unit arrangement.
-[96mHexadecimal[0m
-  Bytes have become pairs of conveniently readable symbols.
-[96mBase64[0m
-  Binary information has acquired text-compatible accommodation.
-[96mBase32[0m
-  The alphabet has been reduced for a different set of practical
-  requirements.
-[96mBase85[0m
-  Text-compatible representation has acquired greater density.
-[96mURL encoding[0m
-  Reserved and other bytes have acquired an escaped representation.
-[96mHTML entities[0m
-  Characters have acquired markup-compatible identities.
-[96mMorse code[0m
-  Text has been represented through short and long signals.
-[96mBraille[0m
-  Text has acquired a tactile representation.
-[96mQR code[0m
-  Information has become a square.
-[96mBinary[0m
-  Information has declined decorative notation.
++----------------+---------------------------------------------------------+
+| [1;93mRepresentation[0m | [1;93mDescription                                            [0m |
++----------------+---------------------------------------------------------+
+| [96mASCII         [0m | Characters have acquired small integer identities.      |
+| [96mUTF-8         [0m | Characters have acquired variable-length byte           |
+| [96m              [0m | representations.                                        |
+| [96mUTF-16        [0m | Unicode has acquired a different code-unit arrangement. |
+| [96mHexadecimal   [0m | Bytes have become pairs of conveniently readable        |
+| [96m              [0m | symbols.                                                |
+| [96mBase64        [0m | Binary information has acquired text-compatible         |
+| [96m              [0m | accommodation.                                          |
+| [96mBase32        [0m | The alphabet has been reduced for a different set of    |
+| [96m              [0m | practical requirements.                                 |
+| [96mBase85        [0m | Text-compatible representation has acquired greater     |
+| [96m              [0m | density.                                                |
+| [96mURL encoding  [0m | Reserved and other bytes have acquired an escaped       |
+| [96m              [0m | representation.                                         |
+| [96mHTML entities [0m | Characters have acquired markup-compatible identities.  |
+| [96mMorse code    [0m | Text has been represented through short and long        |
+| [96m              [0m | signals.                                                |
+| [96mBraille       [0m | Text has acquired a tactile representation.             |
+| [96mQR code       [0m | Information has become a square.                        |
+| [96mBinary        [0m | Information has declined decorative notation.           |
++----------------+---------------------------------------------------------+
 
 Encoding changes representation.
 
@@ -1260,28 +1182,28 @@ artifacts, fictional identities, or challenge-controlled resources.
 
 The participant must distinguish evidence from speculation.
 
-[96mDiscipline[0m
-  Description
-[96mGeolocation[0m
-  The image has been asked where it was taken.
-[96mChronolocation[0m
-  The image has been asked when it was taken.
-[96mImage provenance[0m
-  The artifact has been investigated for its historical origins.
-[96mReverse image search[0m
-  The internet has been asked whether it remembers the image.
-[96mPublic archives[0m
-  Historical versions of public information have been preserved.
-[96mMetadata analysis[0m
-  The artifact has retained contextual information.
-[96mCartographic analysis[0m
-  Geography has acquired investigative responsibilities.
-[96mLanguage identification[0m
-  The text has been asked about its linguistic affiliations.
-[96mSource corroboration[0m
-  One piece of evidence has been introduced to another.
-[96mTimeline reconstruction[0m
-  Independent observations have been organized chronologically.
++-------------------------+------------------------------------------------+
+| [1;93mDiscipline             [0m | [1;93mDescription                                   [0m |
++-------------------------+------------------------------------------------+
+| [96mGeolocation            [0m | The image has been asked where it was taken.   |
+| [96mChronolocation         [0m | The image has been asked when it was taken.    |
+| [96mImage provenance       [0m | The artifact has been investigated for its     |
+| [96m                       [0m | historical origins.                            |
+| [96mReverse image search   [0m | The internet has been asked whether it         |
+| [96m                       [0m | remembers the image.                           |
+| [96mPublic archives        [0m | Historical versions of public information have |
+| [96m                       [0m | been preserved.                                |
+| [96mMetadata analysis      [0m | The artifact has retained contextual           |
+| [96m                       [0m | information.                                   |
+| [96mCartographic analysis  [0m | Geography has acquired investigative           |
+| [96m                       [0m | responsibilities.                              |
+| [96mLanguage identification[0m | The text has been asked about its linguistic   |
+| [96m                       [0m | affiliations.                                  |
+| [96mSource corroboration   [0m | One piece of evidence has been introduced to   |
+| [96m                       [0m | another.                                       |
+| [96mTimeline reconstruction[0m | Independent observations have been organized   |
+| [96m                       [0m | chronologically.                               |
++-------------------------+------------------------------------------------+
 
 [1;93mThe geolocation challenge[0m
 
@@ -1350,37 +1272,35 @@ the established classification system.
 The category has consequently become a repository of unusual intellectual
 obligations.
 
-[96mPossible subject[0m
-  Description
-[96mEsoteric languages[0m
-  The programming language was created under unusual circumstances.
-[96mUnicode[0m
-  Characters have acquired hidden administrative distinctions.
-[96mPuzzle solving[0m
-  The author has brought recreational mathematics.
-[96mAutomata[0m
-  The challenge has become a state machine.
-[96mCellular automata[0m
-  The state machine has acquired neighbors.
-[96mChess[0m
-  The challenge author has brought a different competitive discipline.
-[96mMusic[0m
-  Audio has acquired mathematical notation.
-[96mSignal processing[0m
-  The waveform has been transferred to the mathematics department.
-[96mCompression[0m
-  Information has acquired a smaller representation.
-[96mFile formats[0m
-  The specification has become recreational reading.
-[96mNetworking[0m
-  The challenge author has unusual protocol preferences.
-[96mLogic puzzles[0m
-  The statements have been submitted to the consistency department.
-[96mConstraint solving[0m
-  The mathematics department has been asked to resolve several simultaneous
-  obligations.
-[96mEntirely custom formats[0m
-  The author has declined to use an existing standard.
++-------------------------+------------------------------------------------+
+| [1;93mPossible subject       [0m | [1;93mDescription                                   [0m |
++-------------------------+------------------------------------------------+
+| [96mEsoteric languages     [0m | The programming language was created under     |
+| [96m                       [0m | unusual circumstances.                         |
+| [96mUnicode                [0m | Characters have acquired hidden administrative |
+| [96m                       [0m | distinctions.                                  |
+| [96mPuzzle solving         [0m | The author has brought recreational            |
+| [96m                       [0m | mathematics.                                   |
+| [96mAutomata               [0m | The challenge has become a state machine.      |
+| [96mCellular automata      [0m | The state machine has acquired neighbors.      |
+| [96mChess                  [0m | The challenge author has brought a different   |
+| [96m                       [0m | competitive discipline.                        |
+| [96mMusic                  [0m | Audio has acquired mathematical notation.      |
+| [96mSignal processing      [0m | The waveform has been transferred to the       |
+| [96m                       [0m | mathematics department.                        |
+| [96mCompression            [0m | Information has acquired a smaller             |
+| [96m                       [0m | representation.                                |
+| [96mFile formats           [0m | The specification has become recreational      |
+| [96m                       [0m | reading.                                       |
+| [96mNetworking             [0m | The challenge author has unusual protocol      |
+| [96m                       [0m | preferences.                                   |
+| [96mLogic puzzles          [0m | The statements have been submitted to the      |
+| [96m                       [0m | consistency department.                        |
+| [96mConstraint solving     [0m | The mathematics department has been asked to   |
+| [96m                       [0m | resolve several simultaneous obligations.      |
+| [96mEntirely custom formats[0m | The author has declined to use an existing     |
+| [96m                       [0m | standard.                                      |
++-------------------------+------------------------------------------------+
 
 [1;93mThe misc experience[0m
 
@@ -1401,32 +1321,30 @@ The challenge is worth 100 points.
 
 [1;93mXXV. Radio: Wire, but Absent[0m
 
-[96mConcept[0m
-  Description
-[96mSDR[0m
-  Radio processing has acquired software-defined responsibilities.
-[96mI/Q samples[0m
-  The signal has acquired complex-valued representation.
-[96mFFT[0m
-  The signal has been transferred into the frequency domain.
-[96mAM[0m
-  Information has acquired amplitude-related representation.
-[96mFM[0m
-  Information has acquired frequency-related representation.
-[96mFSK[0m
-  Symbols have been assigned different frequencies.
-[96mPSK[0m
-  Symbols have been assigned different phases.
-[96mQAM[0m
-  Amplitude and phase have negotiated shared responsibilities.
-[96mSymbol rate[0m
-  The transmission has acquired temporal structure.
-[96mNoise[0m
-  The universe has contributed unsolicited information.
-[96mSynchronization[0m
-  The receiver would like to establish where the symbols begin.
-[96mError correction[0m
-  The transmission has anticipated disagreement with reality.
++------------------+-------------------------------------------------------+
+| [1;93mConcept         [0m | [1;93mDescription                                          [0m |
++------------------+-------------------------------------------------------+
+| [96mSDR             [0m | Radio processing has acquired software-defined        |
+| [96m                [0m | responsibilities.                                     |
+| [96mI/Q samples     [0m | The signal has acquired complex-valued                |
+| [96m                [0m | representation.                                       |
+| [96mFFT             [0m | The signal has been transferred into the frequency    |
+| [96m                [0m | domain.                                               |
+| [96mAM              [0m | Information has acquired amplitude-related            |
+| [96m                [0m | representation.                                       |
+| [96mFM              [0m | Information has acquired frequency-related            |
+| [96m                [0m | representation.                                       |
+| [96mFSK             [0m | Symbols have been assigned different frequencies.     |
+| [96mPSK             [0m | Symbols have been assigned different phases.          |
+| [96mQAM             [0m | Amplitude and phase have negotiated shared            |
+| [96m                [0m | responsibilities.                                     |
+| [96mSymbol rate     [0m | The transmission has acquired temporal structure.     |
+| [96mNoise           [0m | The universe has contributed unsolicited information. |
+| [96mSynchronization [0m | The receiver would like to establish where the        |
+| [96m                [0m | symbols begin.                                        |
+| [96mError correction[0m | The transmission has anticipated disagreement with    |
+| [96m                [0m | reality.                                              |
++------------------+-------------------------------------------------------+
 
 The supplied recording contains a signal.
 
@@ -1442,32 +1360,30 @@ The participant would like the intermediate departments to cooperate.
 
 [1;93mXXVI. Hardware: The Challenge Has Mass[0m
 
-[96mComponent[0m
-  Description
-[96mUART[0m
-  Serial communication. Wire.
-[96mSPI[0m
-  Several wires with coordinated timing responsibilities.
-[96mI²C[0m
-  Two signal wires with shared addressing obligations.
-[96mJTAG[0m
-  The processor has been summoned for authorized inspection.
-[96mSWD[0m
-  Debugging has acquired fewer signal wires.
-[96mEEPROM[0m
-  Persistent information has acquired a small physical residence.
-[96mFlash memory[0m
-  Persistent information has acquired erase-block considerations.
-[96mLogic analyzer[0m
-  Digital signals have been asked to provide historical records.
-[96mOscilloscope[0m
-  Electrical behavior has acquired graphical evidence.
-[96mFPGA[0m
-  Hardware has become configurable computational infrastructure.
-[96mMicrocontroller[0m
-  A small computer has acquired physical-world responsibilities.
-[96mDatasheet[0m
-  The manufacturer's administrative description of the component.
++-----------------+--------------------------------------------------------+
+| [1;93mComponent      [0m | [1;93mDescription                                           [0m |
++-----------------+--------------------------------------------------------+
+| [96mUART           [0m | Serial communication. Wire.                            |
+| [96mSPI            [0m | Several wires with coordinated timing                  |
+| [96m               [0m | responsibilities.                                      |
+| [96mI²C            [0m | Two signal wires with shared addressing obligations.   |
+| [96mJTAG           [0m | The processor has been summoned for authorized         |
+| [96m               [0m | inspection.                                            |
+| [96mSWD            [0m | Debugging has acquired fewer signal wires.             |
+| [96mEEPROM         [0m | Persistent information has acquired a small physical   |
+| [96m               [0m | residence.                                             |
+| [96mFlash memory   [0m | Persistent information has acquired erase-block        |
+| [96m               [0m | considerations.                                        |
+| [96mLogic analyzer [0m | Digital signals have been asked to provide historical  |
+| [96m               [0m | records.                                               |
+| [96mOscilloscope   [0m | Electrical behavior has acquired graphical evidence.   |
+| [96mFPGA           [0m | Hardware has become configurable computational         |
+| [96m               [0m | infrastructure.                                        |
+| [96mMicrocontroller[0m | A small computer has acquired physical-world           |
+| [96m               [0m | responsibilities.                                      |
+| [96mDatasheet      [0m | The manufacturer's administrative description of the   |
+| [96m               [0m | component.                                             |
++-----------------+--------------------------------------------------------+
 
 [1;93mThe datasheet[0m
 
@@ -1484,28 +1400,28 @@ cybersecurity.
 
 [1;93mXXVII. Blockchain: The Mistake Has Become Historical Record[0m
 
-[96mConcept[0m
-  Description
-[96mSmart contract[0m
-  Code has acquired distributed execution and persistent state.
-[96mTransaction[0m
-  A proposed state transition has acquired cryptographic authorization.
-[96mGas[0m
-  Computation has acquired an explicit economic cost.
-[96mConsensus[0m
-  Distributed participants must agree on an accepted history.
-[96mSolidity[0m
-  Programming has acquired financial and adversarial consequences.
-[96mEVM[0m
-  Smart contracts have acquired a virtual execution environment.
-[96mOracle[0m
-  External information has entered the trust model.
-[96mReentrancy[0m
-  An external interaction has introduced unexpected nested execution.
-[96mAccess control[0m
-  The contract must distinguish authority from ordinary participation.
-[96mUpgradeability[0m
-  Immutable infrastructure has acquired a mechanism for changing behavior.
++----------------+---------------------------------------------------------+
+| [1;93mConcept       [0m | [1;93mDescription                                            [0m |
++----------------+---------------------------------------------------------+
+| [96mSmart contract[0m | Code has acquired distributed execution and persistent  |
+| [96m              [0m | state.                                                  |
+| [96mTransaction   [0m | A proposed state transition has acquired cryptographic  |
+| [96m              [0m | authorization.                                          |
+| [96mGas           [0m | Computation has acquired an explicit economic cost.     |
+| [96mConsensus     [0m | Distributed participants must agree on an accepted      |
+| [96m              [0m | history.                                                |
+| [96mSolidity      [0m | Programming has acquired financial and adversarial      |
+| [96m              [0m | consequences.                                           |
+| [96mEVM           [0m | Smart contracts have acquired a virtual execution       |
+| [96m              [0m | environment.                                            |
+| [96mOracle        [0m | External information has entered the trust model.       |
+| [96mReentrancy    [0m | An external interaction has introduced unexpected       |
+| [96m              [0m | nested execution.                                       |
+| [96mAccess control[0m | The contract must distinguish authority from ordinary   |
+| [96m              [0m | participation.                                          |
+| [96mUpgradeability[0m | Immutable infrastructure has acquired a mechanism for   |
+| [96m              [0m | changing behavior.                                      |
++----------------+---------------------------------------------------------+
 
 [1;93mThe immutable contract[0m
 
@@ -1522,28 +1438,26 @@ acquired financial consequences.
 
 [1;93mXXVIII. AI Challenges: The Model Has Opinions[0m
 
-[96mConcept[0m
-  Description
-[96mPrompt[0m
-  Instructions have been represented as natural language.
-[96mSystem instruction[0m
-  The application has established behavioral requirements.
-[96mContext window[0m
-  The model has finite informational accommodation.
-[96mTokenization[0m
-  Text has acquired model-specific numerical segmentation.
-[96mEmbedding[0m
-  Information has acquired a vector representation.
-[96mRetrieval[0m
-  External information has entered the model's context.
-[96mTool calling[0m
-  Model output has acquired operational consequences.
-[96mPrompt injection[0m
-  Untrusted content has attempted to influence application behavior.
-[96mHallucination[0m
-  The model has produced an unsupported assertion.
-[96mEvaluation[0m
-  The application has attempted to measure the resulting behavior.
++--------------------+-----------------------------------------------------+
+| [1;93mConcept           [0m | [1;93mDescription                                        [0m |
++--------------------+-----------------------------------------------------+
+| [96mPrompt            [0m | Instructions have been represented as natural       |
+| [96m                  [0m | language.                                           |
+| [96mSystem instruction[0m | The application has established behavioral          |
+| [96m                  [0m | requirements.                                       |
+| [96mContext window    [0m | The model has finite informational accommodation.   |
+| [96mTokenization      [0m | Text has acquired model-specific numerical          |
+| [96m                  [0m | segmentation.                                       |
+| [96mEmbedding         [0m | Information has acquired a vector representation.   |
+| [96mRetrieval         [0m | External information has entered the model's        |
+| [96m                  [0m | context.                                            |
+| [96mTool calling      [0m | Model output has acquired operational consequences. |
+| [96mPrompt injection  [0m | Untrusted content has attempted to influence        |
+| [96m                  [0m | application behavior.                               |
+| [96mHallucination     [0m | The model has produced an unsupported assertion.    |
+| [96mEvaluation        [0m | The application has attempted to measure the        |
+| [96m                  [0m | resulting behavior.                                 |
++--------------------+-----------------------------------------------------+
 
 [1;93mThe nondeterministic challenge[0m
 
@@ -1565,39 +1479,31 @@ Both institutions have concerns.
 
 [1;93mXXIX. The Toolchain: Several Hundred Megabytes of Investigation[0m
 
-[96mTool[0m
-  Description
-[96mPython[0m
-  The investigation has acquired an executable notebook.
-[96mSageMath[0m
-  The mathematics department has installed its entire office.
-[96mSymPy[0m
-  Symbolic mathematics has entered Python.
-[96mNumPy[0m
-  Numerical arrays have acquired efficient infrastructure.
-[96mZ3[0m
-  Constraints have been submitted to a specialized reasoning institution.
-[96mGhidra[0m
-  The binary has been decompiled, approximately.
-[96mWireshark[0m
-  The network has been documented, extensively.
-[96mBurp Suite[0m
-  Authorized web testing has acquired an integrated workbench.
-[96mmitmproxy[0m
-  HTTP communication in a controlled environment has become inspectable.
-[96mCyberChef[0m
-  Transformations have become recipes.
-[96mDocker[0m
-  The challenge environment has acquired reproducible accommodation.
-[96mGit[0m
-  The investigation has acquired historical records.
-[96mtmux[0m
-  One terminal has become several terminals.
-[96mNeovim[0m
-  The participant has installed an entire personalized development
-  environment.
-[96mBash[0m
-  The investigative infrastructure has been connected with pipes.
++------------+-------------------------------------------------------------+
+| [1;93mTool      [0m | [1;93mDescription                                                [0m |
++------------+-------------------------------------------------------------+
+| [96mPython    [0m | The investigation has acquired an executable notebook.      |
+| [96mSageMath  [0m | The mathematics department has installed its entire office. |
+| [96mSymPy     [0m | Symbolic mathematics has entered Python.                    |
+| [96mNumPy     [0m | Numerical arrays have acquired efficient infrastructure.    |
+| [96mZ3        [0m | Constraints have been submitted to a specialized reasoning  |
+| [96m          [0m | institution.                                                |
+| [96mGhidra    [0m | The binary has been decompiled, approximately.              |
+| [96mWireshark [0m | The network has been documented, extensively.               |
+| [96mBurp Suite[0m | Authorized web testing has acquired an integrated           |
+| [96m          [0m | workbench.                                                  |
+| [96mmitmproxy [0m | HTTP communication in a controlled environment has become   |
+| [96m          [0m | inspectable.                                                |
+| [96mCyberChef [0m | Transformations have become recipes.                        |
+| [96mDocker    [0m | The challenge environment has acquired reproducible         |
+| [96m          [0m | accommodation.                                              |
+| [96mGit       [0m | The investigation has acquired historical records.          |
+| [96mtmux      [0m | One terminal has become several terminals.                  |
+| [96mNeovim    [0m | The participant has installed an entire personalized        |
+| [96m          [0m | development environment.                                    |
+| [96mBash      [0m | The investigative infrastructure has been connected with    |
+| [96m          [0m | pipes.                                                      |
++------------+-------------------------------------------------------------+
 
 [1;93mThe Python environment[0m
 
@@ -1638,28 +1544,25 @@ symbolically, deriving constraints associated with possible execution paths.
 
 The resulting representation can support analysis of program behavior.
 
-[96mConcept[0m
-  Description
-[96mSymbolic variable[0m
-  The value has not yet been assigned a concrete identity.
-[96mConcrete value[0m
-  The variable has received a specific identity.
-[96mPath constraint[0m
-  The execution path has established mathematical obligations.
-[96mSAT solver[0m
-  Boolean conditions have been submitted for consistency analysis.
-[96mSMT solver[0m
-  Boolean reasoning has acquired additional mathematical theories.
-[96mSatisfiable[0m
-  At least one assignment meets the stated conditions.
-[96mUnsatisfiable[0m
-  The conditions cannot all hold simultaneously.
-[96mUnknown[0m
-  The solver has declined a definitive conclusion.
-[96mPath explosion[0m
-  Branching has produced excessive administrative territory.
-[96mModel[0m
-  A satisfying assignment has been supplied.
++-------------------+------------------------------------------------------+
+| [1;93mConcept          [0m | [1;93mDescription                                         [0m |
++-------------------+------------------------------------------------------+
+| [96mSymbolic variable[0m | The value has not yet been assigned a concrete       |
+| [96m                 [0m | identity.                                            |
+| [96mConcrete value   [0m | The variable has received a specific identity.       |
+| [96mPath constraint  [0m | The execution path has established mathematical      |
+| [96m                 [0m | obligations.                                         |
+| [96mSAT solver       [0m | Boolean conditions have been submitted for           |
+| [96m                 [0m | consistency analysis.                                |
+| [96mSMT solver       [0m | Boolean reasoning has acquired additional            |
+| [96m                 [0m | mathematical theories.                               |
+| [96mSatisfiable      [0m | At least one assignment meets the stated conditions. |
+| [96mUnsatisfiable    [0m | The conditions cannot all hold simultaneously.       |
+| [96mUnknown          [0m | The solver has declined a definitive conclusion.     |
+| [96mPath explosion   [0m | Branching has produced excessive administrative      |
+| [96m                 [0m | territory.                                           |
+| [96mModel            [0m | A satisfying assignment has been supplied.           |
++-------------------+------------------------------------------------------+
 
 [1;93mThe solver[0m
 
@@ -1681,34 +1584,24 @@ This is a recurring theme throughout computer science.
 
 [1;93mXXXI. The Challenge Attachment[0m
 
-[96mAttachment[0m
-  Initial interpretation
-[96mchall.py[0m
-  Read the implementation.
-[96mchall[0m
-  Determine the executable format.
-[96mchall.zip[0m
-  Investigate the archive.
-[96mchall.tar.gz[0m
-  The author uses Unix conventions.
-[96mchall.pcapng[0m
-  The network department has received historical records.
-[96mchall.png[0m
-  The image department has received a suspicious artifact.
-[96mchall.wav[0m
-  The signal-processing department has been notified.
-[96mchall.pdf[0m
-  The document may have internal responsibilities.
-[96mchall.apk[0m
-  Android has entered the investigation.
-[96mchall.iso[0m
-  The storage requirements may be substantial.
-[96mchall.sage[0m
-  The mathematics department has been notified.
-[96mchall.txt[0m
-  The author has declined to identify the actual representation.
-[96mNo attachment[0m
-  The description has acquired excessive responsibility.
++---------------+----------------------------------------------------------+
+| [1;93mAttachment   [0m | [1;93mInitial interpretation                                  [0m |
++---------------+----------------------------------------------------------+
+| [96mchall.py     [0m | Read the implementation.                                 |
+| [96mchall        [0m | Determine the executable format.                         |
+| [96mchall.zip    [0m | Investigate the archive.                                 |
+| [96mchall.tar.gz [0m | The author uses Unix conventions.                        |
+| [96mchall.pcapng [0m | The network department has received historical records.  |
+| [96mchall.png    [0m | The image department has received a suspicious artifact. |
+| [96mchall.wav    [0m | The signal-processing department has been notified.      |
+| [96mchall.pdf    [0m | The document may have internal responsibilities.         |
+| [96mchall.apk    [0m | Android has entered the investigation.                   |
+| [96mchall.iso    [0m | The storage requirements may be substantial.             |
+| [96mchall.sage   [0m | The mathematics department has been notified.            |
+| [96mchall.txt    [0m | The author has declined to identify the actual           |
+| [96m             [0m | representation.                                          |
+| [96mNo attachment[0m | The description has acquired excessive responsibility.   |
++---------------+----------------------------------------------------------+
 
 [1;93mThe archive[0m
 
@@ -1724,32 +1617,24 @@ The filesystems installment has become recursive.
 
 [1;93mXXXII. Challenge Titles: Literature Without Reliable Difficulty Estimates[0m
 
-[96mTitle[0m
-  Translation
-[96mBaby RSA[0m
-  RSA, under the author's definition of infancy.
-[96mEasy Web[0m
-  The author knows the solution.
-[96mWarmup[0m
-  Preliminary inconvenience.
-[96mSanity Check[0m
-  The participant must demonstrate basic communication with the institution.
-[96mBeginner Friendly[0m
-  Some prerequisites have been considered.
-[96mImpossible[0m
-  The title is not a formal complexity result.
-[96mRevenge[0m
-  A previous challenge has acquired additional restrictions.
-[96mRevenge Revenge[0m
-  The author has retained historical grievances.
-[96mFinal Boss[0m
-  The challenge has acquired theatrical significance.
-[96mGuess[0m
-  The specification may be experiencing difficulties.
-[96mFree Points[0m
-  The infrastructure must first cooperate.
-[96mMiscellaneous[0m
-  The author has declined further classification.
++-------------------+------------------------------------------------------+
+| [1;93mTitle            [0m | [1;93mTranslation                                         [0m |
++-------------------+------------------------------------------------------+
+| [96mBaby RSA         [0m | RSA, under the author's definition of infancy.       |
+| [96mEasy Web         [0m | The author knows the solution.                       |
+| [96mWarmup           [0m | Preliminary inconvenience.                           |
+| [96mSanity Check     [0m | The participant must demonstrate basic communication |
+| [96m                 [0m | with the institution.                                |
+| [96mBeginner Friendly[0m | Some prerequisites have been considered.             |
+| [96mImpossible       [0m | The title is not a formal complexity result.         |
+| [96mRevenge          [0m | A previous challenge has acquired additional         |
+| [96m                 [0m | restrictions.                                        |
+| [96mRevenge Revenge  [0m | The author has retained historical grievances.       |
+| [96mFinal Boss       [0m | The challenge has acquired theatrical significance.  |
+| [96mGuess            [0m | The specification may be experiencing difficulties.  |
+| [96mFree Points      [0m | The infrastructure must first cooperate.             |
+| [96mMiscellaneous    [0m | The author has declined further classification.      |
++-------------------+------------------------------------------------------+
 
 [1;93mThe baby challenge[0m
 
@@ -1770,30 +1655,30 @@ A challenge author designs an environment containing an intended problem.
 The author must balance difficulty, clarity, correctness, infrastructure
 reliability, and the possibility of alternative solutions.
 
-[96mResponsibility[0m
-  Description
-[96mIntended solution[0m
-  The author has established a plausible investigative path.
-[96mDifficulty calibration[0m
-  The author must estimate other people's knowledge.
-[96mChallenge description[0m
-  The author must provide sufficient context without revealing the solution.
-[96mTest solving[0m
-  Another individual investigates whether the challenge is actually
-  solvable.
-[96mDeployment[0m
-  The challenge has acquired operational infrastructure.
-[96mIsolation[0m
-  Participants and services have been assigned appropriate boundaries.
-[96mFlag validation[0m
-  The scoring institution must recognize correct answers.
-[96mHint design[0m
-  Additional information must be supplied without eliminating the
-  intellectual problem.
-[96mUnintended solutions[0m
-  The author must acknowledge that other reasoning paths exist.
-[96mWriteup[0m
-  The author must eventually explain the institution.
++------------------------+-------------------------------------------------+
+| [1;93mResponsibility        [0m | [1;93mDescription                                    [0m |
++------------------------+-------------------------------------------------+
+| [96mIntended solution     [0m | The author has established a plausible          |
+| [96m                      [0m | investigative path.                             |
+| [96mDifficulty calibration[0m | The author must estimate other people's         |
+| [96m                      [0m | knowledge.                                      |
+| [96mChallenge description [0m | The author must provide sufficient context      |
+| [96m                      [0m | without revealing the solution.                 |
+| [96mTest solving          [0m | Another individual investigates whether the     |
+| [96m                      [0m | challenge is actually solvable.                 |
+| [96mDeployment            [0m | The challenge has acquired operational          |
+| [96m                      [0m | infrastructure.                                 |
+| [96mIsolation             [0m | Participants and services have been assigned    |
+| [96m                      [0m | appropriate boundaries.                         |
+| [96mFlag validation       [0m | The scoring institution must recognize correct  |
+| [96m                      [0m | answers.                                        |
+| [96mHint design           [0m | Additional information must be supplied without |
+| [96m                      [0m | eliminating the intellectual problem.           |
+| [96mUnintended solutions  [0m | The author must acknowledge that other          |
+| [96m                      [0m | reasoning paths exist.                          |
+| [96mWriteup               [0m | The author must eventually explain the          |
+| [96m                      [0m | institution.                                    |
++------------------------+-------------------------------------------------+
 
 [1;93mThe difficulty estimate[0m
 
@@ -1830,20 +1715,21 @@ Some unintended solves are elegant alternative mathematical approaches.
 
 Others expose problems with the challenge's design or deployment.
 
-[96mType[0m
-  Description
-[96mAlternative proof[0m
-  The participant has found another mathematical route.
-[96mSimpler algorithm[0m
-  The intended complexity was unnecessary.
-[96mOverlooked assumption[0m
-  The author has received additional specification feedback.
-[96mArtifact leakage[0m
-  Information was preserved in an unintended location.
-[96mDeployment defect[0m
-  The challenge infrastructure has introduced a separate problem.
-[96mChecker discrepancy[0m
-  The evaluation institution and challenge specification disagree.
++-----------------------+--------------------------------------------------+
+| [1;93mType                 [0m | [1;93mDescription                                     [0m |
++-----------------------+--------------------------------------------------+
+| [96mAlternative proof    [0m | The participant has found another mathematical   |
+| [96m                     [0m | route.                                           |
+| [96mSimpler algorithm    [0m | The intended complexity was unnecessary.         |
+| [96mOverlooked assumption[0m | The author has received additional specification |
+| [96m                     [0m | feedback.                                        |
+| [96mArtifact leakage     [0m | Information was preserved in an unintended       |
+| [96m                     [0m | location.                                        |
+| [96mDeployment defect    [0m | The challenge infrastructure has introduced a    |
+| [96m                     [0m | separate problem.                                |
+| [96mChecker discrepancy  [0m | The evaluation institution and challenge         |
+| [96m                     [0m | specification disagree.                          |
++-----------------------+--------------------------------------------------+
 
 [1;93mThe elegant unintended solve[0m
 
@@ -1871,24 +1757,26 @@ The software engineering installment has acquired another case study.
 
 [1;93mXXXV. Hints: The Author Has Agreed to Communicate[0m
 
-[96mHint[0m
-  Interpretation
-[96mRead the source carefully.[0m
-  Something in the source is consequential.
-[96mThink about the implementation.[0m
-  The abstract construction may not be the problem.
-[96mConsider the edge cases.[0m
-  The author has prepared a particular mathematical circumstance.
-[96mLook at the metadata.[0m
-  The artifact has additional information.
-[96mYou don't need to brute force.[0m
-  The search space has a more useful structure.
-[96mThe title is a hint.[0m
-  Literature has acquired technical responsibilities.
-[96mThis is not a guessing challenge.[0m
-  The author would like the intended reasoning to be discoverable.
-[96mThe challenge has been updated.[0m
-  Previous assumptions may require reconsideration.
++-----------------------------------+--------------------------------------+
+| [1;93mHint                             [0m | [1;93mInterpretation                      [0m |
++-----------------------------------+--------------------------------------+
+| [96mRead the source carefully.       [0m | Something in the source is           |
+| [96m                                 [0m | consequential.                       |
+| [96mThink about the implementation.  [0m | The abstract construction may not be |
+| [96m                                 [0m | the problem.                         |
+| [96mConsider the edge cases.         [0m | The author has prepared a particular |
+| [96m                                 [0m | mathematical circumstance.           |
+| [96mLook at the metadata.            [0m | The artifact has additional          |
+| [96m                                 [0m | information.                         |
+| [96mYou don't need to brute force.   [0m | The search space has a more useful   |
+| [96m                                 [0m | structure.                           |
+| [96mThe title is a hint.             [0m | Literature has acquired technical    |
+| [96m                                 [0m | responsibilities.                    |
+| [96mThis is not a guessing challenge.[0m | The author would like the intended   |
+| [96m                                 [0m | reasoning to be discoverable.        |
+| [96mThe challenge has been updated.  [0m | Previous assumptions may require     |
+| [96m                                 [0m | reconsideration.                     |
++-----------------------------------+--------------------------------------+
 
 [1;93mThe hint economy[0m
 
@@ -1914,35 +1802,33 @@ The users are unusually interested in unexpected system behavior.
 
 This has operational consequences.
 
-[96mComponent[0m
-  Description
-[96mChallenge database[0m
-  The inconveniences have been indexed.
-[96mTeam management[0m
-  Investigators have been organized into administrative units.
-[96mFlag checker[0m
-  Answers have acquired automated evaluation.
-[96mDynamic scoring[0m
-  Challenge value has become dependent on competition history.
-[96mInstance manager[0m
-  Participants have received isolated computational accommodation.
-[96mContainer runtime[0m
-  Challenge processes have been organized into constrained environments.
-[96mKubernetes[0m
-  The challenge instances have acquired municipal infrastructure.
-[96mReverse proxy[0m
-  Network traffic has acquired centralized routing.
-[96mRate limiter[0m
-  The infrastructure has established participation budgets.
-[96mQueue[0m
-  Requests have been placed into chronological or prioritized accommodation.
-[96mSSE[0m
-  The scoreboard has acquired a one-directional notification mechanism.
-[96mAudit log[0m
-  Administrative activity has acquired historical records.
-[96mMonitoring[0m
-  The organizers would like to know whether anything is on fire,
-  computationally speaking.
++--------------------+-----------------------------------------------------+
+| [1;93mComponent         [0m | [1;93mDescription                                        [0m |
++--------------------+-----------------------------------------------------+
+| [96mChallenge database[0m | The inconveniences have been indexed.               |
+| [96mTeam management   [0m | Investigators have been organized into              |
+| [96m                  [0m | administrative units.                               |
+| [96mFlag checker      [0m | Answers have acquired automated evaluation.         |
+| [96mDynamic scoring   [0m | Challenge value has become dependent on competition |
+| [96m                  [0m | history.                                            |
+| [96mInstance manager  [0m | Participants have received isolated computational   |
+| [96m                  [0m | accommodation.                                      |
+| [96mContainer runtime [0m | Challenge processes have been organized into        |
+| [96m                  [0m | constrained environments.                           |
+| [96mKubernetes        [0m | The challenge instances have acquired municipal     |
+| [96m                  [0m | infrastructure.                                     |
+| [96mReverse proxy     [0m | Network traffic has acquired centralized routing.   |
+| [96mRate limiter      [0m | The infrastructure has established participation    |
+| [96m                  [0m | budgets.                                            |
+| [96mQueue             [0m | Requests have been placed into chronological or     |
+| [96m                  [0m | prioritized accommodation.                          |
+| [96mSSE               [0m | The scoreboard has acquired a one-directional       |
+| [96m                  [0m | notification mechanism.                             |
+| [96mAudit log         [0m | Administrative activity has acquired historical     |
+| [96m                  [0m | records.                                            |
+| [96mMonitoring        [0m | The organizers would like to know whether anything  |
+| [96m                  [0m | is on fire, computationally speaking.               |
++--------------------+-----------------------------------------------------+
 
 [1;93mThe infrastructure incident[0m
 
@@ -1966,24 +1852,21 @@ extensions.
 
 Naturally, somebody eventually decides to write their own.
 
-[96mComponent[0m
-  Description
-[96mCTFd[0m
-  The existing institution.
-[96mPlugin[0m
-  The institution has acquired additional responsibilities.
-[96mTheme[0m
-  The institution has acquired visual opinions.
-[96mAPI[0m
-  The institution can be addressed programmatically.
-[96mDatabase[0m
-  The institution remembers its participants.
-[96mRedis[0m
-  The institution remembers selected information more quickly.
-[96mDocker[0m
-  The institution has acquired deployable accommodation.
-[96mCustom platform[0m
-  The organizer has reconsidered every architectural decision.
++-----------------+--------------------------------------------------------+
+| [1;93mComponent      [0m | [1;93mDescription                                           [0m |
++-----------------+--------------------------------------------------------+
+| [96mCTFd           [0m | The existing institution.                              |
+| [96mPlugin         [0m | The institution has acquired additional                |
+| [96m               [0m | responsibilities.                                      |
+| [96mTheme          [0m | The institution has acquired visual opinions.          |
+| [96mAPI            [0m | The institution can be addressed programmatically.     |
+| [96mDatabase       [0m | The institution remembers its participants.            |
+| [96mRedis          [0m | The institution remembers selected information more    |
+| [96m               [0m | quickly.                                               |
+| [96mDocker         [0m | The institution has acquired deployable accommodation. |
+| [96mCustom platform[0m | The organizer has reconsidered every architectural     |
+| [96m               [0m | decision.                                              |
++-----------------+--------------------------------------------------------+
 
 [1;93mThe Rust rewrite[0m
 
@@ -2017,28 +1900,29 @@ The original objective has technically been satisfied.
 
 [1;93mXXXVIII. Hosting: The Challenge Has Acquired a Public Address[0m
 
-[96mInfrastructure[0m
-  Description
-[96mVPS[0m
-  A remote computer has been rented.
-[96mDNS[0m
-  The remote computer has acquired a memorable identity.
-[96mTLS certificate[0m
-  The identity has acquired cryptographic credentials.
-[96mCloudflare Tunnel[0m
-  The service has acquired an alternative connectivity arrangement.
-[96mReverse proxy[0m
-  Several services have been organized behind common infrastructure.
-[96mWebSocket bridge[0m
-  Interactive communication has acquired browser-compatible transportation.
-[96mContainer image[0m
-  The challenge environment has acquired a reproducible package.
-[96mResource limits[0m
-  The challenge has received computational boundaries.
-[96mNetwork policy[0m
-  Communication between environments has acquired explicit restrictions.
-[96mCleanup controller[0m
-  Expired instances have been assigned a retirement procedure.
++--------------------+-----------------------------------------------------+
+| [1;93mInfrastructure    [0m | [1;93mDescription                                        [0m |
++--------------------+-----------------------------------------------------+
+| [96mVPS               [0m | A remote computer has been rented.                  |
+| [96mDNS               [0m | The remote computer has acquired a memorable        |
+| [96m                  [0m | identity.                                           |
+| [96mTLS certificate   [0m | The identity has acquired cryptographic             |
+| [96m                  [0m | credentials.                                        |
+| [96mCloudflare Tunnel [0m | The service has acquired an alternative             |
+| [96m                  [0m | connectivity arrangement.                           |
+| [96mReverse proxy     [0m | Several services have been organized behind common  |
+| [96m                  [0m | infrastructure.                                     |
+| [96mWebSocket bridge  [0m | Interactive communication has acquired              |
+| [96m                  [0m | browser-compatible transportation.                  |
+| [96mContainer image   [0m | The challenge environment has acquired a            |
+| [96m                  [0m | reproducible package.                               |
+| [96mResource limits   [0m | The challenge has received computational            |
+| [96m                  [0m | boundaries.                                         |
+| [96mNetwork policy    [0m | Communication between environments has acquired     |
+| [96m                  [0m | explicit restrictions.                              |
+| [96mCleanup controller[0m | Expired instances have been assigned a retirement   |
+| [96m                  [0m | procedure.                                          |
++--------------------+-----------------------------------------------------+
 
 [1;93mThe self-hosting experience[0m
 
@@ -2062,28 +1946,25 @@ The participants did not explicitly register for the load test.
 
 [1;93mXXXIX. Team Dynamics: Distributed Intelligence[0m
 
-[96mTeam member[0m
-  Description
-[96mWeb specialist[0m
-  Reads framework documentation recreationally.
-[96mCrypto specialist[0m
-  Has several simultaneous SageMath processes.
-[96mReverse engineer[0m
-  Renames functions for extended periods.
-[96mPwn specialist[0m
-  Discusses allocator internals with concerning fluency.
-[96mForensics specialist[0m
-  Owns substantial storage capacity.
-[96mOSINT specialist[0m
-  Has developed unusually effective research habits.
-[96mMisc specialist[0m
-  Cannot be assigned a conventional job description.
-[96mInfrastructure specialist[0m
-  Would prefer that the competition remain available.
-[96mGeneralist[0m
-  Has opened a challenge in every category.
-[96mTeam captain[0m
-  Coordinates the distributed investigation.
++---------------------------+----------------------------------------------+
+| [1;93mTeam member              [0m | [1;93mDescription                                 [0m |
++---------------------------+----------------------------------------------+
+| [96mWeb specialist           [0m | Reads framework documentation                |
+| [96m                         [0m | recreationally.                              |
+| [96mCrypto specialist        [0m | Has several simultaneous SageMath processes. |
+| [96mReverse engineer         [0m | Renames functions for extended periods.      |
+| [96mPwn specialist           [0m | Discusses allocator internals with           |
+| [96m                         [0m | concerning fluency.                          |
+| [96mForensics specialist     [0m | Owns substantial storage capacity.           |
+| [96mOSINT specialist         [0m | Has developed unusually effective research   |
+| [96m                         [0m | habits.                                      |
+| [96mMisc specialist          [0m | Cannot be assigned a conventional job        |
+| [96m                         [0m | description.                                 |
+| [96mInfrastructure specialist[0m | Would prefer that the competition remain     |
+| [96m                         [0m | available.                                   |
+| [96mGeneralist               [0m | Has opened a challenge in every category.    |
+| [96mTeam captain             [0m | Coordinates the distributed investigation.   |
++---------------------------+----------------------------------------------+
 
 [1;93mThe generalist[0m
 
@@ -2120,32 +2001,22 @@ The preceding conversation immediately becomes historical documentation.
 
 [1;93mXL. Discord: The Actual Distributed Computing Platform[0m
 
-[96mChannel[0m
-  Description
-[96m#general[0m
-  The organization has acquired an informal meeting room.
-[96m#web[0m
-  Browser-related investigations.
-[96m#crypto[0m
-  Mathematical investigations.
-[96m#rev[0m
-  Executable investigations.
-[96m#pwn[0m
-  Memory-related investigations.
-[96m#forensics[0m
-  Historical investigations.
-[96m#osint[0m
-  Public-source investigations.
-[96m#misc[0m
-  The classification system has surrendered.
-[96m#solves[0m
-  Administrative achievements.
-[96m#writeups[0m
-  Historical reconstruction.
-[96m#infra[0m
-  The organizers have received operational correspondence.
-[96m#memes[0m
-  The team has preserved its cultural artifacts.
++------------+----------------------------------------------------------+
+| [1;93mChannel   [0m | [1;93mDescription                                             [0m |
++------------+----------------------------------------------------------+
+| [96m#general  [0m | The organization has acquired an informal meeting room.  |
+| [96m#web      [0m | Browser-related investigations.                          |
+| [96m#crypto   [0m | Mathematical investigations.                             |
+| [96m#rev      [0m | Executable investigations.                               |
+| [96m#pwn      [0m | Memory-related investigations.                           |
+| [96m#forensics[0m | Historical investigations.                               |
+| [96m#osint    [0m | Public-source investigations.                            |
+| [96m#misc     [0m | The classification system has surrendered.               |
+| [96m#solves   [0m | Administrative achievements.                             |
+| [96m#writeups [0m | Historical reconstruction.                               |
+| [96m#infra    [0m | The organizers have received operational correspondence. |
+| [96m#memes    [0m | The team has preserved its cultural artifacts.           |
++------------+----------------------------------------------------------+
 
 [1;93mThe thread[0m
 
@@ -2231,24 +2102,25 @@ verification.
 
 It need not reproduce every unsuccessful investigation.
 
-[96mWriteup phrase[0m
-  Historical interpretation
-[96mWe immediately notice[0m
-  Eventually, somebody noticed.
-[96mA quick inspection reveals[0m
-  The inspection was quick relative to the entire competition.
-[96mAfter some analysis[0m
-  A substantial amount of history has been compressed.
-[96mWe can therefore conclude[0m
-  The intermediate reasoning has been organized retrospectively.
-[96mThe remaining steps are straightforward[0m
-  The author has already completed them.
-[96mUsing SageMath[0m
-  The mathematics department has been consulted.
-[96mUsing a small Python script[0m
-  The script may have had several historical versions.
-[96mFinally, we obtain the flag[0m
-  The preceding uncertainty has been removed from the narrative.
++------------------------------------+-------------------------------------+
+| [1;93mWriteup phrase                    [0m | [1;93mHistorical interpretation          [0m |
++------------------------------------+-------------------------------------+
+| [96mWe immediately notice             [0m | Eventually, somebody noticed.       |
+| [96mA quick inspection reveals        [0m | The inspection was quick relative   |
+| [96m                                  [0m | to the entire competition.          |
+| [96mAfter some analysis               [0m | A substantial amount of history has |
+| [96m                                  [0m | been compressed.                    |
+| [96mWe can therefore conclude         [0m | The intermediate reasoning has been |
+| [96m                                  [0m | organized retrospectively.          |
+| [96mThe remaining steps are           [0m | The author has already completed    |
+| [96mstraightforward                   [0m | them.                               |
+| [96mUsing SageMath                    [0m | The mathematics department has been |
+| [96m                                  [0m | consulted.                          |
+| [96mUsing a small Python script       [0m | The script may have had several     |
+| [96m                                  [0m | historical versions.                |
+| [96mFinally, we obtain the flag       [0m | The preceding uncertainty has been  |
+| [96m                                  [0m | removed from the narrative.         |
++------------------------------------+-------------------------------------+
 
 [1;93mThe actual timeline[0m
 
@@ -2296,28 +2168,31 @@ information.
 
 It gradually becomes a historical record of the author's decisions.
 
-[96mPost subject[0m
-  Description
-[96mSelf-hosting email[0m
-  The author has become their own mail administrator.
-[96mDKIM incident[0m
-  The mail continued arriving, which was part of the problem.
-[96mCustom webmail theme[0m
-  CSS has acquired authority over the visibility of correspondence.
-[96mVPS cleanup[0m
-  The storage department has undergone archaeological investigation.
-[96mBuild systems[0m
-  The author has established several opinions concerning dependency graphs.
-[96mNeovim configuration[0m
-  The editor has acquired its own ecosystem.
-[96mDesktop customization[0m
-  The operating system has become an artistic medium.
-[96mCompetitive programming writeups[0m
-  Mathematical disagreements have been documented.
-[96mCTF writeups[0m
-  Security investigations have been documented.
-[96mCustom CTF platform[0m
-  The author has become the infrastructure department.
++----------------------------------+---------------------------------------+
+| [1;93mPost subject                    [0m | [1;93mDescription                          [0m |
++----------------------------------+---------------------------------------+
+| [96mSelf-hosting email              [0m | The author has become their own mail  |
+| [96m                                [0m | administrator.                        |
+| [96mDKIM incident                   [0m | The mail continued arriving, which    |
+| [96m                                [0m | was part of the problem.              |
+| [96mCustom webmail theme            [0m | CSS has acquired authority over the   |
+| [96m                                [0m | visibility of correspondence.         |
+| [96mVPS cleanup                     [0m | The storage department has undergone  |
+| [96m                                [0m | archaeological investigation.         |
+| [96mBuild systems                   [0m | The author has established several    |
+| [96m                                [0m | opinions concerning dependency        |
+| [96m                                [0m | graphs.                               |
+| [96mNeovim configuration            [0m | The editor has acquired its own       |
+| [96m                                [0m | ecosystem.                            |
+| [96mDesktop customization           [0m | The operating system has become an    |
+| [96m                                [0m | artistic medium.                      |
+| [96mCompetitive programming writeups[0m | Mathematical disagreements have been  |
+| [96m                                [0m | documented.                           |
+| [96mCTF writeups                    [0m | Security investigations have been     |
+| [96m                                [0m | documented.                           |
+| [96mCustom CTF platform             [0m | The author has become the             |
+| [96m                                [0m | infrastructure department.            |
++----------------------------------+---------------------------------------+
 
 The blog is no longer merely a collection of articles.
 
@@ -2328,30 +2203,31 @@ The author has responded by writing more software.
 
 [1;93mXLV. Competitive Programming Versus CTFs[0m
 
-[96mCompetitive programming[0m
-  Capture the Flag
-[96mThe specification is intended to be complete.[0m
-  The available information may be incomplete.
-[96mConstruct a correct algorithm.[0m
-  Investigate the behavior of an existing construction.
-[96mConstraints guide complexity selection.[0m
-  Artifacts and assumptions guide investigation.
-[96mThe judge evaluates program output.[0m
-  The platform evaluates the submitted flag.
-[96mA brute-force reference can establish useful evidence.[0m
-  A controlled reproduction can establish useful evidence.
-[96mThe editorial explains the intended algorithm.[0m
-  The writeup explains the investigative path.
-[96mA segment tree may solve the problem.[0m
-  A segment tree may appear unexpectedly in a crypto challenge.
-[96mAlice and Bob play optimally.[0m
-  Alice and Bob have cryptographic trust issues.
-[96mFarmer John has too many cows.[0m
-  The challenge author has too many dependencies.
-[96mThe sample tests are insufficient.[0m
-  The challenge description is insufficient.
-[96mWrong Answer.[0m
-  Incorrect flag.
++------------------------------------+-------------------------------------+
+| [1;93mCompetitive programming           [0m | [1;93mCapture the Flag                   [0m |
++------------------------------------+-------------------------------------+
+| [96mThe specification is intended to  [0m | The available information may be    |
+| [96mbe complete.                      [0m | incomplete.                         |
+| [96mConstruct a correct algorithm.    [0m | Investigate the behavior of an      |
+| [96m                                  [0m | existing construction.              |
+| [96mConstraints guide complexity      [0m | Artifacts and assumptions guide     |
+| [96mselection.                        [0m | investigation.                      |
+| [96mThe judge evaluates program       [0m | The platform evaluates the          |
+| [96moutput.                           [0m | submitted flag.                     |
+| [96mA brute-force reference can       [0m | A controlled reproduction can       |
+| [96mestablish useful evidence.        [0m | establish useful evidence.          |
+| [96mThe editorial explains the        [0m | The writeup explains the            |
+| [96mintended algorithm.               [0m | investigative path.                 |
+| [96mA segment tree may solve the      [0m | A segment tree may appear           |
+| [96mproblem.                          [0m | unexpectedly in a crypto challenge. |
+| [96mAlice and Bob play optimally.     [0m | Alice and Bob have cryptographic    |
+| [96m                                  [0m | trust issues.                       |
+| [96mFarmer John has too many cows.    [0m | The challenge author has too many   |
+| [96m                                  [0m | dependencies.                       |
+| [96mThe sample tests are insufficient.[0m | The challenge description is        |
+| [96m                                  [0m | insufficient.                       |
+| [96mWrong Answer.                     [0m | Incorrect flag.                     |
++------------------------------------+-------------------------------------+
 
 Both disciplines reward abstraction, careful reasoning, implementation
 competence, and the ability to recognize structure.
@@ -2370,21 +2246,24 @@ A CTF is an intentionally constructed competitive environment.
 Real-world security work involves actual systems, organizations, users,
 data, legal obligations, and operational consequences.
 
-[96mCTF[0m
-  Professional security
-[96mThe challenge defines the authorized target.[0m
-  Authorization and scope must be established explicitly.
-[96mA vulnerability is usually intended to exist.[0m
-  The system may or may not contain the suspected vulnerability.
-[96mThe objective is a flag.[0m
-  The objective may involve risk reduction, assurance, or incident
-  investigation.
-[96mThe environment is designed for testing.[0m
-  The environment may support real users and critical operations.
-[96mA successful solve earns points.[0m
-  A verified finding requires responsible documentation and remediation.
-[96mThe challenge ends after the solve.[0m
-  The organization must continue operating afterward.
++------------------------------------+-------------------------------------+
+| [1;93mCTF                               [0m | [1;93mProfessional security              [0m |
++------------------------------------+-------------------------------------+
+| [96mThe challenge defines the         [0m | Authorization and scope must be     |
+| [96mauthorized target.                [0m | established explicitly.             |
+| [96mA vulnerability is usually        [0m | The system may or may not contain   |
+| [96mintended to exist.                [0m | the suspected vulnerability.        |
+| [96mThe objective is a flag.          [0m | The objective may involve risk      |
+| [96m                                  [0m | reduction, assurance, or incident   |
+| [96m                                  [0m | investigation.                      |
+| [96mThe environment is designed for   [0m | The environment may support real    |
+| [96mtesting.                          [0m | users and critical operations.      |
+| [96mA successful solve earns points.  [0m | A verified finding requires         |
+| [96m                                  [0m | responsible documentation and       |
+| [96m                                  [0m | remediation.                        |
+| [96mThe challenge ends after the      [0m | The organization must continue      |
+| [96msolve.                            [0m | operating afterward.                |
++------------------------------------+-------------------------------------+
 
 The technical skills can transfer.
 
@@ -2399,24 +2278,25 @@ The latter are not optional challenge constraints.
 
 [1;93mXLVII. Responsible Disclosure: The Flag Has Become a Report[0m
 
-[96mComponent[0m
-  Description
-[96mScope[0m
-  Establish which systems and activities are authorized.
-[96mFinding[0m
-  Describe the observed security issue.
-[96mEvidence[0m
-  Support the finding with appropriate, minimally invasive verification.
-[96mImpact[0m
-  Explain the consequences under realistic assumptions.
-[96mSeverity[0m
-  Assess the significance using relevant context.
-[96mRemediation[0m
-  Identify ways to correct the underlying problem.
-[96mRetesting[0m
-  Determine whether the correction addresses the finding.
-[96mDisclosure coordination[0m
-  Communicate through appropriate channels and timelines.
++-------------------------+------------------------------------------------+
+| [1;93mComponent              [0m | [1;93mDescription                                   [0m |
++-------------------------+------------------------------------------------+
+| [96mScope                  [0m | Establish which systems and activities are     |
+| [96m                       [0m | authorized.                                    |
+| [96mFinding                [0m | Describe the observed security issue.          |
+| [96mEvidence               [0m | Support the finding with appropriate,          |
+| [96m                       [0m | minimally invasive verification.               |
+| [96mImpact                 [0m | Explain the consequences under realistic       |
+| [96m                       [0m | assumptions.                                   |
+| [96mSeverity               [0m | Assess the significance using relevant         |
+| [96m                       [0m | context.                                       |
+| [96mRemediation            [0m | Identify ways to correct the underlying        |
+| [96m                       [0m | problem.                                       |
+| [96mRetesting              [0m | Determine whether the correction addresses the |
+| [96m                       [0m | finding.                                       |
+| [96mDisclosure coordination[0m | Communicate through appropriate channels and   |
+| [96m                       [0m | timelines.                                     |
++-------------------------+------------------------------------------------+
 
 A vulnerability report is not a scoreboard submission.
 

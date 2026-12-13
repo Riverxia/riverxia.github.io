@@ -30,21 +30,14 @@ the jar has:
   - dev/krypton/jnt3/Loader.class — native library loader
   - four gzipped native binaries:
 
-[96mfile[0m
-  platform
-  decompressed size
-[96mx86_64-linux-gnu[0m
-  linux
-  15 MB
-[96mx86_64-windows[0m
-  windows
-  18 MB
-[96mx86_64-macos[0m
-  macOS intel
-  15 MB
-[96maarch64-macos[0m
-  macOS apple silicon
-  18 MB
++------------------+---------------------+-------------------+
+| [1;93mfile            [0m | [1;93mplatform           [0m | [1;93mdecompressed size[0m |
++------------------+---------------------+-------------------+
+| [96mx86_64-linux-gnu[0m | linux               | 15 MB             |
+| [96mx86_64-windows  [0m | windows             | 18 MB             |
+| [96mx86_64-macos    [0m | macOS intel         | 15 MB             |
+| [96maarch64-macos   [0m | macOS apple silicon | 18 MB             |
++------------------+---------------------+-------------------+
 
 the fabric.mod.json claims to be BetterF3 by cominixo, but the entrypoint is
 dev.krypton.Main. nobody checking their mod list would think twice about a
@@ -118,24 +111,18 @@ through javap disassembly of all 300+ classes i mapped the entire client.
 
 the RAT:
 
-[96mobfuscated[0m
-  real name
-  purpose
-[96mkl[0m
-  C2Client
-  HTTP C2 hub — java.net.http.HttpClient + gson
-[96miw[0m
-  RestApiClient
-  async REST — license validation, command fetch
-[96myp[0m
-  WebSocketClient
-  raw NIO WebSocket for real-time C2
-[96mswb[0m
-  ConnectionHandler
-  frame-level connection management
-[96msw[0m
-  SystemInfo
-  fingerprints the machine (OS, user, HWID, hardware)
++------------+-------------------+-----------------------------------------+
+| [1;93mobfuscated[0m | [1;93mreal name        [0m | [1;93mpurpose                                [0m |
++------------+-------------------+-----------------------------------------+
+| [96mkl        [0m | C2Client          | HTTP C2 hub — java.net.http.HttpClient  |
+| [96m          [0m |                   | + gson                                  |
+| [96miw        [0m | RestApiClient     | async REST — license validation,        |
+| [96m          [0m |                   | command fetch                           |
+| [96myp        [0m | WebSocketClient   | raw NIO WebSocket for real-time C2      |
+| [96mswb       [0m | ConnectionHandler | frame-level connection management       |
+| [96msw        [0m | SystemInfo        | fingerprints the machine (OS, user,     |
+| [96m          [0m |                   | HWID, hardware)                         |
++------------+-------------------+-----------------------------------------+
 
 dual-channel C2: REST for request/response (license check, config fetch,
 data exfil) and WebSocket for real-time commands. the WebSocket is

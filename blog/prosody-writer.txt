@@ -169,26 +169,14 @@ the repo has a benchmark script that types To be or not to be after a first
 line and compares an incremental update with a full-document prosodic parse
 (median of 5):
 
-[96mappended text[0m
-  incremental
-  full parse
-  dp transitions
-[96mTo be or[0m
-  1.65 ms
-  5.03 ms
-  12
-[96mTo be or not[0m
-  3.08 ms
-  5.31 ms
-  24
-[96mTo be or not to[0m
-  3.22 ms
-  5.34 ms
-  36
-[96mTo be or not to be[0m
-  3.23 ms
-  5.70 ms
-  48
++--------------------+-------------+------------+----------------+
+| [1;93mappended text     [0m | [1;93mincremental[0m | [1;93mfull parse[0m | [1;93mdp transitions[0m |
++--------------------+-------------+------------+----------------+
+| [96mTo be or          [0m | 1.65 ms     | 5.03 ms    | 12             |
+| [96mTo be or not      [0m | 3.08 ms     | 5.31 ms    | 24             |
+| [96mTo be or not to   [0m | 3.22 ms     | 5.34 ms    | 36             |
+| [96mTo be or not to be[0m | 3.23 ms     | 5.70 ms    | 48             |
++--------------------+-------------+------------+----------------+
 
 i'll be honest about this table. on ordinary lines the win is modest: the
 full parser is already about 5 ms, and the incremental update is 3 to 5 ms.

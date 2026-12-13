@@ -64,7 +64,8 @@ u actually need an insta account for this part
 comment on one of the insta posts is that
 
 rot47:
-Rhttps://docs.google.com/document/d/1MVyuAe3jKeky1OkMWOeVb0NAVSIWdP5svO4-xkvtpPs/edit?usp=sharing
+Rhttps://docs.google.com/document/d/1MVyuAe3jKeky1OkMWOeVb0NAVSIWdP5svO4-xkv
+tpPs/edit?usp=sharing
 google doc actually has hidden text but we found it in an unintended way
 when someone posted the link to our team discord it showed up like this:
 [96m  code[0m
@@ -133,4 +134,5 @@ chat.deepseek.com/share/kt0hur3oyig1a27nyc
 
 yeah it was deepseek all along who would have thought
 
-THEM?!CTF{unch4rt3d_r3f3r3nc35_1n_4n_051nt_ch4ll3ng3_c0z_why_n0t_xD?!_congratulations}
+THEM?!CTF{unch4rt3d_r3f3r3nc35_1n_4n_051nt_ch4ll3ng3_c0z_why_n0t_xD?!_congra
+tulations}

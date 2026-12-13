@@ -11,38 +11,34 @@ We have not agreed on what shape a wall socket should be.
 
 [1;93mI. The United Nations of Electrical Connectivity[0m
 
-[96mPlug[0m
-  Description
-[96mType A — North America, Japan[0m
-  Two flat sticks that fall out.
-[96mType B — North America[0m
-  Two flat sticks and a commitment to grounding.
-[96mType C — Europlug[0m
-  Two sticks that fall out, but European.
-[96mType D — India[0m
-  Three round sticks arranged according to historical circumstances.
-[96mType E — France[0m
-  Schuko, but the wall has a stick too.
-[96mType F — Germany[0m
-  Two sticks, but Germany has concerns about grounding.
-[96mType G — United Kingdom[0m
-  A power connector with the structural integrity of a military bunker.
-[96mType H — Israel[0m
-  Three sticks. Proprietary geometry: national edition.
-[96mType I — Australia, China[0m
-  Two sticks disappointed in each other, plus an optional third.
-[96mType J — Switzerland[0m
-  Switzerland has decided to remain neutral on compatibility.
-[96mType K — Denmark[0m
-  The socket is smiling. You are not.
-[96mType L — Italy[0m
-  Three sticks in a straight line. Geometry has peaked.
-[96mType M — South Africa[0m
-  Type D: CHONK edition.
-[96mType N — Brazil[0m
-  Switzerland, but not quite.
-[96mType O — Thailand[0m
-  We looked at the existing fourteen types and decided we needed another.
++-------------------------------+------------------------------------------+
+| [1;93mPlug                         [0m | [1;93mDescription                             [0m |
++-------------------------------+------------------------------------------+
+| [96mType A — North America, Japan[0m | Two flat sticks that fall out.           |
+| [96mType B — North America       [0m | Two flat sticks and a commitment to      |
+| [96m                             [0m | grounding.                               |
+| [96mType C — Europlug            [0m | Two sticks that fall out, but European.  |
+| [96mType D — India               [0m | Three round sticks arranged according to |
+| [96m                             [0m | historical circumstances.                |
+| [96mType E — France              [0m | Schuko, but the wall has a stick too.    |
+| [96mType F — Germany             [0m | Two sticks, but Germany has concerns     |
+| [96m                             [0m | about grounding.                         |
+| [96mType G — United Kingdom      [0m | A power connector with the structural    |
+| [96m                             [0m | integrity of a military bunker.          |
+| [96mType H — Israel              [0m | Three sticks. Proprietary geometry:      |
+| [96m                             [0m | national edition.                        |
+| [96mType I — Australia, China    [0m | Two sticks disappointed in each other,   |
+| [96m                             [0m | plus an optional third.                  |
+| [96mType J — Switzerland         [0m | Switzerland has decided to remain        |
+| [96m                             [0m | neutral on compatibility.                |
+| [96mType K — Denmark             [0m | The socket is smiling. You are not.      |
+| [96mType L — Italy               [0m | Three sticks in a straight line.         |
+| [96m                             [0m | Geometry has peaked.                     |
+| [96mType M — South Africa        [0m | Type D: CHONK edition.                   |
+| [96mType N — Brazil              [0m | Switzerland, but not quite.              |
+| [96mType O — Thailand            [0m | We looked at the existing fourteen types |
+| [96m                             [0m | and decided we needed another.           |
++-------------------------------+------------------------------------------+
 
 Fifteen standardized plug types.
 
@@ -72,22 +68,18 @@ Europe has largely agreed on two round pins.
 
 Everything else remains subject to negotiation.
 
-[96mConnector[0m
-  Diplomatic position
-[96mEuroplug[0m
-  Two sticks that fall out.
-[96mSchuko[0m
-  We require grounding on the sides.
-[96mFrench Type E[0m
-  We require grounding through a pin in the socket.
-[96mCEE 7/7[0m
-  France and Germany have reached a diplomatic agreement.
-[96mSwiss Type J[0m
-  We appreciate the agreement but will not be participating fully.
-[96mItalian Type L[0m
-  We prefer our grounding in the middle.
-[96mDanish Type K[0m
-  :)
++----------------+---------------------------------------------------------+
+| [1;93mConnector     [0m | [1;93mDiplomatic position                                    [0m |
++----------------+---------------------------------------------------------+
+| [96mEuroplug      [0m | Two sticks that fall out.                               |
+| [96mSchuko        [0m | We require grounding on the sides.                      |
+| [96mFrench Type E [0m | We require grounding through a pin in the socket.       |
+| [96mCEE 7/7       [0m | France and Germany have reached a diplomatic agreement. |
+| [96mSwiss Type J  [0m | We appreciate the agreement but will not be             |
+| [96m              [0m | participating fully.                                    |
+| [96mItalian Type L[0m | We prefer our grounding in the middle.                  |
+| [96mDanish Type K [0m | :)                                                      |
++----------------+---------------------------------------------------------+
 
 The CEE 7/7 hybrid plug is arguably one of the most successful diplomatic
 achievements in electrical connector history.
@@ -104,18 +96,15 @@ The American plug is remarkably compact.
 Two flat blades, an optional grounding pin depending on the device, and very
 little additional geometry.
 
-[96mComponent[0m
-  Engineering philosophy
-[96mHot blade[0m
-  Stick.
-[96mNeutral blade[0m
-  Slightly wider stick, sometimes.
-[96mGround pin[0m
-  Third stick.
-[96mRetention mechanism[0m
-  Friction and optimism.
-[96mPolarization[0m
-  One stick is wider. We have solved orientation.
++---------------------+-------------------------------------------------+
+| [1;93mComponent          [0m | [1;93mEngineering philosophy                         [0m |
++---------------------+-------------------------------------------------+
+| [96mHot blade          [0m | Stick.                                          |
+| [96mNeutral blade      [0m | Slightly wider stick, sometimes.                |
+| [96mGround pin         [0m | Third stick.                                    |
+| [96mRetention mechanism[0m | Friction and optimism.                          |
+| [96mPolarization       [0m | One stick is wider. We have solved orientation. |
++---------------------+-------------------------------------------------+
 
 Meanwhile, Japan uses a physically similar plug with a different nominal
 mains voltage and two regional grid frequencies.
@@ -130,22 +119,21 @@ Humanity has independently decided that electricity should emerge from the
 wall at approximately 100, 120, 220, 230 or 240 volts, at either 50 or 60
 Hz.
 
-[96mElectrical standard[0m
-  Description
-[96m100 V[0m
-  Japan has selected a round number.
-[96m120 V[0m
-  North America has selected a slightly larger round number.
-[96m230 V[0m
-  Europe has negotiated a compromise.
-[96m240 V[0m
-  More voltage. Same fundamental concept.
-[96m50 Hz[0m
-  Electricity changes its mind fifty times per second, in complete cycles.
-[96m60 Hz[0m
-  Electricity changes its mind slightly faster.
-[96mUniversal-input power supply[0m
-  The engineers have decided to stop participating in this argument.
++------------------------------+-------------------------------------------+
+| [1;93mElectrical standard         [0m | [1;93mDescription                              [0m |
++------------------------------+-------------------------------------------+
+| [96m100 V                       [0m | Japan has selected a round number.        |
+| [96m120 V                       [0m | North America has selected a slightly     |
+| [96m                            [0m | larger round number.                      |
+| [96m230 V                       [0m | Europe has negotiated a compromise.       |
+| [96m240 V                       [0m | More voltage. Same fundamental concept.   |
+| [96m50 Hz                       [0m | Electricity changes its mind fifty times  |
+| [96m                            [0m | per second, in complete cycles.           |
+| [96m60 Hz                       [0m | Electricity changes its mind slightly     |
+| [96m                            [0m | faster.                                   |
+| [96mUniversal-input power supply[0m | The engineers have decided to stop        |
+| [96m                            [0m | participating in this argument.           |
++------------------------------+-------------------------------------------+
 
 The humble $100\text{–}240\,\mathrm{V}$, $50\text{–}60\,\mathrm{Hz}$
 switching power supply is doing more for international electrical
@@ -156,26 +144,20 @@ interoperability than most travel adapters.
 While countries were arguing about wall sockets, the IEC standardized the
 other end of the cable.
 
-[96mConnector[0m
-  Description
-[96mIEC C5[0m
-  Mickey Mouse has entered the electrical engineering department.
-[96mIEC C6[0m
-  Mickey Mouse's corresponding socket.
-[96mIEC C7[0m
-  Figure eight. Please don't ask why it's not called a C8.
-[96mIEC C8[0m
-  The actual C8. Somehow less deserving of the name.
-[96mIEC C13[0m
-  Computer power cable. Civilization got this one right.
-[96mIEC C14[0m
-  The other end of civilization.
-[96mIEC C15[0m
-  C13, but things are getting heated.
-[96mIEC C19[0m
-  C13: CHONK edition.
-[96mIEC C20[0m
-  CHONK receptacle.
++-----------+--------------------------------------------------------------+
+| [1;93mConnector[0m | [1;93mDescription                                                 [0m |
++-----------+--------------------------------------------------------------+
+| [96mIEC C5   [0m | Mickey Mouse has entered the electrical engineering          |
+| [96m         [0m | department.                                                  |
+| [96mIEC C6   [0m | Mickey Mouse's corresponding socket.                         |
+| [96mIEC C7   [0m | Figure eight. Please don't ask why it's not called a C8.     |
+| [96mIEC C8   [0m | The actual C8. Somehow less deserving of the name.           |
+| [96mIEC C13  [0m | Computer power cable. Civilization got this one right.       |
+| [96mIEC C14  [0m | The other end of civilization.                               |
+| [96mIEC C15  [0m | C13, but things are getting heated.                          |
+| [96mIEC C19  [0m | C13: CHONK edition.                                          |
+| [96mIEC C20  [0m | CHONK receptacle.                                            |
++-----------+--------------------------------------------------------------+
 
 The genius of the detachable IEC power cable is that manufacturers can sell
 the same computer worldwide and let the last meter of copper handle
@@ -183,25 +165,24 @@ international relations.
 
 [1;93mVII. International Travel[0m
 
-[96mAccessory[0m
-  Description
-[96mTravel adapter[0m
-  A diplomatic intermediary between incompatible pieces of metal.
-[96mUniversal travel adapter[0m
-  A small plastic United Nations with questionable build quality.
-[96mVoltage converter[0m
-  A diplomatic intermediary between incompatible quantities of electricity.
-[96mTransformer[0m
-  Heavy diplomacy.
-[96mGaN charger[0m
-  Pr
-[96mUSB-C PD charger[0m
-  A multilateral agreement conducted over a configuration channel.
-[96mHotel universal socket[0m
-  An electrical receptacle attempting to maintain diplomatic relations with
-  everyone.
-[96mAirport charging station[0m
-  International infrastructure, occupied by someone charging six devices.
++--------------------------+-----------------------------------------------+
+| [1;93mAccessory               [0m | [1;93mDescription                                  [0m |
++--------------------------+-----------------------------------------------+
+| [96mTravel adapter          [0m | A diplomatic intermediary between             |
+| [96m                        [0m | incompatible pieces of metal.                 |
+| [96mUniversal travel adapter[0m | A small plastic United Nations with           |
+| [96m                        [0m | questionable build quality.                   |
+| [96mVoltage converter       [0m | A diplomatic intermediary between             |
+| [96m                        [0m | incompatible quantities of electricity.       |
+| [96mTransformer             [0m | Heavy diplomacy.                              |
+| [96mGaN charger             [0m | Pr                                            |
+| [96mUSB-C PD charger        [0m | A multilateral agreement conducted over a     |
+| [96m                        [0m | configuration channel.                        |
+| [96mHotel universal socket  [0m | An electrical receptacle attempting to        |
+| [96m                        [0m | maintain diplomatic relations with everyone.  |
+| [96mAirport charging station[0m | International infrastructure, occupied by     |
+| [96m                        [0m | someone charging six devices.                 |
++--------------------------+-----------------------------------------------+
 
   A travel adapter changes the geometry.
   

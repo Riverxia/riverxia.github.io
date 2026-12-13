@@ -44,36 +44,15 @@ baseline). kasiski says the same thing. 16 bytes.
   confirmed key[8:10] = 'h3'
   - bytes 10-15: cross-reference known pdf keywords at different offsets
 
-[96moffset[0m
-  decrypted
-  expected
-  key pos
-  diff
-[96m266[0m
-  v
-  a (/Pages)
-  10
-  0x17
-[96m407322[0m
-  x
-  o (/Font)
-  10
-  0x17
-[96m267[0m
-  }
-  g (/Pages)
-  11
-  0x1A
-[96m407323[0m
-  t
-  n (/Font)
-  11
-  0x1A
-[96m268[0m
-  -
-  e (/Pages)
-  12
-  0x48
++--------+-----------+------------+---------+------+
+| [1;93moffset[0m | [1;93mdecrypted[0m | [1;93mexpected  [0m | [1;93mkey pos[0m | [1;93mdiff[0m |
++--------+-----------+------------+---------+------+
+| [96m266   [0m | v         | a (/Pages) | 10      | 0x17 |
+| [96m407322[0m | x         | o (/Font)  | 10      | 0x17 |
+| [96m267   [0m | }         | g (/Pages) | 11      | 0x1A |
+| [96m407323[0m | t         | n (/Font)  | 11      | 0x1A |
+| [96m268   [0m | -         | e (/Pages) | 12      | 0x48 |
++--------+-----------+------------+---------+------+
 
 consistent diffs across independent offsets → key[10:13] = 'cry'
 

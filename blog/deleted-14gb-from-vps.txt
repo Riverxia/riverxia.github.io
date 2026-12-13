@@ -100,18 +100,15 @@ webmail, the containers that were supposed to be running.
 
 [1;93mwhere the 14 GB went[0m
 
-[96mthing[0m
-  size
-[96mone ai gateway's request-log database[0m
-  6.7 GB
-[96mdocker build cache nobody used[0m
-  2.8 GB
-[96man old app's image[0m
-  2.7 GB
-[96msystem journal (kept 200 MB)[0m
-  ~1.8 GB
-[96munused images and leftovers[0m
-  ~0.5 GB
++---------------------------------------+---------+
+| [1;93mthing                                [0m | [1;93msize   [0m |
++---------------------------------------+---------+
+| [96mone ai gateway's request-log database[0m | 6.7 GB  |
+| [96mdocker build cache nobody used       [0m | 2.8 GB  |
+| [96man old app's image                   [0m | 2.7 GB  |
+| [96msystem journal (kept 200 MB)         [0m | ~1.8 GB |
+| [96munused images and leftovers          [0m | ~0.5 GB |
++---------------------------------------+---------+
 
 (the rows are rounded, so they add up to a bit more than the real total,
 which was 21 GB used down to 7.1 GB used: about 14 GB freed.)

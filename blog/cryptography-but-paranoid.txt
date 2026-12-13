@@ -25,42 +25,42 @@ The mathematics department has received funding.
 
 [1;93mI. The Major Cryptographic Institutions[0m
 
-[96mPrimitive[0m
-  Description
-[96mSymmetric encryption[0m
-  We both know something that everyone else must not know.
-[96mAsymmetric encryption[0m
-  You may send me secrets without knowing my secrets.
-[96mHash function[0m
-  Your information has acquired a practically irreversible fingerprint.
-[96mMAC[0m
-  Your fingerprint has acquired authorization requirements.
-[96mDigital signature[0m
-  I can prove that I approved this particular collection of bytes.
-[96mKey exchange[0m
-  We establish a secret while discussing the matter publicly.
-[96mKDF[0m
-  One secret has acquired several specialized descendants.
-[96mPassword hashing[0m
-  Guessing has been placed under computational budget constraints.
-[96mAEAD[0m
-  Your message is private, and unauthorized modifications are detectable.
-[96mCommitment scheme[0m
-  I have made a decision. You may verify it later.
-[96mZero-knowledge proof[0m
-  I know something. You will become convinced without learning what it is.
-[96mSecret sharing[0m
-  Nobody has been trusted with the entire secret.
-[96mHomomorphic encryption[0m
-  Perform arithmetic on information you are not authorized to understand.
-[96mMultiparty computation[0m
-  Several mutually suspicious individuals would like to calculate something
-  together.
-[96mOblivious transfer[0m
-  I will give you something without knowing which thing you received.
-[96mPost-quantum cryptography[0m
-  The mathematics department has been informed about a potential future
-  computer.
++---------------------------+----------------------------------------------+
+| [1;93mPrimitive                [0m | [1;93mDescription                                 [0m |
++---------------------------+----------------------------------------------+
+| [96mSymmetric encryption     [0m | We both know something that everyone else    |
+| [96m                         [0m | must not know.                               |
+| [96mAsymmetric encryption    [0m | You may send me secrets without knowing my   |
+| [96m                         [0m | secrets.                                     |
+| [96mHash function            [0m | Your information has acquired a practically  |
+| [96m                         [0m | irreversible fingerprint.                    |
+| [96mMAC                      [0m | Your fingerprint has acquired authorization  |
+| [96m                         [0m | requirements.                                |
+| [96mDigital signature        [0m | I can prove that I approved this particular  |
+| [96m                         [0m | collection of bytes.                         |
+| [96mKey exchange             [0m | We establish a secret while discussing the   |
+| [96m                         [0m | matter publicly.                             |
+| [96mKDF                      [0m | One secret has acquired several specialized  |
+| [96m                         [0m | descendants.                                 |
+| [96mPassword hashing         [0m | Guessing has been placed under computational |
+| [96m                         [0m | budget constraints.                          |
+| [96mAEAD                     [0m | Your message is private, and unauthorized    |
+| [96m                         [0m | modifications are detectable.                |
+| [96mCommitment scheme        [0m | I have made a decision. You may verify it    |
+| [96m                         [0m | later.                                       |
+| [96mZero-knowledge proof     [0m | I know something. You will become convinced  |
+| [96m                         [0m | without learning what it is.                 |
+| [96mSecret sharing           [0m | Nobody has been trusted with the entire      |
+| [96m                         [0m | secret.                                      |
+| [96mHomomorphic encryption   [0m | Perform arithmetic on information you are    |
+| [96m                         [0m | not authorized to understand.                |
+| [96mMultiparty computation   [0m | Several mutually suspicious individuals      |
+| [96m                         [0m | would like to calculate something together.  |
+| [96mOblivious transfer       [0m | I will give you something without knowing    |
+| [96m                         [0m | which thing you received.                    |
+| [96mPost-quantum cryptography[0m | The mathematics department has been informed |
+| [96m                         [0m | about a potential future computer.           |
++---------------------------+----------------------------------------------+
 
 Cryptography is not a single solution.
 
@@ -69,34 +69,34 @@ manifestations of distrust.
 
 [1;93mII. Classical Cryptography: Security Through Historical Optimism[0m
 
-[96mCipher[0m
-  Description
-[96mCaesar[0m
-  Your security parameter is approximately the alphabet.
-[96mROT13[0m
-  Encryption for individuals who would prefer not to manage keys.
-[96mAtbash[0m
-  The alphabet has been instructed to face the opposite direction.
-[96mAffine cipher[0m
-  Caesar has discovered multiplication.
-[96mSubstitution cipher[0m
-  Every letter has received an alternate identity.
-[96mVigenère[0m
-  Caesar has acquired a scheduling system.
-[96mBeaufort[0m
-  Vigenère has developed subtraction-related opinions.
-[96mPlayfair[0m
-  Letters have been placed into administrative partnerships.
-[96mHill cipher[0m
-  Linear algebra has been granted security responsibilities.
-[96mRail fence[0m
-  Your message has been arranged into decorative railway infrastructure.
-[96mColumnar transposition[0m
-  The letters are unchanged. Their seating arrangement is confidential.
-[96mEnigma[0m
-  Substitution has acquired mechanical infrastructure.
-[96mOne-time pad[0m
-  Mathematically excellent. Logistically inconvenient.
++------------------------+-------------------------------------------------+
+| [1;93mCipher                [0m | [1;93mDescription                                    [0m |
++------------------------+-------------------------------------------------+
+| [96mCaesar                [0m | Your security parameter is approximately the    |
+| [96m                      [0m | alphabet.                                       |
+| [96mROT13                 [0m | Encryption for individuals who would prefer not |
+| [96m                      [0m | to manage keys.                                 |
+| [96mAtbash                [0m | The alphabet has been instructed to face the    |
+| [96m                      [0m | opposite direction.                             |
+| [96mAffine cipher         [0m | Caesar has discovered multiplication.           |
+| [96mSubstitution cipher   [0m | Every letter has received an alternate          |
+| [96m                      [0m | identity.                                       |
+| [96mVigenère              [0m | Caesar has acquired a scheduling system.        |
+| [96mBeaufort              [0m | Vigenère has developed subtraction-related      |
+| [96m                      [0m | opinions.                                       |
+| [96mPlayfair              [0m | Letters have been placed into administrative    |
+| [96m                      [0m | partnerships.                                   |
+| [96mHill cipher           [0m | Linear algebra has been granted security        |
+| [96m                      [0m | responsibilities.                               |
+| [96mRail fence            [0m | Your message has been arranged into decorative  |
+| [96m                      [0m | railway infrastructure.                         |
+| [96mColumnar transposition[0m | The letters are unchanged. Their seating        |
+| [96m                      [0m | arrangement is confidential.                    |
+| [96mEnigma                [0m | Substitution has acquired mechanical            |
+| [96m                      [0m | infrastructure.                                 |
+| [96mOne-time pad          [0m | Mathematically excellent. Logistically          |
+| [96m                      [0m | inconvenient.                                   |
++------------------------+-------------------------------------------------+
 
 [1;93mCaesar cipher[0m
 
@@ -154,37 +154,37 @@ Related inverse problems are believed to be difficult.
 
 Entire industries have been constructed around this distinction.
 
-[96mConcept[0m
-  Description
-[96mPrime number[0m
-  An integer that has declined further organizational decomposition.
-[96mComposite number[0m
-  An integer with undisclosed corporate subsidiaries.
-[96mGCD[0m
-  The largest shared mathematical affiliation.
-[96mModular arithmetic[0m
-  Integers have been placed inside a circular jurisdiction.
-[96mModular inverse[0m
-  Your multiplication has been administratively reversed.
-[96mEuler's totient[0m
-  Count the integers with no nontrivial shared factors.
-[96mFermat's little theorem[0m
-  Prime numbers have predictable administrative behavior.
-[96mEuler's theorem[0m
-  Fermat's observation has acquired broader jurisdiction.
-[96mChinese remainder theorem[0m
-  Several local numerical statements establish a global statement.
-[96mQuadratic residue[0m
-  An integer has admitted to being somebody's square.
-[96mLegendre symbol[0m
-  A compact statement concerning quadratic affiliation.
-[96mJacobi symbol[0m
-  The Legendre symbol has acquired composite organizational
-  responsibilities.
-[96mPrimitive root[0m
-  One element can generate the entire relevant multiplicative group.
-[96mDiscrete logarithm[0m
-  Exponentiation has declined to provide convenient reverse directions.
++---------------------------+----------------------------------------------+
+| [1;93mConcept                  [0m | [1;93mDescription                                 [0m |
++---------------------------+----------------------------------------------+
+| [96mPrime number             [0m | An integer that has declined further         |
+| [96m                         [0m | organizational decomposition.                |
+| [96mComposite number         [0m | An integer with undisclosed corporate        |
+| [96m                         [0m | subsidiaries.                                |
+| [96mGCD                      [0m | The largest shared mathematical affiliation. |
+| [96mModular arithmetic       [0m | Integers have been placed inside a circular  |
+| [96m                         [0m | jurisdiction.                                |
+| [96mModular inverse          [0m | Your multiplication has been                 |
+| [96m                         [0m | administratively reversed.                   |
+| [96mEuler's totient          [0m | Count the integers with no nontrivial shared |
+| [96m                         [0m | factors.                                     |
+| [96mFermat's little theorem  [0m | Prime numbers have predictable               |
+| [96m                         [0m | administrative behavior.                     |
+| [96mEuler's theorem          [0m | Fermat's observation has acquired broader    |
+| [96m                         [0m | jurisdiction.                                |
+| [96mChinese remainder theorem[0m | Several local numerical statements establish |
+| [96m                         [0m | a global statement.                          |
+| [96mQuadratic residue        [0m | An integer has admitted to being somebody's  |
+| [96m                         [0m | square.                                      |
+| [96mLegendre symbol          [0m | A compact statement concerning quadratic     |
+| [96m                         [0m | affiliation.                                 |
+| [96mJacobi symbol            [0m | The Legendre symbol has acquired composite   |
+| [96m                         [0m | organizational responsibilities.             |
+| [96mPrimitive root           [0m | One element can generate the entire relevant |
+| [96m                         [0m | multiplicative group.                        |
+| [96mDiscrete logarithm       [0m | Exponentiation has declined to provide       |
+| [96m                         [0m | convenient reverse directions.               |
++---------------------------+----------------------------------------------+
 
 [1;93mModular exponentiation[0m
 
@@ -249,36 +249,31 @@ Division has been reconstructed through integer negotiation.
 
 [1;93mIV. Abstract Algebra: Distrust Has Been Formalized[0m
 
-[96mStructure[0m
-  Description
-[96mSemigroup[0m
-  Operations associate. Management can divide the work.
-[96mMonoid[0m
-  The organization has acquired a neutral participant.
-[96mGroup[0m
-  Every operation has an appropriate reversal.
-[96mAbelian group[0m
-  The participants have agreed that order does not matter.
-[96mRing[0m
-  Addition and multiplication have established a joint administration.
-[96mField[0m
-  Nonzero elements have acquired multiplicative inverses.
-[96mFinite field[0m
-  The entire mathematical population is finite.
-[96mExtension field[0m
-  The field has expanded its territory using polynomials.
-[96mCyclic group[0m
-  One individual can generate the entire population.
-[96mSubgroup[0m
-  A smaller organization obeys the same internal rules.
-[96mGroup order[0m
-  Official population.
-[96mElement order[0m
-  How long until repeated application returns to the beginning?
-[96mHomomorphism[0m
-  Two mathematical organizations preserve compatible operations.
-[96mIsomorphism[0m
-  The organizations are structurally equivalent despite different paperwork.
++-----------------+--------------------------------------------------------+
+| [1;93mStructure      [0m | [1;93mDescription                                           [0m |
++-----------------+--------------------------------------------------------+
+| [96mSemigroup      [0m | Operations associate. Management can divide the work.  |
+| [96mMonoid         [0m | The organization has acquired a neutral participant.   |
+| [96mGroup          [0m | Every operation has an appropriate reversal.           |
+| [96mAbelian group  [0m | The participants have agreed that order does not       |
+| [96m               [0m | matter.                                                |
+| [96mRing           [0m | Addition and multiplication have established a joint   |
+| [96m               [0m | administration.                                        |
+| [96mField          [0m | Nonzero elements have acquired multiplicative          |
+| [96m               [0m | inverses.                                              |
+| [96mFinite field   [0m | The entire mathematical population is finite.          |
+| [96mExtension field[0m | The field has expanded its territory using             |
+| [96m               [0m | polynomials.                                           |
+| [96mCyclic group   [0m | One individual can generate the entire population.     |
+| [96mSubgroup       [0m | A smaller organization obeys the same internal rules.  |
+| [96mGroup order    [0m | Official population.                                   |
+| [96mElement order  [0m | How long until repeated application returns to the     |
+| [96m               [0m | beginning?                                             |
+| [96mHomomorphism   [0m | Two mathematical organizations preserve compatible     |
+| [96m               [0m | operations.                                            |
+| [96mIsomorphism    [0m | The organizations are structurally equivalent despite  |
+| [96m               [0m | different paperwork.                                   |
++-----------------+--------------------------------------------------------+
 
 [1;93mFinite fields[0m
 
@@ -315,39 +310,39 @@ With what probability of success?
 
 The word "secure" has acquired several pages of prerequisites.
 
-[96mDefinition[0m
-  Description
-[96mInformation-theoretic security[0m
-  Unlimited computation does not resolve the uncertainty.
-[96mComputational security[0m
-  Resolution is believed to require infeasible computational resources.
-[96mSemantic security[0m
-  The ciphertext should not reveal useful additional information about the
-  message.
-[96mIND-CPA[0m
-  Chosen plaintexts should not make challenge ciphertexts distinguishable.
-[96mIND-CCA[0m
-  Even controlled access to decryption should not resolve the challenge.
-[96mEUF-CMA[0m
-  Obtaining signatures on chosen messages should not enable a new valid
-  forgery.
-[96mSUF-CMA[0m
-  Even producing a different valid signature for an already signed message
-  is restricted.
-[96mForward secrecy[0m
-  Future long-term key compromise should not expose appropriately protected
-  past sessions.
-[96mPost-compromise security[0m
-  A protocol can recover security after certain compromise conditions cease.
-[96mNon-malleability[0m
-  Unauthorized transformations should not produce meaningfully related
-  protected messages.
-[96mAuthentication[0m
-  Establish the relevant identity or message origin.
-[96mIntegrity[0m
-  Establish that the relevant information has not been altered improperly.
-[96mConfidentiality[0m
-  Keep the information private.
++--------------------------------+-----------------------------------------+
+| [1;93mDefinition                    [0m | [1;93mDescription                            [0m |
++--------------------------------+-----------------------------------------+
+| [96mInformation-theoretic security[0m | Unlimited computation does not resolve  |
+| [96m                              [0m | the uncertainty.                        |
+| [96mComputational security        [0m | Resolution is believed to require       |
+| [96m                              [0m | infeasible computational resources.     |
+| [96mSemantic security             [0m | The ciphertext should not reveal useful |
+| [96m                              [0m | additional information about the        |
+| [96m                              [0m | message.                                |
+| [96mIND-CPA                       [0m | Chosen plaintexts should not make       |
+| [96m                              [0m | challenge ciphertexts distinguishable.  |
+| [96mIND-CCA                       [0m | Even controlled access to decryption    |
+| [96m                              [0m | should not resolve the challenge.       |
+| [96mEUF-CMA                       [0m | Obtaining signatures on chosen messages |
+| [96m                              [0m | should not enable a new valid forgery.  |
+| [96mSUF-CMA                       [0m | Even producing a different valid        |
+| [96m                              [0m | signature for an already signed message |
+| [96m                              [0m | is restricted.                          |
+| [96mForward secrecy               [0m | Future long-term key compromise should  |
+| [96m                              [0m | not expose appropriately protected past |
+| [96m                              [0m | sessions.                               |
+| [96mPost-compromise security      [0m | A protocol can recover security after   |
+| [96m                              [0m | certain compromise conditions cease.    |
+| [96mNon-malleability              [0m | Unauthorized transformations should not |
+| [96m                              [0m | produce meaningfully related protected  |
+| [96m                              [0m | messages.                               |
+| [96mAuthentication                [0m | Establish the relevant identity or      |
+| [96m                              [0m | message origin.                         |
+| [96mIntegrity                     [0m | Establish that the relevant information |
+| [96m                              [0m | has not been altered improperly.        |
+| [96mConfidentiality               [0m | Keep the information private.           |
++--------------------------------+-----------------------------------------+
 
 [1;93mThe security game[0m
 
@@ -376,34 +371,28 @@ The mathematics department would like a bound.
 
 [1;93mVI. Symmetric Encryption: Shared Secrets, Shared Responsibilities[0m
 
-[96mAlgorithm[0m
-  Description
-[96mDES[0m
-  Fifty-six bits of historical optimism.
-[96mTriple DES[0m
-  DES has been asked to compensate for its age through repetition.
-[96mAES[0m
-  Your bytes have been subjected to several rounds of administrative
-  confusion.
-[96mBlowfish[0m
-  The key schedule has considerable startup responsibilities.
-[96mTwofish[0m
-  Blowfish's successor has entered the standards competition.
-[96mSerpent[0m
-  Security margins have been given substantial consideration.
-[96mCamellia[0m
-  AES has an internationally standardized colleague.
-[96mIDEA[0m
-  Several algebraic operations have been instructed to cooperate.
-[96mRC4[0m
-  A historically popular stream cipher with historically unfortunate
-  statistical behavior.
-[96mSalsa20[0m
-  Addition, rotation, XOR.
-[96mChaCha20[0m
-  Addition, rotation, XOR, but with revised organizational choreography.
-[96mXChaCha20[0m
-  ChaCha20 has acquired considerably more nonce accommodation.
++------------+-------------------------------------------------------------+
+| [1;93mAlgorithm [0m | [1;93mDescription                                                [0m |
++------------+-------------------------------------------------------------+
+| [96mDES       [0m | Fifty-six bits of historical optimism.                      |
+| [96mTriple DES[0m | DES has been asked to compensate for its age through        |
+| [96m          [0m | repetition.                                                 |
+| [96mAES       [0m | Your bytes have been subjected to several rounds of         |
+| [96m          [0m | administrative confusion.                                   |
+| [96mBlowfish  [0m | The key schedule has considerable startup responsibilities. |
+| [96mTwofish   [0m | Blowfish's successor has entered the standards competition. |
+| [96mSerpent   [0m | Security margins have been given substantial consideration. |
+| [96mCamellia  [0m | AES has an internationally standardized colleague.          |
+| [96mIDEA      [0m | Several algebraic operations have been instructed to        |
+| [96m          [0m | cooperate.                                                  |
+| [96mRC4       [0m | A historically popular stream cipher with historically      |
+| [96m          [0m | unfortunate statistical behavior.                           |
+| [96mSalsa20   [0m | Addition, rotation, XOR.                                    |
+| [96mChaCha20  [0m | Addition, rotation, XOR, but with revised organizational    |
+| [96m          [0m | choreography.                                               |
+| [96mXChaCha20 [0m | ChaCha20 has acquired considerably more nonce               |
+| [96m          [0m | accommodation.                                              |
++------------+-------------------------------------------------------------+
 
 [1;93mBlock cipher versus stream cipher[0m
 
@@ -426,18 +415,18 @@ The standardized key lengths are 128, 192, and 256 bits.
 
 The corresponding round counts are 10, 12, and 14.
 
-[96mOperation[0m
-  Description
-[96mSubBytes[0m
-  Each byte has been assigned a nonlinear alternate identity.
-[96mShiftRows[0m
-  The employees have changed seating arrangements.
-[96mMixColumns[0m
-  Entire departments have been subjected to finite-field mixing.
-[96mAddRoundKey[0m
-  The secret key has intervened in the proceedings.
-[96mKey expansion[0m
-  The original secret has generated round-specific paperwork.
++---------------+----------------------------------------------------------+
+| [1;93mOperation    [0m | [1;93mDescription                                             [0m |
++---------------+----------------------------------------------------------+
+| [96mSubBytes     [0m | Each byte has been assigned a nonlinear alternate        |
+| [96m             [0m | identity.                                                |
+| [96mShiftRows    [0m | The employees have changed seating arrangements.         |
+| [96mMixColumns   [0m | Entire departments have been subjected to finite-field   |
+| [96m             [0m | mixing.                                                  |
+| [96mAddRoundKey  [0m | The secret key has intervened in the proceedings.        |
+| [96mKey expansion[0m | The original secret has generated round-specific         |
+| [96m             [0m | paperwork.                                               |
++---------------+----------------------------------------------------------+
 
 The final round omits MixColumns.
 
@@ -472,31 +461,27 @@ The programmer would like to encrypt a document.
 
 An additional construction is required.
 
-[96mMode[0m
-  Description
-[96mECB[0m
-  Every identical block has received an identical encrypted identity.
-[96mCBC[0m
-  Each block has acquired historical dependencies.
-[96mCFB[0m
-  A block cipher has been recruited into stream-like responsibilities.
-[96mOFB[0m
-  The cipher repeatedly generates material for a separate keystream.
-[96mCTR[0m
-  A counter has been granted pseudorandom transformation responsibilities.
-[96mGCM[0m
-  Counter-mode encryption has acquired authentication through finite-field
-  arithmetic.
-[96mCCM[0m
-  Counter mode and CBC-MAC have established a joint administration.
-[96mXTS[0m
-  Storage sectors have acquired position-dependent encryption.
-[96mSIV[0m
-  Nonce misuse resistance has received additional architectural
-  consideration.
-[96mOCB[0m
-  Encryption and authentication have negotiated an efficient combined
-  arrangement.
++------+-------------------------------------------------------------------+
+| [1;93mMode[0m | [1;93mDescription                                                      [0m |
++------+-------------------------------------------------------------------+
+| [96mECB [0m | Every identical block has received an identical encrypted         |
+| [96m    [0m | identity.                                                         |
+| [96mCBC [0m | Each block has acquired historical dependencies.                  |
+| [96mCFB [0m | A block cipher has been recruited into stream-like                |
+| [96m    [0m | responsibilities.                                                 |
+| [96mOFB [0m | The cipher repeatedly generates material for a separate           |
+| [96m    [0m | keystream.                                                        |
+| [96mCTR [0m | A counter has been granted pseudorandom transformation            |
+| [96m    [0m | responsibilities.                                                 |
+| [96mGCM [0m | Counter-mode encryption has acquired authentication through       |
+| [96m    [0m | finite-field arithmetic.                                          |
+| [96mCCM [0m | Counter mode and CBC-MAC have established a joint administration. |
+| [96mXTS [0m | Storage sectors have acquired position-dependent encryption.      |
+| [96mSIV [0m | Nonce misuse resistance has received additional architectural     |
+| [96m    [0m | consideration.                                                    |
+| [96mOCB [0m | Encryption and authentication have negotiated an efficient        |
+| [96m    [0m | combined arrangement.                                             |
++------+-------------------------------------------------------------------+
 
 [1;93mECB[0m
 
@@ -572,27 +557,26 @@ Authentication answers:
 
 These are different questions.
 
-[96mConstruction[0m
-  Description
-[96mEncrypt-only[0m
-  Your message is confidential. Its integrity has not been established.
-[96mMAC-only[0m
-  Your message is authenticated. Everyone may still be able to read it.
-[96mEncrypt-then-MAC[0m
-  Encrypt the message, then authenticate the appropriate encrypted
-  representation.
-[96mMAC-then-encrypt[0m
-  Authentication has been placed inside the encryption arrangement.
-[96mEncrypt-and-MAC[0m
-  Both operations occur, but the composition requires careful analysis.
-[96mAEAD[0m
-  Confidentiality and authentication have been supplied through one defined
-  interface.
-[96mAssociated data[0m
-  Information that remains visible but must not be modified undetectably.
-[96mAuthentication tag[0m
-  Cryptographic evidence of the message's integrity and authenticity under
-  the key.
++--------------------+-----------------------------------------------------+
+| [1;93mConstruction      [0m | [1;93mDescription                                        [0m |
++--------------------+-----------------------------------------------------+
+| [96mEncrypt-only      [0m | Your message is confidential. Its integrity has not |
+| [96m                  [0m | been established.                                   |
+| [96mMAC-only          [0m | Your message is authenticated. Everyone may still   |
+| [96m                  [0m | be able to read it.                                 |
+| [96mEncrypt-then-MAC  [0m | Encrypt the message, then authenticate the          |
+| [96m                  [0m | appropriate encrypted representation.               |
+| [96mMAC-then-encrypt  [0m | Authentication has been placed inside the           |
+| [96m                  [0m | encryption arrangement.                             |
+| [96mEncrypt-and-MAC   [0m | Both operations occur, but the composition requires |
+| [96m                  [0m | careful analysis.                                   |
+| [96mAEAD              [0m | Confidentiality and authentication have been        |
+| [96m                  [0m | supplied through one defined interface.             |
+| [96mAssociated data   [0m | Information that remains visible but must not be    |
+| [96m                  [0m | modified undetectably.                              |
+| [96mAuthentication tag[0m | Cryptographic evidence of the message's integrity   |
+| [96m                  [0m | and authenticity under the key.                     |
++--------------------+-----------------------------------------------------+
 
 [1;93mAEAD's interface[0m
 
@@ -614,18 +598,18 @@ Failure means failure.
 
 [1;93mModern choices[0m
 
-[96mConstruction[0m
-  Description
-[96mAES-GCM[0m
-  Excellent when the hardware and nonce management cooperate.
-[96mChaCha20-Poly1305[0m
-  ARX encryption has established a partnership with polynomial
-  authentication.
-[96mXChaCha20-Poly1305[0m
-  The nonce has acquired enough space to make random generation practical
-  under appropriate limits.
-[96mAES-GCM-SIV[0m
-  The architecture has acknowledged that nonce-management mistakes occur.
++--------------------+-----------------------------------------------------+
+| [1;93mConstruction      [0m | [1;93mDescription                                        [0m |
++--------------------+-----------------------------------------------------+
+| [96mAES-GCM           [0m | Excellent when the hardware and nonce management    |
+| [96m                  [0m | cooperate.                                          |
+| [96mChaCha20-Poly1305 [0m | ARX encryption has established a partnership with   |
+| [96m                  [0m | polynomial authentication.                          |
+| [96mXChaCha20-Poly1305[0m | The nonce has acquired enough space to make random  |
+| [96m                  [0m | generation practical under appropriate limits.      |
+| [96mAES-GCM-SIV       [0m | The architecture has acknowledged that              |
+| [96m                  [0m | nonce-management mistakes occur.                    |
++--------------------+-----------------------------------------------------+
 
 The preferred construction depends on the protocol, library,
 interoperability requirements, and threat model.
@@ -644,46 +628,41 @@ There is no decryption key.
 Information has been compressed into a digest, not placed into reversible
 confidential accommodation.
 
-[96mAlgorithm[0m
-  Description
-[96mMD4[0m
-  Historical infrastructure.
-[96mMD5[0m
-  Your fingerprint has lost its collision-resistance credentials.
-[96mSHA-1[0m
-  The fingerprint has experienced a similar professional setback.
-[96mSHA-224[0m
-  SHA-2 with a shorter standardized digest.
-[96mSHA-256[0m
-  Your information has acquired a 256-bit fingerprint.
-[96mSHA-512[0m
-  The fingerprint has acquired additional accommodation.
-[96mSHA-3[0m
-  Hashing has become a sponge.
-[96mSHAKE128[0m
-  The sponge will produce as much output as requested.
-[96mSHAKE256[0m
-  The sponge has acquired a larger security target.
-[96mBLAKE2[0m
-  Cryptographic hashing with substantial performance ambitions.
-[96mBLAKE3[0m
-  Hashing has discovered parallel organizational infrastructure.
-[96mRIPEMD-160[0m
-  A historically important fingerprint with a comparatively small modern
-  output size.
-[96mWhirlpool[0m
-  Hashing has adopted block-cipher-inspired architecture.
++------------+-------------------------------------------------------------+
+| [1;93mAlgorithm [0m | [1;93mDescription                                                [0m |
++------------+-------------------------------------------------------------+
+| [96mMD4       [0m | Historical infrastructure.                                  |
+| [96mMD5       [0m | Your fingerprint has lost its collision-resistance          |
+| [96m          [0m | credentials.                                                |
+| [96mSHA-1     [0m | The fingerprint has experienced a similar professional      |
+| [96m          [0m | setback.                                                    |
+| [96mSHA-224   [0m | SHA-2 with a shorter standardized digest.                   |
+| [96mSHA-256   [0m | Your information has acquired a 256-bit fingerprint.        |
+| [96mSHA-512   [0m | The fingerprint has acquired additional accommodation.      |
+| [96mSHA-3     [0m | Hashing has become a sponge.                                |
+| [96mSHAKE128  [0m | The sponge will produce as much output as requested.        |
+| [96mSHAKE256  [0m | The sponge has acquired a larger security target.           |
+| [96mBLAKE2    [0m | Cryptographic hashing with substantial performance          |
+| [96m          [0m | ambitions.                                                  |
+| [96mBLAKE3    [0m | Hashing has discovered parallel organizational              |
+| [96m          [0m | infrastructure.                                             |
+| [96mRIPEMD-160[0m | A historically important fingerprint with a comparatively   |
+| [96m          [0m | small modern output size.                                   |
+| [96mWhirlpool [0m | Hashing has adopted block-cipher-inspired architecture.     |
++------------+-------------------------------------------------------------+
 
 [1;93mThe three major resistance properties[0m
 
-[96mProperty[0m
-  Question
-[96mPreimage resistance[0m
-  Given a digest, can you find an input producing it?
-[96mSecond-preimage resistance[0m
-  Given an input, can you find another input producing the same digest?
-[96mCollision resistance[0m
-  Can you find any two distinct inputs producing the same digest?
++----------------------------+---------------------------------------------+
+| [1;93mProperty                  [0m | [1;93mQuestion                                   [0m |
++----------------------------+---------------------------------------------+
+| [96mPreimage resistance       [0m | Given a digest, can you find an input       |
+| [96m                          [0m | producing it?                               |
+| [96mSecond-preimage resistance[0m | Given an input, can you find another input  |
+| [96m                          [0m | producing the same digest?                  |
+| [96mCollision resistance      [0m | Can you find any two distinct inputs        |
+| [96m                          [0m | producing the same digest?                  |
++----------------------------+---------------------------------------------+
 
 These are related but distinct properties.
 
@@ -709,22 +688,21 @@ The birthday paradox has acquired security-budget responsibilities.
 
 [1;93mThe hash function's internal architecture[0m
 
-[96mConstruction[0m
-  Description
-[96mMerkle–Damgård[0m
-  Process blocks through a chained compression function.
-[96mDavies–Meyer[0m
-  A block cipher has been recruited into compression responsibilities.
-[96mSponge[0m
-  Absorb information, permute internal state, squeeze output.
-[96mTree hashing[0m
-  Independent portions of the message have received parallel processing
-  responsibilities.
-[96mXOF[0m
-  The output length has become negotiable.
-[96mDomain separation[0m
-  Different applications have been given distinguishable mathematical
-  jurisdictions.
++-------------------+------------------------------------------------------+
+| [1;93mConstruction     [0m | [1;93mDescription                                         [0m |
++-------------------+------------------------------------------------------+
+| [96mMerkle–Damgård   [0m | Process blocks through a chained compression         |
+| [96m                 [0m | function.                                            |
+| [96mDavies–Meyer     [0m | A block cipher has been recruited into compression   |
+| [96m                 [0m | responsibilities.                                    |
+| [96mSponge           [0m | Absorb information, permute internal state, squeeze  |
+| [96m                 [0m | output.                                              |
+| [96mTree hashing     [0m | Independent portions of the message have received    |
+| [96m                 [0m | parallel processing responsibilities.                |
+| [96mXOF              [0m | The output length has become negotiable.             |
+| [96mDomain separation[0m | Different applications have been given               |
+| [96m                 [0m | distinguishable mathematical jurisdictions.          |
++-------------------+------------------------------------------------------+
 
 SHA-3's sponge construction has a rate and a capacity.
 
@@ -737,24 +715,24 @@ Performance and security have negotiated the allocation of internal state.
 
 [1;93mX. Checksums: Cryptography's Misidentified Relatives[0m
 
-[96mFunction[0m
-  Description
-[96mParity[0m
-  One bit has been assigned responsibility for noticing certain errors.
-[96mCRC32[0m
-  Accidental transmission errors have been given a polynomial investigation.
-[96mAdler-32[0m
-  Arithmetic has been recruited into lightweight error detection.
-[96mxxHash[0m
-  Your data has been identified rapidly, without cryptographic ambitions.
-[96mMurmurHash[0m
-  Hash-table distribution has received practical consideration.
-[96mSplitMix64[0m
-  Integer mixing with no claim to cryptographic security.
-[96mSipHash[0m
-  Hash-table-oriented keyed hashing with defensive security objectives.
-[96mSHA-256[0m
-  An actual cryptographic hash function has arrived.
++------------+-------------------------------------------------------------+
+| [1;93mFunction  [0m | [1;93mDescription                                                [0m |
++------------+-------------------------------------------------------------+
+| [96mParity    [0m | One bit has been assigned responsibility for noticing       |
+| [96m          [0m | certain errors.                                             |
+| [96mCRC32     [0m | Accidental transmission errors have been given a polynomial |
+| [96m          [0m | investigation.                                              |
+| [96mAdler-32  [0m | Arithmetic has been recruited into lightweight error        |
+| [96m          [0m | detection.                                                  |
+| [96mxxHash    [0m | Your data has been identified rapidly, without              |
+| [96m          [0m | cryptographic ambitions.                                    |
+| [96mMurmurHash[0m | Hash-table distribution has received practical              |
+| [96m          [0m | consideration.                                              |
+| [96mSplitMix64[0m | Integer mixing with no claim to cryptographic security.     |
+| [96mSipHash   [0m | Hash-table-oriented keyed hashing with defensive security   |
+| [96m          [0m | objectives.                                                 |
+| [96mSHA-256   [0m | An actual cryptographic hash function has arrived.          |
++------------+-------------------------------------------------------------+
 
 A checksum is not a digital signature.
 
@@ -775,21 +753,22 @@ A message authentication code uses a secret key to authenticate a message.
 Anyone possessing the appropriate key can generate and verify the
 authentication code.
 
-[96mConstruction[0m
-  Description
-[96mHMAC[0m
-  Hashing has been surrounded by carefully designed keyed structure.
-[96mCMAC[0m
-  A block cipher has acquired authentication responsibilities.
-[96mPoly1305[0m
-  Polynomial arithmetic has been recruited into message authentication.
-[96mGMAC[0m
-  GCM's authentication mechanism has arrived without message encryption.
-[96mKMAC[0m
-  Keccak has acquired keyed authentication responsibilities.
-[96mCBC-MAC[0m
-  Block chaining has acquired authentication duties under specific
-  message-domain requirements.
++--------------+-----------------------------------------------------------+
+| [1;93mConstruction[0m | [1;93mDescription                                              [0m |
++--------------+-----------------------------------------------------------+
+| [96mHMAC        [0m | Hashing has been surrounded by carefully designed keyed   |
+| [96m            [0m | structure.                                                |
+| [96mCMAC        [0m | A block cipher has acquired authentication                |
+| [96m            [0m | responsibilities.                                         |
+| [96mPoly1305    [0m | Polynomial arithmetic has been recruited into message     |
+| [96m            [0m | authentication.                                           |
+| [96mGMAC        [0m | GCM's authentication mechanism has arrived without        |
+| [96m            [0m | message encryption.                                       |
+| [96mKMAC        [0m | Keccak has acquired keyed authentication                  |
+| [96m            [0m | responsibilities.                                         |
+| [96mCBC-MAC     [0m | Block chaining has acquired authentication duties under   |
+| [96m            [0m | specific message-domain requirements.                     |
++--------------+-----------------------------------------------------------+
 
 [1;93mHMAC[0m
 
@@ -874,25 +853,21 @@ The mathematical assumption is more nuanced than:
 
 Ordinary division is doing perfectly well.
 
-[96mComponent[0m
-  Description
-[96mp and q[0m
-  Two integers with confidential organizational identities.
-[96mn[0m
-  Their publicly announced corporate merger.
-[96me[0m
-  The public exponent. Frequently 65537.
-[96md[0m
-  The confidential exponent.
-[96mφ(n)[0m
-  Administrative information derived from the factorization.
-[96mCRT[0m
-  Private operations have been divided into smaller mathematical
-  jurisdictions.
-[96mOAEP[0m
-  RSA encryption has acquired a standardized encoding construction.
-[96mPSS[0m
-  RSA signatures have acquired a probabilistic encoding construction.
++-----------+--------------------------------------------------------------+
+| [1;93mComponent[0m | [1;93mDescription                                                 [0m |
++-----------+--------------------------------------------------------------+
+| [96mp and q  [0m | Two integers with confidential organizational identities.    |
+| [96mn        [0m | Their publicly announced corporate merger.                   |
+| [96me        [0m | The public exponent. Frequently 65537.                       |
+| [96md        [0m | The confidential exponent.                                   |
+| [96mφ(n)     [0m | Administrative information derived from the factorization.   |
+| [96mCRT      [0m | Private operations have been divided into smaller            |
+| [96m         [0m | mathematical jurisdictions.                                  |
+| [96mOAEP     [0m | RSA encryption has acquired a standardized encoding          |
+| [96m         [0m | construction.                                                |
+| [96mPSS      [0m | RSA signatures have acquired a probabilistic encoding        |
+| [96m         [0m | construction.                                                |
++-----------+--------------------------------------------------------------+
 
 [1;93mThe padding problem[0m
 
@@ -947,20 +922,20 @@ The social agreement has not been verified.
 
 [1;93mThe assumption department[0m
 
-[96mAssumption[0m
-  Description
-[96mDLP[0m
-  Recover the exponent from the appropriate public group elements.
-[96mCDH[0m
-  Compute the shared group element from the public contributions.
-[96mDDH[0m
-  Distinguish the genuine shared group element from an appropriate random
-  alternative.
-[96mEphemeral DH[0m
-  Temporary private contributions have been introduced for session-specific
-  secrecy.
-[96mAuthenticated DH[0m
-  The public contributions have acquired identity verification.
++------------------+-------------------------------------------------------+
+| [1;93mAssumption      [0m | [1;93mDescription                                          [0m |
++------------------+-------------------------------------------------------+
+| [96mDLP             [0m | Recover the exponent from the appropriate public      |
+| [96m                [0m | group elements.                                       |
+| [96mCDH             [0m | Compute the shared group element from the public      |
+| [96m                [0m | contributions.                                        |
+| [96mDDH             [0m | Distinguish the genuine shared group element from an  |
+| [96m                [0m | appropriate random alternative.                       |
+| [96mEphemeral DH    [0m | Temporary private contributions have been introduced  |
+| [96m                [0m | for session-specific secrecy.                         |
+| [96mAuthenticated DH[0m | The public contributions have acquired identity       |
+| [96m                [0m | verification.                                         |
++------------------+-------------------------------------------------------+
 
 These assumptions are not interchangeable in every group.
 
@@ -986,31 +961,28 @@ The curve is not an ellipse.
 
 The naming department has historical reasons.
 
-[96mConcept[0m
-  Description
-[96mPoint at infinity[0m
-  The group has acquired an identity element with unconventional
-  accommodation.
-[96mPoint addition[0m
-  Two geometric participants establish a third participant.
-[96mPoint doubling[0m
-  A participant has been added to itself.
-[96mScalar multiplication[0m
-  Repeated group addition has acquired efficient algorithms.
-[96mECDLP[0m
-  Scalar multiplication has declined to provide convenient reverse
-  directions.
-[96mGenerator[0m
-  The designated starting point for the relevant subgroup.
-[96mCofactor[0m
-  The full group and selected subgroup have different population sizes.
-[96mCurve order[0m
-  Official mathematical population.
-[96mProjective coordinates[0m
-  Expensive field inversions have been exchanged for additional coordinate
-  paperwork.
-[96mMontgomery ladder[0m
-  Scalar multiplication has acquired a regular computational schedule.
++------------------------+-------------------------------------------------+
+| [1;93mConcept               [0m | [1;93mDescription                                    [0m |
++------------------------+-------------------------------------------------+
+| [96mPoint at infinity     [0m | The group has acquired an identity element with |
+| [96m                      [0m | unconventional accommodation.                   |
+| [96mPoint addition        [0m | Two geometric participants establish a third    |
+| [96m                      [0m | participant.                                    |
+| [96mPoint doubling        [0m | A participant has been added to itself.         |
+| [96mScalar multiplication [0m | Repeated group addition has acquired efficient  |
+| [96m                      [0m | algorithms.                                     |
+| [96mECDLP                 [0m | Scalar multiplication has declined to provide   |
+| [96m                      [0m | convenient reverse directions.                  |
+| [96mGenerator             [0m | The designated starting point for the relevant  |
+| [96m                      [0m | subgroup.                                       |
+| [96mCofactor              [0m | The full group and selected subgroup have       |
+| [96m                      [0m | different population sizes.                     |
+| [96mCurve order           [0m | Official mathematical population.               |
+| [96mProjective coordinates[0m | Expensive field inversions have been exchanged  |
+| [96m                      [0m | for additional coordinate paperwork.            |
+| [96mMontgomery ladder     [0m | Scalar multiplication has acquired a regular    |
+| [96m                      [0m | computational schedule.                         |
++------------------------+-------------------------------------------------+
 
 [1;93mThe computational asymmetry[0m
 
@@ -1031,29 +1003,29 @@ The notation has concealed an entire mathematical institution.
 
 [1;93mMajor curves and systems[0m
 
-[96mName[0m
-  Description
-[96mP-256[0m
-  A widely standardized curve with substantial existing infrastructure.
-[96mP-384[0m
-  The security target has acquired additional coordinate space.
-[96mP-521[0m
-  The bit length has declined to be a conventional power of two.
-[96msecp256k1[0m
-  Cryptocurrency has adopted a curve with relatively simple parameters.
-[96mCurve25519[0m
-  Curve design has emphasized efficient and robust implementation.
-[96mX25519[0m
-  Curve25519 has been assigned key-agreement responsibilities.
-[96mEd25519[0m
-  Edwards-curve arithmetic has acquired signature responsibilities.
-[96mX448[0m
-  The Montgomery-curve family has acquired a larger security target.
-[96mEd448[0m
-  The Edwards-curve signature family has done likewise.
-[96mBLS12-381[0m
-  Pairing-friendly geometry has arrived with substantial mathematical
-  paperwork.
++------------+-------------------------------------------------------------+
+| [1;93mName      [0m | [1;93mDescription                                                [0m |
++------------+-------------------------------------------------------------+
+| [96mP-256     [0m | A widely standardized curve with substantial existing       |
+| [96m          [0m | infrastructure.                                             |
+| [96mP-384     [0m | The security target has acquired additional coordinate      |
+| [96m          [0m | space.                                                      |
+| [96mP-521     [0m | The bit length has declined to be a conventional power of   |
+| [96m          [0m | two.                                                        |
+| [96msecp256k1 [0m | Cryptocurrency has adopted a curve with relatively simple   |
+| [96m          [0m | parameters.                                                 |
+| [96mCurve25519[0m | Curve design has emphasized efficient and robust            |
+| [96m          [0m | implementation.                                             |
+| [96mX25519    [0m | Curve25519 has been assigned key-agreement                  |
+| [96m          [0m | responsibilities.                                           |
+| [96mEd25519   [0m | Edwards-curve arithmetic has acquired signature             |
+| [96m          [0m | responsibilities.                                           |
+| [96mX448      [0m | The Montgomery-curve family has acquired a larger security  |
+| [96m          [0m | target.                                                     |
+| [96mEd448     [0m | The Edwards-curve signature family has done likewise.       |
+| [96mBLS12-381 [0m | Pairing-friendly geometry has arrived with substantial      |
+| [96m          [0m | mathematical paperwork.                                     |
++------------+-------------------------------------------------------------+
 
 [1;93mThe naming problem[0m
 
@@ -1069,26 +1041,24 @@ The number 25519 has acquired a surprisingly large professional network.
 
 [1;93mXV. Digital Signatures: Mathematical Approval[0m
 
-[96mScheme[0m
-  Description
-[96mRSA-PSS[0m
-  Modular exponentiation has acquired standardized signature encoding.
-[96mDSA[0m
-  Discrete logarithms have been recruited into signature responsibilities.
-[96mECDSA[0m
-  DSA has relocated to elliptic-curve groups.
-[96mEdDSA[0m
-  Edwards curves have acquired a modern signature construction.
-[96mSchnorr[0m
-  A comparatively elegant discrete-logarithm signature architecture.
-[96mBLS[0m
-  Pairings have enabled compact signatures and useful aggregation
-  properties.
-[96mML-DSA[0m
-  Lattice mathematics has acquired standardized signature responsibilities.
-[96mSLH-DSA[0m
-  Hash-based signatures have accepted substantial size and performance
-  tradeoffs.
++---------+----------------------------------------------------------------+
+| [1;93mScheme [0m | [1;93mDescription                                                   [0m |
++---------+----------------------------------------------------------------+
+| [96mRSA-PSS[0m | Modular exponentiation has acquired standardized signature     |
+| [96m       [0m | encoding.                                                      |
+| [96mDSA    [0m | Discrete logarithms have been recruited into signature         |
+| [96m       [0m | responsibilities.                                              |
+| [96mECDSA  [0m | DSA has relocated to elliptic-curve groups.                    |
+| [96mEdDSA  [0m | Edwards curves have acquired a modern signature construction.  |
+| [96mSchnorr[0m | A comparatively elegant discrete-logarithm signature           |
+| [96m       [0m | architecture.                                                  |
+| [96mBLS    [0m | Pairings have enabled compact signatures and useful            |
+| [96m       [0m | aggregation properties.                                        |
+| [96mML-DSA [0m | Lattice mathematics has acquired standardized signature        |
+| [96m       [0m | responsibilities.                                              |
+| [96mSLH-DSA[0m | Hash-based signatures have accepted substantial size and       |
+| [96m       [0m | performance tradeoffs.                                         |
++---------+----------------------------------------------------------------+
 
 [1;93mSigning is not encryption with the private key[0m
 
@@ -1123,17 +1093,18 @@ The signing process still has responsibilities.
 
 [1;93mSignature encoding[0m
 
-[96mFormat[0m
-  Description
-[96mDER[0m
-  ASN.1 has supplied a structured binary representation.
-[96mRaw r and s[0m
-  Two mathematical values have been concatenated according to an agreed
-  format.
-[96mCompact signature[0m
-  The representation has acquired size-related priorities.
-[96mRecoverable signature[0m
-  Additional information supports public-key recovery in applicable schemes.
++-----------------------+--------------------------------------------------+
+| [1;93mFormat               [0m | [1;93mDescription                                     [0m |
++-----------------------+--------------------------------------------------+
+| [96mDER                  [0m | ASN.1 has supplied a structured binary           |
+| [96m                     [0m | representation.                                  |
+| [96mRaw r and s          [0m | Two mathematical values have been concatenated   |
+| [96m                     [0m | according to an agreed format.                   |
+| [96mCompact signature    [0m | The representation has acquired size-related     |
+| [96m                     [0m | priorities.                                      |
+| [96mRecoverable signature[0m | Additional information supports public-key       |
+| [96m                     [0m | recovery in applicable schemes.                  |
++-----------------------+--------------------------------------------------+
 
 The signature is mathematically valid.
 
@@ -1150,36 +1121,33 @@ simulation, statistical quality, or speed.
 
 Cryptographic generators have additional unpredictability requirements.
 
-[96mGenerator or concept[0m
-  Description
-[96mrand()[0m
-  The C standard library has provided historical entertainment.
-[96mMersenne Twister[0m
-  Excellent statistical ambitions. No cryptographic unpredictability
-  guarantee.
-[96mSplitMix64[0m
-  Efficient mixing. Not a cryptographic generator.
-[96mPCG[0m
-  General-purpose randomness with carefully considered statistical
-  properties.
-[96mCSPRNG[0m
-  Future outputs should remain computationally unpredictable under the
-  relevant assumptions.
-[96mTRNG[0m
-  Physical phenomena have been recruited into randomness generation.
-[96mEntropy[0m
-  Quantified uncertainty, not merely visual disorder.
-[96mDRBG[0m
-  Deterministic generation with cryptographic security objectives.
-[96mSeed[0m
-  The generator's initial confidential administrative condition.
-[96mReseeding[0m
-  Additional entropy has entered the institution.
-[96mgetrandom()[0m
-  Linux has been asked to supply cryptographically suitable randomness.
-[96mstd::random_device[0m
-  The C++ implementation has been asked about its randomness facilities.
-  Results depend on the implementation.
++----------------------+---------------------------------------------------+
+| [1;93mGenerator or concept[0m | [1;93mDescription                                      [0m |
++----------------------+---------------------------------------------------+
+| [96mrand()              [0m | The C standard library has provided historical    |
+| [96m                    [0m | entertainment.                                    |
+| [96mMersenne Twister    [0m | Excellent statistical ambitions. No cryptographic |
+| [96m                    [0m | unpredictability guarantee.                       |
+| [96mSplitMix64          [0m | Efficient mixing. Not a cryptographic generator.  |
+| [96mPCG                 [0m | General-purpose randomness with carefully         |
+| [96m                    [0m | considered statistical properties.                |
+| [96mCSPRNG              [0m | Future outputs should remain computationally      |
+| [96m                    [0m | unpredictable under the relevant assumptions.     |
+| [96mTRNG                [0m | Physical phenomena have been recruited into       |
+| [96m                    [0m | randomness generation.                            |
+| [96mEntropy             [0m | Quantified uncertainty, not merely visual         |
+| [96m                    [0m | disorder.                                         |
+| [96mDRBG                [0m | Deterministic generation with cryptographic       |
+| [96m                    [0m | security objectives.                              |
+| [96mSeed                [0m | The generator's initial confidential              |
+| [96m                    [0m | administrative condition.                         |
+| [96mReseeding           [0m | Additional entropy has entered the institution.   |
+| [96mgetrandom()         [0m | Linux has been asked to supply cryptographically  |
+| [96m                    [0m | suitable randomness.                              |
+| [96mstd::random_device  [0m | The C++ implementation has been asked about its   |
+| [96m                    [0m | randomness facilities. Results depend on the      |
+| [96m                    [0m | implementation.                                   |
++----------------------+---------------------------------------------------+
 
 [1;93mCompetitive programming versus cryptography[0m
 
@@ -1218,26 +1186,24 @@ Looking random is not a security proof.
 
 [1;93mXVII. Nonces, IVs, and Salts: Three Different Administrative Identifiers[0m
 
-[96mValue[0m
-  Purpose
-[96mNonce[0m
-  A value satisfying the uniqueness or other requirements of its
-  construction.
-[96mIV[0m
-  An initialization value whose required properties depend on the encryption
-  mode.
-[96mSalt[0m
-  A value that distinguishes password-hashing or related derivation
-  instances.
-[96mPepper[0m
-  An additional secret used in certain password-storage designs.
-[96mCounter[0m
-  A numerical sequence used to distinguish successive operations.
-[96mChallenge[0m
-  A protocol value used to establish freshness or other verification
-  properties.
-[96mContext[0m
-  Information that distinguishes applications, sessions, or purposes.
++-----------+--------------------------------------------------------------+
+| [1;93mValue    [0m | [1;93mPurpose                                                     [0m |
++-----------+--------------------------------------------------------------+
+| [96mNonce    [0m | A value satisfying the uniqueness or other requirements of   |
+| [96m         [0m | its construction.                                            |
+| [96mIV       [0m | An initialization value whose required properties depend on  |
+| [96m         [0m | the encryption mode.                                         |
+| [96mSalt     [0m | A value that distinguishes password-hashing or related       |
+| [96m         [0m | derivation instances.                                        |
+| [96mPepper   [0m | An additional secret used in certain password-storage        |
+| [96m         [0m | designs.                                                     |
+| [96mCounter  [0m | A numerical sequence used to distinguish successive          |
+| [96m         [0m | operations.                                                  |
+| [96mChallenge[0m | A protocol value used to establish freshness or other        |
+| [96m         [0m | verification properties.                                     |
+| [96mContext  [0m | Information that distinguishes applications, sessions, or    |
+| [96m         [0m | purposes.                                                    |
++-----------+--------------------------------------------------------------+
 
 These values are not automatically interchangeable.
 
@@ -1274,22 +1240,21 @@ and relevant context.
 
 Different cryptographic applications frequently require distinct keys.
 
-[96mFunction[0m
-  Description
-[96mHKDF[0m
-  Extract uncertainty into suitable key material, then expand it into
-  specialized descendants.
-[96mPBKDF2[0m
-  Password processing has acquired configurable computational repetition.
-[96mbcrypt[0m
-  Password guessing has been subjected to an expensive key schedule.
-[96mscrypt[0m
-  Password guessing has acquired memory responsibilities.
-[96mArgon2[0m
-  Password guessing has been placed under memory, time, and parallelism
-  constraints.
-[96mSP 800-108 KDF[0m
-  Key derivation has acquired extensive standards paperwork.
++----------------+---------------------------------------------------------+
+| [1;93mFunction      [0m | [1;93mDescription                                            [0m |
++----------------+---------------------------------------------------------+
+| [96mHKDF          [0m | Extract uncertainty into suitable key material, then    |
+| [96m              [0m | expand it into specialized descendants.                 |
+| [96mPBKDF2        [0m | Password processing has acquired configurable           |
+| [96m              [0m | computational repetition.                               |
+| [96mbcrypt        [0m | Password guessing has been subjected to an expensive    |
+| [96m              [0m | key schedule.                                           |
+| [96mscrypt        [0m | Password guessing has acquired memory responsibilities. |
+| [96mArgon2        [0m | Password guessing has been placed under memory, time,   |
+| [96m              [0m | and parallelism constraints.                            |
+| [96mSP 800-108 KDF[0m | Key derivation has acquired extensive standards         |
+| [96m              [0m | paperwork.                                              |
++----------------+---------------------------------------------------------+
 
 [1;93mHKDF[0m
 
@@ -1329,28 +1294,27 @@ In this particular application, speed is not the desired feature.
 
 [1;93mXIX. Password Storage: Authentication Without Remembering the Password[0m
 
-[96mMethod[0m
-  Description
-[96mPlaintext[0m
-  The database contains the answer to the authentication question.
-[96mReversible encryption[0m
-  The database contains recoverable answers and requires separate key
-  protection.
-[96mUnsalted fast hash[0m
-  Passwords have fingerprints, but identical passwords remain
-  administratively related.
-[96mSalted fast hash[0m
-  Identical passwords receive different representations, but guessing
-  remains inexpensive.
-[96mPBKDF2[0m
-  Guessing has acquired repeated computational work.
-[96mbcrypt[0m
-  Guessing has acquired a deliberately expensive initialization procedure.
-[96mscrypt[0m
-  Guessing has acquired substantial memory obligations.
-[96mArgon2id[0m
-  Guessing has acquired configurable resource obligations and a hybrid
-  memory-access design.
++-----------------------+--------------------------------------------------+
+| [1;93mMethod               [0m | [1;93mDescription                                     [0m |
++-----------------------+--------------------------------------------------+
+| [96mPlaintext            [0m | The database contains the answer to the          |
+| [96m                     [0m | authentication question.                         |
+| [96mReversible encryption[0m | The database contains recoverable answers and    |
+| [96m                     [0m | requires separate key protection.                |
+| [96mUnsalted fast hash   [0m | Passwords have fingerprints, but identical       |
+| [96m                     [0m | passwords remain administratively related.       |
+| [96mSalted fast hash     [0m | Identical passwords receive different            |
+| [96m                     [0m | representations, but guessing remains            |
+| [96m                     [0m | inexpensive.                                     |
+| [96mPBKDF2               [0m | Guessing has acquired repeated computational     |
+| [96m                     [0m | work.                                            |
+| [96mbcrypt               [0m | Guessing has acquired a deliberately expensive   |
+| [96m                     [0m | initialization procedure.                        |
+| [96mscrypt               [0m | Guessing has acquired substantial memory         |
+| [96m                     [0m | obligations.                                     |
+| [96mArgon2id             [0m | Guessing has acquired configurable resource      |
+| [96m                     [0m | obligations and a hybrid memory-access design.   |
++-----------------------+--------------------------------------------------+
 
 [1;93mThe salt[0m
 
@@ -1368,16 +1332,15 @@ independently salted instances.
 
 [1;93mArgon2's resource parameters[0m
 
-[96mParameter[0m
-  Description
-[96mMemory cost[0m
-  How much working accommodation does one computation require?
-[96mTime cost[0m
-  How much repeated processing is required?
-[96mParallelism[0m
-  How has the work been divided among computational lanes?
-[96mOutput length[0m
-  How much derived material is produced?
++---------------+----------------------------------------------------------+
+| [1;93mParameter    [0m | [1;93mDescription                                             [0m |
++---------------+----------------------------------------------------------+
+| [96mMemory cost  [0m | How much working accommodation does one computation      |
+| [96m             [0m | require?                                                 |
+| [96mTime cost    [0m | How much repeated processing is required?                |
+| [96mParallelism  [0m | How has the work been divided among computational lanes? |
+| [96mOutput length[0m | How much derived material is produced?                   |
++---------------+----------------------------------------------------------+
 
 Parameter selection must consider the deployment's hardware, authentication
 workload, and applicable guidance.
@@ -1396,35 +1359,30 @@ attempting to communicate.
 Cryptographic protocols involve computers attempting to communicate while
 assuming that the communication infrastructure may be actively hostile.
 
-[96mProtocol[0m
-  Description
-[96mTLS[0m
-  Establish an authenticated, confidential communication channel under the
-  relevant configuration.
-[96mSSH[0m
-  Establish a protected channel and acquire responsibility for remote
-  administration.
-[96mIPsec[0m
-  Network-layer communication has acquired cryptographic policy
-  infrastructure.
-[96mWireGuard[0m
-  A VPN has been constructed around a comparatively focused cryptographic
-  design.
-[96mNoise[0m
-  Secure channel establishment has acquired composable handshake patterns.
-[96mSignal Protocol[0m
-  Messaging has acquired asynchronous key establishment and evolving session
-  keys.
-[96mKerberos[0m
-  Identity has acquired tickets, and tickets have acquired additional
-  tickets.
-[96mPAKE[0m
-  Establish authenticated key material using a shared password without
-  simply transmitting the password.
-[96mOPAQUE[0m
-  Password authentication has acquired an augmented oblivious construction.
-[96mWebAuthn[0m
-  Website authentication has acquired origin-bound public-key credentials.
++-----------------+--------------------------------------------------------+
+| [1;93mProtocol       [0m | [1;93mDescription                                           [0m |
++-----------------+--------------------------------------------------------+
+| [96mTLS            [0m | Establish an authenticated, confidential communication |
+| [96m               [0m | channel under the relevant configuration.              |
+| [96mSSH            [0m | Establish a protected channel and acquire              |
+| [96m               [0m | responsibility for remote administration.              |
+| [96mIPsec          [0m | Network-layer communication has acquired cryptographic |
+| [96m               [0m | policy infrastructure.                                 |
+| [96mWireGuard      [0m | A VPN has been constructed around a comparatively      |
+| [96m               [0m | focused cryptographic design.                          |
+| [96mNoise          [0m | Secure channel establishment has acquired composable   |
+| [96m               [0m | handshake patterns.                                    |
+| [96mSignal Protocol[0m | Messaging has acquired asynchronous key establishment  |
+| [96m               [0m | and evolving session keys.                             |
+| [96mKerberos       [0m | Identity has acquired tickets, and tickets have        |
+| [96m               [0m | acquired additional tickets.                           |
+| [96mPAKE           [0m | Establish authenticated key material using a shared    |
+| [96m               [0m | password without simply transmitting the password.     |
+| [96mOPAQUE         [0m | Password authentication has acquired an augmented      |
+| [96m               [0m | oblivious construction.                                |
+| [96mWebAuthn       [0m | Website authentication has acquired origin-bound       |
+| [96m               [0m | public-key credentials.                                |
++-----------------+--------------------------------------------------------+
 
 [1;93mTLS 1.3[0m
 
@@ -1480,32 +1438,34 @@ The public key must acquire an identity.
 PKI addresses this through certificates, trust anchors, and validation
 procedures.
 
-[96mComponent[0m
-  Description
-[96mCertificate[0m
-  A signed statement associating a public key with specified information.
-[96mCertificate authority[0m
-  An organization trusted to make certain identity-related statements.
-[96mRoot CA[0m
-  A trust anchor whose authority is established externally.
-[96mIntermediate CA[0m
-  Trust has been delegated to another department.
-[96mCertificate chain[0m
-  Several signed statements have established a path to a trust anchor.
-[96mCSR[0m
-  A public key has applied for administrative recognition.
-[96mSAN[0m
-  The certificate has listed relevant identities.
-[96mExpiration[0m
-  Trust has been granted a scheduled administrative endpoint.
-[96mCRL[0m
-  A list of credentials whose approval has been withdrawn.
-[96mOCSP[0m
-  Ask about the current revocation status of a particular certificate.
-[96mCertificate Transparency[0m
-  Certificate issuance has acquired publicly auditable records.
-[96mACME[0m
-  Certificate issuance and renewal have been subjected to automation.
++--------------------------+-----------------------------------------------+
+| [1;93mComponent               [0m | [1;93mDescription                                  [0m |
++--------------------------+-----------------------------------------------+
+| [96mCertificate             [0m | A signed statement associating a public key   |
+| [96m                        [0m | with specified information.                   |
+| [96mCertificate authority   [0m | An organization trusted to make certain       |
+| [96m                        [0m | identity-related statements.                  |
+| [96mRoot CA                 [0m | A trust anchor whose authority is established |
+| [96m                        [0m | externally.                                   |
+| [96mIntermediate CA         [0m | Trust has been delegated to another           |
+| [96m                        [0m | department.                                   |
+| [96mCertificate chain       [0m | Several signed statements have established a  |
+| [96m                        [0m | path to a trust anchor.                       |
+| [96mCSR                     [0m | A public key has applied for administrative   |
+| [96m                        [0m | recognition.                                  |
+| [96mSAN                     [0m | The certificate has listed relevant           |
+| [96m                        [0m | identities.                                   |
+| [96mExpiration              [0m | Trust has been granted a scheduled            |
+| [96m                        [0m | administrative endpoint.                      |
+| [96mCRL                     [0m | A list of credentials whose approval has been |
+| [96m                        [0m | withdrawn.                                    |
+| [96mOCSP                    [0m | Ask about the current revocation status of a  |
+| [96m                        [0m | particular certificate.                       |
+| [96mCertificate Transparency[0m | Certificate issuance has acquired publicly    |
+| [96m                        [0m | auditable records.                            |
+| [96mACME                    [0m | Certificate issuance and renewal have been    |
+| [96m                        [0m | subjected to automation.                      |
++--------------------------+-----------------------------------------------+
 
 [1;93mThe root certificate[0m
 
@@ -1535,32 +1495,27 @@ The browser has declined the introduction.
 
 [1;93mXXII. Encoding: The Information Is Wearing Different Clothes[0m
 
-[96mEncoding[0m
-  Description
-[96mHexadecimal[0m
-  Each byte has acquired two printable characters.
-[96mBase32[0m
-  Binary information has been granted a relatively transcription-friendly
-  alphabet.
-[96mBase64[0m
-  Binary information has acquired approximately 33% additional printable
-  accommodation.
-[96mBase64url[0m
-  Base64 has negotiated compatibility with URLs.
-[96mBase58[0m
-  Several visually ambiguous characters have been dismissed.
-[96mASCII armor[0m
-  Binary cryptographic material has acquired a textual uniform.
-[96mPEM[0m
-  Base64 has acquired ceremonial header and footer lines.
-[96mDER[0m
-  ASN.1 has selected a canonical binary encoding arrangement.
-[96mBER[0m
-  ASN.1 has retained additional representational flexibility.
-[96mJWK[0m
-  Cryptographic keys have acquired JSON paperwork.
-[96mCBOR[0m
-  Structured information has acquired compact binary accommodation.
++-------------+------------------------------------------------------------+
+| [1;93mEncoding   [0m | [1;93mDescription                                               [0m |
++-------------+------------------------------------------------------------+
+| [96mHexadecimal[0m | Each byte has acquired two printable characters.           |
+| [96mBase32     [0m | Binary information has been granted a relatively           |
+| [96m           [0m | transcription-friendly alphabet.                           |
+| [96mBase64     [0m | Binary information has acquired approximately 33%          |
+| [96m           [0m | additional printable accommodation.                        |
+| [96mBase64url  [0m | Base64 has negotiated compatibility with URLs.             |
+| [96mBase58     [0m | Several visually ambiguous characters have been dismissed. |
+| [96mASCII armor[0m | Binary cryptographic material has acquired a textual       |
+| [96m           [0m | uniform.                                                   |
+| [96mPEM        [0m | Base64 has acquired ceremonial header and footer lines.    |
+| [96mDER        [0m | ASN.1 has selected a canonical binary encoding             |
+| [96m           [0m | arrangement.                                               |
+| [96mBER        [0m | ASN.1 has retained additional representational             |
+| [96m           [0m | flexibility.                                               |
+| [96mJWK        [0m | Cryptographic keys have acquired JSON paperwork.           |
+| [96mCBOR       [0m | Structured information has acquired compact binary         |
+| [96m           [0m | accommodation.                                             |
++-------------+------------------------------------------------------------+
 
 [1;93mBase64[0m
 
@@ -1617,25 +1572,26 @@ Electromagnetic emissions.
 
 The mathematical model has acquired a physical body of evidence.
 
-[96mChannel[0m
-  Description
-[96mTiming[0m
-  Execution duration has disclosed additional information.
-[96mCache[0m
-  Memory-access behavior has acquired observable consequences.
-[96mBranch prediction[0m
-  The processor's expectations have become relevant to confidentiality.
-[96mPower analysis[0m
-  Electrical consumption has acquired statistical significance.
-[96mElectromagnetic analysis[0m
-  Computation has acquired unintended broadcast characteristics.
-[96mFault analysis[0m
-  Abnormal computation has revealed information beyond the intended
-  interface.
-[96mError messages[0m
-  Failure conditions have become excessively informative.
-[96mCompression side channels[0m
-  Output length has disclosed relationships between inputs.
++---------------------------+----------------------------------------------+
+| [1;93mChannel                  [0m | [1;93mDescription                                 [0m |
++---------------------------+----------------------------------------------+
+| [96mTiming                   [0m | Execution duration has disclosed additional  |
+| [96m                         [0m | information.                                 |
+| [96mCache                    [0m | Memory-access behavior has acquired          |
+| [96m                         [0m | observable consequences.                     |
+| [96mBranch prediction        [0m | The processor's expectations have become     |
+| [96m                         [0m | relevant to confidentiality.                 |
+| [96mPower analysis           [0m | Electrical consumption has acquired          |
+| [96m                         [0m | statistical significance.                    |
+| [96mElectromagnetic analysis [0m | Computation has acquired unintended          |
+| [96m                         [0m | broadcast characteristics.                   |
+| [96mFault analysis           [0m | Abnormal computation has revealed            |
+| [96m                         [0m | information beyond the intended interface.   |
+| [96mError messages           [0m | Failure conditions have become excessively   |
+| [96m                         [0m | informative.                                 |
+| [96mCompression side channels[0m | Output length has disclosed relationships    |
+| [96m                         [0m | between inputs.                              |
++---------------------------+----------------------------------------------+
 
 [1;93mConstant-time implementation[0m
 
@@ -1667,23 +1623,22 @@ The compiler installment has been summoned as a witness.
 
 [1;93mCountermeasures[0m
 
-[96mTechnique[0m
-  Description
-[96mConstant-time arithmetic[0m
-  Secret values should not determine relevant execution behavior.
-[96mBlinding[0m
-  Intermediate computations have acquired randomized protection.
-[96mMasking[0m
-  Sensitive values have been represented through multiple randomized
-  components.
-[96mHardware instructions[0m
-  Specialized processor facilities have assumed cryptographic
-  responsibilities.
-[96mFault detection[0m
-  Computation must demonstrate appropriate internal consistency.
-[96mUniform failure handling[0m
-  Different confidential failure conditions should not disclose unnecessary
-  distinctions.
++--------------------------+-----------------------------------------------+
+| [1;93mTechnique               [0m | [1;93mDescription                                  [0m |
++--------------------------+-----------------------------------------------+
+| [96mConstant-time arithmetic[0m | Secret values should not determine relevant   |
+| [96m                        [0m | execution behavior.                           |
+| [96mBlinding                [0m | Intermediate computations have acquired       |
+| [96m                        [0m | randomized protection.                        |
+| [96mMasking                 [0m | Sensitive values have been represented        |
+| [96m                        [0m | through multiple randomized components.       |
+| [96mHardware instructions   [0m | Specialized processor facilities have assumed |
+| [96m                        [0m | cryptographic responsibilities.               |
+| [96mFault detection         [0m | Computation must demonstrate appropriate      |
+| [96m                        [0m | internal consistency.                         |
+| [96mUniform failure handling[0m | Different confidential failure conditions     |
+| [96m                        [0m | should not disclose unnecessary distinctions. |
++--------------------------+-----------------------------------------------+
 
 Side-channel resistance is an implementation property.
 
@@ -1698,67 +1653,60 @@ relevant security definition permits.
 
 Three central properties are:
 
-[96mProperty[0m
-  Description
-[96mCompleteness[0m
-  An honest prover with a valid witness should convince the honest verifier.
-[96mSoundness[0m
-  A dishonest prover should not feasibly establish a false statement.
-[96mZero knowledge[0m
-  The verifier should not learn additional information beyond the intended
-  statement.
++----------------+---------------------------------------------------------+
+| [1;93mProperty      [0m | [1;93mDescription                                            [0m |
++----------------+---------------------------------------------------------+
+| [96mCompleteness  [0m | An honest prover with a valid witness should convince   |
+| [96m              [0m | the honest verifier.                                    |
+| [96mSoundness     [0m | A dishonest prover should not feasibly establish a      |
+| [96m              [0m | false statement.                                        |
+| [96mZero knowledge[0m | The verifier should not learn additional information    |
+| [96m              [0m | beyond the intended statement.                          |
++----------------+---------------------------------------------------------+
 
 [1;93mThe vocabulary[0m
 
-[96mConcept[0m
-  Description
-[96mStatement[0m
-  The claim under investigation.
-[96mWitness[0m
-  Information establishing the claim.
-[96mProver[0m
-  The individual possessing the relevant evidence.
-[96mVerifier[0m
-  The individual requesting mathematical reassurance.
-[96mCommitment[0m
-  Evidence has been fixed without necessarily being revealed.
-[96mChallenge[0m
-  The verifier has issued a mathematical question.
-[96mResponse[0m
-  The prover has supplied the corresponding evidence.
-[96mSimulator[0m
-  The proof transcript can be reproduced under the relevant zero-knowledge
-  definition without the confidential witness.
-[96mExtractor[0m
-  A theoretical mechanism used in certain proofs of knowledge.
++------------+-------------------------------------------------------------+
+| [1;93mConcept   [0m | [1;93mDescription                                                [0m |
++------------+-------------------------------------------------------------+
+| [96mStatement [0m | The claim under investigation.                              |
+| [96mWitness   [0m | Information establishing the claim.                         |
+| [96mProver    [0m | The individual possessing the relevant evidence.            |
+| [96mVerifier  [0m | The individual requesting mathematical reassurance.         |
+| [96mCommitment[0m | Evidence has been fixed without necessarily being revealed. |
+| [96mChallenge [0m | The verifier has issued a mathematical question.            |
+| [96mResponse  [0m | The prover has supplied the corresponding evidence.         |
+| [96mSimulator [0m | The proof transcript can be reproduced under the relevant   |
+| [96m          [0m | zero-knowledge definition without the confidential witness. |
+| [96mExtractor [0m | A theoretical mechanism used in certain proofs of           |
+| [96m          [0m | knowledge.                                                  |
++------------+-------------------------------------------------------------+
 
 [1;93mMajor proof systems[0m
 
-[96mSystem[0m
-  Description
-[96mSigma protocol[0m
-  Commitment, challenge, response. Distrust in three acts.
-[96mFiat–Shamir[0m
-  The interactive challenge has been replaced through a hash-based
-  transformation under appropriate assumptions.
-[96mzk-SNARK[0m
-  The proof has become succinct and noninteractive under its construction's
-  assumptions.
-[96mzk-STARK[0m
-  Transparent proof infrastructure has acquired scalability ambitions.
-[96mBulletproofs[0m
-  Short proofs without a conventional trusted setup, with particular
-  efficiency tradeoffs.
-[96mGroth16[0m
-  Extremely compact proofs have acquired setup requirements.
-[96mPLONK[0m
-  Arithmetic circuits have acquired flexible constraint-system
-  infrastructure.
-[96mHalo[0m
-  Recursive proof composition has acquired substantial engineering
-  attention.
-[96mFRI[0m
-  Polynomial proximity testing has acquired proof-system responsibilities.
++----------------+---------------------------------------------------------+
+| [1;93mSystem        [0m | [1;93mDescription                                            [0m |
++----------------+---------------------------------------------------------+
+| [96mSigma protocol[0m | Commitment, challenge, response. Distrust in three      |
+| [96m              [0m | acts.                                                   |
+| [96mFiat–Shamir   [0m | The interactive challenge has been replaced through a   |
+| [96m              [0m | hash-based transformation under appropriate             |
+| [96m              [0m | assumptions.                                            |
+| [96mzk-SNARK      [0m | The proof has become succinct and noninteractive under  |
+| [96m              [0m | its construction's assumptions.                         |
+| [96mzk-STARK      [0m | Transparent proof infrastructure has acquired           |
+| [96m              [0m | scalability ambitions.                                  |
+| [96mBulletproofs  [0m | Short proofs without a conventional trusted setup, with |
+| [96m              [0m | particular efficiency tradeoffs.                        |
+| [96mGroth16       [0m | Extremely compact proofs have acquired setup            |
+| [96m              [0m | requirements.                                           |
+| [96mPLONK         [0m | Arithmetic circuits have acquired flexible              |
+| [96m              [0m | constraint-system infrastructure.                       |
+| [96mHalo          [0m | Recursive proof composition has acquired substantial    |
+| [96m              [0m | engineering attention.                                  |
+| [96mFRI           [0m | Polynomial proximity testing has acquired proof-system  |
+| [96m              [0m | responsibilities.                                       |
++----------------+---------------------------------------------------------+
 
 [1;93mArithmetic circuits[0m
 
@@ -1791,17 +1739,19 @@ Hiding: The commitment should not reveal the value prematurely.
 Binding: The committing party should not be able to change the committed
 value improperly.
 
-[96mScheme[0m
-  Description
-[96mHash-based commitment[0m
-  A value and suitable randomness have acquired a cryptographic fingerprint.
-[96mPedersen commitment[0m
-  Group arithmetic has negotiated hiding and binding properties.
-[96mPolynomial commitment[0m
-  An entire polynomial has acquired a compact commitment with
-  evaluation-verification capabilities.
-[96mMerkle commitment[0m
-  A collection of values has acquired a hierarchical fingerprint.
++-----------------------+--------------------------------------------------+
+| [1;93mScheme               [0m | [1;93mDescription                                     [0m |
++-----------------------+--------------------------------------------------+
+| [96mHash-based commitment[0m | A value and suitable randomness have acquired a  |
+| [96m                     [0m | cryptographic fingerprint.                       |
+| [96mPedersen commitment  [0m | Group arithmetic has negotiated hiding and       |
+| [96m                     [0m | binding properties.                              |
+| [96mPolynomial commitment[0m | An entire polynomial has acquired a compact      |
+| [96m                     [0m | commitment with evaluation-verification          |
+| [96m                     [0m | capabilities.                                    |
+| [96mMerkle commitment    [0m | A collection of values has acquired a            |
+| [96m                     [0m | hierarchical fingerprint.                        |
++-----------------------+--------------------------------------------------+
 
 [1;93mShamir secret sharing[0m
 
@@ -1821,22 +1771,23 @@ The secret has been placed under collective administrative control.
 
 [1;93mThe terminology[0m
 
-[96mConcept[0m
-  Description
-[96mThreshold[0m
-  The minimum required number of cooperating participants.
-[96mShare[0m
-  A participant's portion of the mathematical arrangement.
-[96mReconstruction[0m
-  Sufficient participants have attended the meeting.
-[96mVerifiable secret sharing[0m
-  Participants would like evidence that the distributed shares are
-  consistent.
-[96mDistributed key generation[0m
-  The secret key has been established without necessarily granting one
-  participant possession of the entire key.
-[96mThreshold signature[0m
-  Signing authority has been distributed among multiple participants.
++----------------------------+---------------------------------------------+
+| [1;93mConcept                   [0m | [1;93mDescription                                [0m |
++----------------------------+---------------------------------------------+
+| [96mThreshold                 [0m | The minimum required number of cooperating  |
+| [96m                          [0m | participants.                               |
+| [96mShare                     [0m | A participant's portion of the mathematical |
+| [96m                          [0m | arrangement.                                |
+| [96mReconstruction            [0m | Sufficient participants have attended the   |
+| [96m                          [0m | meeting.                                    |
+| [96mVerifiable secret sharing [0m | Participants would like evidence that the   |
+| [96m                          [0m | distributed shares are consistent.          |
+| [96mDistributed key generation[0m | The secret key has been established without |
+| [96m                          [0m | necessarily granting one participant        |
+| [96m                          [0m | possession of the entire key.               |
+| [96mThreshold signature       [0m | Signing authority has been distributed      |
+| [96m                          [0m | among multiple participants.                |
++----------------------------+---------------------------------------------+
 
 Nobody has been trusted with everything.
 
@@ -1854,24 +1805,23 @@ Internal nodes represent hashes of their children.
 
 The root commits to the organized collection.
 
-[96mComponent[0m
-  Description
-[96mLeaf[0m
-  An individual record has acquired a fingerprint.
-[96mInternal node[0m
-  Two subordinate fingerprints have acquired a joint fingerprint.
-[96mRoot[0m
-  The entire organization has acquired a single commitment.
-[96mInclusion proof[0m
-  Establish that a particular record belongs to the committed arrangement.
-[96mConsistency proof[0m
-  Establish an appropriate relationship between historical committed
-  arrangements.
-[96mSparse Merkle tree[0m
-  The possible address space has become considerably larger than the
-  occupied population.
-[96mMerkle DAG[0m
-  Shared content has been organized through hash-addressed relationships.
++--------------------+-----------------------------------------------------+
+| [1;93mComponent         [0m | [1;93mDescription                                        [0m |
++--------------------+-----------------------------------------------------+
+| [96mLeaf              [0m | An individual record has acquired a fingerprint.    |
+| [96mInternal node     [0m | Two subordinate fingerprints have acquired a joint  |
+| [96m                  [0m | fingerprint.                                        |
+| [96mRoot              [0m | The entire organization has acquired a single       |
+| [96m                  [0m | commitment.                                         |
+| [96mInclusion proof   [0m | Establish that a particular record belongs to the   |
+| [96m                  [0m | committed arrangement.                              |
+| [96mConsistency proof [0m | Establish an appropriate relationship between       |
+| [96m                  [0m | historical committed arrangements.                  |
+| [96mSparse Merkle tree[0m | The possible address space has become considerably  |
+| [96m                  [0m | larger than the occupied population.                |
+| [96mMerkle DAG        [0m | Shared content has been organized through           |
+| [96m                  [0m | hash-addressed relationships.                       |
++--------------------+-----------------------------------------------------+
 
 For a balanced binary Merkle tree, an ordinary inclusion proof contains
 O(log n) sibling hashes.
@@ -1906,30 +1856,35 @@ Conceptually:
 The evaluator can compute an encrypted result without necessarily learning
 the underlying inputs.
 
-[96mScheme or category[0m
-  Description
-[96mPartially homomorphic encryption[0m
-  One family of operations has received confidential computational
-  authorization.
-[96mSomewhat homomorphic encryption[0m
-  Several operations are permitted within a limited computational budget.
-[96mLeveled homomorphic encryption[0m
-  A predetermined circuit depth has been accommodated.
-[96mFully homomorphic encryption[0m
-  Arbitrary supported circuits can be evaluated through the appropriate
-  construction.
-[96mPaillier[0m
-  Additive homomorphism has acquired public-key encryption responsibilities.
-[96mBFV[0m
-  Exact modular arithmetic has acquired encrypted computational
-  infrastructure.
-[96mBGV[0m
-  Leveled encrypted arithmetic has acquired sophisticated noise management.
-[96mCKKS[0m
-  Approximate numerical computation has acquired encrypted representation.
-[96mTFHE[0m
-  Encrypted Boolean and related computations have acquired specialized
-  bootstrapping machinery.
++----------------------------------+---------------------------------------+
+| [1;93mScheme or category              [0m | [1;93mDescription                          [0m |
++----------------------------------+---------------------------------------+
+| [96mPartially homomorphic encryption[0m | One family of operations has received |
+| [96m                                [0m | confidential computational            |
+| [96m                                [0m | authorization.                        |
+| [96mSomewhat homomorphic encryption [0m | Several operations are permitted      |
+| [96m                                [0m | within a limited computational        |
+| [96m                                [0m | budget.                               |
+| [96mLeveled homomorphic encryption  [0m | A predetermined circuit depth has     |
+| [96m                                [0m | been accommodated.                    |
+| [96mFully homomorphic encryption    [0m | Arbitrary supported circuits can be   |
+| [96m                                [0m | evaluated through the appropriate     |
+| [96m                                [0m | construction.                         |
+| [96mPaillier                        [0m | Additive homomorphism has acquired    |
+| [96m                                [0m | public-key encryption                 |
+| [96m                                [0m | responsibilities.                     |
+| [96mBFV                             [0m | Exact modular arithmetic has acquired |
+| [96m                                [0m | encrypted computational               |
+| [96m                                [0m | infrastructure.                       |
+| [96mBGV                             [0m | Leveled encrypted arithmetic has      |
+| [96m                                [0m | acquired sophisticated noise          |
+| [96m                                [0m | management.                           |
+| [96mCKKS                            [0m | Approximate numerical computation has |
+| [96m                                [0m | acquired encrypted representation.    |
+| [96mTFHE                            [0m | Encrypted Boolean and related         |
+| [96m                                [0m | computations have acquired            |
+| [96m                                [0m | specialized bootstrapping machinery.  |
++----------------------------------+---------------------------------------+
 
 [1;93mNoise[0m
 
@@ -1940,20 +1895,21 @@ Operations can increase the noise.
 
 Excessive noise can interfere with correct decryption.
 
-[96mTechnique[0m
-  Description
-[96mRelinearization[0m
-  Multiplication has increased ciphertext complexity. Restore a more
-  manageable representation.
-[96mModulus switching[0m
-  The ciphertext has moved to a different numerical jurisdiction.
-[96mRescaling[0m
-  Approximate arithmetic has acquired scale-management responsibilities.
-[96mBootstrapping[0m
-  The ciphertext has undergone an encrypted refresh procedure.
-[96mMultiplicative depth[0m
-  How many dependent multiplication layers must the construction
-  accommodate?
++----------------------+---------------------------------------------------+
+| [1;93mTechnique           [0m | [1;93mDescription                                      [0m |
++----------------------+---------------------------------------------------+
+| [96mRelinearization     [0m | Multiplication has increased ciphertext           |
+| [96m                    [0m | complexity. Restore a more manageable             |
+| [96m                    [0m | representation.                                   |
+| [96mModulus switching   [0m | The ciphertext has moved to a different numerical |
+| [96m                    [0m | jurisdiction.                                     |
+| [96mRescaling           [0m | Approximate arithmetic has acquired               |
+| [96m                    [0m | scale-management responsibilities.                |
+| [96mBootstrapping       [0m | The ciphertext has undergone an encrypted refresh |
+| [96m                    [0m | procedure.                                        |
+| [96mMultiplicative depth[0m | How many dependent multiplication layers must the |
+| [96m                    [0m | construction accommodate?                         |
++----------------------+---------------------------------------------------+
 
 The programmer would like to add two numbers privately.
 
@@ -1969,27 +1925,29 @@ Secure multiparty computation allows participants to jointly compute a
 function of their private inputs while limiting what is revealed according
 to the protocol's security model.
 
-[96mConcept[0m
-  Description
-[96mSecret sharing[0m
-  The input has been divided into individually insufficient components.
-[96mGarbled circuit[0m
-  Boolean computation has acquired encrypted evaluation machinery.
-[96mOblivious transfer[0m
-  Information selection has acquired privacy requirements on both sides.
-[96mBeaver triple[0m
-  Multiplication has acquired preprocessed correlated randomness.
-[96mHonest-but-curious adversary[0m
-  Participants follow the protocol while investigating everything they are
-  permitted to observe.
-[96mMalicious adversary[0m
-  Participants may deviate from the protocol.
-[96mHonest majority[0m
-  The security model assumes sufficient participants behave honestly.
-[96mDishonest majority[0m
-  The protocol has accepted a more difficult organizational environment.
-[96mCommunication complexity[0m
-  The network has received substantial computational responsibilities.
++------------------------------+-------------------------------------------+
+| [1;93mConcept                     [0m | [1;93mDescription                              [0m |
++------------------------------+-------------------------------------------+
+| [96mSecret sharing              [0m | The input has been divided into           |
+| [96m                            [0m | individually insufficient components.     |
+| [96mGarbled circuit             [0m | Boolean computation has acquired          |
+| [96m                            [0m | encrypted evaluation machinery.           |
+| [96mOblivious transfer          [0m | Information selection has acquired        |
+| [96m                            [0m | privacy requirements on both sides.       |
+| [96mBeaver triple               [0m | Multiplication has acquired preprocessed  |
+| [96m                            [0m | correlated randomness.                    |
+| [96mHonest-but-curious adversary[0m | Participants follow the protocol while    |
+| [96m                            [0m | investigating everything they are         |
+| [96m                            [0m | permitted to observe.                     |
+| [96mMalicious adversary         [0m | Participants may deviate from the         |
+| [96m                            [0m | protocol.                                 |
+| [96mHonest majority             [0m | The security model assumes sufficient     |
+| [96m                            [0m | participants behave honestly.             |
+| [96mDishonest majority          [0m | The protocol has accepted a more          |
+| [96m                            [0m | difficult organizational environment.     |
+| [96mCommunication complexity    [0m | The network has received substantial      |
+| [96m                            [0m | computational responsibilities.           |
++------------------------------+-------------------------------------------+
 
 The participants would like to calculate a shared statistic.
 
@@ -2015,47 +1973,44 @@ for ordinary experimentation.
 Nevertheless, migration planning is important because cryptographic
 infrastructure changes slowly.
 
-[96mAlgorithm or concept[0m
-  Description
-[96mShor's algorithm[0m
-  Factoring and discrete logarithms have received an unfortunate quantum
-  complexity assessment.
-[96mGrover's algorithm[0m
-  Generic search has acquired a quadratic quantum speedup under the relevant
-  model.
-[96mLattice cryptography[0m
-  High-dimensional geometry has acquired security responsibilities.
-[96mCode-based cryptography[0m
-  Error-correcting codes have acquired confidential organizational
-  properties.
-[96mHash-based signatures[0m
-  Hash functions have accepted public-key signature responsibilities.
-[96mMultivariate cryptography[0m
-  Polynomial systems have been recruited into security assumptions.
-[96mIsogeny-based cryptography[0m
-  Relationships between elliptic curves have acquired cryptographic
-  ambitions and substantial research uncertainty.
-[96mHybrid key establishment[0m
-  Classical and post-quantum mechanisms have been combined during the
-  migration period.
-[96mCrypto agility[0m
-  The infrastructure has acknowledged that algorithms may eventually require
-  replacement.
++----------------------------+---------------------------------------------+
+| [1;93mAlgorithm or concept      [0m | [1;93mDescription                                [0m |
++----------------------------+---------------------------------------------+
+| [96mShor's algorithm          [0m | Factoring and discrete logarithms have      |
+| [96m                          [0m | received an unfortunate quantum complexity  |
+| [96m                          [0m | assessment.                                 |
+| [96mGrover's algorithm        [0m | Generic search has acquired a quadratic     |
+| [96m                          [0m | quantum speedup under the relevant model.   |
+| [96mLattice cryptography      [0m | High-dimensional geometry has acquired      |
+| [96m                          [0m | security responsibilities.                  |
+| [96mCode-based cryptography   [0m | Error-correcting codes have acquired        |
+| [96m                          [0m | confidential organizational properties.     |
+| [96mHash-based signatures     [0m | Hash functions have accepted public-key     |
+| [96m                          [0m | signature responsibilities.                 |
+| [96mMultivariate cryptography [0m | Polynomial systems have been recruited into |
+| [96m                          [0m | security assumptions.                       |
+| [96mIsogeny-based cryptography[0m | Relationships between elliptic curves have  |
+| [96m                          [0m | acquired cryptographic ambitions and        |
+| [96m                          [0m | substantial research uncertainty.           |
+| [96mHybrid key establishment  [0m | Classical and post-quantum mechanisms have  |
+| [96m                          [0m | been combined during the migration period.  |
+| [96mCrypto agility            [0m | The infrastructure has acknowledged that    |
+| [96m                          [0m | algorithms may eventually require           |
+| [96m                          [0m | replacement.                                |
++----------------------------+---------------------------------------------+
 
 [1;93mStandardized post-quantum algorithms[0m
 
-[96mStandard[0m
-  Algorithm
-  Description
-[96mFIPS 203[0m
-  ML-KEM
-  Module-lattice-based key encapsulation. Derived from Kyber.
-[96mFIPS 204[0m
-  ML-DSA
-  Module-lattice-based digital signatures. Derived from Dilithium.
-[96mFIPS 205[0m
-  SLH-DSA
-  Stateless hash-based digital signatures. Derived from SPHINCS+.
++----------+-----------+---------------------------------------------------+
+| [1;93mStandard[0m | [1;93mAlgorithm[0m | [1;93mDescription                                      [0m |
++----------+-----------+---------------------------------------------------+
+| [96mFIPS 203[0m | ML-KEM    | Module-lattice-based key encapsulation. Derived   |
+| [96m        [0m |           | from Kyber.                                       |
+| [96mFIPS 204[0m | ML-DSA    | Module-lattice-based digital signatures. Derived  |
+| [96m        [0m |           | from Dilithium.                                   |
+| [96mFIPS 205[0m | SLH-DSA   | Stateless hash-based digital signatures. Derived  |
+| [96m        [0m |           | from SPHINCS+.                                    |
++----------+-----------+---------------------------------------------------+
 
 These constructions solve different cryptographic problems.
 
@@ -2098,32 +2053,31 @@ Others are considerably less convenient.
 High-dimensional lattice problems provide the foundations for several modern
 cryptographic constructions.
 
-[96mConcept[0m
-  Description
-[96mLattice basis[0m
-  A set of vectors has established a discrete mathematical territory.
-[96mDeterminant[0m
-  The fundamental region has acquired a volume measurement.
-[96mShortest vector problem[0m
-  Locate a shortest nonzero lattice vector.
-[96mClosest vector problem[0m
-  Find a lattice point closest to a specified target.
-[96mLWE[0m
-  Linear equations have acquired deliberately introduced uncertainty.
-[96mRing-LWE[0m
-  Learning with Errors has acquired polynomial-ring structure.
-[96mModule-LWE[0m
-  The construction has acquired module structure and associated efficiency
-  tradeoffs.
-[96mSIS[0m
-  Find a suitably short integer relation satisfying modular constraints.
-[96mLLL[0m
-  A lattice basis has been subjected to polynomial-time organizational
-  improvement.
-[96mBKZ[0m
-  Basis reduction has acquired block-wise computational ambitions.
-[96mNTT[0m
-  Polynomial multiplication has received fast transform infrastructure.
++-------------------------+------------------------------------------------+
+| [1;93mConcept                [0m | [1;93mDescription                                   [0m |
++-------------------------+------------------------------------------------+
+| [96mLattice basis          [0m | A set of vectors has established a discrete    |
+| [96m                       [0m | mathematical territory.                        |
+| [96mDeterminant            [0m | The fundamental region has acquired a volume   |
+| [96m                       [0m | measurement.                                   |
+| [96mShortest vector problem[0m | Locate a shortest nonzero lattice vector.      |
+| [96mClosest vector problem [0m | Find a lattice point closest to a specified    |
+| [96m                       [0m | target.                                        |
+| [96mLWE                    [0m | Linear equations have acquired deliberately    |
+| [96m                       [0m | introduced uncertainty.                        |
+| [96mRing-LWE               [0m | Learning with Errors has acquired              |
+| [96m                       [0m | polynomial-ring structure.                     |
+| [96mModule-LWE             [0m | The construction has acquired module structure |
+| [96m                       [0m | and associated efficiency tradeoffs.           |
+| [96mSIS                    [0m | Find a suitably short integer relation         |
+| [96m                       [0m | satisfying modular constraints.                |
+| [96mLLL                    [0m | A lattice basis has been subjected to          |
+| [96m                       [0m | polynomial-time organizational improvement.    |
+| [96mBKZ                    [0m | Basis reduction has acquired block-wise        |
+| [96m                       [0m | computational ambitions.                       |
+| [96mNTT                    [0m | Polynomial multiplication has received fast    |
+| [96m                       [0m | transform infrastructure.                      |
++-------------------------+------------------------------------------------+
 
 [1;93mLearning with Errors[0m
 
@@ -2165,55 +2119,56 @@ Cryptanalysis studies the security of cryptographic systems.
 It examines whether the stated security objectives hold under the relevant
 assumptions and available adversarial capabilities.
 
-[96mTechnique[0m
-  Description
-[96mExhaustive search[0m
-  Investigate the entire relevant possibility space.
-[96mFrequency analysis[0m
-  Statistical structure has survived the transformation.
-[96mDifferential cryptanalysis[0m
-  Study how input differences propagate through a construction.
-[96mLinear cryptanalysis[0m
-  Investigate useful approximate linear relationships.
-[96mIntegral cryptanalysis[0m
-  Collections of related inputs have acquired aggregate statistical
-  significance.
-[96mAlgebraic cryptanalysis[0m
-  The construction has been represented as mathematical constraints.
-[96mMeet-in-the-middle[0m
-  A computational problem has been reorganized around intermediate values.
-[96mTime-memory tradeoff[0m
-  Computational work and storage have negotiated responsibilities.
-[96mGeneric group algorithms[0m
-  Investigate hardness without relying on special group representations.
-[96mIndex calculus[0m
-  Certain algebraic structures permit specialized discrete-logarithm
-  techniques.
-[96mLattice reduction[0m
-  A geometrically inconvenient basis has been reorganized.
-[96mStatistical distinguishers[0m
-  The output has failed to behave sufficiently like the intended
-  idealization.
++----------------------------+---------------------------------------------+
+| [1;93mTechnique                 [0m | [1;93mDescription                                [0m |
++----------------------------+---------------------------------------------+
+| [96mExhaustive search         [0m | Investigate the entire relevant possibility |
+| [96m                          [0m | space.                                      |
+| [96mFrequency analysis        [0m | Statistical structure has survived the      |
+| [96m                          [0m | transformation.                             |
+| [96mDifferential cryptanalysis[0m | Study how input differences propagate       |
+| [96m                          [0m | through a construction.                     |
+| [96mLinear cryptanalysis      [0m | Investigate useful approximate linear       |
+| [96m                          [0m | relationships.                              |
+| [96mIntegral cryptanalysis    [0m | Collections of related inputs have acquired |
+| [96m                          [0m | aggregate statistical significance.         |
+| [96mAlgebraic cryptanalysis   [0m | The construction has been represented as    |
+| [96m                          [0m | mathematical constraints.                   |
+| [96mMeet-in-the-middle        [0m | A computational problem has been            |
+| [96m                          [0m | reorganized around intermediate values.     |
+| [96mTime-memory tradeoff      [0m | Computational work and storage have         |
+| [96m                          [0m | negotiated responsibilities.                |
+| [96mGeneric group algorithms  [0m | Investigate hardness without relying on     |
+| [96m                          [0m | special group representations.              |
+| [96mIndex calculus            [0m | Certain algebraic structures permit         |
+| [96m                          [0m | specialized discrete-logarithm techniques.  |
+| [96mLattice reduction         [0m | A geometrically inconvenient basis has been |
+| [96m                          [0m | reorganized.                                |
+| [96mStatistical distinguishers[0m | The output has failed to behave             |
+| [96m                          [0m | sufficiently like the intended              |
+| [96m                          [0m | idealization.                               |
++----------------------------+---------------------------------------------+
 
 [1;93mWhat does "broken" mean?[0m
 
-[96mResult[0m
-  Meaning
-[96mTheoretical weakness[0m
-  A security property has been weakened under some model or assumptions.
-[96mReduced-round result[0m
-  A simplified version of the construction has been analyzed.
-[96mBetter-than-generic result[0m
-  The relevant task can be performed more efficiently than the generic
-  baseline.
-[96mPractical break[0m
-  The security objective can be violated with realistically available
-  resources under the stated conditions.
-[96mImplementation vulnerability[0m
-  A particular realization fails despite the underlying construction
-  potentially remaining secure.
-[96mProtocol vulnerability[0m
-  Secure primitives have been combined into an insecure overall arrangement.
++------------------------------+-------------------------------------------+
+| [1;93mResult                      [0m | [1;93mMeaning                                  [0m |
++------------------------------+-------------------------------------------+
+| [96mTheoretical weakness        [0m | A security property has been weakened     |
+| [96m                            [0m | under some model or assumptions.          |
+| [96mReduced-round result        [0m | A simplified version of the construction  |
+| [96m                            [0m | has been analyzed.                        |
+| [96mBetter-than-generic result  [0m | The relevant task can be performed more   |
+| [96m                            [0m | efficiently than the generic baseline.    |
+| [96mPractical break             [0m | The security objective can be violated    |
+| [96m                            [0m | with realistically available resources    |
+| [96m                            [0m | under the stated conditions.              |
+| [96mImplementation vulnerability[0m | A particular realization fails despite    |
+| [96m                            [0m | the underlying construction potentially   |
+| [96m                            [0m | remaining secure.                         |
+| [96mProtocol vulnerability      [0m | Secure primitives have been combined into |
+| [96m                            [0m | an insecure overall arrangement.          |
++------------------------------+-------------------------------------------+
 
 These are not equivalent announcements.
 
@@ -2229,33 +2184,38 @@ The headline has established a considerably broader result.
 
 [1;93mXXXII. Historical Cryptographic Failures: The Mathematics Was Not Always Responsible[0m
 
-[96mIncident or system[0m
-  General lesson
-[96mWEP[0m
-  Secure wireless networking requires sound protocol design, not merely an
-  encryption primitive.
-[96mMD5 collision failures[0m
-  Collision resistance can deteriorate as cryptanalytic techniques improve.
-[96mSHA-1 collision failures[0m
-  Long-deployed hash functions eventually require migration.
-[96mDebian OpenSSL randomness incident[0m
-  Small implementation changes can catastrophically reduce key-generation
-  uncertainty.
-[96mHistorical ECDSA nonce failures[0m
-  Signature generation requires more than a correctly generated private key.
-[96mHeartbleed[0m
-  Memory-safety failures can expose secrets without defeating the underlying
-  cryptography.
-[96mPOODLE[0m
-  Legacy protocol behavior and downgrade compatibility can undermine modern
-  security expectations.
-[96mROCA[0m
-  Structured key-generation methods can introduce unexpected mathematical
-  weaknesses.
-[96mDual_EC_DRBG controversy[0m
-  Parameter provenance and trust assumptions deserve scrutiny.
-[96mSIKE cryptanalysis[0m
-  Promising mathematical assumptions remain subject to further research.
++------------------------------------+-------------------------------------+
+| [1;93mIncident or system                [0m | [1;93mGeneral lesson                     [0m |
++------------------------------------+-------------------------------------+
+| [96mWEP                               [0m | Secure wireless networking requires |
+| [96m                                  [0m | sound protocol design, not merely   |
+| [96m                                  [0m | an encryption primitive.            |
+| [96mMD5 collision failures            [0m | Collision resistance can            |
+| [96m                                  [0m | deteriorate as cryptanalytic        |
+| [96m                                  [0m | techniques improve.                 |
+| [96mSHA-1 collision failures          [0m | Long-deployed hash functions        |
+| [96m                                  [0m | eventually require migration.       |
+| [96mDebian OpenSSL randomness incident[0m | Small implementation changes can    |
+| [96m                                  [0m | catastrophically reduce             |
+| [96m                                  [0m | key-generation uncertainty.         |
+| [96mHistorical ECDSA nonce failures   [0m | Signature generation requires more  |
+| [96m                                  [0m | than a correctly generated private  |
+| [96m                                  [0m | key.                                |
+| [96mHeartbleed                        [0m | Memory-safety failures can expose   |
+| [96m                                  [0m | secrets without defeating the       |
+| [96m                                  [0m | underlying cryptography.            |
+| [96mPOODLE                            [0m | Legacy protocol behavior and        |
+| [96m                                  [0m | downgrade compatibility can         |
+| [96m                                  [0m | undermine modern security           |
+| [96m                                  [0m | expectations.                       |
+| [96mROCA                              [0m | Structured key-generation methods   |
+| [96m                                  [0m | can introduce unexpected            |
+| [96m                                  [0m | mathematical weaknesses.            |
+| [96mDual_EC_DRBG controversy          [0m | Parameter provenance and trust      |
+| [96m                                  [0m | assumptions deserve scrutiny.       |
+| [96mSIKE cryptanalysis                [0m | Promising mathematical assumptions  |
+| [96m                                  [0m | remain subject to further research. |
++------------------------------------+-------------------------------------+
 
 [1;93mThe recurring pattern[0m
 
@@ -2279,42 +2239,33 @@ The system has not.
 
 [1;93mXXXIII. Cryptographic Libraries: Please Do Not Reinvent the Institution[0m
 
-[96mLibrary[0m
-  Description
-[96mOpenSSL[0m
-  Cryptographic infrastructure with an extensive historical and
-  compatibility surface.
-[96mLibreSSL[0m
-  OpenSSL's historical complexity has been subjected to an alternative
-  development direction.
-[96mBoringSSL[0m
-  A particular deployment ecosystem has selected its own cryptographic
-  infrastructure.
-[96mlibsodium[0m
-  The interface would prefer that you make fewer dangerous architectural
-  decisions.
-[96mBotan[0m
-  C++ has acquired substantial cryptographic facilities.
-[96mCrypto++[0m
-  C++ has acquired an extensive collection of cryptographic primitives and
-  constructions.
-[96mRustCrypto[0m
-  Cryptographic components have acquired Rust implementations and
-  type-system ambitions.
-[96mring[0m
-  A focused cryptographic API with particular implementation and platform
-  choices.
-[96mmbed TLS[0m
-  Embedded systems have acquired cryptographic infrastructure.
-[96mwolfSSL[0m
-  Resource-conscious deployments have acquired another TLS implementation
-  ecosystem.
-[96mliboqs[0m
-  Post-quantum experimentation and integration have acquired common library
-  infrastructure.
-[96mGMP[0m
-  Large integers have acquired efficient arithmetic. Not automatically
-  secure cryptographic behavior.
++------------+-------------------------------------------------------------+
+| [1;93mLibrary   [0m | [1;93mDescription                                                [0m |
++------------+-------------------------------------------------------------+
+| [96mOpenSSL   [0m | Cryptographic infrastructure with an extensive historical   |
+| [96m          [0m | and compatibility surface.                                  |
+| [96mLibreSSL  [0m | OpenSSL's historical complexity has been subjected to an    |
+| [96m          [0m | alternative development direction.                          |
+| [96mBoringSSL [0m | A particular deployment ecosystem has selected its own      |
+| [96m          [0m | cryptographic infrastructure.                               |
+| [96mlibsodium [0m | The interface would prefer that you make fewer dangerous    |
+| [96m          [0m | architectural decisions.                                    |
+| [96mBotan     [0m | C++ has acquired substantial cryptographic facilities.      |
+| [96mCrypto++  [0m | C++ has acquired an extensive collection of cryptographic   |
+| [96m          [0m | primitives and constructions.                               |
+| [96mRustCrypto[0m | Cryptographic components have acquired Rust implementations |
+| [96m          [0m | and type-system ambitions.                                  |
+| [96mring      [0m | A focused cryptographic API with particular implementation  |
+| [96m          [0m | and platform choices.                                       |
+| [96mmbed TLS  [0m | Embedded systems have acquired cryptographic                |
+| [96m          [0m | infrastructure.                                             |
+| [96mwolfSSL   [0m | Resource-conscious deployments have acquired another TLS    |
+| [96m          [0m | implementation ecosystem.                                   |
+| [96mliboqs    [0m | Post-quantum experimentation and integration have acquired  |
+| [96m          [0m | common library infrastructure.                              |
+| [96mGMP       [0m | Large integers have acquired efficient arithmetic. Not      |
+| [96m          [0m | automatically secure cryptographic behavior.                |
++------------+-------------------------------------------------------------+
 
 [1;93mThe low-level API problem[0m
 
@@ -2363,36 +2314,34 @@ Generating a strong cryptographic key is one operation.
 Managing that key securely throughout its lifetime is a considerably larger
 undertaking.
 
-[96mConcept[0m
-  Description
-[96mKey generation[0m
-  Establish the secret using an appropriate process.
-[96mKey storage[0m
-  Give the secret suitable confidential accommodation.
-[96mKey distribution[0m
-  Deliver the secret or public information to the appropriate parties.
-[96mKey rotation[0m
-  Establish a replacement according to the applicable lifecycle policy.
-[96mKey revocation[0m
-  Withdraw authorization associated with a credential.
-[96mKey destruction[0m
-  Remove access to key material where the system permits reliable
-  destruction.
-[96mHSM[0m
-  Cryptographic keys have been placed inside specialized hardware
-  infrastructure.
-[96mTPM[0m
-  Platform security has acquired hardware-backed facilities.
-[96mSecure enclave[0m
-  Sensitive operations have been granted isolated execution infrastructure.
-[96mKMS[0m
-  Key management has become a centralized service.
-[96mEnvelope encryption[0m
-  A data-encryption key has been protected by another key.
-[96mKey wrapping[0m
-  Key material has acquired a dedicated protection construction.
-[96mKey escrow[0m
-  A recovery authority has been granted carefully considered access.
++---------------------+----------------------------------------------------+
+| [1;93mConcept            [0m | [1;93mDescription                                       [0m |
++---------------------+----------------------------------------------------+
+| [96mKey generation     [0m | Establish the secret using an appropriate process. |
+| [96mKey storage        [0m | Give the secret suitable confidential              |
+| [96m                   [0m | accommodation.                                     |
+| [96mKey distribution   [0m | Deliver the secret or public information to the    |
+| [96m                   [0m | appropriate parties.                               |
+| [96mKey rotation       [0m | Establish a replacement according to the           |
+| [96m                   [0m | applicable lifecycle policy.                       |
+| [96mKey revocation     [0m | Withdraw authorization associated with a           |
+| [96m                   [0m | credential.                                        |
+| [96mKey destruction    [0m | Remove access to key material where the system     |
+| [96m                   [0m | permits reliable destruction.                      |
+| [96mHSM                [0m | Cryptographic keys have been placed inside         |
+| [96m                   [0m | specialized hardware infrastructure.               |
+| [96mTPM                [0m | Platform security has acquired hardware-backed     |
+| [96m                   [0m | facilities.                                        |
+| [96mSecure enclave     [0m | Sensitive operations have been granted isolated    |
+| [96m                   [0m | execution infrastructure.                          |
+| [96mKMS                [0m | Key management has become a centralized service.   |
+| [96mEnvelope encryption[0m | A data-encryption key has been protected by        |
+| [96m                   [0m | another key.                                       |
+| [96mKey wrapping       [0m | Key material has acquired a dedicated protection   |
+| [96m                   [0m | construction.                                      |
+| [96mKey escrow         [0m | A recovery authority has been granted carefully    |
+| [96m                   [0m | considered access.                                 |
++---------------------+----------------------------------------------------+
 
 [1;93mEnvelope encryption[0m
 
@@ -2427,27 +2376,27 @@ its name.
 
 [1;93mXXXV. Disk Encryption: The Filesystem Has Become Confidential[0m
 
-[96mTechnology[0m
-  Description
-[96mLUKS[0m
-  Linux storage encryption has acquired standardized container metadata and
-  key-management infrastructure.
-[96mdm-crypt[0m
-  The block-device layer has acquired encryption responsibilities.
-[96mBitLocker[0m
-  Windows storage encryption has acquired platform-integrated management.
-[96mFileVault[0m
-  macOS storage encryption has acquired system-integrated management.
-[96mfscrypt[0m
-  Filesystem-level encryption has acquired directory and file-related policy
-  infrastructure.
-[96mXTS-AES[0m
-  Storage encryption has acquired sector-dependent transformations.
-[96mTPM-backed unlocking[0m
-  Storage access has acquired platform-state-related authorization
-  mechanisms.
-[96mRecovery key[0m
-  The secret has acquired an alternative administrative access procedure.
++----------------------+---------------------------------------------------+
+| [1;93mTechnology          [0m | [1;93mDescription                                      [0m |
++----------------------+---------------------------------------------------+
+| [96mLUKS                [0m | Linux storage encryption has acquired             |
+| [96m                    [0m | standardized container metadata and               |
+| [96m                    [0m | key-management infrastructure.                    |
+| [96mdm-crypt            [0m | The block-device layer has acquired encryption    |
+| [96m                    [0m | responsibilities.                                 |
+| [96mBitLocker           [0m | Windows storage encryption has acquired           |
+| [96m                    [0m | platform-integrated management.                   |
+| [96mFileVault           [0m | macOS storage encryption has acquired             |
+| [96m                    [0m | system-integrated management.                     |
+| [96mfscrypt             [0m | Filesystem-level encryption has acquired          |
+| [96m                    [0m | directory and file-related policy infrastructure. |
+| [96mXTS-AES             [0m | Storage encryption has acquired sector-dependent  |
+| [96m                    [0m | transformations.                                  |
+| [96mTPM-backed unlocking[0m | Storage access has acquired                       |
+| [96m                    [0m | platform-state-related authorization mechanisms.  |
+| [96mRecovery key        [0m | The secret has acquired an alternative            |
+| [96m                    [0m | administrative access procedure.                  |
++----------------------+---------------------------------------------------+
 
 [1;93mThe unlocked-system distinction[0m
 
@@ -2481,34 +2430,32 @@ The backup is now a mathematically protected historical artifact.
 
 [1;93mXXXVI. Cryptocurrency: Distributed Distrust with Financial Consequences[0m
 
-[96mConcept[0m
-  Description
-[96mBlockchain[0m
-  Historical records have acquired hash-linked organizational structure.
-[96mProof of work[0m
-  Consensus participation has acquired computational resource requirements.
-[96mProof of stake[0m
-  Consensus participation has acquired economic commitments.
-[96mWallet[0m
-  Cryptographic key management with a financial user interface.
-[96mSeed phrase[0m
-  Key recovery information has acquired a human-transcribable
-  representation.
-[96mMerkle root[0m
-  A collection of transactions has acquired a compact commitment.
-[96mSmart contract[0m
-  Program execution has acquired distributed verification and persistent
-  consequences.
-[96mMultisignature[0m
-  Authorization requires multiple cryptographic approvals.
-[96mThreshold signature[0m
-  Multiple participants jointly establish signing authority.
-[96mZero-knowledge rollup[0m
-  Transaction processing has acquired succinct validity-verification
-  infrastructure.
-[96mConsensus[0m
-  Participants would like to agree on the relevant state despite distributed
-  uncertainty.
++-----------------------+--------------------------------------------------+
+| [1;93mConcept              [0m | [1;93mDescription                                     [0m |
++-----------------------+--------------------------------------------------+
+| [96mBlockchain           [0m | Historical records have acquired hash-linked     |
+| [96m                     [0m | organizational structure.                        |
+| [96mProof of work        [0m | Consensus participation has acquired             |
+| [96m                     [0m | computational resource requirements.             |
+| [96mProof of stake       [0m | Consensus participation has acquired economic    |
+| [96m                     [0m | commitments.                                     |
+| [96mWallet               [0m | Cryptographic key management with a financial    |
+| [96m                     [0m | user interface.                                  |
+| [96mSeed phrase          [0m | Key recovery information has acquired a          |
+| [96m                     [0m | human-transcribable representation.              |
+| [96mMerkle root          [0m | A collection of transactions has acquired a      |
+| [96m                     [0m | compact commitment.                              |
+| [96mSmart contract       [0m | Program execution has acquired distributed       |
+| [96m                     [0m | verification and persistent consequences.        |
+| [96mMultisignature       [0m | Authorization requires multiple cryptographic    |
+| [96m                     [0m | approvals.                                       |
+| [96mThreshold signature  [0m | Multiple participants jointly establish signing  |
+| [96m                     [0m | authority.                                       |
+| [96mZero-knowledge rollup[0m | Transaction processing has acquired succinct     |
+| [96m                     [0m | validity-verification infrastructure.            |
+| [96mConsensus            [0m | Participants would like to agree on the relevant |
+| [96m                     [0m | state despite distributed uncertainty.           |
++-----------------------+--------------------------------------------------+
 
 A blockchain does not make every associated claim true.
 
@@ -2537,69 +2484,65 @@ The terminology has concealed a distributed state-management problem.
 
 [1;93mXXXVII. Cryptographic Engineering: Security Has Acquired Dependencies[0m
 
-[96mFailure mode[0m
-  Description
-[96mWeak randomness[0m
-  The secret was insufficiently unpredictable.
-[96mNonce misuse[0m
-  An administrative identifier did not satisfy its required properties.
-[96mMissing authentication[0m
-  Confidentiality was purchased without integrity.
-[96mIncorrect verification[0m
-  Mathematical evidence was received but not properly evaluated.
-[96mKey reuse across purposes[0m
-  Several departments have been given the same confidential credentials.
-[96mMissing domain separation[0m
-  Different protocol contexts have become mathematically ambiguous.
-[96mSecret-dependent behavior[0m
-  The implementation has disclosed information through unintended
-  observations.
-[96mInteger overflow[0m
-  The mathematical field has been replaced by the machine's arithmetic
-  without authorization.
-[96mInvalid input handling[0m
-  The implementation has accepted an object outside the intended
-  mathematical domain.
-[96mUnsafe serialization[0m
-  Different messages have acquired indistinguishable or inconsistently
-  interpreted representations.
-[96mDowngrade[0m
-  The protocol has negotiated itself into an obsolete security arrangement.
-[96mReplay[0m
-  Historical valid information has been accepted in an inappropriate present
-  context.
-[96mLogging secrets[0m
-  Confidential information has been transferred to the observability
-  department.
-[96mHardcoded keys[0m
-  The secret has been included in the architectural plans.
-[96mMissing key rotation[0m
-  The temporary security arrangement has become permanent infrastructure.
++---------------------------+----------------------------------------------+
+| [1;93mFailure mode             [0m | [1;93mDescription                                 [0m |
++---------------------------+----------------------------------------------+
+| [96mWeak randomness          [0m | The secret was insufficiently unpredictable. |
+| [96mNonce misuse             [0m | An administrative identifier did not satisfy |
+| [96m                         [0m | its required properties.                     |
+| [96mMissing authentication   [0m | Confidentiality was purchased without        |
+| [96m                         [0m | integrity.                                   |
+| [96mIncorrect verification   [0m | Mathematical evidence was received but not   |
+| [96m                         [0m | properly evaluated.                          |
+| [96mKey reuse across purposes[0m | Several departments have been given the same |
+| [96m                         [0m | confidential credentials.                    |
+| [96mMissing domain separation[0m | Different protocol contexts have become      |
+| [96m                         [0m | mathematically ambiguous.                    |
+| [96mSecret-dependent behavior[0m | The implementation has disclosed information |
+| [96m                         [0m | through unintended observations.             |
+| [96mInteger overflow         [0m | The mathematical field has been replaced by  |
+| [96m                         [0m | the machine's arithmetic without             |
+| [96m                         [0m | authorization.                               |
+| [96mInvalid input handling   [0m | The implementation has accepted an object    |
+| [96m                         [0m | outside the intended mathematical domain.    |
+| [96mUnsafe serialization     [0m | Different messages have acquired             |
+| [96m                         [0m | indistinguishable or inconsistently          |
+| [96m                         [0m | interpreted representations.                 |
+| [96mDowngrade                [0m | The protocol has negotiated itself into an   |
+| [96m                         [0m | obsolete security arrangement.               |
+| [96mReplay                   [0m | Historical valid information has been        |
+| [96m                         [0m | accepted in an inappropriate present         |
+| [96m                         [0m | context.                                     |
+| [96mLogging secrets          [0m | Confidential information has been            |
+| [96m                         [0m | transferred to the observability department. |
+| [96mHardcoded keys           [0m | The secret has been included in the          |
+| [96m                         [0m | architectural plans.                         |
+| [96mMissing key rotation     [0m | The temporary security arrangement has       |
+| [96m                         [0m | become permanent infrastructure.             |
++---------------------------+----------------------------------------------+
 
 [1;93mTesting cryptographic software[0m
 
-[96mTest[0m
-  Description
-[96mKnown-answer test[0m
-  Verify that the implementation agrees with established reference results.
-[96mRound-trip test[0m
-  Verify that corresponding operations reverse one another where intended.
-[96mDifferential test[0m
-  Compare against an independent implementation.
-[96mNegative test[0m
-  Verify that invalid inputs and invalid authentication evidence are
-  rejected.
-[96mProperty-based test[0m
-  Investigate mathematical and behavioral invariants over many generated
-  inputs.
-[96mFuzzing[0m
-  Investigate the implementation's behavior under varied and unexpected
-  inputs.
-[96mTiming analysis[0m
-  Investigate whether secret-dependent behavior is observable.
-[96mInteroperability test[0m
-  Establish that independently implemented institutions interpret the same
-  paperwork consistently.
++-----------------------+--------------------------------------------------+
+| [1;93mTest                 [0m | [1;93mDescription                                     [0m |
++-----------------------+--------------------------------------------------+
+| [96mKnown-answer test    [0m | Verify that the implementation agrees with       |
+| [96m                     [0m | established reference results.                   |
+| [96mRound-trip test      [0m | Verify that corresponding operations reverse one |
+| [96m                     [0m | another where intended.                          |
+| [96mDifferential test    [0m | Compare against an independent implementation.   |
+| [96mNegative test        [0m | Verify that invalid inputs and invalid           |
+| [96m                     [0m | authentication evidence are rejected.            |
+| [96mProperty-based test  [0m | Investigate mathematical and behavioral          |
+| [96m                     [0m | invariants over many generated inputs.           |
+| [96mFuzzing              [0m | Investigate the implementation's behavior under  |
+| [96m                     [0m | varied and unexpected inputs.                    |
+| [96mTiming analysis      [0m | Investigate whether secret-dependent behavior is |
+| [96m                     [0m | observable.                                      |
+| [96mInteroperability test[0m | Establish that independently implemented         |
+| [96m                     [0m | institutions interpret the same paperwork        |
+| [96m                     [0m | consistently.                                    |
++-----------------------+--------------------------------------------------+
 
 A successful round-trip test does not establish cryptographic security.
 
@@ -2612,32 +2555,26 @@ The security proof has not been replaced.
 
 [1;93mXXXVIII. Security Levels: The Numbers Require Context[0m
 
-[96mPrimitive[0m
-  Relevant interpretation
-[96mAES-128[0m
-  Approximately 128-bit classical exhaustive-key-search security in the
-  idealized interpretation.
-[96mAES-256[0m
-  Approximately 256-bit classical exhaustive-key-search security in the
-  idealized interpretation.
-[96mSHA-256[0m
-  Approximately 128-bit generic collision resistance and 256-bit generic
-  preimage resistance.
-[96mRSA-2048[0m
-  Commonly associated with approximately 112-bit classical security
-  estimates.
-[96mRSA-3072[0m
-  Commonly associated with approximately 128-bit classical security
-  estimates.
-[96mP-256[0m
-  Commonly associated with approximately 128-bit classical security
-  estimates.
-[96mP-384[0m
-  Commonly associated with approximately 192-bit classical security
-  estimates.
-[96mP-521[0m
-  Commonly associated with approximately 256-bit classical security
-  estimates.
++-----------+--------------------------------------------------------------+
+| [1;93mPrimitive[0m | [1;93mRelevant interpretation                                     [0m |
++-----------+--------------------------------------------------------------+
+| [96mAES-128  [0m | Approximately 128-bit classical exhaustive-key-search        |
+| [96m         [0m | security in the idealized interpretation.                    |
+| [96mAES-256  [0m | Approximately 256-bit classical exhaustive-key-search        |
+| [96m         [0m | security in the idealized interpretation.                    |
+| [96mSHA-256  [0m | Approximately 128-bit generic collision resistance and       |
+| [96m         [0m | 256-bit generic preimage resistance.                         |
+| [96mRSA-2048 [0m | Commonly associated with approximately 112-bit classical     |
+| [96m         [0m | security estimates.                                          |
+| [96mRSA-3072 [0m | Commonly associated with approximately 128-bit classical     |
+| [96m         [0m | security estimates.                                          |
+| [96mP-256    [0m | Commonly associated with approximately 128-bit classical     |
+| [96m         [0m | security estimates.                                          |
+| [96mP-384    [0m | Commonly associated with approximately 192-bit classical     |
+| [96m         [0m | security estimates.                                          |
+| [96mP-521    [0m | Commonly associated with approximately 256-bit classical     |
+| [96m         [0m | security estimates.                                          |
++-----------+--------------------------------------------------------------+
 
 These are conventional approximate security-strength comparisons, not
 guarantees against every conceivable attack.
@@ -2664,42 +2601,38 @@ The weakest relevant assumption has requested recognition.
 
 [1;93mXXXIX. The Cryptographic Decision Matrix[0m
 
-[96mRequirement[0m
-  Appropriate category
-[96mProtect application messages[0m
-  Authenticated encryption
-[96mVerify accidental corruption[0m
-  Appropriate checksum
-[96mVerify content against a trusted digest[0m
-  Cryptographic hash
-[96mAuthenticate messages using a shared secret[0m
-  MAC
-[96mProvide publicly verifiable authenticity[0m
-  Digital signature
-[96mEstablish shared session keys[0m
-  Authenticated key exchange or appropriate KEM-based protocol
-[96mStore password verifiers[0m
-  Dedicated password-hashing construction
-[96mDerive separate session keys[0m
-  Appropriate KDF
-[96mEstablish a commitment to data[0m
-  Commitment scheme
-[96mVerify membership in committed data[0m
-  Merkle proof or another suitable authenticated structure
-[96mDistribute authority over a secret[0m
-  Secret sharing or threshold cryptography
-[96mProve a statement without revealing its witness[0m
-  Zero-knowledge proof
-[96mCompute over encrypted inputs[0m
-  Homomorphic encryption
-[96mJointly compute over private inputs[0m
-  Secure multiparty computation
-[96mProtect data at rest[0m
-  Appropriate storage-encryption architecture
-[96mProtect transport[0m
-  Established secure-channel protocol
-[96mPrepare for quantum-related public-key risks[0m
-  Appropriate standardized post-quantum migration strategy
++------------------------------------+-------------------------------------+
+| [1;93mRequirement                       [0m | [1;93mAppropriate category               [0m |
++------------------------------------+-------------------------------------+
+| [96mProtect application messages      [0m | Authenticated encryption            |
+| [96mVerify accidental corruption      [0m | Appropriate checksum                |
+| [96mVerify content against a trusted  [0m | Cryptographic hash                  |
+| [96mdigest                            [0m |                                     |
+| [96mAuthenticate messages using a     [0m | MAC                                 |
+| [96mshared secret                     [0m |                                     |
+| [96mProvide publicly verifiable       [0m | Digital signature                   |
+| [96mauthenticity                      [0m |                                     |
+| [96mEstablish shared session keys     [0m | Authenticated key exchange or       |
+| [96m                                  [0m | appropriate KEM-based protocol      |
+| [96mStore password verifiers          [0m | Dedicated password-hashing          |
+| [96m                                  [0m | construction                        |
+| [96mDerive separate session keys      [0m | Appropriate KDF                     |
+| [96mEstablish a commitment to data    [0m | Commitment scheme                   |
+| [96mVerify membership in committed    [0m | Merkle proof or another suitable    |
+| [96mdata                              [0m | authenticated structure             |
+| [96mDistribute authority over a secret[0m | Secret sharing or threshold         |
+| [96m                                  [0m | cryptography                        |
+| [96mProve a statement without         [0m | Zero-knowledge proof                |
+| [96mrevealing its witness             [0m |                                     |
+| [96mCompute over encrypted inputs     [0m | Homomorphic encryption              |
+| [96mJointly compute over private      [0m | Secure multiparty computation       |
+| [96minputs                            [0m |                                     |
+| [96mProtect data at rest              [0m | Appropriate storage-encryption      |
+| [96m                                  [0m | architecture                        |
+| [96mProtect transport                 [0m | Established secure-channel protocol |
+| [96mPrepare for quantum-related       [0m | Appropriate standardized            |
+| [96mpublic-key risks                  [0m | post-quantum migration strategy     |
++------------------------------------+-------------------------------------+
 
 The first question is not:
 

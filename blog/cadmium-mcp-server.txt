@@ -139,36 +139,30 @@ leftover html and the int sentinel in outputs.
 
 [1;93mnumbers[0m
 
-[96mthing[0m
-  value
-  how
-[96mtools[0m
-  21
-  grep -c '^@_tool' server.py
-[96mtests[0m
-  51
-  uv run pytest --collect-only -q
-[96mpython lines[0m
-  2,805 total (1,819 without tests and the audit script)
-  wc -l
-[96massignment center, raw json[0m
-  162,860 chars
-  measured live
-[96msame, upcoming only, in LEAN[0m
-  1,264 chars (compact json of the same data: 2,047)
-  get_assignment_center("upcoming")
-[96msame, all buckets, in LEAN[0m
-  12,229 chars (compact json: 20,812)
-  get_assignment_center("all")
-[96mlist_classes, LEAN vs compact json[0m
-  671 vs 1,212
-  list_classes()
-[96mactivity feed, raw json[0m
-  366,819 chars for 10 posts
-  measured live
-[96msame, in LEAN[0m
-  3,464 chars (compact json: 4,071)
-  get_activity_feed()
++------------------------+------------------------+------------------------+
+| [1;93mthing                 [0m | [1;93mvalue                 [0m | [1;93mhow                   [0m |
++------------------------+------------------------+------------------------+
+| [96mtools                 [0m | 21                     | grep -c '^@_tool'      |
+| [96m                      [0m |                        | server.py              |
+| [96mtests                 [0m | 51                     | uv run pytest          |
+| [96m                      [0m |                        | --collect-only -q      |
+| [96mpython lines          [0m | 2,805 total (1,819     | wc -l                  |
+| [96m                      [0m | without tests and the  |                        |
+| [96m                      [0m | audit script)          |                        |
+| [96massignment center, raw[0m | 162,860 chars          | measured live          |
+| [96mjson                  [0m |                        |                        |
+| [96msame, upcoming only,  [0m | 1,264 chars (compact   | get_assignment_center( |
+| [96min LEAN               [0m | json of the same data: | "upcoming")            |
+| [96m                      [0m | 2,047)                 |                        |
+| [96msame, all buckets, in [0m | 12,229 chars (compact  | get_assignment_center( |
+| [96mLEAN                  [0m | json: 20,812)          | "all")                 |
+| [96mlist_classes, LEAN vs [0m | 671 vs 1,212           | list_classes()         |
+| [96mcompact json          [0m |                        |                        |
+| [96mactivity feed, raw    [0m | 366,819 chars for 10   | measured live          |
+| [96mjson                  [0m | posts                  |                        |
+| [96msame, in LEAN         [0m | 3,464 chars (compact   | get_activity_feed()    |
+| [96m                      [0m | json: 4,071)           |                        |
++------------------------+------------------------+------------------------+
 
 these are characters, not tokens (i never ran a tokenizer), and each is a
 single measurement on live data. "compact json" means the same projected

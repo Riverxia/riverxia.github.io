@@ -19,60 +19,43 @@ Unfortunately, the answers have generated additional questions.
 
 [1;93mI. The Major Filesystems[0m
 
-[96mFilesystem[0m
-  Description
-[96mFAT12[0m
-  We have approximately seven bytes of storage. Let's organize them.
-[96mFAT16[0m
-  FAT12 has discovered larger numbers.
-[96mFAT32[0m
-  Your file is too large. It is 1996.
-[96mexFAT[0m
-  FAT32 has discovered even larger numbers.
-[96mNTFS[0m
-  Your files have permissions you didn't know existed.
-[96mReFS[0m
-  NTFS has developed concerns about its long-term health.
-[96mext2[0m
-  Files.
-[96mext3[0m
-  Files, with a diary.
-[96mext4[0m
-  Files, with a better diary. It works. Go away.
-[96mXFS[0m
-  Large files. Serious business.
-[96mBtrfs[0m
-  What if your filesystem was also a time machine?
-[96mZFS[0m
-  Your filesystem has become a storage philosophy.
-[96mBcachefs[0m
-  What if we combined several excellent ideas and an enormous amount of
-  ambition?
-[96mF2FS[0m
-  The storage medium is flash. Perhaps we should acknowledge that.
-[96mHFS+[0m
-  Your Mac remembers the twentieth century.
-[96mAPFS[0m
-  Your Mac has several volumes. You can see approximately one of them.
-[96mUFS[0m
-  Unix has been doing this since before you were born.
-[96mJFS[0m
-  IBM has entered the filesystem discussion.
-[96mReiserFS[0m
-  A fascinating historical artifact with an exceptionally unfortunate
-  history.
-[96mMINIX FS[0m
-  A filesystem small enough to explain in a textbook.
-[96mISO 9660[0m
-  Your files have been engraved onto a shiny circle.
-[96mUDF[0m
-  The shiny circle has become considerably more sophisticated.
-[96mSquashFS[0m
-  Your files have been compressed into a small, immutable brick.
-[96mEROFS[0m
-  SquashFS, but we have additional performance considerations.
-[96mtmpfs[0m
-  Your files are a temporary philosophical construct.
++------------+-------------------------------------------------------------+
+| [1;93mFilesystem[0m | [1;93mDescription                                                [0m |
++------------+-------------------------------------------------------------+
+| [96mFAT12     [0m | We have approximately seven bytes of storage. Let's         |
+| [96m          [0m | organize them.                                              |
+| [96mFAT16     [0m | FAT12 has discovered larger numbers.                        |
+| [96mFAT32     [0m | Your file is too large. It is 1996.                         |
+| [96mexFAT     [0m | FAT32 has discovered even larger numbers.                   |
+| [96mNTFS      [0m | Your files have permissions you didn't know existed.        |
+| [96mReFS      [0m | NTFS has developed concerns about its long-term health.     |
+| [96mext2      [0m | Files.                                                      |
+| [96mext3      [0m | Files, with a diary.                                        |
+| [96mext4      [0m | Files, with a better diary. It works. Go away.              |
+| [96mXFS       [0m | Large files. Serious business.                              |
+| [96mBtrfs     [0m | What if your filesystem was also a time machine?            |
+| [96mZFS       [0m | Your filesystem has become a storage philosophy.            |
+| [96mBcachefs  [0m | What if we combined several excellent ideas and an enormous |
+| [96m          [0m | amount of ambition?                                         |
+| [96mF2FS      [0m | The storage medium is flash. Perhaps we should acknowledge  |
+| [96m          [0m | that.                                                       |
+| [96mHFS+      [0m | Your Mac remembers the twentieth century.                   |
+| [96mAPFS      [0m | Your Mac has several volumes. You can see approximately one |
+| [96m          [0m | of them.                                                    |
+| [96mUFS       [0m | Unix has been doing this since before you were born.        |
+| [96mJFS       [0m | IBM has entered the filesystem discussion.                  |
+| [96mReiserFS  [0m | A fascinating historical artifact with an exceptionally     |
+| [96m          [0m | unfortunate history.                                        |
+| [96mMINIX FS  [0m | A filesystem small enough to explain in a textbook.         |
+| [96mISO 9660  [0m | Your files have been engraved onto a shiny circle.          |
+| [96mUDF       [0m | The shiny circle has become considerably more               |
+| [96m          [0m | sophisticated.                                              |
+| [96mSquashFS  [0m | Your files have been compressed into a small, immutable     |
+| [96m          [0m | brick.                                                      |
+| [96mEROFS     [0m | SquashFS, but we have additional performance                |
+| [96m          [0m | considerations.                                             |
+| [96mtmpfs     [0m | Your files are a temporary philosophical construct.         |
++------------+-------------------------------------------------------------+
 
 The ideal filesystem is fast, reliable, space-efficient, portable,
 resilient, easy to recover, and supported everywhere.
@@ -89,24 +72,18 @@ incarnation, a maximum individual file size of just under 4 GiB.
 
 It is also supported by practically everything.
 
-[96mTechnology[0m
-  Relationship with FAT
-[96mWindows[0m
-  Of course.
-[96mLinux[0m
-  Naturally.
-[96mmacOS[0m
-  Fine.
-[96mDigital cameras[0m
-  Absolutely.
-[96mUEFI firmware[0m
-  Welcome aboard.
-[96mCar stereos[0m
-  Probably.
-[96mPrinters[0m
-  Somehow.
-[96mEmbedded devices[0m
-  We have 32 KB of RAM. Thank you.
++------------------+----------------------------------+
+| [1;93mTechnology      [0m | [1;93mRelationship with FAT           [0m |
++------------------+----------------------------------+
+| [96mWindows         [0m | Of course.                       |
+| [96mLinux           [0m | Naturally.                       |
+| [96mmacOS           [0m | Fine.                            |
+| [96mDigital cameras [0m | Absolutely.                      |
+| [96mUEFI firmware   [0m | Welcome aboard.                  |
+| [96mCar stereos     [0m | Probably.                        |
+| [96mPrinters        [0m | Somehow.                         |
+| [96mEmbedded devices[0m | We have 32 KB of RAM. Thank you. |
++------------------+----------------------------------+
 
 FAT32 is the filesystem equivalent of a Nokia 3310.
 
@@ -123,43 +100,30 @@ Unix famously embraces the philosophy that everything is a file.
 This is not strictly true, but it is sufficiently true to cause considerable
 confusion.
 
-[96mPath[0m
-  Description
-[96m/[0m
-  Everything begins here.
-[96m/home[0m
-  Your stuff.
-[96m/root[0m
-  God's stuff.
-[96m/etc[0m
-  Configuration files and historical naming decisions.
-[96m/usr[0m
-  Most of the operating system, despite what the name might suggest.
-[96m/bin[0m
-  Programs. Possibly a symlink to more programs.
-[96m/sbin[0m
-  Programs with administrative ambitions.
-[96m/lib[0m
-  Things your programs cannot emotionally function without.
-[96m/var[0m
-  Things that keep changing.
-[96m/tmp[0m
-  Things that shouldn't become emotionally attached to existence.
-[96m/opt[0m
-  Third-party software has been granted its own territory.
-[96m/boot[0m
-  The reason your computer might turn on tomorrow.
-[96m/mnt[0m
-  Something is visiting.
-[96m/media[0m
-  Something is visiting, automatically.
-[96m/srv[0m
-  Things we provide to other computers.
-[96m/run[0m
-  The operating system's short-term memory.
-[96m/lost+found[0m
-  Your filesystem has recovered something. It would prefer not to discuss
-  the circumstances.
++-------------+------------------------------------------------------------+
+| [1;93mPath       [0m | [1;93mDescription                                               [0m |
++-------------+------------------------------------------------------------+
+| [96m/          [0m | Everything begins here.                                    |
+| [96m/home      [0m | Your stuff.                                                |
+| [96m/root      [0m | God's stuff.                                               |
+| [96m/etc       [0m | Configuration files and historical naming decisions.       |
+| [96m/usr       [0m | Most of the operating system, despite what the name might  |
+| [96m           [0m | suggest.                                                   |
+| [96m/bin       [0m | Programs. Possibly a symlink to more programs.             |
+| [96m/sbin      [0m | Programs with administrative ambitions.                    |
+| [96m/lib       [0m | Things your programs cannot emotionally function without.  |
+| [96m/var       [0m | Things that keep changing.                                 |
+| [96m/tmp       [0m | Things that shouldn't become emotionally attached to       |
+| [96m           [0m | existence.                                                 |
+| [96m/opt       [0m | Third-party software has been granted its own territory.   |
+| [96m/boot      [0m | The reason your computer might turn on tomorrow.           |
+| [96m/mnt       [0m | Something is visiting.                                     |
+| [96m/media     [0m | Something is visiting, automatically.                      |
+| [96m/srv       [0m | Things we provide to other computers.                      |
+| [96m/run       [0m | The operating system's short-term memory.                  |
+| [96m/lost+found[0m | Your filesystem has recovered something. It would prefer   |
+| [96m           [0m | not to discuss the circumstances.                          |
++-------------+------------------------------------------------------------+
 
 Windows assigns letters to drives.
 
@@ -177,35 +141,28 @@ Welcome to philosophy.
 
 [1;93mIV. Linux Pseudo-Filesystems: The Files Are a Lie[0m
 
-[96mFilesystem[0m
-  Description
-[96mprocfs[0m
-  The kernel has published its internal monologue.
-[96msysfs[0m
-  Your hardware has become a directory structure.
-[96mdevtmpfs[0m
-  Your devices have become files.
-[96mtmpfs[0m
-  RAM wearing a filesystem costume.
-[96mramfs[0m
-  RAM wearing a filesystem costume without an inherent size limit.
-[96mdebugfs[0m
-  The kernel has stopped pretending its internals are private.
-[96mtracefs[0m
-  The kernel has started documenting its every movement.
-[96mconfigfs[0m
-  Create a directory. Configure a kernel object. Somehow.
-[96mcgroupfs[0m
-  Your processes have been assigned a resource budget.
-[96msecurityfs[0m
-  Security mechanisms have requested their own administrative office.
-[96mefivarfs[0m
-  Your motherboard's firmware variables are now accessible from Linux.
-  Consider the implications.
-[96moverlayfs[0m
-  Two filesystems in a trench coat pretending to be one filesystem.
-[96mFUSE[0m
-  What if the filesystem was just some guy in userspace?
++------------+-------------------------------------------------------------+
+| [1;93mFilesystem[0m | [1;93mDescription                                                [0m |
++------------+-------------------------------------------------------------+
+| [96mprocfs    [0m | The kernel has published its internal monologue.            |
+| [96msysfs     [0m | Your hardware has become a directory structure.             |
+| [96mdevtmpfs  [0m | Your devices have become files.                             |
+| [96mtmpfs     [0m | RAM wearing a filesystem costume.                           |
+| [96mramfs     [0m | RAM wearing a filesystem costume without an inherent size   |
+| [96m          [0m | limit.                                                      |
+| [96mdebugfs   [0m | The kernel has stopped pretending its internals are         |
+| [96m          [0m | private.                                                    |
+| [96mtracefs   [0m | The kernel has started documenting its every movement.      |
+| [96mconfigfs  [0m | Create a directory. Configure a kernel object. Somehow.     |
+| [96mcgroupfs  [0m | Your processes have been assigned a resource budget.        |
+| [96msecurityfs[0m | Security mechanisms have requested their own administrative |
+| [96m          [0m | office.                                                     |
+| [96mefivarfs  [0m | Your motherboard's firmware variables are now accessible    |
+| [96m          [0m | from Linux. Consider the implications.                      |
+| [96moverlayfs [0m | Two filesystems in a trench coat pretending to be one       |
+| [96m          [0m | filesystem.                                                 |
+| [96mFUSE      [0m | What if the filesystem was just some guy in userspace?      |
++------------+-------------------------------------------------------------+
 
 The contents of /proc/cpuinfo are not stored in a conventional file on your
 SSD.
@@ -221,31 +178,22 @@ Unix considers this sufficient justification.
 
 [1;93mV. Special Devices: Applied Metaphysics[0m
 
-[96mDevice[0m
-  Description
-[96m/dev/null[0m
-  Your data has achieved enlightenment.
-[96m/dev/zero[0m
-  An infinite supply of nothing.
-[96m/dev/full[0m
-  An infinite supply of administrative rejection.
-[96m/dev/random[0m
-  The kernel has provided unpredictability.
-[96m/dev/urandom[0m
-  The kernel has provided unpredictability, without most of the historical
-  waiting.
-[96m/dev/tty[0m
-  Your terminal would like to speak directly.
-[96m/dev/pts[0m
-  Your terminal is a simulation of a terminal.
-[96m/dev/loop0[0m
-  A file has become a disk.
-[96m/dev/sda[0m
-  A disk has become a file.
-[96m/dev/nvme0n1[0m
-  A very fast disk has become a very long filename.
-[96m/dev/mapper[0m
-  Your disk is actually several layers of abstraction.
++--------------+-----------------------------------------------------------+
+| [1;93mDevice      [0m | [1;93mDescription                                              [0m |
++--------------+-----------------------------------------------------------+
+| [96m/dev/null   [0m | Your data has achieved enlightenment.                     |
+| [96m/dev/zero   [0m | An infinite supply of nothing.                            |
+| [96m/dev/full   [0m | An infinite supply of administrative rejection.           |
+| [96m/dev/random [0m | The kernel has provided unpredictability.                 |
+| [96m/dev/urandom[0m | The kernel has provided unpredictability, without most of |
+| [96m            [0m | the historical waiting.                                   |
+| [96m/dev/tty    [0m | Your terminal would like to speak directly.               |
+| [96m/dev/pts    [0m | Your terminal is a simulation of a terminal.              |
+| [96m/dev/loop0  [0m | A file has become a disk.                                 |
+| [96m/dev/sda    [0m | A disk has become a file.                                 |
+| [96m/dev/nvme0n1[0m | A very fast disk has become a very long filename.         |
+| [96m/dev/mapper [0m | Your disk is actually several layers of abstraction.      |
++--------------+-----------------------------------------------------------+
 
 /dev/null accepts an unlimited amount of data without storing any of it.
 
@@ -259,27 +207,22 @@ They have permissions.
 
 [1;93mVI. Links: The Ship of Theseus, but Inodes[0m
 
-[96mConcept[0m
-  Description
-[96mInode[0m
-  The file's actual identity, minus its name.
-[96mDirectory entry[0m
-  A name associated with an inode.
-[96mHard link[0m
-  One file. Two names. Neither is the original.
-[96mSymbolic link[0m
-  A file whose contents are directions to another file.
-[96mBroken symlink[0m
-  Directions to somewhere that no longer exists.
-[96mBind mount[0m
-  This directory is also over there.
-[96mReflink[0m
-  Two files sharing the same underlying data until one develops independent
-  ambitions.
-[96mUnlink[0m
-  Remove the name. We'll discuss existence later.
-[96mOpen file descriptor[0m
-  I know the file personally. I do not require its name.
++----------------------+---------------------------------------------------+
+| [1;93mConcept             [0m | [1;93mDescription                                      [0m |
++----------------------+---------------------------------------------------+
+| [96mInode               [0m | The file's actual identity, minus its name.       |
+| [96mDirectory entry     [0m | A name associated with an inode.                  |
+| [96mHard link           [0m | One file. Two names. Neither is the original.     |
+| [96mSymbolic link       [0m | A file whose contents are directions to another   |
+| [96m                    [0m | file.                                             |
+| [96mBroken symlink      [0m | Directions to somewhere that no longer exists.    |
+| [96mBind mount          [0m | This directory is also over there.                |
+| [96mReflink             [0m | Two files sharing the same underlying data until  |
+| [96m                    [0m | one develops independent ambitions.               |
+| [96mUnlink              [0m | Remove the name. We'll discuss existence later.   |
+| [96mOpen file descriptor[0m | I know the file personally. I do not require its  |
+| [96m                    [0m | name.                                             |
++----------------------+---------------------------------------------------+
 
 Consider a file called a.txt.
 
@@ -322,54 +265,44 @@ Unix has accidentally implemented a graduate-level philosophy seminar.
 
 [1;93mVII. Permissions: Administrative Existentialism[0m
 
-[96mPermission[0m
-  Description
-[96mRead[0m
-  You may observe the file.
-[96mWrite[0m
-  You may alter the file.
-[96mExecute[0m
-  You may ask the kernel to interpret the file as instructions.
-[96mOwner[0m
-  The file's designated responsible adult.
-[96mGroup[0m
-  Collective administrative responsibility.
-[96mOther[0m
-  Everyone else.
-[96mACL[0m
-  The basic permission model was insufficiently bureaucratic.
-[96mExtended attributes[0m
-  The file has additional personal information.
-[96mSUID[0m
-  This program has acquired its owner's effective identity.
-[96mSGID[0m
-  Group identity has entered the conversation.
-[96mSticky bit[0m
-  You may participate in this directory, but you may not casually remove
-  everyone else's files.
-[96mImmutable attribute[0m
-  The file has declined further modification.
-[96mSELinux[0m
-  Your permissions say yes. An additional security policy says no.
-[96mAppArmor[0m
-  Your application has been issued a behavioral contract.
++---------------------+----------------------------------------------------+
+| [1;93mPermission         [0m | [1;93mDescription                                       [0m |
++---------------------+----------------------------------------------------+
+| [96mRead               [0m | You may observe the file.                          |
+| [96mWrite              [0m | You may alter the file.                            |
+| [96mExecute            [0m | You may ask the kernel to interpret the file as    |
+| [96m                   [0m | instructions.                                      |
+| [96mOwner              [0m | The file's designated responsible adult.           |
+| [96mGroup              [0m | Collective administrative responsibility.          |
+| [96mOther              [0m | Everyone else.                                     |
+| [96mACL                [0m | The basic permission model was insufficiently      |
+| [96m                   [0m | bureaucratic.                                      |
+| [96mExtended attributes[0m | The file has additional personal information.      |
+| [96mSUID               [0m | This program has acquired its owner's effective    |
+| [96m                   [0m | identity.                                          |
+| [96mSGID               [0m | Group identity has entered the conversation.       |
+| [96mSticky bit         [0m | You may participate in this directory, but you may |
+| [96m                   [0m | not casually remove everyone else's files.         |
+| [96mImmutable attribute[0m | The file has declined further modification.        |
+| [96mSELinux            [0m | Your permissions say yes. An additional security   |
+| [96m                   [0m | policy says no.                                    |
+| [96mAppArmor           [0m | Your application has been issued a behavioral      |
+| [96m                   [0m | contract.                                          |
++---------------------+----------------------------------------------------+
 
 [1;93mOctal permissions[0m
 
-[96mMode[0m
-  Translation
-[96m644[0m
-  You may look. I may edit.
-[96m755[0m
-  Everyone may execute. I retain editorial control.
-[96m600[0m
-  This is none of your business.
-[96m700[0m
-  This is none of your business, but executable.
-[96m777[0m
-  The administrator has chosen to postpone understanding permissions.
-[96m000[0m
-  Nobody gets anything through ordinary discretionary permissions.
++------+-------------------------------------------------------------------+
+| [1;93mMode[0m | [1;93mTranslation                                                      [0m |
++------+-------------------------------------------------------------------+
+| [96m644 [0m | You may look. I may edit.                                         |
+| [96m755 [0m | Everyone may execute. I retain editorial control.                 |
+| [96m600 [0m | This is none of your business.                                    |
+| [96m700 [0m | This is none of your business, but executable.                    |
+| [96m777 [0m | The administrator has chosen to postpone understanding            |
+| [96m    [0m | permissions.                                                      |
+| [96m000 [0m | Nobody gets anything through ordinary discretionary permissions.  |
++------+-------------------------------------------------------------------+
 
 The Unix permission model is elegantly compact.
 
@@ -390,24 +323,21 @@ can recover a consistent state after an interruption.
 In other words, the filesystem has learned that it cannot trust the power
 supply.
 
-[96mMechanism[0m
-  Description
-[96mMetadata journaling[0m
-  I remember what I was doing to the organizational structure.
-[96mData journaling[0m
-  I remember what I was doing to the contents, too.
-[96mWrite-ahead logging[0m
-  Before I do something, I write down what I intend to do.
-[96mJournal replay[0m
-  Something happened. Let's consult the diary.
-[96mCheckpoint[0m
-  We have reached a point at which the paperwork can be consolidated.
-[96mfsck[0m
-  Your filesystem has been summoned for questioning.
-[96mDirty bit[0m
-  Something may have happened.
-[96mClean unmount[0m
-  Nothing happened that requires an investigation.
++---------------------+----------------------------------------------------+
+| [1;93mMechanism          [0m | [1;93mDescription                                       [0m |
++---------------------+----------------------------------------------------+
+| [96mMetadata journaling[0m | I remember what I was doing to the organizational  |
+| [96m                   [0m | structure.                                         |
+| [96mData journaling    [0m | I remember what I was doing to the contents, too.  |
+| [96mWrite-ahead logging[0m | Before I do something, I write down what I intend  |
+| [96m                   [0m | to do.                                             |
+| [96mJournal replay     [0m | Something happened. Let's consult the diary.       |
+| [96mCheckpoint         [0m | We have reached a point at which the paperwork can |
+| [96m                   [0m | be consolidated.                                   |
+| [96mfsck               [0m | Your filesystem has been summoned for questioning. |
+| [96mDirty bit          [0m | Something may have happened.                       |
+| [96mClean unmount      [0m | Nothing happened that requires an investigation.   |
++---------------------+----------------------------------------------------+
 
 A journal helps maintain filesystem consistency.
 
@@ -429,30 +359,26 @@ elsewhere and update the references.
 
 The old data may remain accessible through snapshots or other references.
 
-[96mFeature[0m
-  Description
-[96mCopy-on-write[0m
-  I have changed, but my previous self may still exist.
-[96mSnapshot[0m
-  The filesystem remembers who it used to be.
-[96mRead-only snapshot[0m
-  The past is not accepting amendments.
-[96mWritable snapshot[0m
-  We have created an alternate timeline.
-[96mReflink[0m
-  Two files share a childhood.
-[96mDeduplication[0m
-  These bytes are identical. Why are we paying rent twice?
-[96mCompression[0m
-  Your data has been encouraged to occupy less physical space.
-[96mChecksum[0m
-  Your data has been issued a mathematical identity document.
-[96mScrub[0m
-  The filesystem is conducting a wellness check on its stored data.
-[96mRollback[0m
-  We have reconsidered the present.
-[96mSend/receive[0m
-  I would like to export this particular timeline.
++--------------------+-----------------------------------------------------+
+| [1;93mFeature           [0m | [1;93mDescription                                        [0m |
++--------------------+-----------------------------------------------------+
+| [96mCopy-on-write     [0m | I have changed, but my previous self may still      |
+| [96m                  [0m | exist.                                              |
+| [96mSnapshot          [0m | The filesystem remembers who it used to be.         |
+| [96mRead-only snapshot[0m | The past is not accepting amendments.               |
+| [96mWritable snapshot [0m | We have created an alternate timeline.              |
+| [96mReflink           [0m | Two files share a childhood.                        |
+| [96mDeduplication     [0m | These bytes are identical. Why are we paying rent   |
+| [96m                  [0m | twice?                                              |
+| [96mCompression       [0m | Your data has been encouraged to occupy less        |
+| [96m                  [0m | physical space.                                     |
+| [96mChecksum          [0m | Your data has been issued a mathematical identity   |
+| [96m                  [0m | document.                                           |
+| [96mScrub             [0m | The filesystem is conducting a wellness check on    |
+| [96m                  [0m | its stored data.                                    |
+| [96mRollback          [0m | We have reconsidered the present.                   |
+| [96mSend/receive      [0m | I would like to export this particular timeline.    |
++--------------------+-----------------------------------------------------+
 
 [1;93mBtrfs[0m
 
@@ -469,26 +395,20 @@ ZFS is not merely a filesystem.
 
 ZFS is a worldview.
 
-[96mZFS concept[0m
-  Description
-[96mzpool[0m
-  Your disks have formed a collective.
-[96mvdev[0m
-  A smaller collective within the collective.
-[96mDataset[0m
-  A filesystem with its own administrative preferences.
-[96mZvol[0m
-  The filesystem has decided to become a block device.
-[96mARC[0m
-  RAM has been recruited into the storage department.
-[96mL2ARC[0m
-  The cache has acquired a cache.
-[96mZIL[0m
-  Synchronous writes have requested formal documentation.
-[96mSLOG[0m
-  The synchronous-write documentation has acquired dedicated hardware.
-[96mRAID-Z[0m
-  Parity, but integrated into the storage philosophy.
++-------------+------------------------------------------------------------+
+| [1;93mZFS concept[0m | [1;93mDescription                                               [0m |
++-------------+------------------------------------------------------------+
+| [96mzpool      [0m | Your disks have formed a collective.                       |
+| [96mvdev       [0m | A smaller collective within the collective.                |
+| [96mDataset    [0m | A filesystem with its own administrative preferences.      |
+| [96mZvol       [0m | The filesystem has decided to become a block device.       |
+| [96mARC        [0m | RAM has been recruited into the storage department.        |
+| [96mL2ARC      [0m | The cache has acquired a cache.                            |
+| [96mZIL        [0m | Synchronous writes have requested formal documentation.    |
+| [96mSLOG       [0m | The synchronous-write documentation has acquired dedicated |
+| [96m           [0m | hardware.                                                  |
+| [96mRAID-Z     [0m | Parity, but integrated into the storage philosophy.        |
++-------------+------------------------------------------------------------+
 
 You do not simply install ZFS.
 
@@ -497,37 +417,30 @@ and whether hardware RAID controllers should be permitted near your server.
 
 [1;93mX. Storage Abstraction: A Disk Is Never Just a Disk[0m
 
-[96mTechnology[0m
-  Description
-[96mMBR[0m
-  We have four primary partition slots. Surely that's enough.
-[96mExtended partition[0m
-  We have discovered that it wasn't enough.
-[96mGPT[0m
-  We have abandoned the previous numerical assumptions.
-[96mLVM[0m
-  Your partitions have become negotiable.
-[96mLVM thin provisioning[0m
-  We have promised storage that does not necessarily exist yet.
-[96mDevice mapper[0m
-  This block device is a mathematical interpretation of another block
-  device.
-[96mLUKS[0m
-  Your disk has secrets.
-[96mdm-crypt[0m
-  Your secrets are being encrypted at the block layer.
-[96mdm-verity[0m
-  Your block device has been asked to prove its integrity.
-[96mdm-cache[0m
-  Your slow disk has acquired a fast assistant.
-[96mLoop device[0m
-  Your file has become a disk. Again.
-[96mVHDX[0m
-  Your disk is a Windows file.
-[96mQCOW2[0m
-  Your disk is a file with alternate timelines.
-[96mRaw disk image[0m
-  Disk. But file.
++-----------------------+--------------------------------------------------+
+| [1;93mTechnology           [0m | [1;93mDescription                                     [0m |
++-----------------------+--------------------------------------------------+
+| [96mMBR                  [0m | We have four primary partition slots. Surely     |
+| [96m                     [0m | that's enough.                                   |
+| [96mExtended partition   [0m | We have discovered that it wasn't enough.        |
+| [96mGPT                  [0m | We have abandoned the previous numerical         |
+| [96m                     [0m | assumptions.                                     |
+| [96mLVM                  [0m | Your partitions have become negotiable.          |
+| [96mLVM thin provisioning[0m | We have promised storage that does not           |
+| [96m                     [0m | necessarily exist yet.                           |
+| [96mDevice mapper        [0m | This block device is a mathematical              |
+| [96m                     [0m | interpretation of another block device.          |
+| [96mLUKS                 [0m | Your disk has secrets.                           |
+| [96mdm-crypt             [0m | Your secrets are being encrypted at the block    |
+| [96m                     [0m | layer.                                           |
+| [96mdm-verity            [0m | Your block device has been asked to prove its    |
+| [96m                     [0m | integrity.                                       |
+| [96mdm-cache             [0m | Your slow disk has acquired a fast assistant.    |
+| [96mLoop device          [0m | Your file has become a disk. Again.              |
+| [96mVHDX                 [0m | Your disk is a Windows file.                     |
+| [96mQCOW2                [0m | Your disk is a file with alternate timelines.    |
+| [96mRaw disk image       [0m | Disk. But file.                                  |
++-----------------------+--------------------------------------------------+
 
 A perfectly ordinary Linux installation may consist of:
 
@@ -549,30 +462,27 @@ The storage stack would like to discuss ontology.
 
 [1;93mXI. RAID: Collective Responsibility[0m
 
-[96mRAID level[0m
-  Description
-[96mRAID 0[0m
-  Two disks. Twice the opportunities for everything to go wrong.
-[96mRAID 1[0m
-  Two disks have agreed to remember the same thing.
-[96mRAID 5[0m
-  We can tolerate one disk developing other plans.
-[96mRAID 6[0m
-  We have made allowances for a second disk developing other plans.
-[96mRAID 10[0m
-  Mirroring and striping have entered a mutually beneficial arrangement.
-[96mJBOD[0m
-  Disks. Plural.
-[96mHot spare[0m
-  A disk waiting for its colleague to disappoint management.
-[96mRebuild[0m
-  Everyone is working overtime. Please do not introduce additional problems.
-[96mDegraded array[0m
-  We are still operational, but the atmosphere is tense.
-[96mHardware RAID[0m
-  Your storage controller has opinions and proprietary metadata.
-[96mSoftware RAID[0m
-  Your operating system has opinions and source code.
++----------------+---------------------------------------------------------+
+| [1;93mRAID level    [0m | [1;93mDescription                                            [0m |
++----------------+---------------------------------------------------------+
+| [96mRAID 0        [0m | Two disks. Twice the opportunities for everything to go |
+| [96m              [0m | wrong.                                                  |
+| [96mRAID 1        [0m | Two disks have agreed to remember the same thing.       |
+| [96mRAID 5        [0m | We can tolerate one disk developing other plans.        |
+| [96mRAID 6        [0m | We have made allowances for a second disk developing    |
+| [96m              [0m | other plans.                                            |
+| [96mRAID 10       [0m | Mirroring and striping have entered a mutually          |
+| [96m              [0m | beneficial arrangement.                                 |
+| [96mJBOD          [0m | Disks. Plural.                                          |
+| [96mHot spare     [0m | A disk waiting for its colleague to disappoint          |
+| [96m              [0m | management.                                             |
+| [96mRebuild       [0m | Everyone is working overtime. Please do not introduce   |
+| [96m              [0m | additional problems.                                    |
+| [96mDegraded array[0m | We are still operational, but the atmosphere is tense.  |
+| [96mHardware RAID [0m | Your storage controller has opinions and proprietary    |
+| [96m              [0m | metadata.                                               |
+| [96mSoftware RAID [0m | Your operating system has opinions and source code.     |
++----------------+---------------------------------------------------------+
 
 RAID is not a backup.
 
@@ -589,30 +499,28 @@ Someone will nevertheless discover them experimentally.
 
 [1;93mXII. Network Filesystems: Your Files Live Elsewhere[0m
 
-[96mFilesystem or protocol[0m
-  Description
-[96mNFS[0m
-  Your files live elsewhere. Unix would prefer you didn't notice.
-[96mSMB[0m
-  Your files live elsewhere. Windows would like your credentials.
-[96mSSHFS[0m
-  Your SSH connection has become a directory.
-[96mWebDAV[0m
-  HTTP is attempting to become a filesystem.
-[96mCephFS[0m
-  Your files live across an entire distributed storage cluster.
-[96mGlusterFS[0m
-  Several servers have agreed to present a unified identity.
-[96mLustre[0m
-  The supercomputer has extremely ambitious storage requirements.
-[96mAFS[0m
-  Your files have an institutional affiliation.
-[96m9P[0m
-  Everything is a file, including things on other computers.
-[96mvirtio-fs[0m
-  Your virtual machine would like to borrow your directory.
-[96mrclone mount[0m
-  The cloud is now pretending to be a local disk.
++------------------------+-------------------------------------------------+
+| [1;93mFilesystem or protocol[0m | [1;93mDescription                                    [0m |
++------------------------+-------------------------------------------------+
+| [96mNFS                   [0m | Your files live elsewhere. Unix would prefer    |
+| [96m                      [0m | you didn't notice.                              |
+| [96mSMB                   [0m | Your files live elsewhere. Windows would like   |
+| [96m                      [0m | your credentials.                               |
+| [96mSSHFS                 [0m | Your SSH connection has become a directory.     |
+| [96mWebDAV                [0m | HTTP is attempting to become a filesystem.      |
+| [96mCephFS                [0m | Your files live across an entire distributed    |
+| [96m                      [0m | storage cluster.                                |
+| [96mGlusterFS             [0m | Several servers have agreed to present a        |
+| [96m                      [0m | unified identity.                               |
+| [96mLustre                [0m | The supercomputer has extremely ambitious       |
+| [96m                      [0m | storage requirements.                           |
+| [96mAFS                   [0m | Your files have an institutional affiliation.   |
+| [96m9P                    [0m | Everything is a file, including things on other |
+| [96m                      [0m | computers.                                      |
+| [96mvirtio-fs             [0m | Your virtual machine would like to borrow your  |
+| [96m                      [0m | directory.                                      |
+| [96mrclone mount          [0m | The cloud is now pretending to be a local disk. |
++------------------------+-------------------------------------------------+
 
 The most entertaining property of a network filesystem is that a directory
 listing can become a networking problem.
@@ -626,50 +534,35 @@ sleep.
 
 [1;93mXIII. Filesystem Utilities: Administrative Tools of Judgment[0m
 
-[96mUtility[0m
-  Description
-[96mls[0m
-  What exists here?
-[96mls -a[0m
-  What exists here that you weren't telling me about?
-[96mstat[0m
-  I would like the file's complete biography.
-[96mfile[0m
-  What are you, really?
-[96mfind[0m
-  I know you're somewhere.
-[96mlocate[0m
-  I remember where you were.
-[96mdu[0m
-  How much storage are these things occupying?
-[96mdf[0m
-  How much storage does the filesystem believe is available?
-[96mlsblk[0m
-  How many layers of storage abstraction have I created?
-[96mblkid[0m
-  Identify yourself.
-[96mmount[0m
-  You belong here now.
-[96mumount[0m
-  Please leave.
-[96mlsof[0m
-  Who is still holding onto this thing?
-[96msync[0m
-  Please finish what you said you had done.
-[96mfsync[0m
-  Specifically this thing.
-[96mfstrim[0m
-  These storage blocks are no longer required.
-[96mmkfs[0m
-  We are beginning a new civilization.
-[96mfsck[0m
-  We are investigating the remains of the previous civilization.
-[96mtestdisk[0m
-  The previous civilization may have left archaeological evidence.
-[96mphotorec[0m
-  We have abandoned the directory structure and begun excavating the bytes.
-[96mdd[0m
-  Bytes. From here to there. I will not question your intentions.
++----------+---------------------------------------------------------------+
+| [1;93mUtility [0m | [1;93mDescription                                                  [0m |
++----------+---------------------------------------------------------------+
+| [96mls      [0m | What exists here?                                             |
+| [96mls -a   [0m | What exists here that you weren't telling me about?           |
+| [96mstat    [0m | I would like the file's complete biography.                   |
+| [96mfile    [0m | What are you, really?                                         |
+| [96mfind    [0m | I know you're somewhere.                                      |
+| [96mlocate  [0m | I remember where you were.                                    |
+| [96mdu      [0m | How much storage are these things occupying?                  |
+| [96mdf      [0m | How much storage does the filesystem believe is available?    |
+| [96mlsblk   [0m | How many layers of storage abstraction have I created?        |
+| [96mblkid   [0m | Identify yourself.                                            |
+| [96mmount   [0m | You belong here now.                                          |
+| [96mumount  [0m | Please leave.                                                 |
+| [96mlsof    [0m | Who is still holding onto this thing?                         |
+| [96msync    [0m | Please finish what you said you had done.                     |
+| [96mfsync   [0m | Specifically this thing.                                      |
+| [96mfstrim  [0m | These storage blocks are no longer required.                  |
+| [96mmkfs    [0m | We are beginning a new civilization.                          |
+| [96mfsck    [0m | We are investigating the remains of the previous              |
+| [96m        [0m | civilization.                                                 |
+| [96mtestdisk[0m | The previous civilization may have left archaeological        |
+| [96m        [0m | evidence.                                                     |
+| [96mphotorec[0m | We have abandoned the directory structure and begun           |
+| [96m        [0m | excavating the bytes.                                         |
+| [96mdd      [0m | Bytes. From here to there. I will not question your           |
+| [96m        [0m | intentions.                                                   |
++----------+---------------------------------------------------------------+
 
 [1;93mThe eternal df versus du dispute[0m
 
@@ -690,41 +583,30 @@ Both utilities were correct.
 
 [1;93mXIV. Error Messages: The Filesystem Expresses Its Feelings[0m
 
-[96mError[0m
-  Translation
-[96mENOENT[0m
-  That thing does not exist. Or something on the way to it doesn't.
-[96mEEXIST[0m
-  That thing already exists.
-[96mEACCES[0m
-  You are not authorized to interact with that thing.
-[96mEPERM[0m
-  That operation is not permitted, for reasons beyond ordinary access
-  checks.
-[96mENOSPC[0m
-  We have run out of something necessary. Not necessarily bytes.
-[96mEDQUOT[0m
-  We have space. You personally do not.
-[96mEROFS[0m
-  You may observe reality, but you may not alter it.
-[96mEIO[0m
-  Something went wrong at a lower level. Good luck.
-[96mEBUSY[0m
-  Someone is still using this.
-[96mEXDEV[0m
-  Your request has crossed a filesystem boundary.
-[96mELOOP[0m
-  Your symbolic links have become excessively philosophical.
-[96mENOTDIR[0m
-  That is not a directory.
-[96mEISDIR[0m
-  That is, in fact, a directory.
-[96mENOTEMPTY[0m
-  The directory has unresolved attachments.
-[96mESTALE[0m
-  The file you remember is no longer the file we recognize.
-[96mEFBIG[0m
-  Your file has exceeded the applicable ambitions of this system.
++-----------+--------------------------------------------------------------+
+| [1;93mError    [0m | [1;93mTranslation                                                 [0m |
++-----------+--------------------------------------------------------------+
+| [96mENOENT   [0m | That thing does not exist. Or something on the way to it     |
+| [96m         [0m | doesn't.                                                     |
+| [96mEEXIST   [0m | That thing already exists.                                   |
+| [96mEACCES   [0m | You are not authorized to interact with that thing.          |
+| [96mEPERM    [0m | That operation is not permitted, for reasons beyond ordinary |
+| [96m         [0m | access checks.                                               |
+| [96mENOSPC   [0m | We have run out of something necessary. Not necessarily      |
+| [96m         [0m | bytes.                                                       |
+| [96mEDQUOT   [0m | We have space. You personally do not.                        |
+| [96mEROFS    [0m | You may observe reality, but you may not alter it.           |
+| [96mEIO      [0m | Something went wrong at a lower level. Good luck.            |
+| [96mEBUSY    [0m | Someone is still using this.                                 |
+| [96mEXDEV    [0m | Your request has crossed a filesystem boundary.              |
+| [96mELOOP    [0m | Your symbolic links have become excessively philosophical.   |
+| [96mENOTDIR  [0m | That is not a directory.                                     |
+| [96mEISDIR   [0m | That is, in fact, a directory.                               |
+| [96mENOTEMPTY[0m | The directory has unresolved attachments.                    |
+| [96mESTALE   [0m | The file you remember is no longer the file we recognize.    |
+| [96mEFBIG    [0m | Your file has exceeded the applicable ambitions of this      |
+| [96m         [0m | system.                                                      |
++-----------+--------------------------------------------------------------+
 
 The most beautiful filesystem error is ENOSPC.
 
@@ -745,33 +627,28 @@ straightforward manner suggested by a block device interface.
 Instead, it uses a flash translation layer, wear leveling, garbage
 collection, and other mechanisms to manage the underlying medium.
 
-[96mMechanism[0m
-  Description
-[96mFTL[0m
-  The physical location of your data is none of your business.
-[96mWear leveling[0m
-  All flash cells deserve an equitable distribution of suffering.
-[96mGarbage collection[0m
-  The SSD is reorganizing its personal belongings.
-[96mTRIM[0m
-  The operating system has informed the SSD that certain memories are no
-  longer necessary.
-[96mOverprovisioning[0m
-  The SSD has storage it did not tell you about.
-[96mSLC cache[0m
-  The SSD is temporarily pretending to be more expensive storage.
-[96mTLC[0m
-  Three bits per cell.
-[96mQLC[0m
-  Four bits per cell. The cell has additional responsibilities.
-[96mWrite amplification[0m
-  You wrote one thing. The SSD wrote several things.
-[96mSMART[0m
-  The disk has provided a self-assessment. This is not a guarantee of its
-  future behavior.
-[96mNVMe[0m
-  Storage has finally escaped the architectural assumptions of spinning
-  metal.
++---------------------+----------------------------------------------------+
+| [1;93mMechanism          [0m | [1;93mDescription                                       [0m |
++---------------------+----------------------------------------------------+
+| [96mFTL                [0m | The physical location of your data is none of your |
+| [96m                   [0m | business.                                          |
+| [96mWear leveling      [0m | All flash cells deserve an equitable distribution  |
+| [96m                   [0m | of suffering.                                      |
+| [96mGarbage collection [0m | The SSD is reorganizing its personal belongings.   |
+| [96mTRIM               [0m | The operating system has informed the SSD that     |
+| [96m                   [0m | certain memories are no longer necessary.          |
+| [96mOverprovisioning   [0m | The SSD has storage it did not tell you about.     |
+| [96mSLC cache          [0m | The SSD is temporarily pretending to be more       |
+| [96m                   [0m | expensive storage.                                 |
+| [96mTLC                [0m | Three bits per cell.                               |
+| [96mQLC                [0m | Four bits per cell. The cell has additional        |
+| [96m                   [0m | responsibilities.                                  |
+| [96mWrite amplification[0m | You wrote one thing. The SSD wrote several things. |
+| [96mSMART              [0m | The disk has provided a self-assessment. This is   |
+| [96m                   [0m | not a guarantee of its future behavior.            |
+| [96mNVMe               [0m | Storage has finally escaped the architectural      |
+| [96m                   [0m | assumptions of spinning metal.                     |
++---------------------+----------------------------------------------------+
 
 An SSD may retain old physical data after the logical contents have changed.
 
@@ -783,28 +660,25 @@ The controller has declined to elaborate.
 
 [1;93mXVI. The Cloud: Files, but Someone Else's[0m
 
-[96mTechnology[0m
-  Description
-[96mS3[0m
-  Your file is an object. Your directory is a naming convention.
-[96mObject storage[0m
-  Stop asking for POSIX semantics.
-[96mBlock storage[0m
-  Here is a disk. Please ignore the fact that it is in a data center.
-[96mCloud file storage[0m
-  A network filesystem with a billing department.
-[96mVersioning[0m
-  Your mistakes have become billable historical artifacts.
-[96mLifecycle policy[0m
-  Your data has been issued a retirement plan.
-[96mCold storage[0m
-  Your files are available, in a geological sense.
-[96mEgress fees[0m
-  You are welcome to have your data back. For a fee.
-[96mEventual consistency[0m
-  We will agree on reality eventually.
-[96mStrong consistency[0m
-  We have made a more substantial commitment to agreeing on reality.
++----------------------+---------------------------------------------------+
+| [1;93mTechnology          [0m | [1;93mDescription                                      [0m |
++----------------------+---------------------------------------------------+
+| [96mS3                  [0m | Your file is an object. Your directory is a       |
+| [96m                    [0m | naming convention.                                |
+| [96mObject storage      [0m | Stop asking for POSIX semantics.                  |
+| [96mBlock storage       [0m | Here is a disk. Please ignore the fact that it is |
+| [96m                    [0m | in a data center.                                 |
+| [96mCloud file storage  [0m | A network filesystem with a billing department.   |
+| [96mVersioning          [0m | Your mistakes have become billable historical     |
+| [96m                    [0m | artifacts.                                        |
+| [96mLifecycle policy    [0m | Your data has been issued a retirement plan.      |
+| [96mCold storage        [0m | Your files are available, in a geological sense.  |
+| [96mEgress fees         [0m | You are welcome to have your data back. For a     |
+| [96m                    [0m | fee.                                              |
+| [96mEventual consistency[0m | We will agree on reality eventually.              |
+| [96mStrong consistency  [0m | We have made a more substantial commitment to     |
+| [96m                    [0m | agreeing on reality.                              |
++----------------------+---------------------------------------------------+
 
 Cloud storage solves the problem of having insufficient physical storage in
 your immediate vicinity.
@@ -814,26 +688,23 @@ having insufficient money.
 
 [1;93mXVII. Backups: Regret, Preventatively Managed[0m
 
-[96mMechanism[0m
-  Description
-[96mFull backup[0m
-  Remember everything.
-[96mIncremental backup[0m
-  Remember what has changed since the previous backup.
-[96mDifferential backup[0m
-  Remember what has changed since the last full backup.
-[96mVersioned backup[0m
-  Remember my previous mistakes, too.
-[96mOff-site backup[0m
-  Remember everything somewhere else.
-[96mImmutable backup[0m
-  The past has acquired legal protection.
-[96mDeduplicated backup[0m
-  We have already remembered that particular sequence of bytes.
-[96mRestore[0m
-  We would like the past to become the present.
-[96mRestore test[0m
-  We would like evidence that this is actually possible.
++---------------------+----------------------------------------------------+
+| [1;93mMechanism          [0m | [1;93mDescription                                       [0m |
++---------------------+----------------------------------------------------+
+| [96mFull backup        [0m | Remember everything.                               |
+| [96mIncremental backup [0m | Remember what has changed since the previous       |
+| [96m                   [0m | backup.                                            |
+| [96mDifferential backup[0m | Remember what has changed since the last full      |
+| [96m                   [0m | backup.                                            |
+| [96mVersioned backup   [0m | Remember my previous mistakes, too.                |
+| [96mOff-site backup    [0m | Remember everything somewhere else.                |
+| [96mImmutable backup   [0m | The past has acquired legal protection.            |
+| [96mDeduplicated backup[0m | We have already remembered that particular         |
+| [96m                   [0m | sequence of bytes.                                 |
+| [96mRestore            [0m | We would like the past to become the present.      |
+| [96mRestore test       [0m | We would like evidence that this is actually       |
+| [96m                   [0m | possible.                                          |
++---------------------+----------------------------------------------------+
 
 A backup that has never been tested is a hypothesis.
 

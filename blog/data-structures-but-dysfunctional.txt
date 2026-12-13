@@ -24,59 +24,53 @@ The integers have acquired an administrative hierarchy.
 
 [1;93mI. The Major Organizational Institutions[0m
 
-[96mData structure[0m
-  Description
-[96mArray[0m
-  Contiguous territory. Know your boundaries.
-[96mDynamic array[0m
-  Your initial estimate of the required accommodation was incorrect.
-[96mLinked list[0m
-  Cache misses with interpersonal relationships.
-[96mDoubly linked list[0m
-  Cache misses with reciprocal interpersonal relationships.
-[96mCircular linked list[0m
-  Nobody has accepted responsibility for being the last element.
-[96mStack[0m
-  The most recent problem must be resolved first.
-[96mQueue[0m
-  Your problems will be addressed in the order received.
-[96mDeque[0m
-  Management has opened a second entrance.
-[96mPriority queue[0m
-  Some problems are administratively more important than others.
-[96mHash table[0m
-  Your identity has been reduced to a numerical approximation.
-[96mBinary search tree[0m
-  Every employee has an opinion about where you belong.
-[96mBalanced BST[0m
-  Management has introduced organizational stability requirements.
-[96mTrie[0m
-  Your identity has been investigated one character at a time.
-[96mFenwick tree[0m
-  Binary representation has acquired accounting responsibilities.
-[96mSegment tree[0m
-  Divide and conquer has become a permanent institution.
-[96mSparse table[0m
-  We have exchanged memory for the privilege of never updating anything.
-[96mDisjoint sparse table[0m
-  Associativity is sufficient. Idempotence has been dismissed.
-[96mTreap[0m
-  Management positions have been assigned randomly.
-[96mSplay tree[0m
-  Frequently visited employees have been promoted.
-[96mWavelet tree[0m
-  Your array has acquired a hierarchy of numerical jurisdictions.
-[96mLi Chao tree[0m
-  Lines are competing for regional authority.
-[96mLink-cut tree[0m
-  Your forest has acquired dynamic organizational restructuring.
-[96mPersistent tree[0m
-  Every historical administration remains accessible.
-[96mBloom filter[0m
-  Probably yes. Definitely no.
-[96mHyperLogLog[0m
-  We don't remember who attended, but we have a respectable estimate of
-  attendance.
++-----------------------+--------------------------------------------------+
+| [1;93mData structure       [0m | [1;93mDescription                                     [0m |
++-----------------------+--------------------------------------------------+
+| [96mArray                [0m | Contiguous territory. Know your boundaries.      |
+| [96mDynamic array        [0m | Your initial estimate of the required            |
+| [96m                     [0m | accommodation was incorrect.                     |
+| [96mLinked list          [0m | Cache misses with interpersonal relationships.   |
+| [96mDoubly linked list   [0m | Cache misses with reciprocal interpersonal       |
+| [96m                     [0m | relationships.                                   |
+| [96mCircular linked list [0m | Nobody has accepted responsibility for being the |
+| [96m                     [0m | last element.                                    |
+| [96mStack                [0m | The most recent problem must be resolved first.  |
+| [96mQueue                [0m | Your problems will be addressed in the order     |
+| [96m                     [0m | received.                                        |
+| [96mDeque                [0m | Management has opened a second entrance.         |
+| [96mPriority queue       [0m | Some problems are administratively more          |
+| [96m                     [0m | important than others.                           |
+| [96mHash table           [0m | Your identity has been reduced to a numerical    |
+| [96m                     [0m | approximation.                                   |
+| [96mBinary search tree   [0m | Every employee has an opinion about where you    |
+| [96m                     [0m | belong.                                          |
+| [96mBalanced BST         [0m | Management has introduced organizational         |
+| [96m                     [0m | stability requirements.                          |
+| [96mTrie                 [0m | Your identity has been investigated one          |
+| [96m                     [0m | character at a time.                             |
+| [96mFenwick tree         [0m | Binary representation has acquired accounting    |
+| [96m                     [0m | responsibilities.                                |
+| [96mSegment tree         [0m | Divide and conquer has become a permanent        |
+| [96m                     [0m | institution.                                     |
+| [96mSparse table         [0m | We have exchanged memory for the privilege of    |
+| [96m                     [0m | never updating anything.                         |
+| [96mDisjoint sparse table[0m | Associativity is sufficient. Idempotence has     |
+| [96m                     [0m | been dismissed.                                  |
+| [96mTreap                [0m | Management positions have been assigned          |
+| [96m                     [0m | randomly.                                        |
+| [96mSplay tree           [0m | Frequently visited employees have been promoted. |
+| [96mWavelet tree         [0m | Your array has acquired a hierarchy of numerical |
+| [96m                     [0m | jurisdictions.                                   |
+| [96mLi Chao tree         [0m | Lines are competing for regional authority.      |
+| [96mLink-cut tree        [0m | Your forest has acquired dynamic organizational  |
+| [96m                     [0m | restructuring.                                   |
+| [96mPersistent tree      [0m | Every historical administration remains          |
+| [96m                     [0m | accessible.                                      |
+| [96mBloom filter         [0m | Probably yes. Definitely no.                     |
+| [96mHyperLogLog          [0m | We don't remember who attended, but we have a    |
+| [96m                     [0m | respectable estimate of attendance.              |
++-----------------------+--------------------------------------------------+
 
 The ideal data structure provides constant-time operations, minimal memory
 consumption, excellent cache locality, and a simple implementation.
@@ -94,32 +88,30 @@ requires relatively straightforward address arithmetic.
 
 This is one of the most successful arrangements in computing.
 
-[96mConcept[0m
-  Description
-[96mIndex[0m
-  Your element has acquired a numerical address.
-[96mZero indexing[0m
-  The first element is number zero. This is not negotiable.
-[96mOne indexing[0m
-  The first element is number one. Fenwick tree users have opinions.
-[96mBounds checking[0m
-  Your address must belong to the applicable territory.
-[96mStatic array[0m
-  Accommodation was established in advance.
-[96mDynamic array[0m
-  Accommodation may be renegotiated.
-[96mMultidimensional array[0m
-  Your numerical addresses have acquired additional dimensions.
-[96mRow-major order[0m
-  Rows have priority in the physical accommodation arrangement.
-[96mColumn-major order[0m
-  Fortran has entered the conversation.
-[96mStride[0m
-  Consecutive logical elements need not be physical neighbors.
-[96mSlice[0m
-  You have been granted access to a portion of someone else's territory.
-[96mSpan[0m
-  A non-owning view with explicit geographical boundaries.
++------------------------+-------------------------------------------------+
+| [1;93mConcept               [0m | [1;93mDescription                                    [0m |
++------------------------+-------------------------------------------------+
+| [96mIndex                 [0m | Your element has acquired a numerical address.  |
+| [96mZero indexing         [0m | The first element is number zero. This is not   |
+| [96m                      [0m | negotiable.                                     |
+| [96mOne indexing          [0m | The first element is number one. Fenwick tree   |
+| [96m                      [0m | users have opinions.                            |
+| [96mBounds checking       [0m | Your address must belong to the applicable      |
+| [96m                      [0m | territory.                                      |
+| [96mStatic array          [0m | Accommodation was established in advance.       |
+| [96mDynamic array         [0m | Accommodation may be renegotiated.              |
+| [96mMultidimensional array[0m | Your numerical addresses have acquired          |
+| [96m                      [0m | additional dimensions.                          |
+| [96mRow-major order       [0m | Rows have priority in the physical              |
+| [96m                      [0m | accommodation arrangement.                      |
+| [96mColumn-major order    [0m | Fortran has entered the conversation.           |
+| [96mStride                [0m | Consecutive logical elements need not be        |
+| [96m                      [0m | physical neighbors.                             |
+| [96mSlice                 [0m | You have been granted access to a portion of    |
+| [96m                      [0m | someone else's territory.                       |
+| [96mSpan                  [0m | A non-owning view with explicit geographical    |
+| [96m                      [0m | boundaries.                                     |
++------------------------+-------------------------------------------------+
 
 [1;93mFlattening a matrix[0m
 
@@ -157,28 +149,25 @@ std::vector provides contiguous storage with dynamic capacity.
 When the current capacity becomes insufficient, the vector may allocate new
 storage and relocate its elements.
 
-[96mOperation[0m
-  Description
-[96mpush_back[0m
-  Another resident has arrived.
-[96memplace_back[0m
-  Construct the resident directly in the available accommodation.
-[96mpop_back[0m
-  The most recent resident has been dismissed.
-[96mreserve[0m
-  We anticipate additional residents. Prepare accommodation.
-[96mresize[0m
-  The official population has changed.
-[96msize[0m
-  Current population.
-[96mcapacity[0m
-  Current accommodation allowance.
-[96mshrink_to_fit[0m
-  We would like to surrender some unused accommodation, if convenient.
-[96mReallocation[0m
-  Everyone has moved. Previous addresses may be invalid.
-[96mIterator invalidation[0m
-  Your directions describe a historical arrangement.
++-----------------------+--------------------------------------------------+
+| [1;93mOperation            [0m | [1;93mDescription                                     [0m |
++-----------------------+--------------------------------------------------+
+| [96mpush_back            [0m | Another resident has arrived.                    |
+| [96memplace_back         [0m | Construct the resident directly in the available |
+| [96m                     [0m | accommodation.                                   |
+| [96mpop_back             [0m | The most recent resident has been dismissed.     |
+| [96mreserve              [0m | We anticipate additional residents. Prepare      |
+| [96m                     [0m | accommodation.                                   |
+| [96mresize               [0m | The official population has changed.             |
+| [96msize                 [0m | Current population.                              |
+| [96mcapacity             [0m | Current accommodation allowance.                 |
+| [96mshrink_to_fit        [0m | We would like to surrender some unused           |
+| [96m                     [0m | accommodation, if convenient.                    |
+| [96mReallocation         [0m | Everyone has moved. Previous addresses may be    |
+| [96m                     [0m | invalid.                                         |
+| [96mIterator invalidation[0m | Your directions describe a historical            |
+| [96m                     [0m | arrangement.                                     |
++-----------------------+--------------------------------------------------+
 
 [1;93mAmortized insertion[0m
 
@@ -227,23 +216,23 @@ Generic programming has acquired additional paperwork.
 
 [1;93mIV. Linked Lists: Distributed Residential Infrastructure[0m
 
-[96mStructure[0m
-  Description
-[96mSingly linked list[0m
-  Everyone knows who comes next.
-[96mDoubly linked list[0m
-  Everyone also knows who came before.
-[96mCircular list[0m
-  The organizational chart has no terminal department.
-[96mIntrusive list[0m
-  The employees contain their own organizational paperwork.
-[96mXOR linked list[0m
-  Two relationships have been compressed into one numerical arrangement, at
-  considerable portability expense.
-[96mSkip list[0m
-  Certain employees have been granted express transportation privileges.
-[96mUnrolled linked list[0m
-  Linked lists have acknowledged the existence of cache lines.
++----------------------+---------------------------------------------------+
+| [1;93mStructure           [0m | [1;93mDescription                                      [0m |
++----------------------+---------------------------------------------------+
+| [96mSingly linked list  [0m | Everyone knows who comes next.                    |
+| [96mDoubly linked list  [0m | Everyone also knows who came before.              |
+| [96mCircular list       [0m | The organizational chart has no terminal          |
+| [96m                    [0m | department.                                       |
+| [96mIntrusive list      [0m | The employees contain their own organizational    |
+| [96m                    [0m | paperwork.                                        |
+| [96mXOR linked list     [0m | Two relationships have been compressed into one   |
+| [96m                    [0m | numerical arrangement, at considerable            |
+| [96m                    [0m | portability expense.                              |
+| [96mSkip list           [0m | Certain employees have been granted express       |
+| [96m                    [0m | transportation privileges.                        |
+| [96mUnrolled linked list[0m | Linked lists have acknowledged the existence of   |
+| [96m                    [0m | cache lines.                                      |
++----------------------+---------------------------------------------------+
 
 [1;93mThe theoretical argument[0m
 
@@ -285,22 +274,20 @@ Competitive programmers approve.
 
 [1;93mV. Stacks, Queues, and Deques: Administrative Scheduling[0m
 
-[96mStructure[0m
-  Description
-[96mStack[0m
-  Last in, first out. Your oldest problems remain underneath the new ones.
-[96mQueue[0m
-  First in, first out. Bureaucratically fair.
-[96mDeque[0m
-  Both ends have accepted responsibility.
-[96mCircular buffer[0m
-  The storage has become reusable through modular arithmetic.
-[96mMonotonic stack[0m
-  Inferior historical candidates have been dismissed.
-[96mMonotonic deque[0m
-  Inferior candidates and expired candidates have both been dismissed.
-[96mPriority queue[0m
-  Arrival order has been overruled by importance.
++-----------------+--------------------------------------------------------+
+| [1;93mStructure      [0m | [1;93mDescription                                           [0m |
++-----------------+--------------------------------------------------------+
+| [96mStack          [0m | Last in, first out. Your oldest problems remain        |
+| [96m               [0m | underneath the new ones.                               |
+| [96mQueue          [0m | First in, first out. Bureaucratically fair.            |
+| [96mDeque          [0m | Both ends have accepted responsibility.                |
+| [96mCircular buffer[0m | The storage has become reusable through modular        |
+| [96m               [0m | arithmetic.                                            |
+| [96mMonotonic stack[0m | Inferior historical candidates have been dismissed.    |
+| [96mMonotonic deque[0m | Inferior candidates and expired candidates have both   |
+| [96m               [0m | been dismissed.                                        |
+| [96mPriority queue [0m | Arrival order has been overruled by importance.        |
++-----------------+--------------------------------------------------------+
 
 [1;93mSliding-window maximum[0m
 
@@ -342,28 +329,25 @@ The tree has become a stack-overflow generator.
 
 [1;93mVI. Heaps: Management by Numerical Importance[0m
 
-[96mHeap[0m
-  Description
-[96mBinary heap[0m
-  Management occupies the root of a nearly complete binary hierarchy.
-[96md-ary heap[0m
-  Management has acquired additional direct reports.
-[96mBinomial heap[0m
-  Several organizational hierarchies have agreed to merge according to
-  binary arithmetic.
-[96mFibonacci heap[0m
-  Expensive responsibilities have been deferred with sophisticated amortized
-  guarantees.
-[96mPairing heap[0m
-  A comparatively straightforward hierarchy with substantial theoretical
-  intrigue.
-[96mLeftist heap[0m
-  One side of the organization has been deliberately kept short.
-[96mSkew heap[0m
-  The organization restructures itself without maintaining explicit balance
-  paperwork.
-[96mRadix heap[0m
-  Integer priorities have satisfied additional monotonicity requirements.
++----------------+---------------------------------------------------------+
+| [1;93mHeap          [0m | [1;93mDescription                                            [0m |
++----------------+---------------------------------------------------------+
+| [96mBinary heap   [0m | Management occupies the root of a nearly complete       |
+| [96m              [0m | binary hierarchy.                                       |
+| [96md-ary heap    [0m | Management has acquired additional direct reports.      |
+| [96mBinomial heap [0m | Several organizational hierarchies have agreed to merge |
+| [96m              [0m | according to binary arithmetic.                         |
+| [96mFibonacci heap[0m | Expensive responsibilities have been deferred with      |
+| [96m              [0m | sophisticated amortized guarantees.                     |
+| [96mPairing heap  [0m | A comparatively straightforward hierarchy with          |
+| [96m              [0m | substantial theoretical intrigue.                       |
+| [96mLeftist heap  [0m | One side of the organization has been deliberately kept |
+| [96m              [0m | short.                                                  |
+| [96mSkew heap     [0m | The organization restructures itself without            |
+| [96m              [0m | maintaining explicit balance paperwork.                 |
+| [96mRadix heap    [0m | Integer priorities have satisfied additional            |
+| [96m              [0m | monotonicity requirements.                              |
++----------------+---------------------------------------------------------+
 
 [1;93mThe standard priority queue[0m
 
@@ -432,36 +416,33 @@ Under appropriate assumptions, operations can take expected constant time.
 
 Those assumptions are doing considerable work.
 
-[96mConcept[0m
-  Description
-[96mHash function[0m
-  Your identity has been converted into a number.
-[96mCollision[0m
-  Two distinct individuals have received the same administrative identifier.
-[96mBucket[0m
-  Several individuals may share accommodation.
-[96mSeparate chaining[0m
-  Collisions have been organized into secondary collections.
-[96mOpen addressing[0m
-  Your intended accommodation is occupied. Find another.
-[96mLinear probing[0m
-  Investigate the neighboring accommodation.
-[96mQuadratic probing[0m
-  Investigate neighbors according to a more ambitious mathematical schedule.
-[96mDouble hashing[0m
-  Your relocation strategy has acquired another hash function.
-[96mRobin Hood hashing[0m
-  Entries with long probe distances may displace more fortunate entries.
-[96mCuckoo hashing[0m
-  An existing resident may be relocated to accommodate a new arrival.
-[96mSwiss table[0m
-  Metadata has been organized for efficient group-based inspection.
-[96mLoad factor[0m
-  How crowded has the institution become?
-[96mRehashing[0m
-  Everyone has received a new address.
-[96mTombstone[0m
-  A former resident must remain administratively visible.
++--------------------+-----------------------------------------------------+
+| [1;93mConcept           [0m | [1;93mDescription                                        [0m |
++--------------------+-----------------------------------------------------+
+| [96mHash function     [0m | Your identity has been converted into a number.     |
+| [96mCollision         [0m | Two distinct individuals have received the same     |
+| [96m                  [0m | administrative identifier.                          |
+| [96mBucket            [0m | Several individuals may share accommodation.        |
+| [96mSeparate chaining [0m | Collisions have been organized into secondary       |
+| [96m                  [0m | collections.                                        |
+| [96mOpen addressing   [0m | Your intended accommodation is occupied. Find       |
+| [96m                  [0m | another.                                            |
+| [96mLinear probing    [0m | Investigate the neighboring accommodation.          |
+| [96mQuadratic probing [0m | Investigate neighbors according to a more ambitious |
+| [96m                  [0m | mathematical schedule.                              |
+| [96mDouble hashing    [0m | Your relocation strategy has acquired another hash  |
+| [96m                  [0m | function.                                           |
+| [96mRobin Hood hashing[0m | Entries with long probe distances may displace more |
+| [96m                  [0m | fortunate entries.                                  |
+| [96mCuckoo hashing    [0m | An existing resident may be relocated to            |
+| [96m                  [0m | accommodate a new arrival.                          |
+| [96mSwiss table       [0m | Metadata has been organized for efficient           |
+| [96m                  [0m | group-based inspection.                             |
+| [96mLoad factor       [0m | How crowded has the institution become?             |
+| [96mRehashing         [0m | Everyone has received a new address.                |
+| [96mTombstone         [0m | A former resident must remain administratively      |
+| [96m                  [0m | visible.                                            |
++--------------------+-----------------------------------------------------+
 
 [1;93mCompetitive programming hashing[0m
 
@@ -513,30 +494,29 @@ Without balancing, it can become a linked list with additional pointers.
 Balanced trees prevent this organizational collapse through structural
 constraints or adaptive restructuring.
 
-[96mTree[0m
-  Description
-[96mOrdinary BST[0m
-  The organization depends heavily on historical hiring order.
-[96mAVL tree[0m
-  Height differences have been placed under strict regulation.
-[96mRed-black tree[0m
-  Organizational stability has been encoded using two colors.
-[96mAA tree[0m
-  Red-black balancing has undergone simplification.
-[96mTreap[0m
-  The organization has delegated management selection to probability.
-[96mSplay tree[0m
-  Frequently accessed employees are repeatedly promoted.
-[96mScapegoat tree[0m
-  An imbalanced subtree has been identified as responsible for
-  organizational failure.
-[96mWeight-balanced tree[0m
-  Subtree populations determine acceptable structural arrangements.
-[96mB-tree[0m
-  Management has acquired many direct reports to reduce expensive storage
-  accesses.
-[96mB+ tree[0m
-  Actual records have largely been relocated to the leaves.
++----------------------+---------------------------------------------------+
+| [1;93mTree                [0m | [1;93mDescription                                      [0m |
++----------------------+---------------------------------------------------+
+| [96mOrdinary BST        [0m | The organization depends heavily on historical    |
+| [96m                    [0m | hiring order.                                     |
+| [96mAVL tree            [0m | Height differences have been placed under strict  |
+| [96m                    [0m | regulation.                                       |
+| [96mRed-black tree      [0m | Organizational stability has been encoded using   |
+| [96m                    [0m | two colors.                                       |
+| [96mAA tree             [0m | Red-black balancing has undergone simplification. |
+| [96mTreap               [0m | The organization has delegated management         |
+| [96m                    [0m | selection to probability.                         |
+| [96mSplay tree          [0m | Frequently accessed employees are repeatedly      |
+| [96m                    [0m | promoted.                                         |
+| [96mScapegoat tree      [0m | An imbalanced subtree has been identified as      |
+| [96m                    [0m | responsible for organizational failure.           |
+| [96mWeight-balanced tree[0m | Subtree populations determine acceptable          |
+| [96m                    [0m | structural arrangements.                          |
+| [96mB-tree              [0m | Management has acquired many direct reports to    |
+| [96m                    [0m | reduce expensive storage accesses.                |
+| [96mB+ tree             [0m | Actual records have largely been relocated to the |
+| [96m                    [0m | leaves.                                           |
++----------------------+---------------------------------------------------+
 
 [1;93mRotations[0m
 
@@ -664,23 +644,21 @@ of storing explicit search keys.
 
 It supports sequence operations that ordinary arrays perform inefficiently.
 
-[96mOperation[0m
-  Description
-[96mInsert at position[0m
-  A new resident may arrive anywhere.
-[96mErase range[0m
-  A portion of the population has been dismissed.
-[96mSplit by rank[0m
-  Divide the sequence according to numerical position.
-[96mConcatenate[0m
-  Two sequences have established a joint administration.
-[96mRange reversal[0m
-  The local organizational hierarchy has been reflected.
-[96mRange aggregate[0m
-  The subtree maintains statistical records.
-[96mCut and paste[0m
-  A contiguous region has been relocated without moving every element
-  individually.
++--------------------+-----------------------------------------------------+
+| [1;93mOperation         [0m | [1;93mDescription                                        [0m |
++--------------------+-----------------------------------------------------+
+| [96mInsert at position[0m | A new resident may arrive anywhere.                 |
+| [96mErase range       [0m | A portion of the population has been dismissed.     |
+| [96mSplit by rank     [0m | Divide the sequence according to numerical          |
+| [96m                  [0m | position.                                           |
+| [96mConcatenate       [0m | Two sequences have established a joint              |
+| [96m                  [0m | administration.                                     |
+| [96mRange reversal    [0m | The local organizational hierarchy has been         |
+| [96m                  [0m | reflected.                                          |
+| [96mRange aggregate   [0m | The subtree maintains statistical records.          |
+| [96mCut and paste     [0m | A contiguous region has been relocated without      |
+| [96m                  [0m | moving every element individually.                  |
++--------------------+-----------------------------------------------------+
 
 [1;93mImplicit split[0m
 
@@ -768,16 +746,14 @@ trees.
   int x=*s.find_by_order(1); // 20
   int k=s.order_of_key(25);  // 2
 
-[96mOperation[0m
-  Description
-[96mfind_by_order(k)[0m
-  Locate the employee with zero-indexed rank k.
-[96morder_of_key(x)[0m
-  Count the employees strictly below x.
-[96minsert[0m
-  Introduce a new employee.
-[96merase[0m
-  Dismiss an existing employee.
++------------------+-----------------------------------------------+
+| [1;93mOperation       [0m | [1;93mDescription                                  [0m |
++------------------+-----------------------------------------------+
+| [96mfind_by_order(k)[0m | Locate the employee with zero-indexed rank k. |
+| [96morder_of_key(x) [0m | Count the employees strictly below x.         |
+| [96minsert          [0m | Introduce a new employee.                     |
+| [96merase           [0m | Dismiss an existing employee.                 |
++------------------+-----------------------------------------------+
 
 Check the rank before dereferencing find_by_order.
 
@@ -955,26 +931,19 @@ bitwise expressions.
 A generic segment tree requires an associative combining operation and an
 identity element.
 
-[96mOperation[0m
-  Identity
-[96mSum[0m
-  0
-[96mProduct[0m
-  1
-[96mMinimum[0m
-  Positive infinity
-[96mMaximum[0m
-  Negative infinity
-[96mXOR[0m
-  0
-[96mGCD[0m
-  0
-[96mString concatenation[0m
-  Empty string
-[96mMatrix multiplication[0m
-  Identity matrix
-[96mFunction composition[0m
-  Identity function
++-----------------------+-------------------+
+| [1;93mOperation            [0m | [1;93mIdentity         [0m |
++-----------------------+-------------------+
+| [96mSum                  [0m | 0                 |
+| [96mProduct              [0m | 1                 |
+| [96mMinimum              [0m | Positive infinity |
+| [96mMaximum              [0m | Negative infinity |
+| [96mXOR                  [0m | 0                 |
+| [96mGCD                  [0m | 0                 |
+| [96mString concatenation [0m | Empty string      |
+| [96mMatrix multiplication[0m | Identity matrix   |
+| [96mFunction composition [0m | Identity function |
++-----------------------+-------------------+
 
 The segment tree does not require commutativity.
 
@@ -1100,22 +1069,20 @@ The descendants receive their instructions only when required.
 
 [1;93mThe lazy propagation vocabulary[0m
 
-[96mConcept[0m
-  Description
-[96mapply[0m
-  Record the consequences of an instruction.
-[96mpush[0m
-  Inform the subordinates about previously deferred instructions.
-[96mpull[0m
-  Recalculate management's statistics from subordinate reports.
-[96mLazy tag[0m
-  Outstanding administrative obligations.
-[96mTag composition[0m
-  Several outstanding obligations have been consolidated.
-[96mIdentity tag[0m
-  No outstanding obligations.
-[96mSegment length[0m
-  The number of residents affected by the instruction.
++-----------------+--------------------------------------------------------+
+| [1;93mConcept        [0m | [1;93mDescription                                           [0m |
++-----------------+--------------------------------------------------------+
+| [96mapply          [0m | Record the consequences of an instruction.             |
+| [96mpush           [0m | Inform the subordinates about previously deferred      |
+| [96m               [0m | instructions.                                          |
+| [96mpull           [0m | Recalculate management's statistics from subordinate   |
+| [96m               [0m | reports.                                               |
+| [96mLazy tag       [0m | Outstanding administrative obligations.                |
+| [96mTag composition[0m | Several outstanding obligations have been              |
+| [96m               [0m | consolidated.                                          |
+| [96mIdentity tag   [0m | No outstanding obligations.                            |
+| [96mSegment length [0m | The number of residents affected by the instruction.   |
++-----------------+--------------------------------------------------------+
 
 [1;93mThe generic lazy segment tree[0m
 
@@ -1445,20 +1412,19 @@ Square-root decomposition partitions an array into blocks of approximately
 Many operations can then process complete blocks efficiently while handling
 boundary elements individually.
 
-[96mConcept[0m
-  Description
-[96mBlock[0m
-  A geographically manageable portion of the population.
-[96mBlock aggregate[0m
-  Statistical information about the population.
-[96mBoundary block[0m
-  Unfortunately, individual inspection is required.
-[96mBlock lazy tag[0m
-  An instruction applies to everyone in this neighborhood.
-[96mRebuild[0m
-  The neighborhood's records have become outdated.
-[96mTuned block size[0m
-  The theoretical optimum has encountered actual hardware.
++------------------+-------------------------------------------------------+
+| [1;93mConcept         [0m | [1;93mDescription                                          [0m |
++------------------+-------------------------------------------------------+
+| [96mBlock           [0m | A geographically manageable portion of the            |
+| [96m                [0m | population.                                           |
+| [96mBlock aggregate [0m | Statistical information about the population.         |
+| [96mBoundary block  [0m | Unfortunately, individual inspection is required.     |
+| [96mBlock lazy tag  [0m | An instruction applies to everyone in this            |
+| [96m                [0m | neighborhood.                                         |
+| [96mRebuild         [0m | The neighborhood's records have become outdated.      |
+| [96mTuned block size[0m | The theoretical optimum has encountered actual        |
+| [96m                [0m | hardware.                                             |
++------------------+-------------------------------------------------------+
 
 [1;93mRange sum with point assignment[0m
 
@@ -1507,22 +1473,21 @@ The benchmark may have opinions.
 Persistence allows access to historical versions of a data structure after
 modifications.
 
-[96mType[0m
-  Description
-[96mPartial persistence[0m
-  Read the past. Modify only the present.
-[96mFull persistence[0m
-  Modify the past and establish alternate timelines.
-[96mConfluent persistence[0m
-  Historical timelines may be combined under supported operations.
-[96mPath copying[0m
-  Duplicate only the organizational records affected by a change.
-[96mStructural sharing[0m
-  Unchanged historical material remains shared.
-[96mFat nodes[0m
-  A node retains several historical values.
-[96mVersion root[0m
-  An entire historical arrangement has acquired a handle.
++-----------------------+--------------------------------------------------+
+| [1;93mType                 [0m | [1;93mDescription                                     [0m |
++-----------------------+--------------------------------------------------+
+| [96mPartial persistence  [0m | Read the past. Modify only the present.          |
+| [96mFull persistence     [0m | Modify the past and establish alternate          |
+| [96m                     [0m | timelines.                                       |
+| [96mConfluent persistence[0m | Historical timelines may be combined under       |
+| [96m                     [0m | supported operations.                            |
+| [96mPath copying         [0m | Duplicate only the organizational records        |
+| [96m                     [0m | affected by a change.                            |
+| [96mStructural sharing   [0m | Unchanged historical material remains shared.    |
+| [96mFat nodes            [0m | A node retains several historical values.        |
+| [96mVersion root         [0m | An entire historical arrangement has acquired a  |
+| [96m                     [0m | handle.                                          |
++-----------------------+--------------------------------------------------+
 
 The programmer updates one element.
 
@@ -1727,19 +1692,18 @@ range queries.
 
 It supports operations such as:
 
-[96mOperation[0m
-  Description
-[96mRange kth[0m
-  Identify the employee with a particular numerical rank inside a
-  neighborhood.
-[96mRange count[0m
-  Count residents satisfying a value restriction.
-[96mRank[0m
-  How many occurrences of this value precede this position?
-[96mQuantile[0m
-  Determine the relevant statistical boundary.
-[96mRange frequency[0m
-  How often does this value appear in this geographical interval?
++-----------------+--------------------------------------------------------+
+| [1;93mOperation      [0m | [1;93mDescription                                           [0m |
++-----------------+--------------------------------------------------------+
+| [96mRange kth      [0m | Identify the employee with a particular numerical rank |
+| [96m               [0m | inside a neighborhood.                                 |
+| [96mRange count    [0m | Count residents satisfying a value restriction.        |
+| [96mRank           [0m | How many occurrences of this value precede this        |
+| [96m               [0m | position?                                              |
+| [96mQuantile       [0m | Determine the relevant statistical boundary.           |
+| [96mRange frequency[0m | How often does this value appear in this geographical  |
+| [96m               [0m | interval?                                              |
++-----------------+--------------------------------------------------------+
 
 The segment tree ordinarily partitions positions.
 
@@ -1810,24 +1774,19 @@ The wavelet tree has reconsidered its physical accommodation.
 
 [1;93mPersistent segment tree versus wavelet tree[0m
 
-[96mConcern[0m
-  Persistent segment tree
-  Wavelet tree/matrix
-[96mPrimary organization[0m
-  Historical frequency distributions
-  Hierarchical value partitions
-[96mStatic range kth[0m
-  Supported
-  Supported
-[96mVersioned updates[0m
-  Natural with path copying
-  Requires more specialized machinery
-[96mCompact static representation[0m
-  Often relatively node-heavy
-  Can be highly compact
-[96mConceptual appeal[0m
-  Alternate timelines
-  Numerical geography
++------------------------+------------------------+------------------------+
+| [1;93mConcern               [0m | [1;93mPersistent segment    [0m | [1;93mWavelet tree/matrix   [0m |
+| [1;93m                      [0m | [1;93mtree                  [0m | [1;93m                      [0m |
++------------------------+------------------------+------------------------+
+| [96mPrimary organization  [0m | Historical frequency   | Hierarchical value     |
+| [96m                      [0m | distributions          | partitions             |
+| [96mStatic range kth      [0m | Supported              | Supported              |
+| [96mVersioned updates     [0m | Natural with path      | Requires more          |
+| [96m                      [0m | copying                | specialized machinery  |
+| [96mCompact static        [0m | Often relatively       | Can be highly compact  |
+| [96mrepresentation        [0m | node-heavy             |                        |
+| [96mConceptual appeal     [0m | Alternate timelines    | Numerical geography    |
++------------------------+------------------------+------------------------+
 
 Both can solve the same familiar static range-order-statistics problem.
 
@@ -1971,18 +1930,17 @@ Under these assumptions, operations take amortized O(1).
 
 [1;93mThe alternatives[0m
 
-[96mSituation[0m
-  Suitable approach
-[96mMonotone slopes and queries[0m
-  Deque hull
-[96mMonotone slopes, arbitrary queries[0m
-  Hull with binary search
-[96mArbitrary insertion order[0m
-  Dynamic line container or Li Chao tree
-[96mKnown discrete query coordinates[0m
-  Coordinate-compressed Li Chao tree
-[96mSegment-restricted lines[0m
-  Li Chao tree with interval insertion
++------------------------------------+-------------------------------------+
+| [1;93mSituation                         [0m | [1;93mSuitable approach                  [0m |
++------------------------------------+-------------------------------------+
+| [96mMonotone slopes and queries       [0m | Deque hull                          |
+| [96mMonotone slopes, arbitrary queries[0m | Hull with binary search             |
+| [96mArbitrary insertion order         [0m | Dynamic line container or Li Chao   |
+| [96m                                  [0m | tree                                |
+| [96mKnown discrete query coordinates  [0m | Coordinate-compressed Li Chao tree  |
+| [96mSegment-restricted lines          [0m | Li Chao tree with interval          |
+| [96m                                  [0m | insertion                           |
++------------------------------------+-------------------------------------+
 
 The programmer has discovered a quadratic recurrence.
 
@@ -1998,20 +1956,22 @@ Each transition consumes a symbol.
 
 Common prefixes share structural representation.
 
-[96mStructure[0m
-  Description
-[96mOrdinary trie[0m
-  Your identity has been investigated one character at a time.
-[96mBinary trie[0m
-  Your identity has been investigated one bit at a time.
-[96mRadix tree[0m
-  Several consecutive administrative transitions have been consolidated.
-[96mPatricia trie[0m
-  The organization has eliminated unnecessary branching paperwork.
-[96mTernary search trie[0m
-  Character transitions have acquired comparison-based alternatives.
-[96mAho–Corasick automaton[0m
-  The trie has learned where to continue after disappointment.
++------------------------+-------------------------------------------------+
+| [1;93mStructure             [0m | [1;93mDescription                                    [0m |
++------------------------+-------------------------------------------------+
+| [96mOrdinary trie         [0m | Your identity has been investigated one         |
+| [96m                      [0m | character at a time.                            |
+| [96mBinary trie           [0m | Your identity has been investigated one bit at  |
+| [96m                      [0m | a time.                                         |
+| [96mRadix tree            [0m | Several consecutive administrative transitions  |
+| [96m                      [0m | have been consolidated.                         |
+| [96mPatricia trie         [0m | The organization has eliminated unnecessary     |
+| [96m                      [0m | branching paperwork.                            |
+| [96mTernary search trie   [0m | Character transitions have acquired             |
+| [96m                      [0m | comparison-based alternatives.                  |
+| [96mAho–Corasick automaton[0m | The trie has learned where to continue after    |
+| [96m                      [0m | disappointment.                                 |
++------------------------+-------------------------------------------------+
 
 [1;93mBinary XOR trie[0m
 
@@ -2073,24 +2033,25 @@ Their organizational paperwork was not.
 
 [1;93mXXV. Suffix Structures: Text with Excessive Historical Documentation[0m
 
-[96mStructure[0m
-  Description
-[96mSuffix array[0m
-  Every suffix has received a lexicographic rank.
-[96mLCP array[0m
-  Adjacent suffixes have documented their shared history.
-[96mSuffix tree[0m
-  All suffixes have been compressed into a branching institution.
-[96mSuffix automaton[0m
-  Substrings with equivalent ending-position behavior have been grouped.
-[96mEertree[0m
-  Palindromes have established an independent administrative graph.
-[96mFM-index[0m
-  Your text has been compressed without surrendering all search
-  capabilities.
-[96mBurrows–Wheeler transform[0m
-  Text has been rearranged to make its redundancies more administratively
-  convenient.
++---------------------------+----------------------------------------------+
+| [1;93mStructure                [0m | [1;93mDescription                                 [0m |
++---------------------------+----------------------------------------------+
+| [96mSuffix array             [0m | Every suffix has received a lexicographic    |
+| [96m                         [0m | rank.                                        |
+| [96mLCP array                [0m | Adjacent suffixes have documented their      |
+| [96m                         [0m | shared history.                              |
+| [96mSuffix tree              [0m | All suffixes have been compressed into a     |
+| [96m                         [0m | branching institution.                       |
+| [96mSuffix automaton         [0m | Substrings with equivalent ending-position   |
+| [96m                         [0m | behavior have been grouped.                  |
+| [96mEertree                  [0m | Palindromes have established an independent  |
+| [96m                         [0m | administrative graph.                        |
+| [96mFM-index                 [0m | Your text has been compressed without        |
+| [96m                         [0m | surrendering all search capabilities.        |
+| [96mBurrows–Wheeler transform[0m | Text has been rearranged to make its         |
+| [96m                         [0m | redundancies more administratively           |
+| [96m                         [0m | convenient.                                  |
++---------------------------+----------------------------------------------+
 
 [1;93mSuffix automaton extension[0m
 
@@ -2268,15 +2229,15 @@ color invariant.
 Instead, its amortized analysis establishes logarithmic operation costs over
 sequences of operations.
 
-[96mRotation[0m
-  Description
-[96mZig[0m
-  The employee's manager is already the root. Promote once.
-[96mZig-zig[0m
-  Employee and manager occupy corresponding sides of the hierarchy.
-  Restructure twice.
-[96mZig-zag[0m
-  Employee and manager occupy opposing sides. Restructure accordingly.
++----------+---------------------------------------------------------------+
+| [1;93mRotation[0m | [1;93mDescription                                                  [0m |
++----------+---------------------------------------------------------------+
+| [96mZig     [0m | The employee's manager is already the root. Promote once.     |
+| [96mZig-zig [0m | Employee and manager occupy corresponding sides of the        |
+| [96m        [0m | hierarchy. Restructure twice.                                 |
+| [96mZig-zag [0m | Employee and manager occupy opposing sides. Restructure       |
+| [96m        [0m | accordingly.                                                  |
++----------+---------------------------------------------------------------+
 
 [1;93mThe central idea[0m
 
@@ -2317,28 +2278,24 @@ This is an important distinction.
 
 It is also the source of considerable suffering.
 
-[96mOperation[0m
-  Description
-[96maccess(x)[0m
-  Rearrange preferred paths so the represented root-to-x path becomes
-  accessible.
-[96mmakeroot(x)[0m
-  The organization has appointed a new root.
-[96mfindroot(x)[0m
-  Identify the current ultimate administrative superior.
-[96mlink(x,y)[0m
-  Establish a relationship between separate organizations.
-[96mcut(x,y)[0m
-  Dissolve an existing direct relationship.
-[96msplit(x,y)[0m
-  Expose the represented path between two employees.
-[96mAuxiliary root[0m
-  A root in the splay representation, not necessarily the represented
-  forest.
-[96mPreferred edge[0m
-  A relationship currently selected for special representation.
-[96mVirtual child[0m
-  A represented-tree child outside the current preferred path.
++----------------+---------------------------------------------------------+
+| [1;93mOperation     [0m | [1;93mDescription                                            [0m |
++----------------+---------------------------------------------------------+
+| [96maccess(x)     [0m | Rearrange preferred paths so the represented root-to-x  |
+| [96m              [0m | path becomes accessible.                                |
+| [96mmakeroot(x)   [0m | The organization has appointed a new root.              |
+| [96mfindroot(x)   [0m | Identify the current ultimate administrative superior.  |
+| [96mlink(x,y)     [0m | Establish a relationship between separate               |
+| [96m              [0m | organizations.                                          |
+| [96mcut(x,y)      [0m | Dissolve an existing direct relationship.               |
+| [96msplit(x,y)    [0m | Expose the represented path between two employees.      |
+| [96mAuxiliary root[0m | A root in the splay representation, not necessarily the |
+| [96m              [0m | represented forest.                                     |
+| [96mPreferred edge[0m | A relationship currently selected for special           |
+| [96m              [0m | representation.                                         |
+| [96mVirtual child [0m | A represented-tree child outside the current preferred  |
+| [96m              [0m | path.                                                   |
++----------------+---------------------------------------------------------+
 
 [1;93mCore representation[0m
 
@@ -2578,19 +2535,21 @@ The programmer has no idea which tree to inspect.
 
 [1;93mXXIX. Euler Tour Trees and Top Trees: Alternative Forest Bureaucracies[0m
 
-[96mStructure[0m
-  Description
-[96mEuler tour tree[0m
-  Represent a dynamic tree through a dynamically maintained traversal
-  sequence.
-[96mLink-cut tree[0m
-  Represent preferred paths through auxiliary search trees.
-[96mTop tree[0m
-  Represent a dynamic tree through hierarchically combined clusters with
-  small boundaries.
-[96mDynamic connectivity structure[0m
-  Maintain connectivity despite the general graph's unwillingness to remain
-  a forest.
++--------------------------------+-----------------------------------------+
+| [1;93mStructure                     [0m | [1;93mDescription                            [0m |
++--------------------------------+-----------------------------------------+
+| [96mEuler tour tree               [0m | Represent a dynamic tree through a      |
+| [96m                              [0m | dynamically maintained traversal        |
+| [96m                              [0m | sequence.                               |
+| [96mLink-cut tree                 [0m | Represent preferred paths through       |
+| [96m                              [0m | auxiliary search trees.                 |
+| [96mTop tree                      [0m | Represent a dynamic tree through        |
+| [96m                              [0m | hierarchically combined clusters with   |
+| [96m                              [0m | small boundaries.                       |
+| [96mDynamic connectivity structure[0m | Maintain connectivity despite the       |
+| [96m                              [0m | general graph's unwillingness to remain |
+| [96m                              [0m | a forest.                               |
++--------------------------------+-----------------------------------------+
 
 Euler tour trees are particularly natural for certain component and
 rooted-subtree aggregate problems.
@@ -2620,24 +2579,22 @@ dominate the cost of comparisons inside it.
 B-trees address this through high branching factors and nodes containing
 many keys.
 
-[96mConcept[0m
-  Description
-[96mFanout[0m
-  Management has acquired many direct reports.
-[96mPage[0m
-  A physically meaningful unit of accommodation.
-[96mNode split[0m
-  The department has exceeded its occupancy allowance.
-[96mNode merge[0m
-  Two insufficiently populated departments have been consolidated.
-[96mRedistribution[0m
-  Neighboring departments have exchanged employees.
-[96mB+ tree leaf[0m
-  Actual records have been concentrated at the bottom of the hierarchy.
-[96mLeaf links[0m
-  Adjacent leaf pages have established direct communication.
-[96mRange scan[0m
-  Begin at the appropriate location and visit neighboring records.
++----------------+---------------------------------------------------------+
+| [1;93mConcept       [0m | [1;93mDescription                                            [0m |
++----------------+---------------------------------------------------------+
+| [96mFanout        [0m | Management has acquired many direct reports.            |
+| [96mPage          [0m | A physically meaningful unit of accommodation.          |
+| [96mNode split    [0m | The department has exceeded its occupancy allowance.    |
+| [96mNode merge    [0m | Two insufficiently populated departments have been      |
+| [96m              [0m | consolidated.                                           |
+| [96mRedistribution[0m | Neighboring departments have exchanged employees.       |
+| [96mB+ tree leaf  [0m | Actual records have been concentrated at the bottom of  |
+| [96m              [0m | the hierarchy.                                          |
+| [96mLeaf links    [0m | Adjacent leaf pages have established direct             |
+| [96m              [0m | communication.                                          |
+| [96mRange scan    [0m | Begin at the appropriate location and visit neighboring |
+| [96m              [0m | records.                                                |
++----------------+---------------------------------------------------------+
 
 A B-tree with a branching factor of hundreds can represent enormous
 collections with very few levels.
@@ -2665,29 +2622,28 @@ collections.
 
 It is particularly useful for workloads requiring high write throughput.
 
-[96mConcept[0m
-  Description
-[96mMemtable[0m
-  Recent changes have been retained in memory.
-[96mWrite-ahead log[0m
-  Recent changes have acquired durability paperwork.
-[96mSSTable[0m
-  A sorted collection has been granted immutable storage.
-[96mFlush[0m
-  Memory-resident records have been transferred to persistent accommodation.
-[96mCompaction[0m
-  Several historical collections have been consolidated.
-[96mTombstone[0m
-  A deleted record remains administratively visible until appropriate
-  cleanup.
-[96mBloom filter[0m
-  This collection probably does not require investigation.
-[96mWrite amplification[0m
-  One logical write has generated several physical writes.
-[96mRead amplification[0m
-  One logical lookup has required several physical investigations.
-[96mSpace amplification[0m
-  The stored representation has exceeded the logical population.
++---------------------+----------------------------------------------------+
+| [1;93mConcept            [0m | [1;93mDescription                                       [0m |
++---------------------+----------------------------------------------------+
+| [96mMemtable           [0m | Recent changes have been retained in memory.       |
+| [96mWrite-ahead log    [0m | Recent changes have acquired durability paperwork. |
+| [96mSSTable            [0m | A sorted collection has been granted immutable     |
+| [96m                   [0m | storage.                                           |
+| [96mFlush              [0m | Memory-resident records have been transferred to   |
+| [96m                   [0m | persistent accommodation.                          |
+| [96mCompaction         [0m | Several historical collections have been           |
+| [96m                   [0m | consolidated.                                      |
+| [96mTombstone          [0m | A deleted record remains administratively visible  |
+| [96m                   [0m | until appropriate cleanup.                         |
+| [96mBloom filter       [0m | This collection probably does not require          |
+| [96m                   [0m | investigation.                                     |
+| [96mWrite amplification[0m | One logical write has generated several physical   |
+| [96m                   [0m | writes.                                            |
+| [96mRead amplification [0m | One logical lookup has required several physical   |
+| [96m                   [0m | investigations.                                    |
+| [96mSpace amplification[0m | The stored representation has exceeded the logical |
+| [96m                   [0m | population.                                        |
++---------------------+----------------------------------------------------+
 
 The B-tree maintains an organized hierarchy during modifications.
 
@@ -2705,31 +2661,31 @@ Not every application requires exact information.
 Approximate data structures can exchange a controlled degree of uncertainty
 for substantially reduced memory usage or computational cost.
 
-[96mStructure[0m
-  Description
-[96mBloom filter[0m
-  Probably present. Definitely absent.
-[96mCounting Bloom filter[0m
-  Approximate membership with additional deletion paperwork.
-[96mCuckoo filter[0m
-  Approximate membership through compact fingerprints and relocation.
-[96mQuotient filter[0m
-  Hash information has been divided into compact organizational components.
-[96mCount-Min Sketch[0m
-  We have an approximate count, usually with an upward bias.
-[96mCount Sketch[0m
-  Frequency estimation has acquired signed contributions.
-[96mHyperLogLog[0m
-  Attendance has been estimated through unusual hash patterns.
-[96mMinHash[0m
-  Set similarity has been approximated through representative hash values.
-[96mSimHash[0m
-  Similar objects have been assigned approximately similar fingerprints.
-[96mKLL sketch[0m
-  Quantiles have been estimated through compacted statistical records.
-[96mt-digest[0m
-  Quantile estimation has developed particular interest in distribution
-  tails.
++-----------------------+--------------------------------------------------+
+| [1;93mStructure            [0m | [1;93mDescription                                     [0m |
++-----------------------+--------------------------------------------------+
+| [96mBloom filter         [0m | Probably present. Definitely absent.             |
+| [96mCounting Bloom filter[0m | Approximate membership with additional deletion  |
+| [96m                     [0m | paperwork.                                       |
+| [96mCuckoo filter        [0m | Approximate membership through compact           |
+| [96m                     [0m | fingerprints and relocation.                     |
+| [96mQuotient filter      [0m | Hash information has been divided into compact   |
+| [96m                     [0m | organizational components.                       |
+| [96mCount-Min Sketch     [0m | We have an approximate count, usually with an    |
+| [96m                     [0m | upward bias.                                     |
+| [96mCount Sketch         [0m | Frequency estimation has acquired signed         |
+| [96m                     [0m | contributions.                                   |
+| [96mHyperLogLog          [0m | Attendance has been estimated through unusual    |
+| [96m                     [0m | hash patterns.                                   |
+| [96mMinHash              [0m | Set similarity has been approximated through     |
+| [96m                     [0m | representative hash values.                      |
+| [96mSimHash              [0m | Similar objects have been assigned approximately |
+| [96m                     [0m | similar fingerprints.                            |
+| [96mKLL sketch           [0m | Quantiles have been estimated through compacted  |
+| [96m                     [0m | statistical records.                             |
+| [96mt-digest             [0m | Quantile estimation has developed particular     |
+| [96m                     [0m | interest in distribution tails.                  |
++-----------------------+--------------------------------------------------+
 
 [1;93mBloom filter[0m
 
@@ -2798,29 +2754,25 @@ This is not merely ordinary compression.
 
 The compressed representation must remain computationally useful.
 
-[96mConcept[0m
-  Description
-[96mBitvector[0m
-  Boolean information has been granted one bit per position.
-[96mRank[0m
-  Count set bits preceding a position.
-[96mSelect[0m
-  Locate the kth set bit.
-[96mSuccinct tree[0m
-  Tree topology has been compressed while retaining navigational
-  capabilities.
-[96mBalanced parentheses[0m
-  A rooted ordered tree has become punctuation.
-[96mLOUDS[0m
-  Tree structure has been represented through level-order unary degree
-  information.
-[96mElias–Fano[0m
-  Monotone integers have acquired a compact searchable representation.
-[96mRRR[0m
-  Bitvectors have been compressed according to their combinatorial
-  possibilities.
-[96mCompressed suffix array[0m
-  Text indexing has been placed under strict space regulations.
++-------------------------+------------------------------------------------+
+| [1;93mConcept                [0m | [1;93mDescription                                   [0m |
++-------------------------+------------------------------------------------+
+| [96mBitvector              [0m | Boolean information has been granted one bit   |
+| [96m                       [0m | per position.                                  |
+| [96mRank                   [0m | Count set bits preceding a position.           |
+| [96mSelect                 [0m | Locate the kth set bit.                        |
+| [96mSuccinct tree          [0m | Tree topology has been compressed while        |
+| [96m                       [0m | retaining navigational capabilities.           |
+| [96mBalanced parentheses   [0m | A rooted ordered tree has become punctuation.  |
+| [96mLOUDS                  [0m | Tree structure has been represented through    |
+| [96m                       [0m | level-order unary degree information.          |
+| [96mElias–Fano             [0m | Monotone integers have acquired a compact      |
+| [96m                       [0m | searchable representation.                     |
+| [96mRRR                    [0m | Bitvectors have been compressed according to   |
+| [96m                       [0m | their combinatorial possibilities.             |
+| [96mCompressed suffix array[0m | Text indexing has been placed under strict     |
+| [96m                       [0m | space regulations.                             |
++-------------------------+------------------------------------------------+
 
 [1;93mRank over packed bits[0m
 
@@ -2974,28 +2926,22 @@ accommodation limit.
 A substantial collection of data structures can be understood through the
 algebraic properties of their operations.
 
-[96mProperty[0m
-  Meaning
-[96mAssociativity[0m
-  Parenthesization does not change the result.
-[96mCommutativity[0m
-  Order does not change the result.
-[96mIdentity[0m
-  An element leaves other elements unchanged under the operation.
-[96mInverse[0m
-  An element can be algebraically undone.
-[96mIdempotence[0m
-  Combining an element with itself changes nothing.
-[96mDistributivity[0m
-  One operation interacts with another through a particular algebraic law.
-[96mMonoid[0m
-  An associative operation with an identity.
-[96mGroup[0m
-  A monoid in which every element has an inverse.
-[96mAbelian group[0m
-  A group whose operation is also commutative.
-[96mMonoid action[0m
-  Updates act compatibly on another algebraic structure.
++----------------+---------------------------------------------------------+
+| [1;93mProperty      [0m | [1;93mMeaning                                                [0m |
++----------------+---------------------------------------------------------+
+| [96mAssociativity [0m | Parenthesization does not change the result.            |
+| [96mCommutativity [0m | Order does not change the result.                       |
+| [96mIdentity      [0m | An element leaves other elements unchanged under the    |
+| [96m              [0m | operation.                                              |
+| [96mInverse       [0m | An element can be algebraically undone.                 |
+| [96mIdempotence   [0m | Combining an element with itself changes nothing.       |
+| [96mDistributivity[0m | One operation interacts with another through a          |
+| [96m              [0m | particular algebraic law.                               |
+| [96mMonoid        [0m | An associative operation with an identity.              |
+| [96mGroup         [0m | A monoid in which every element has an inverse.         |
+| [96mAbelian group [0m | A group whose operation is also commutative.            |
+| [96mMonoid action [0m | Updates act compatibly on another algebraic structure.  |
++----------------+---------------------------------------------------------+
 
 [1;93mThe range-query implications[0m
 
@@ -3023,50 +2969,41 @@ templates are not interchangeable.
 
 [1;93mXXXVII. Data Structure Selection: An Administrative Decision Matrix[0m
 
-[96mProblem[0m
-  Recurring suspicion
-[96mStatic range sum[0m
-  Prefix sums
-[96mStatic range minimum[0m
-  Sparse table
-[96mStatic associative range aggregate[0m
-  Disjoint sparse table
-[96mPoint addition, range sum[0m
-  Fenwick tree
-[96mPoint assignment, general range aggregate[0m
-  Segment tree
-[96mCompatible range updates and queries[0m
-  Lazy segment tree
-[96mRange chmin/chmax with sums[0m
-  Segment tree beats
-[96mStatic range kth[0m
-  Wavelet matrix or persistent segment tree
-[96mHistorical point updates and queries[0m
-  Persistent segment tree
-[96mOrdered dynamic set with ranks[0m
-  Treap or order-statistics tree
-[96mDynamic sequence reversal and insertion[0m
-  Implicit treap
-[96mInsertion-only connectivity[0m
-  DSU
-[96mOffline connectivity with deletions[0m
-  Rollback DSU and segment tree over time
-[96mStatic tree path queries with updates[0m
-  Heavy-light decomposition
-[96mDynamic forest path queries[0m
-  Link-cut tree
-[96mDynamic forest component information[0m
-  Euler tour tree
-[96mDynamic line insertion and point minimum[0m
-  Li Chao tree
-[96mMonotone line insertion and queries[0m
-  Deque convex hull
-[96mPrefix search[0m
-  Trie
-[96mApproximate membership[0m
-  Bloom filter
-[96mApproximate distinct count[0m
-  HyperLogLog
++------------------------------------+-------------------------------------+
+| [1;93mProblem                           [0m | [1;93mRecurring suspicion                [0m |
++------------------------------------+-------------------------------------+
+| [96mStatic range sum                  [0m | Prefix sums                         |
+| [96mStatic range minimum              [0m | Sparse table                        |
+| [96mStatic associative range aggregate[0m | Disjoint sparse table               |
+| [96mPoint addition, range sum         [0m | Fenwick tree                        |
+| [96mPoint assignment, general range   [0m | Segment tree                        |
+| [96maggregate                         [0m |                                     |
+| [96mCompatible range updates and      [0m | Lazy segment tree                   |
+| [96mqueries                           [0m |                                     |
+| [96mRange chmin/chmax with sums       [0m | Segment tree beats                  |
+| [96mStatic range kth                  [0m | Wavelet matrix or persistent        |
+| [96m                                  [0m | segment tree                        |
+| [96mHistorical point updates and      [0m | Persistent segment tree             |
+| [96mqueries                           [0m |                                     |
+| [96mOrdered dynamic set with ranks    [0m | Treap or order-statistics tree      |
+| [96mDynamic sequence reversal and     [0m | Implicit treap                      |
+| [96minsertion                         [0m |                                     |
+| [96mInsertion-only connectivity       [0m | DSU                                 |
+| [96mOffline connectivity with         [0m | Rollback DSU and segment tree over  |
+| [96mdeletions                         [0m | time                                |
+| [96mStatic tree path queries with     [0m | Heavy-light decomposition           |
+| [96mupdates                           [0m |                                     |
+| [96mDynamic forest path queries       [0m | Link-cut tree                       |
+| [96mDynamic forest component          [0m | Euler tour tree                     |
+| [96minformation                       [0m |                                     |
+| [96mDynamic line insertion and point  [0m | Li Chao tree                        |
+| [96mminimum                           [0m |                                     |
+| [96mMonotone line insertion and       [0m | Deque convex hull                   |
+| [96mqueries                           [0m |                                     |
+| [96mPrefix search                     [0m | Trie                                |
+| [96mApproximate membership            [0m | Bloom filter                        |
+| [96mApproximate distinct count        [0m | HyperLogLog                         |
++------------------------------------+-------------------------------------+
 
 [1;93mThe dangerous question[0m
 
@@ -3090,33 +3027,29 @@ The question has acquired prerequisites.
 
 [1;93mXXXVIII. Practical Complexity: The Processor Has Opinions[0m
 
-[96mImplementation property[0m
-  Description
-[96mCache locality[0m
-  Related records should live near one another.
-[96mPointer chasing[0m
-  The next memory address cannot be determined until the previous access
-  completes.
-[96mBranch prediction[0m
-  The processor has developed statistical expectations about your control
-  flow.
-[96mAllocation overhead[0m
-  Creating organizational records has its own cost.
-[96mFalse sharing[0m
-  Independent threads have acquired conflicting responsibilities within one
-  cache line.
-[96mAlignment[0m
-  Memory objects have been placed according to hardware accommodation
-  requirements.
-[96mPadding[0m
-  The compiler has reserved additional space between fields.
-[96mMemory bandwidth[0m
-  The rate of physical data movement is limiting the computation.
-[96mTLB pressure[0m
-  Virtual address translation has exceeded its comfortable working set.
-[96mSIMD[0m
-  Several operations have been consolidated into one instruction-level
-  arrangement.
++-------------------------+------------------------------------------------+
+| [1;93mImplementation property[0m | [1;93mDescription                                   [0m |
++-------------------------+------------------------------------------------+
+| [96mCache locality         [0m | Related records should live near one another.  |
+| [96mPointer chasing        [0m | The next memory address cannot be determined   |
+| [96m                       [0m | until the previous access completes.           |
+| [96mBranch prediction      [0m | The processor has developed statistical        |
+| [96m                       [0m | expectations about your control flow.          |
+| [96mAllocation overhead    [0m | Creating organizational records has its own    |
+| [96m                       [0m | cost.                                          |
+| [96mFalse sharing          [0m | Independent threads have acquired conflicting  |
+| [96m                       [0m | responsibilities within one cache line.        |
+| [96mAlignment              [0m | Memory objects have been placed according to   |
+| [96m                       [0m | hardware accommodation requirements.           |
+| [96mPadding                [0m | The compiler has reserved additional space     |
+| [96m                       [0m | between fields.                                |
+| [96mMemory bandwidth       [0m | The rate of physical data movement is limiting |
+| [96m                       [0m | the computation.                               |
+| [96mTLB pressure           [0m | Virtual address translation has exceeded its   |
+| [96m                       [0m | comfortable working set.                       |
+| [96mSIMD                   [0m | Several operations have been consolidated into |
+| [96m                       [0m | one instruction-level arrangement.             |
++-------------------------+------------------------------------------------+
 
 [1;93mThe node-size incident[0m
 
@@ -3152,46 +3085,49 @@ The compiler installment would like credit.
 
 [1;93mXXXIX. Data Structure Failure Modes[0m
 
-[96mFailure[0m
-  Description
-[96mInvalid iterator[0m
-  Your directions describe a previous organizational arrangement.
-[96mDangling pointer[0m
-  The resident has left, but their address remains in circulation.
-[96mIncorrect identity element[0m
-  The supposedly neutral participant has influenced the result.
-[96mNonassociative combine[0m
-  The answer depends on how management divides the work.
-[96mIncorrect tag composition[0m
-  Administrative instructions have been applied in the wrong historical
-  order.
-[96mMissing push[0m
-  Subordinates have not received their outstanding instructions.
-[96mMissing pull[0m
-  Management's statistics are outdated.
-[96mInvalid treap merge[0m
-  The two populations do not satisfy the required ordering arrangement.
-[96mIncorrect subtree size[0m
-  Rank calculations have become geographically inaccurate.
-[96mForgotten sentinel[0m
-  A nonexistent employee has acquired computational responsibilities.
-[96mPath compression in rollback DSU[0m
-  Historical modifications were made without retaining sufficient paperwork.
-[96mInvalid PBDS comparator[0m
-  The organization has adopted an inconsistent ordering constitution.
-[96mIncorrect persistent update[0m
-  A historical universe has been modified accidentally.
-[96mMemory pool overflow[0m
-  The institution has exceeded its declared capacity.
-[96mIncorrect LCT root test[0m
-  The auxiliary hierarchy has been mistaken for the represented hierarchy.
-[96mIncorrect lazy reversal[0m
-  The organizational orientation is historically inaccurate.
-[96mInvalid beats condition[0m
-  The update has been applied to a population whose distribution was
-  insufficiently understood.
-[96mOverflow in line evaluation[0m
-  Geometry has exceeded its numerical accommodation.
++----------------------------------+---------------------------------------+
+| [1;93mFailure                         [0m | [1;93mDescription                          [0m |
++----------------------------------+---------------------------------------+
+| [96mInvalid iterator                [0m | Your directions describe a previous   |
+| [96m                                [0m | organizational arrangement.           |
+| [96mDangling pointer                [0m | The resident has left, but their      |
+| [96m                                [0m | address remains in circulation.       |
+| [96mIncorrect identity element      [0m | The supposedly neutral participant    |
+| [96m                                [0m | has influenced the result.            |
+| [96mNonassociative combine          [0m | The answer depends on how management  |
+| [96m                                [0m | divides the work.                     |
+| [96mIncorrect tag composition       [0m | Administrative instructions have been |
+| [96m                                [0m | applied in the wrong historical       |
+| [96m                                [0m | order.                                |
+| [96mMissing push                    [0m | Subordinates have not received their  |
+| [96m                                [0m | outstanding instructions.             |
+| [96mMissing pull                    [0m | Management's statistics are outdated. |
+| [96mInvalid treap merge             [0m | The two populations do not satisfy    |
+| [96m                                [0m | the required ordering arrangement.    |
+| [96mIncorrect subtree size          [0m | Rank calculations have become         |
+| [96m                                [0m | geographically inaccurate.            |
+| [96mForgotten sentinel              [0m | A nonexistent employee has acquired   |
+| [96m                                [0m | computational responsibilities.       |
+| [96mPath compression in rollback DSU[0m | Historical modifications were made    |
+| [96m                                [0m | without retaining sufficient          |
+| [96m                                [0m | paperwork.                            |
+| [96mInvalid PBDS comparator         [0m | The organization has adopted an       |
+| [96m                                [0m | inconsistent ordering constitution.   |
+| [96mIncorrect persistent update     [0m | A historical universe has been        |
+| [96m                                [0m | modified accidentally.                |
+| [96mMemory pool overflow            [0m | The institution has exceeded its      |
+| [96m                                [0m | declared capacity.                    |
+| [96mIncorrect LCT root test         [0m | The auxiliary hierarchy has been      |
+| [96m                                [0m | mistaken for the represented          |
+| [96m                                [0m | hierarchy.                            |
+| [96mIncorrect lazy reversal         [0m | The organizational orientation is     |
+| [96m                                [0m | historically inaccurate.              |
+| [96mInvalid beats condition         [0m | The update has been applied to a      |
+| [96m                                [0m | population whose distribution was     |
+| [96m                                [0m | insufficiently understood.            |
+| [96mOverflow in line evaluation     [0m | Geometry has exceeded its numerical   |
+| [96m                                [0m | accommodation.                        |
++----------------------------------+---------------------------------------+
 
 [1;93mDebugging by invariants[0m
 

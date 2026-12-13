@@ -17,98 +17,71 @@ interpretation of which mistakes the programmer should be permitted to make.
 
 [1;93mI. The Major Offenders[0m
 
-[96mLanguage[0m
-  Description
-[96mC[0m
-  Trust the programmer.
-[96mC++[0m
-  Trust the programmer, subject to several thousand pages of contractual
-  obligations.
-[96mRust[0m
-  We have reviewed the programmer's request and cannot approve it.
-[96mPython[0m
-  Trust the programmer until runtime.
-[96mJava[0m
-  The programmer must establish an organizational hierarchy first.
-[96mC#[0m
-  Java, but Microsoft has opinions and a surprisingly competent language
-  design team.
-[96mJavaScript[0m
-  Trust is a loosely typed concept.
-[96mTypeScript[0m
-  We have introduced compile-time trust issues to JavaScript.
-[96mGo[0m
-  Your problem does not require that many language features.
-[96mZig[0m
-  We trust the programmer, but would prefer that they explicitly acknowledge
-  the consequences.
-[96mSwift[0m
-  Objective-C has been subjected to a comprehensive modernization
-  initiative.
-[96mObjective-C[0m
-  C has developed a messaging system and an enthusiasm for square brackets.
-[96mKotlin[0m
-  Java, but someone has been listening to the complaints.
-[96mRuby[0m
-  Programming should make the programmer happy. Performance is a separate
-  conversation.
-[96mPHP[0m
-  The website works. Please do not investigate why.
-[96mPerl[0m
-  Your regular expression has acquired a programming language.
-[96mLua[0m
-  A programming language small enough to accidentally embed in something.
-[96mHaskell[0m
-  The programmer must demonstrate mathematical purity.
-[96mOCaml[0m
-  Functional programming, but we occasionally have things to do.
-[96mF#[0m
-  OCaml has acquired a Microsoft employee badge.
-[96mScala[0m
-  Java and Haskell have entered a complicated relationship.
-[96mJulia[0m
-  Python users would like their numerical computations to finish.
-[96mR[0m
-  Statistics has acquired a programming language, reluctantly.
-[96mMATLAB[0m
-  Linear algebra with a licensing department.
-[96mFortran[0m
-  Your language is fashionable. Mine is simulating the atmosphere.
-[96mCOBOL[0m
-  The programmer retired in 1998. The bank is still operational.
-[96mAda[0m
-  Your program must survive a formal administrative review.
-[96mD[0m
-  C++ has been reconsidered. Adoption remains under consideration.
-[96mNim[0m
-  Python syntax has acquired systems programming ambitions.
-[96mCrystal[0m
-  Ruby has developed concerns about performance.
-[96mV[0m
-  We have made simplicity a central marketing proposition.
-[96mDart[0m
-  Your programming language has been issued a UI framework.
-[96mElixir[0m
-  Ruby syntax has discovered distributed fault tolerance.
-[96mErlang[0m
-  The telephone exchange must remain operational. Your feelings are
-  irrelevant.
-[96mClojure[0m
-  Lisp has acquired a JVM.
-[96mCommon Lisp[0m
-  Your programming language is also a programming language construction kit.
-[96mScheme[0m
-  Lisp, but we have removed the furniture.
-[96mRacket[0m
-  Scheme has developed an educational institution.
-[96mProlog[0m
-  Tell me what is true. I'll decide what to do about it.
-[96mAPL[0m
-  The mathematician has seized control of Unicode.
-[96mJ[0m
-  APL, but your keyboard has not been consulted.
-[96mAssembly[0m
-  The programmer has waived their right to complain.
++-------------+------------------------------------------------------------+
+| [1;93mLanguage   [0m | [1;93mDescription                                               [0m |
++-------------+------------------------------------------------------------+
+| [96mC          [0m | Trust the programmer.                                      |
+| [96mC++        [0m | Trust the programmer, subject to several thousand pages of |
+| [96m           [0m | contractual obligations.                                   |
+| [96mRust       [0m | We have reviewed the programmer's request and cannot       |
+| [96m           [0m | approve it.                                                |
+| [96mPython     [0m | Trust the programmer until runtime.                        |
+| [96mJava       [0m | The programmer must establish an organizational hierarchy  |
+| [96m           [0m | first.                                                     |
+| [96mC#         [0m | Java, but Microsoft has opinions and a surprisingly        |
+| [96m           [0m | competent language design team.                            |
+| [96mJavaScript [0m | Trust is a loosely typed concept.                          |
+| [96mTypeScript [0m | We have introduced compile-time trust issues to            |
+| [96m           [0m | JavaScript.                                                |
+| [96mGo         [0m | Your problem does not require that many language features. |
+| [96mZig        [0m | We trust the programmer, but would prefer that they        |
+| [96m           [0m | explicitly acknowledge the consequences.                   |
+| [96mSwift      [0m | Objective-C has been subjected to a comprehensive          |
+| [96m           [0m | modernization initiative.                                  |
+| [96mObjective-C[0m | C has developed a messaging system and an enthusiasm for   |
+| [96m           [0m | square brackets.                                           |
+| [96mKotlin     [0m | Java, but someone has been listening to the complaints.    |
+| [96mRuby       [0m | Programming should make the programmer happy. Performance  |
+| [96m           [0m | is a separate conversation.                                |
+| [96mPHP        [0m | The website works. Please do not investigate why.          |
+| [96mPerl       [0m | Your regular expression has acquired a programming         |
+| [96m           [0m | language.                                                  |
+| [96mLua        [0m | A programming language small enough to accidentally embed  |
+| [96m           [0m | in something.                                              |
+| [96mHaskell    [0m | The programmer must demonstrate mathematical purity.       |
+| [96mOCaml      [0m | Functional programming, but we occasionally have things to |
+| [96m           [0m | do.                                                        |
+| [96mF#         [0m | OCaml has acquired a Microsoft employee badge.             |
+| [96mScala      [0m | Java and Haskell have entered a complicated relationship.  |
+| [96mJulia      [0m | Python users would like their numerical computations to    |
+| [96m           [0m | finish.                                                    |
+| [96mR          [0m | Statistics has acquired a programming language,            |
+| [96m           [0m | reluctantly.                                               |
+| [96mMATLAB     [0m | Linear algebra with a licensing department.                |
+| [96mFortran    [0m | Your language is fashionable. Mine is simulating the       |
+| [96m           [0m | atmosphere.                                                |
+| [96mCOBOL      [0m | The programmer retired in 1998. The bank is still          |
+| [96m           [0m | operational.                                               |
+| [96mAda        [0m | Your program must survive a formal administrative review.  |
+| [96mD          [0m | C++ has been reconsidered. Adoption remains under          |
+| [96m           [0m | consideration.                                             |
+| [96mNim        [0m | Python syntax has acquired systems programming ambitions.  |
+| [96mCrystal    [0m | Ruby has developed concerns about performance.             |
+| [96mV          [0m | We have made simplicity a central marketing proposition.   |
+| [96mDart       [0m | Your programming language has been issued a UI framework.  |
+| [96mElixir     [0m | Ruby syntax has discovered distributed fault tolerance.    |
+| [96mErlang     [0m | The telephone exchange must remain operational. Your       |
+| [96m           [0m | feelings are irrelevant.                                   |
+| [96mClojure    [0m | Lisp has acquired a JVM.                                   |
+| [96mCommon Lisp[0m | Your programming language is also a programming language   |
+| [96m           [0m | construction kit.                                          |
+| [96mScheme     [0m | Lisp, but we have removed the furniture.                   |
+| [96mRacket     [0m | Scheme has developed an educational institution.           |
+| [96mProlog     [0m | Tell me what is true. I'll decide what to do about it.     |
+| [96mAPL        [0m | The mathematician has seized control of Unicode.           |
+| [96mJ          [0m | APL, but your keyboard has not been consulted.             |
+| [96mAssembly   [0m | The programmer has waived their right to complain.         |
++-------------+------------------------------------------------------------+
 
 There is no universally superior programming language.
 
@@ -125,40 +98,33 @@ It assumes that the programmer knows what they are doing.
 
 This assumption has generated an entire cybersecurity industry.
 
-[96mFeature[0m
-  Description
-[96mPointer[0m
-  Here is an address. Behave.
-[96mPointer arithmetic[0m
-  Here is an address. Move responsibly.
-[96mArray[0m
-  Several objects occupying consecutive territory. Bounds are your problem.
-[96mC string[0m
-  Characters followed by a zero byte. Please remember the zero byte.
-[96mmalloc()[0m
-  Here is some memory. Possibly. Check.
-[96mfree()[0m
-  Your memory privileges have concluded.
-[96mvoid *[0m
-  Here is an address. We have declined to specify what lives there.
-[96mstruct[0m
-  Several related objects have been granted shared accommodation.
-[96munion[0m
-  Several interpretations of the same accommodation.
-[96mtypedef[0m
-  This thing has acquired an alias.
-[96mvolatile[0m
-  Certain accesses must remain observable. This is not a synchronization
-  primitive.
-[96mrestrict[0m
-  I promise these pointers obey the applicable aliasing restrictions. Please
-  optimize accordingly.
-[96mPreprocessor[0m
-  Text substitution with constitutional authority.
-[96mHeader file[0m
-  Here is a description of something that may exist elsewhere.
-[96mUndefined behavior[0m
-  The language standard has concluded its involvement.
++--------------------+-----------------------------------------------------+
+| [1;93mFeature           [0m | [1;93mDescription                                        [0m |
++--------------------+-----------------------------------------------------+
+| [96mPointer           [0m | Here is an address. Behave.                         |
+| [96mPointer arithmetic[0m | Here is an address. Move responsibly.               |
+| [96mArray             [0m | Several objects occupying consecutive territory.    |
+| [96m                  [0m | Bounds are your problem.                            |
+| [96mC string          [0m | Characters followed by a zero byte. Please remember |
+| [96m                  [0m | the zero byte.                                      |
+| [96mmalloc()          [0m | Here is some memory. Possibly. Check.               |
+| [96mfree()            [0m | Your memory privileges have concluded.              |
+| [96mvoid *            [0m | Here is an address. We have declined to specify     |
+| [96m                  [0m | what lives there.                                   |
+| [96mstruct            [0m | Several related objects have been granted shared    |
+| [96m                  [0m | accommodation.                                      |
+| [96munion             [0m | Several interpretations of the same accommodation.  |
+| [96mtypedef           [0m | This thing has acquired an alias.                   |
+| [96mvolatile          [0m | Certain accesses must remain observable. This is    |
+| [96m                  [0m | not a synchronization primitive.                    |
+| [96mrestrict          [0m | I promise these pointers obey the applicable        |
+| [96m                  [0m | aliasing restrictions. Please optimize accordingly. |
+| [96mPreprocessor      [0m | Text substitution with constitutional authority.    |
+| [96mHeader file       [0m | Here is a description of something that may exist   |
+| [96m                  [0m | elsewhere.                                          |
+| [96mUndefined behavior[0m | The language standard has concluded its             |
+| [96m                  [0m | involvement.                                        |
++--------------------+-----------------------------------------------------+
 
 C is often described as a portable assembly language.
 
@@ -194,71 +160,65 @@ The language is no longer merely a tool.
 
 It is a jurisdiction.
 
-[96mFeature[0m
-  Description
-[96mClass[0m
-  Your data has acquired an organizational structure.
-[96mConstructor[0m
-  An object has been introduced to existence.
-[96mDestructor[0m
-  An object is concluding its administrative responsibilities.
-[96mRAII[0m
-  Resource management has been attached to object lifetimes.
-[96mReference[0m
-  An alias with additional contractual obligations.
-[96mRvalue reference[0m
-  This object may be prepared to relinquish its possessions.
-[96mMove semantics[0m
-  We would prefer not to duplicate the furniture.
-[96mstd::move[0m
-  I hereby authorize this expression to be treated as movable. Whether
-  anything moves is a separate matter.
-[96mPerfect forwarding[0m
-  Preserve the expression's relevant value-category properties throughout
-  the administrative process.
-[96mTemplate[0m
-  A program that generates a program.
-[96mTemplate specialization[0m
-  Except in this particular circumstance.
-[96mSFINAE[0m
-  Failure is acceptable, provided it occurs in the correct jurisdiction.
-[96mConcepts[0m
-  Templates have acquired admission requirements.
-[96mconstexpr[0m
-  This computation may happen before the program runs.
-[96mconsteval[0m
-  This computation must happen during compilation.
-[96mconstinit[0m
-  This initialization must satisfy static-initialization requirements.
-[96mauto[0m
-  The compiler knows.
-[96mdecltype[0m
-  I would like to know what the compiler knows.
-[96mdecltype(auto)[0m
-  I would like to know precisely what the compiler knows, including the
-  inconvenient reference semantics.
-[96mLambda[0m
-  A function has arrived without establishing a permanent identity.
-[96mCoroutine[0m
-  A function has requested permission to suspend its existence.
-[96mMultiple inheritance[0m
-  Your object has a complicated family history.
-[96mVirtual inheritance[0m
-  The family history has required legal intervention.
-[96mOperator overloading[0m
-  Addition is now subject to local interpretation.
-[96mException[0m
-  Normal control flow has been suspended pending investigation.
-[96mnoexcept[0m
-  I have made a commitment regarding exceptional circumstances.
-[96mstd::optional[0m
-  There may be a thing.
-[96mstd::variant[0m
-  There is one of several things.
-[96mstd::any[0m
-  There is a thing. We will investigate its identity later.
-[96mstd::expected[0m
-  There is either a result or a documented disappointment.
++-------------------------+------------------------------------------------+
+| [1;93mFeature                [0m | [1;93mDescription                                   [0m |
++-------------------------+------------------------------------------------+
+| [96mClass                  [0m | Your data has acquired an organizational       |
+| [96m                       [0m | structure.                                     |
+| [96mConstructor            [0m | An object has been introduced to existence.    |
+| [96mDestructor             [0m | An object is concluding its administrative     |
+| [96m                       [0m | responsibilities.                              |
+| [96mRAII                   [0m | Resource management has been attached to       |
+| [96m                       [0m | object lifetimes.                              |
+| [96mReference              [0m | An alias with additional contractual           |
+| [96m                       [0m | obligations.                                   |
+| [96mRvalue reference       [0m | This object may be prepared to relinquish its  |
+| [96m                       [0m | possessions.                                   |
+| [96mMove semantics         [0m | We would prefer not to duplicate the           |
+| [96m                       [0m | furniture.                                     |
+| [96mstd::move              [0m | I hereby authorize this expression to be       |
+| [96m                       [0m | treated as movable. Whether anything moves is  |
+| [96m                       [0m | a separate matter.                             |
+| [96mPerfect forwarding     [0m | Preserve the expression's relevant             |
+| [96m                       [0m | value-category properties throughout the       |
+| [96m                       [0m | administrative process.                        |
+| [96mTemplate               [0m | A program that generates a program.            |
+| [96mTemplate specialization[0m | Except in this particular circumstance.        |
+| [96mSFINAE                 [0m | Failure is acceptable, provided it occurs in   |
+| [96m                       [0m | the correct jurisdiction.                      |
+| [96mConcepts               [0m | Templates have acquired admission              |
+| [96m                       [0m | requirements.                                  |
+| [96mconstexpr              [0m | This computation may happen before the program |
+| [96m                       [0m | runs.                                          |
+| [96mconsteval              [0m | This computation must happen during            |
+| [96m                       [0m | compilation.                                   |
+| [96mconstinit              [0m | This initialization must satisfy               |
+| [96m                       [0m | static-initialization requirements.            |
+| [96mauto                   [0m | The compiler knows.                            |
+| [96mdecltype               [0m | I would like to know what the compiler knows.  |
+| [96mdecltype(auto)         [0m | I would like to know precisely what the        |
+| [96m                       [0m | compiler knows, including the inconvenient     |
+| [96m                       [0m | reference semantics.                           |
+| [96mLambda                 [0m | A function has arrived without establishing a  |
+| [96m                       [0m | permanent identity.                            |
+| [96mCoroutine              [0m | A function has requested permission to suspend |
+| [96m                       [0m | its existence.                                 |
+| [96mMultiple inheritance   [0m | Your object has a complicated family history.  |
+| [96mVirtual inheritance    [0m | The family history has required legal          |
+| [96m                       [0m | intervention.                                  |
+| [96mOperator overloading   [0m | Addition is now subject to local               |
+| [96m                       [0m | interpretation.                                |
+| [96mException              [0m | Normal control flow has been suspended pending |
+| [96m                       [0m | investigation.                                 |
+| [96mnoexcept               [0m | I have made a commitment regarding exceptional |
+| [96m                       [0m | circumstances.                                 |
+| [96mstd::optional          [0m | There may be a thing.                          |
+| [96mstd::variant           [0m | There is one of several things.                |
+| [96mstd::any               [0m | There is a thing. We will investigate its      |
+| [96m                       [0m | identity later.                                |
+| [96mstd::expected          [0m | There is either a result or a documented       |
+| [96m                       [0m | disappointment.                                |
++-------------------------+------------------------------------------------+
 
 [1;93mThe C++ initialization problem[0m
 
@@ -286,18 +246,16 @@ The joke is that the phenomenon required a name.
 
 [1;93mThe value category problem[0m
 
-[96mCategory[0m
-  Description
-[96mlvalue[0m
-  A glvalue that is not an xvalue.
-[96mxvalue[0m
-  A glvalue whose resources may be reused.
-[96mprvalue[0m
-  An expression that computes a value or initializes an object.
-[96mglvalue[0m
-  An expression that determines the identity of an object or function.
-[96mrvalue[0m
-  A prvalue or an xvalue.
++----------+---------------------------------------------------------------+
+| [1;93mCategory[0m | [1;93mDescription                                                  [0m |
++----------+---------------------------------------------------------------+
+| [96mlvalue  [0m | A glvalue that is not an xvalue.                              |
+| [96mxvalue  [0m | A glvalue whose resources may be reused.                      |
+| [96mprvalue [0m | An expression that computes a value or initializes an object. |
+| [96mglvalue [0m | An expression that determines the identity of an object or    |
+| [96m        [0m | function.                                                     |
+| [96mrvalue  [0m | A prvalue or an xvalue.                                       |
++----------+---------------------------------------------------------------+
 
 These definitions are technically meaningful.
 
@@ -325,41 +283,40 @@ At no point did the language become smaller.
 
 [1;93mCompetitive programming C++[0m
 
-[96mConstruct[0m
-  Competitive programming interpretation
-[96m#include <bits/stdc++.h>[0m
-  I would like the entire GNU standard-library header ecosystem, please.
-[96musing namespace std;[0m
-  Namespace collisions are tomorrow's problem.
-[96musing ll = long long;[0m
-  We have been hurt by integer overflow before.
-[96mvector[0m
-  Array, but my initial estimate was wrong.
-[96mpair[0m
-  Two things.
-[96mtuple[0m
-  Several things. Naming them would take too long.
-[96mmap[0m
-  Red-black tree, usually, with respectable administrative overhead.
-[96munordered_map[0m
-  Expected constant time. The word *expected* is doing considerable work.
-[96mset[0m
-  I would like my existential questions answered in logarithmic time.
-[96mmultiset[0m
-  Several identical things are permitted to exist.
-[96mpriority_queue[0m
-  Management has established an ordering.
-[96mbitset[0m
-  We have converted sixty-four Boolean operations into one machine-word
-  operation, approximately.
-[96mlower_bound[0m
-  Find the first thing that is not smaller than this thing.
-[96mupper_bound[0m
-  Find the first thing that is strictly larger than this thing.
-[96m__int128[0m
-  We have been hurt by integer overflow again.
-[96mios::sync_with_stdio(false)[0m
-  Input and output have been released from certain historical obligations.
++-----------------------------+--------------------------------------------+
+| [1;93mConstruct                  [0m | [1;93mCompetitive programming interpretation    [0m |
++-----------------------------+--------------------------------------------+
+| [96m#include <bits/stdc++.h>   [0m | I would like the entire GNU                |
+| [96m                           [0m | standard-library header ecosystem, please. |
+| [96musing namespace std;       [0m | Namespace collisions are tomorrow's        |
+| [96m                           [0m | problem.                                   |
+| [96musing ll = long long;      [0m | We have been hurt by integer overflow      |
+| [96m                           [0m | before.                                    |
+| [96mvector                     [0m | Array, but my initial estimate was wrong.  |
+| [96mpair                       [0m | Two things.                                |
+| [96mtuple                      [0m | Several things. Naming them would take too |
+| [96m                           [0m | long.                                      |
+| [96mmap                        [0m | Red-black tree, usually, with respectable  |
+| [96m                           [0m | administrative overhead.                   |
+| [96munordered_map              [0m | Expected constant time. The word           |
+| [96m                           [0m | *expected* is doing considerable work.     |
+| [96mset                        [0m | I would like my existential questions      |
+| [96m                           [0m | answered in logarithmic time.              |
+| [96mmultiset                   [0m | Several identical things are permitted to  |
+| [96m                           [0m | exist.                                     |
+| [96mpriority_queue             [0m | Management has established an ordering.    |
+| [96mbitset                     [0m | We have converted sixty-four Boolean       |
+| [96m                           [0m | operations into one machine-word           |
+| [96m                           [0m | operation, approximately.                  |
+| [96mlower_bound                [0m | Find the first thing that is not smaller   |
+| [96m                           [0m | than this thing.                           |
+| [96mupper_bound                [0m | Find the first thing that is strictly      |
+| [96m                           [0m | larger than this thing.                    |
+| [96m__int128                   [0m | We have been hurt by integer overflow      |
+| [96m                           [0m | again.                                     |
+| [96mios::sync_with_stdio(false)[0m | Input and output have been released from   |
+| [96m                           [0m | certain historical obligations.            |
++-----------------------------+--------------------------------------------+
 
 A competitive programmer will happily implement a persistent segment tree
 with lazy propagation, custom hashing, and coordinate compression.
@@ -378,57 +335,42 @@ This is an excellent proposition.
 It does, however, require the programmer to demonstrate that their code
 satisfies the relevant rules.
 
-[96mFeature[0m
-  Description
-[96mOwnership[0m
-  Who is responsible for this object?
-[96mBorrowing[0m
-  You may temporarily use someone else's object.
-[96mShared reference[0m
-  Several people may observe this object, subject to interior-mutability
-  rules.
-[96mMutable reference[0m
-  Exclusive access has been granted.
-[96mLifetime[0m
-  How long does this arrangement remain valid?
-[96mBorrow checker[0m
-  Please provide evidence.
-[96mCopy[0m
-  This object may be duplicated implicitly.
-[96mClone[0m
-  This object may be duplicated explicitly.
-[96mDrop[0m
-  This object's affairs are being concluded.
-[96mOption<T>[0m
-  There may not be a thing. Please acknowledge this.
-[96mResult<T, E>[0m
-  Something may go wrong. Please acknowledge this as well.
-[96munwrap()[0m
-  I have decided not to acknowledge this.
-[96mexpect()[0m
-  I have decided not to acknowledge this, but have prepared a statement.
-[96munsafe[0m
-  The compiler has delegated certain safety obligations to you.
-[96mTrait[0m
-  This type has demonstrated particular capabilities.
-[96mTrait bound[0m
-  Applicants must demonstrate these capabilities.
-[96mdyn Trait[0m
-  The applicant's concrete identity is not currently relevant.
-[96mSend[0m
-  This value may cross a thread boundary.
-[96mSync[0m
-  Shared references to this value may cross thread boundaries.
-[96mRc<T>[0m
-  Several owners, within one thread.
-[96mArc<T>[0m
-  Several owners, with atomic administrative paperwork.
-[96mRefCell<T>[0m
-  Borrow checking has been rescheduled for runtime.
-[96mPin<P>[0m
-  This pointee has acquired restrictions on relocation.
-[96mBox<T>[0m
-  This value has been granted heap accommodation.
++-------------------+------------------------------------------------------+
+| [1;93mFeature          [0m | [1;93mDescription                                         [0m |
++-------------------+------------------------------------------------------+
+| [96mOwnership        [0m | Who is responsible for this object?                  |
+| [96mBorrowing        [0m | You may temporarily use someone else's object.       |
+| [96mShared reference [0m | Several people may observe this object, subject to   |
+| [96m                 [0m | interior-mutability rules.                           |
+| [96mMutable reference[0m | Exclusive access has been granted.                   |
+| [96mLifetime         [0m | How long does this arrangement remain valid?         |
+| [96mBorrow checker   [0m | Please provide evidence.                             |
+| [96mCopy             [0m | This object may be duplicated implicitly.            |
+| [96mClone            [0m | This object may be duplicated explicitly.            |
+| [96mDrop             [0m | This object's affairs are being concluded.           |
+| [96mOption<T>        [0m | There may not be a thing. Please acknowledge this.   |
+| [96mResult<T, E>     [0m | Something may go wrong. Please acknowledge this as   |
+| [96m                 [0m | well.                                                |
+| [96munwrap()         [0m | I have decided not to acknowledge this.              |
+| [96mexpect()         [0m | I have decided not to acknowledge this, but have     |
+| [96m                 [0m | prepared a statement.                                |
+| [96munsafe           [0m | The compiler has delegated certain safety            |
+| [96m                 [0m | obligations to you.                                  |
+| [96mTrait            [0m | This type has demonstrated particular capabilities.  |
+| [96mTrait bound      [0m | Applicants must demonstrate these capabilities.      |
+| [96mdyn Trait        [0m | The applicant's concrete identity is not currently   |
+| [96m                 [0m | relevant.                                            |
+| [96mSend             [0m | This value may cross a thread boundary.              |
+| [96mSync             [0m | Shared references to this value may cross thread     |
+| [96m                 [0m | boundaries.                                          |
+| [96mRc<T>            [0m | Several owners, within one thread.                   |
+| [96mArc<T>           [0m | Several owners, with atomic administrative           |
+| [96m                 [0m | paperwork.                                           |
+| [96mRefCell<T>       [0m | Borrow checking has been rescheduled for runtime.    |
+| [96mPin<P>           [0m | This pointee has acquired restrictions on            |
+| [96m                 [0m | relocation.                                          |
+| [96mBox<T>           [0m | This value has been granted heap accommodation.      |
++-------------------+------------------------------------------------------+
 
 [1;93mThe Rust development cycle[0m
 
@@ -467,56 +409,46 @@ The underlying computational work has not necessarily become smaller.
 
 It has simply become someone else's responsibility.
 
-[96mFeature[0m
-  Description
-[96mDynamic typing[0m
-  We will investigate the object's capabilities when required.
-[96mDuck typing[0m
-  If it behaves appropriately, its ancestry is irrelevant.
-[96mType hints[0m
-  We have provided advisory documentation for static analysis.
-[96mIndentation[0m
-  Whitespace has acquired grammatical authority.
-[96mList comprehension[0m
-  A loop has become a sentence.
-[96mGenerator[0m
-  I will produce the values when you ask for them.
-[96mDecorator[0m
-  This function has been administratively wrapped.
-[96mMetaclass[0m
-  Your class has a class.
-[96mDescriptor[0m
-  Attribute access has acquired programmable behavior.
-[96m__init__[0m
-  Your newly created object requires initialization.
-[96m__new__[0m
-  Your object requires creation.
-[96m__getattr__[0m
-  We couldn't find that attribute. Perhaps you have an alternative
-  interpretation.
-[96m__getattribute__[0m
-  All ordinary attribute access is now subject to your intervention.
-[96m*args[0m
-  An unspecified number of things.
-[96mkwargs[0m
-  An unspecified number of named things.
-[96mNone[0m
-  There is no value. This absence is itself an object.
-[96mGIL[0m
-  In traditional CPython builds, Python bytecode execution has a global
-  administrative bottleneck.
-[96mNumPy[0m
-  Python has delegated arithmetic to compiled code.
-[96mPyTorch[0m
-  Python has delegated arithmetic to a graphics card.
-[96mCython[0m
-  Python has developed performance-related ambitions.
-[96mPyPy[0m
-  Python has acquired a different runtime philosophy.
-[96mpip[0m
-  Someone on the internet has written the code already.
-[96mVirtual environment[0m
-  Your dependencies have been granted their own jurisdiction.
++---------------------+----------------------------------------------------+
+| [1;93mFeature            [0m | [1;93mDescription                                       [0m |
++---------------------+----------------------------------------------------+
+| [96mDynamic typing     [0m | We will investigate the object's capabilities when |
+| [96m                   [0m | required.                                          |
+| [96mDuck typing        [0m | If it behaves appropriately, its ancestry is       |
+| [96m                   [0m | irrelevant.                                        |
+| [96mType hints         [0m | We have provided advisory documentation for static |
+| [96m                   [0m | analysis.                                          |
+| [96mIndentation        [0m | Whitespace has acquired grammatical authority.     |
+| [96mList comprehension [0m | A loop has become a sentence.                      |
+| [96mGenerator          [0m | I will produce the values when you ask for them.   |
+| [96mDecorator          [0m | This function has been administratively wrapped.   |
+| [96mMetaclass          [0m | Your class has a class.                            |
+| [96mDescriptor         [0m | Attribute access has acquired programmable         |
+| [96m                   [0m | behavior.                                          |
+| [96m__init__           [0m | Your newly created object requires initialization. |
+| [96m__new__            [0m | Your object requires creation.                     |
+| [96m__getattr__        [0m | We couldn't find that attribute. Perhaps you have  |
+| [96m                   [0m | an alternative interpretation.                     |
+| [96m__getattribute__   [0m | All ordinary attribute access is now subject to    |
+| [96m                   [0m | your intervention.                                 |
+| [96m*args              [0m | An unspecified number of things.                   |
+| [96mkwargs             [0m | An unspecified number of named things.             |
+| [96mNone               [0m | There is no value. This absence is itself an       |
+| [96m                   [0m | object.                                            |
+| [96mGIL                [0m | In traditional CPython builds, Python bytecode     |
+| [96m                   [0m | execution has a global administrative bottleneck.  |
+| [96mNumPy              [0m | Python has delegated arithmetic to compiled code.  |
+| [96mPyTorch            [0m | Python has delegated arithmetic to a graphics      |
+| [96m                   [0m | card.                                              |
+| [96mCython             [0m | Python has developed performance-related           |
+| [96m                   [0m | ambitions.                                         |
+| [96mPyPy               [0m | Python has acquired a different runtime            |
+| [96m                   [0m | philosophy.                                        |
+| [96mpip                [0m | Someone on the internet has written the code       |
+| [96m                   [0m | already.                                           |
+| [96mVirtual environment[0m | Your dependencies have been granted their own      |
+| [96m                   [0m | jurisdiction.                                      |
++---------------------+----------------------------------------------------+
 
 [1;93mPython performance[0m
 
@@ -572,50 +504,44 @@ It also inspired an enterprise software ecosystem in which the number of
 classes required to perform an operation can exceed the number of operations
 being performed.
 
-[96mFeature[0m
-  Description
-[96mJVM[0m
-  Your program has brought its own abstract computer.
-[96mBytecode[0m
-  Machine instructions for a machine that may not physically exist.
-[96mJIT[0m
-  We have observed your program long enough to begin making assumptions.
-[96mGarbage collector[0m
-  Abandoned objects will be collected according to administrative policy.
-[96mInterface[0m
-  A contractual obligation without a complete implementation.
-[96mAbstract class[0m
-  A partially constructed organizational structure.
-[96mFactory[0m
-  An object responsible for creating objects.
-[96mAbstract factory[0m
-  An abstraction over objects responsible for creating objects.
-[96mDependency injection[0m
-  Your dependencies will be assigned externally.
-[96mReflection[0m
-  The program would like to inspect its own administrative structure.
-[96mAnnotation[0m
-  Metadata has been attached to the paperwork.
-[96mChecked exception[0m
-  Your function must declare certain categories of possible disappointment.
-[96mType erasure[0m
-  Your generic type information has undergone partial administrative
-  removal.
-[96mRecord[0m
-  We have rediscovered the convenience of a small data container.
-[96mSealed class[0m
-  Inheritance has been restricted to approved applicants.
-[96mVirtual thread[0m
-  We would like concurrency without allocating an operating-system thread to
-  every task.
-[96mNullPointerException[0m
-  The reference was a promise without an object.
-[96mSpring[0m
-  Your application has become an ecosystem of managed dependencies.
-[96mMaven[0m
-  XML has acquired responsibility for your build.
-[96mGradle[0m
-  Your build system has become programmable enough to require debugging.
++----------------------+---------------------------------------------------+
+| [1;93mFeature             [0m | [1;93mDescription                                      [0m |
++----------------------+---------------------------------------------------+
+| [96mJVM                 [0m | Your program has brought its own abstract         |
+| [96m                    [0m | computer.                                         |
+| [96mBytecode            [0m | Machine instructions for a machine that may not   |
+| [96m                    [0m | physically exist.                                 |
+| [96mJIT                 [0m | We have observed your program long enough to      |
+| [96m                    [0m | begin making assumptions.                         |
+| [96mGarbage collector   [0m | Abandoned objects will be collected according to  |
+| [96m                    [0m | administrative policy.                            |
+| [96mInterface           [0m | A contractual obligation without a complete       |
+| [96m                    [0m | implementation.                                   |
+| [96mAbstract class      [0m | A partially constructed organizational structure. |
+| [96mFactory             [0m | An object responsible for creating objects.       |
+| [96mAbstract factory    [0m | An abstraction over objects responsible for       |
+| [96m                    [0m | creating objects.                                 |
+| [96mDependency injection[0m | Your dependencies will be assigned externally.    |
+| [96mReflection          [0m | The program would like to inspect its own         |
+| [96m                    [0m | administrative structure.                         |
+| [96mAnnotation          [0m | Metadata has been attached to the paperwork.      |
+| [96mChecked exception   [0m | Your function must declare certain categories of  |
+| [96m                    [0m | possible disappointment.                          |
+| [96mType erasure        [0m | Your generic type information has undergone       |
+| [96m                    [0m | partial administrative removal.                   |
+| [96mRecord              [0m | We have rediscovered the convenience of a small   |
+| [96m                    [0m | data container.                                   |
+| [96mSealed class        [0m | Inheritance has been restricted to approved       |
+| [96m                    [0m | applicants.                                       |
+| [96mVirtual thread      [0m | We would like concurrency without allocating an   |
+| [96m                    [0m | operating-system thread to every task.            |
+| [96mNullPointerException[0m | The reference was a promise without an object.    |
+| [96mSpring              [0m | Your application has become an ecosystem of       |
+| [96m                    [0m | managed dependencies.                             |
+| [96mMaven               [0m | XML has acquired responsibility for your build.   |
+| [96mGradle              [0m | Your build system has become programmable enough  |
+| [96m                    [0m | to require debugging.                             |
++----------------------+---------------------------------------------------+
 
 Java is a reasonably elegant language in many respects.
 
@@ -658,51 +584,38 @@ The escape was successful.
 
 Containment remains impossible.
 
-[96mFeature[0m
-  Description
-[96mvar[0m
-  Function scope and historical consequences.
-[96mlet[0m
-  Block scope. We have learned something.
-[96mconst[0m
-  The binding is constant. The object may have other plans.
-[96mundefined[0m
-  A value has not been provided.
-[96mnull[0m
-  The absence of a value has been explicitly provided.
-[96mNaN[0m
-  A number that is not a number.
-[96mtypeof NaN[0m
-  Number.
-[96mtypeof null[0m
-  Object. Historical circumstances.
-[96m==[0m
-  Let's negotiate whether these things are equal.
-[96m===[0m
-  Let's not negotiate.
-[96mPrototype[0m
-  Your object has inherited behavioral arrangements.
-[96mClosure[0m
-  Your function remembers the environment in which it was created.
-[96mPromise[0m
-  I will provide a result later, or formally disappoint you.
-[96masync[0m
-  This function returns a promise.
-[96mawait[0m
-  Please suspend this function until the relevant promise settles.
-[96mEvent loop[0m
-  Everything will happen in an order. Understanding the order is your
-  responsibility.
-[96mMicrotask[0m
-  This task has acquired preferential scheduling within the event loop.
-[96mthis[0m
-  Context-dependent identity.
-[96mArrow function[0m
-  The surrounding this arrangement has been retained.
-[96mDestructuring[0m
-  Your object has been administratively disassembled.
-[96mSpread syntax[0m
-  Your collection has been encouraged to distribute itself.
++----------------+---------------------------------------------------------+
+| [1;93mFeature       [0m | [1;93mDescription                                            [0m |
++----------------+---------------------------------------------------------+
+| [96mvar           [0m | Function scope and historical consequences.             |
+| [96mlet           [0m | Block scope. We have learned something.                 |
+| [96mconst         [0m | The binding is constant. The object may have other      |
+| [96m              [0m | plans.                                                  |
+| [96mundefined     [0m | A value has not been provided.                          |
+| [96mnull          [0m | The absence of a value has been explicitly provided.    |
+| [96mNaN           [0m | A number that is not a number.                          |
+| [96mtypeof NaN    [0m | Number.                                                 |
+| [96mtypeof null   [0m | Object. Historical circumstances.                       |
+| [96m==            [0m | Let's negotiate whether these things are equal.         |
+| [96m===           [0m | Let's not negotiate.                                    |
+| [96mPrototype     [0m | Your object has inherited behavioral arrangements.      |
+| [96mClosure       [0m | Your function remembers the environment in which it was |
+| [96m              [0m | created.                                                |
+| [96mPromise       [0m | I will provide a result later, or formally disappoint   |
+| [96m              [0m | you.                                                    |
+| [96masync         [0m | This function returns a promise.                        |
+| [96mawait         [0m | Please suspend this function until the relevant promise |
+| [96m              [0m | settles.                                                |
+| [96mEvent loop    [0m | Everything will happen in an order. Understanding the   |
+| [96m              [0m | order is your responsibility.                           |
+| [96mMicrotask     [0m | This task has acquired preferential scheduling within   |
+| [96m              [0m | the event loop.                                         |
+| [96mthis          [0m | Context-dependent identity.                             |
+| [96mArrow function[0m | The surrounding this arrangement has been retained.     |
+| [96mDestructuring [0m | Your object has been administratively disassembled.     |
+| [96mSpread syntax [0m | Your collection has been encouraged to distribute       |
+| [96m              [0m | itself.                                                 |
++----------------+---------------------------------------------------------+
 
 [1;93mJavaScript arithmetic[0m
 
@@ -732,30 +645,27 @@ human being will find it intuitive.
 
 TypeScript introduces a structural static type system to JavaScript.
 
-[96mTypeScript feature[0m
-  Description
-[96many[0m
-  We have temporarily suspended the purpose of TypeScript.
-[96munknown[0m
-  There is a thing. Investigate before using it.
-[96mnever[0m
-  There cannot be a thing.
-[96mUnion type[0m
-  One of several possible realities.
-[96mIntersection type[0m
-  Several contractual obligations must be satisfied simultaneously.
-[96mConditional type[0m
-  The type system has acquired control flow.
-[96mMapped type[0m
-  The type system has acquired iteration.
-[96mTemplate literal type[0m
-  The type system has acquired string construction.
-[96mType assertion[0m
-  I have provided a statement that the compiler will largely take on trust.
-[96mas const[0m
-  Please preserve the literal nature of these values.
-[96msatisfies[0m
-  Verify the contract without unnecessarily changing the inferred identity.
++-----------------------+--------------------------------------------------+
+| [1;93mTypeScript feature   [0m | [1;93mDescription                                     [0m |
++-----------------------+--------------------------------------------------+
+| [96many                  [0m | We have temporarily suspended the purpose of     |
+| [96m                     [0m | TypeScript.                                      |
+| [96munknown              [0m | There is a thing. Investigate before using it.   |
+| [96mnever                [0m | There cannot be a thing.                         |
+| [96mUnion type           [0m | One of several possible realities.               |
+| [96mIntersection type    [0m | Several contractual obligations must be          |
+| [96m                     [0m | satisfied simultaneously.                        |
+| [96mConditional type     [0m | The type system has acquired control flow.       |
+| [96mMapped type          [0m | The type system has acquired iteration.          |
+| [96mTemplate literal type[0m | The type system has acquired string              |
+| [96m                     [0m | construction.                                    |
+| [96mType assertion       [0m | I have provided a statement that the compiler    |
+| [96m                     [0m | will largely take on trust.                      |
+| [96mas const             [0m | Please preserve the literal nature of these      |
+| [96m                     [0m | values.                                          |
+| [96msatisfies            [0m | Verify the contract without unnecessarily        |
+| [96m                     [0m | changing the inferred identity.                  |
++-----------------------+--------------------------------------------------+
 
 Eventually, a sufficiently ambitious TypeScript developer stops writing
 JavaScript and begins writing programs that execute inside the type checker.
@@ -770,37 +680,34 @@ and practical software engineering facilities.
 Its designers have repeatedly demonstrated a willingness to reject features
 that other language communities consider essential.
 
-[96mFeature[0m
-  Description
-[96mGoroutine[0m
-  A concurrent task with relatively inexpensive accommodation.
-[96mChannel[0m
-  Your goroutines have established a communications protocol.
-[96mselect[0m
-  Several communication operations are competing for your attention.
-[96mInterface[0m
-  Implement the required methods. No formal declaration of allegiance
-  necessary.
-[96mStruct embedding[0m
-  Composition has been granted additional conveniences.
-[96mdefer[0m
-  Please do this when the surrounding function concludes.
-[96mpanic[0m
-  Normal operations have been suspended.
-[96mrecover[0m
-  Normal operations may be administratively restored.
-[96mError return[0m
-  Something went wrong. Here is a value representing it.
-[96mGenerics[0m
-  We have reconsidered a longstanding position.
-[96mgofmt[0m
-  Your formatting opinions are no longer required.
-[96mgo mod[0m
-  Your dependencies have acquired a standardized administrative process.
-[96mUnused import[0m
-  The compiler has noticed that you are untidy.
-[96mUnused local variable[0m
-  The compiler has noticed that you are still untidy.
++-----------------------+--------------------------------------------------+
+| [1;93mFeature              [0m | [1;93mDescription                                     [0m |
++-----------------------+--------------------------------------------------+
+| [96mGoroutine            [0m | A concurrent task with relatively inexpensive    |
+| [96m                     [0m | accommodation.                                   |
+| [96mChannel              [0m | Your goroutines have established a               |
+| [96m                     [0m | communications protocol.                         |
+| [96mselect               [0m | Several communication operations are competing   |
+| [96m                     [0m | for your attention.                              |
+| [96mInterface            [0m | Implement the required methods. No formal        |
+| [96m                     [0m | declaration of allegiance necessary.             |
+| [96mStruct embedding     [0m | Composition has been granted additional          |
+| [96m                     [0m | conveniences.                                    |
+| [96mdefer                [0m | Please do this when the surrounding function     |
+| [96m                     [0m | concludes.                                       |
+| [96mpanic                [0m | Normal operations have been suspended.           |
+| [96mrecover              [0m | Normal operations may be administratively        |
+| [96m                     [0m | restored.                                        |
+| [96mError return         [0m | Something went wrong. Here is a value            |
+| [96m                     [0m | representing it.                                 |
+| [96mGenerics             [0m | We have reconsidered a longstanding position.    |
+| [96mgofmt                [0m | Your formatting opinions are no longer required. |
+| [96mgo mod               [0m | Your dependencies have acquired a standardized   |
+| [96m                     [0m | administrative process.                          |
+| [96mUnused import        [0m | The compiler has noticed that you are untidy.    |
+| [96mUnused local variable[0m | The compiler has noticed that you are still      |
+| [96m                     [0m | untidy.                                          |
++-----------------------+--------------------------------------------------+
 
 [1;93mGo error handling[0m
 
@@ -844,29 +751,29 @@ It does not attempt to prevent every mistake.
 It would, however, appreciate it if the programmer could see where the
 mistakes might occur.
 
-[96mFeature[0m
-  Description
-[96mExplicit allocator[0m
-  Your function must know where its memory is coming from.
-[96mcomptime[0m
-  The compiler has been assigned computational work.
-[96mError union[0m
-  This operation may succeed or provide a documented failure.
-[96mtry[0m
-  If this failed, return the disappointment to management.
-[96mcatch[0m
-  We will handle the disappointment locally.
-[96mdefer[0m
-  This responsibility will be fulfilled when the scope ends.
-[96merrdefer[0m
-  This responsibility will be fulfilled if things go wrong.
-[96mOptional type[0m
-  There may not be a value.
-[96mSentinel-terminated pointer[0m
-  The sequence has been issued an agreed stopping condition.
-[96mCross-compilation[0m
-  Your target architecture is a configuration choice, not necessarily a
-  weekend project.
++-----------------------------+--------------------------------------------+
+| [1;93mFeature                    [0m | [1;93mDescription                               [0m |
++-----------------------------+--------------------------------------------+
+| [96mExplicit allocator         [0m | Your function must know where its memory   |
+| [96m                           [0m | is coming from.                            |
+| [96mcomptime                   [0m | The compiler has been assigned             |
+| [96m                           [0m | computational work.                        |
+| [96mError union                [0m | This operation may succeed or provide a    |
+| [96m                           [0m | documented failure.                        |
+| [96mtry                        [0m | If this failed, return the disappointment  |
+| [96m                           [0m | to management.                             |
+| [96mcatch                      [0m | We will handle the disappointment locally. |
+| [96mdefer                      [0m | This responsibility will be fulfilled when |
+| [96m                           [0m | the scope ends.                            |
+| [96merrdefer                   [0m | This responsibility will be fulfilled if   |
+| [96m                           [0m | things go wrong.                           |
+| [96mOptional type              [0m | There may not be a value.                  |
+| [96mSentinel-terminated pointer[0m | The sequence has been issued an agreed     |
+| [96m                           [0m | stopping condition.                        |
+| [96mCross-compilation          [0m | Your target architecture is a              |
+| [96m                           [0m | configuration choice, not necessarily a    |
+| [96m                           [0m | weekend project.                           |
++-----------------------------+--------------------------------------------+
 
 C: Here is the memory.
 
@@ -886,46 +793,42 @@ problems can be expressed elegantly through mathematical abstractions.
 They have also discovered that explaining these abstractions to other
 programmers is a separate computational problem.
 
-[96mConcept[0m
-  Description
-[96mPure function[0m
-  Your function has agreed not to interfere with the outside world.
-[96mReferential transparency[0m
-  Replacing an expression with its value should not introduce surprises.
-[96mImmutability[0m
-  The object has declined further modification.
-[96mHigher-order function[0m
-  Your function accepts or returns other functions.
-[96mCurrying[0m
-  A multi-argument function has become a sequence of single-argument
-  negotiations.
-[96mPartial application[0m
-  We have supplied some of the arguments. The remaining arguments are
-  someone else's responsibility.
-[96mComposition[0m
-  Several functions have formed a pipeline.
-[96mFunctor[0m
-  Apply a transformation within a context.
-[96mApplicative[0m
-  Functions and values have both acquired contexts.
-[96mMonad[0m
-  Contextual computations can be composed according to certain laws.
-[96mMonoid[0m
-  An associative operation and an identity element have established a formal
-  arrangement.
-[96mSemigroup[0m
-  The identity element was apparently unnecessary.
-[96mFold[0m
-  Reduce a structure according to an agreed procedure.
-[96mCatamorphism[0m
-  The fold has acquired a category-theoretic passport.
-[96mAnamorphism[0m
-  Generate a structure from a seed.
-[96mHylomorphism[0m
-  We have combined generation and reduction into a single conceptual
-  undertaking.
-[96mFixed point[0m
-  Apply the function. Nothing changes. Excellent.
++--------------------------+-----------------------------------------------+
+| [1;93mConcept                 [0m | [1;93mDescription                                  [0m |
++--------------------------+-----------------------------------------------+
+| [96mPure function           [0m | Your function has agreed not to interfere     |
+| [96m                        [0m | with the outside world.                       |
+| [96mReferential transparency[0m | Replacing an expression with its value should |
+| [96m                        [0m | not introduce surprises.                      |
+| [96mImmutability            [0m | The object has declined further modification. |
+| [96mHigher-order function   [0m | Your function accepts or returns other        |
+| [96m                        [0m | functions.                                    |
+| [96mCurrying                [0m | A multi-argument function has become a        |
+| [96m                        [0m | sequence of single-argument negotiations.     |
+| [96mPartial application     [0m | We have supplied some of the arguments. The   |
+| [96m                        [0m | remaining arguments are someone else's        |
+| [96m                        [0m | responsibility.                               |
+| [96mComposition             [0m | Several functions have formed a pipeline.     |
+| [96mFunctor                 [0m | Apply a transformation within a context.      |
+| [96mApplicative             [0m | Functions and values have both acquired       |
+| [96m                        [0m | contexts.                                     |
+| [96mMonad                   [0m | Contextual computations can be composed       |
+| [96m                        [0m | according to certain laws.                    |
+| [96mMonoid                  [0m | An associative operation and an identity      |
+| [96m                        [0m | element have established a formal             |
+| [96m                        [0m | arrangement.                                  |
+| [96mSemigroup               [0m | The identity element was apparently           |
+| [96m                        [0m | unnecessary.                                  |
+| [96mFold                    [0m | Reduce a structure according to an agreed     |
+| [96m                        [0m | procedure.                                    |
+| [96mCatamorphism            [0m | The fold has acquired a category-theoretic    |
+| [96m                        [0m | passport.                                     |
+| [96mAnamorphism             [0m | Generate a structure from a seed.             |
+| [96mHylomorphism            [0m | We have combined generation and reduction     |
+| [96m                        [0m | into a single conceptual undertaking.         |
+| [96mFixed point             [0m | Apply the function. Nothing changes.          |
+| [96m                        [0m | Excellent.                                    |
++--------------------------+-----------------------------------------------+
 
 [1;93mHaskell[0m
 
@@ -942,28 +845,24 @@ considerably more memory than anticipated.
 
 This is educational.
 
-[96mHaskell feature[0m
-  Description
-[96mLazy evaluation[0m
-  We will calculate that when it becomes necessary.
-[96mThunk[0m
-  An outstanding computational obligation.
-[96mIO[0m
-  Interacting with the outside world has been given a type.
-[96mMaybe[0m
-  There may be a thing.
-[96mEither[0m
-  There is one of two things, often a result or a problem.
-[96mTypeclass[0m
-  Types must demonstrate particular operations.
-[96mGADT[0m
-  Algebraic data types have acquired more sophisticated admission criteria.
-[96mHigher-kinded type[0m
-  Your type constructor is itself an abstraction parameter.
-[96mMonad transformer[0m
-  Your computational contexts have been stacked.
-[96mSpace leak[0m
-  Laziness has accumulated administrative debt.
++--------------------+-----------------------------------------------------+
+| [1;93mHaskell feature   [0m | [1;93mDescription                                        [0m |
++--------------------+-----------------------------------------------------+
+| [96mLazy evaluation   [0m | We will calculate that when it becomes necessary.   |
+| [96mThunk             [0m | An outstanding computational obligation.            |
+| [96mIO                [0m | Interacting with the outside world has been given a |
+| [96m                  [0m | type.                                               |
+| [96mMaybe             [0m | There may be a thing.                               |
+| [96mEither            [0m | There is one of two things, often a result or a     |
+| [96m                  [0m | problem.                                            |
+| [96mTypeclass         [0m | Types must demonstrate particular operations.       |
+| [96mGADT              [0m | Algebraic data types have acquired more             |
+| [96m                  [0m | sophisticated admission criteria.                   |
+| [96mHigher-kinded type[0m | Your type constructor is itself an abstraction      |
+| [96m                  [0m | parameter.                                          |
+| [96mMonad transformer [0m | Your computational contexts have been stacked.      |
+| [96mSpace leak        [0m | Laziness has accumulated administrative debt.       |
++--------------------+-----------------------------------------------------+
 
 [1;93mThe monad tutorial[0m
 
@@ -992,32 +891,27 @@ It also means that a sufficiently ambitious Lisp programmer can solve a
 problem by developing a new language in which the problem is easier to
 express.
 
-[96mFeature[0m
-  Description
-[96mS-expression[0m
-  Parentheses have become a universal representational format.
-[96mCons cell[0m
-  Two references. An entire civilization can be constructed from them.
-[96mcar[0m
-  The first thing. Historical IBM terminology.
-[96mcdr[0m
-  The remaining thing. More historical IBM terminology.
-[96mlambda[0m
-  A function without permanent identification.
-[96mquote[0m
-  Please treat this expression as data rather than instructions.
-[96meval[0m
-  Please reconsider the previous arrangement.
-[96mMacro[0m
-  Your source code has become input to another program.
-[96mHomoiconicity[0m
-  The program's representation is conveniently manipulable within the
-  language.
-[96mREPL[0m
-  Programming as an ongoing conversation with the runtime.
-[96mTail recursion[0m
-  Recursion without necessarily accumulating an increasingly ambitious call
-  stack.
++----------------+---------------------------------------------------------+
+| [1;93mFeature       [0m | [1;93mDescription                                            [0m |
++----------------+---------------------------------------------------------+
+| [96mS-expression  [0m | Parentheses have become a universal representational    |
+| [96m              [0m | format.                                                 |
+| [96mCons cell     [0m | Two references. An entire civilization can be           |
+| [96m              [0m | constructed from them.                                  |
+| [96mcar           [0m | The first thing. Historical IBM terminology.            |
+| [96mcdr           [0m | The remaining thing. More historical IBM terminology.   |
+| [96mlambda        [0m | A function without permanent identification.            |
+| [96mquote         [0m | Please treat this expression as data rather than        |
+| [96m              [0m | instructions.                                           |
+| [96meval          [0m | Please reconsider the previous arrangement.             |
+| [96mMacro         [0m | Your source code has become input to another program.   |
+| [96mHomoiconicity [0m | The program's representation is conveniently            |
+| [96m              [0m | manipulable within the language.                        |
+| [96mREPL          [0m | Programming as an ongoing conversation with the         |
+| [96m              [0m | runtime.                                                |
+| [96mTail recursion[0m | Recursion without necessarily accumulating an           |
+| [96m              [0m | increasingly ambitious call stack.                      |
++----------------+---------------------------------------------------------+
 
 Lisp programmers frequently claim that parentheses become invisible after
 sufficient experience.
@@ -1037,26 +931,24 @@ transformations.
 Logic programming describes relationships and asks the computer to find
 solutions satisfying them.
 
-[96mConcept[0m
-  Description
-[96mFact[0m
-  This is true.
-[96mRule[0m
-  This is true under these circumstances.
-[96mQuery[0m
-  Is this true?
-[96mUnification[0m
-  Can these expressions be made to agree?
-[96mBacktracking[0m
-  That interpretation didn't work. Consider another one.
-[96mCut[0m
-  Stop considering alternative interpretations beyond the relevant choice
-  point.
-[96mConstraint logic programming[0m
-  Search, but we have supplied mathematical restrictions.
-[96mNegation as failure[0m
-  We could not prove it. Under this operational interpretation, that is
-  sufficient.
++------------------------------+-------------------------------------------+
+| [1;93mConcept                     [0m | [1;93mDescription                              [0m |
++------------------------------+-------------------------------------------+
+| [96mFact                        [0m | This is true.                             |
+| [96mRule                        [0m | This is true under these circumstances.   |
+| [96mQuery                       [0m | Is this true?                             |
+| [96mUnification                 [0m | Can these expressions be made to agree?   |
+| [96mBacktracking                [0m | That interpretation didn't work. Consider |
+| [96m                            [0m | another one.                              |
+| [96mCut                         [0m | Stop considering alternative              |
+| [96m                            [0m | interpretations beyond the relevant       |
+| [96m                            [0m | choice point.                             |
+| [96mConstraint logic programming[0m | Search, but we have supplied mathematical |
+| [96m                            [0m | restrictions.                             |
+| [96mNegation as failure         [0m | We could not prove it. Under this         |
+| [96m                            [0m | operational interpretation, that is       |
+| [96m                            [0m | sufficient.                               |
++------------------------------+-------------------------------------------+
 
 Prolog can express certain search problems with extraordinary elegance.
 
@@ -1069,35 +961,33 @@ The execution strategy has objections.
 
 [1;93mXIII. Numerical Languages: The Mathematicians Have Arrived[0m
 
-[96mLanguage[0m
-  Description
-[96mFortran[0m
-  Multidimensional arrays have been receiving serious engineering attention
-  since before your favorite language existed.
-[96mMATLAB[0m
-  Everything is a matrix, including several things that were not originally
-  matrices.
-[96mOctave[0m
-  MATLAB-like numerical computing without the same licensing conversation.
-[96mJulia[0m
-  Dynamic numerical programming with multiple dispatch and specialization
-  ambitions.
-[96mR[0m
-  Your statistical model has been granted a programming environment.
-[96mAPL[0m
-  A matrix operation has been compressed into several Unicode glyphs.
-[96mJ[0m
-  A matrix operation has been compressed into punctuation.
-[96mK[0m
-  Your entire financial data pipeline has been compressed into a line that
-  frightens new employees.
-[96mWolfram Language[0m
-  Your programming language has acquired a considerable quantity of
-  mathematical knowledge.
-[96mMaple[0m
-  Symbolic mathematics has acquired an interactive workspace.
-[96mSAS[0m
-  Statistics has acquired an enterprise procurement department.
++------------------+-------------------------------------------------------+
+| [1;93mLanguage        [0m | [1;93mDescription                                          [0m |
++------------------+-------------------------------------------------------+
+| [96mFortran         [0m | Multidimensional arrays have been receiving serious   |
+| [96m                [0m | engineering attention since before your favorite      |
+| [96m                [0m | language existed.                                     |
+| [96mMATLAB          [0m | Everything is a matrix, including several things that |
+| [96m                [0m | were not originally matrices.                         |
+| [96mOctave          [0m | MATLAB-like numerical computing without the same      |
+| [96m                [0m | licensing conversation.                               |
+| [96mJulia           [0m | Dynamic numerical programming with multiple dispatch  |
+| [96m                [0m | and specialization ambitions.                         |
+| [96mR               [0m | Your statistical model has been granted a programming |
+| [96m                [0m | environment.                                          |
+| [96mAPL             [0m | A matrix operation has been compressed into several   |
+| [96m                [0m | Unicode glyphs.                                       |
+| [96mJ               [0m | A matrix operation has been compressed into           |
+| [96m                [0m | punctuation.                                          |
+| [96mK               [0m | Your entire financial data pipeline has been          |
+| [96m                [0m | compressed into a line that frightens new employees.  |
+| [96mWolfram Language[0m | Your programming language has acquired a considerable |
+| [96m                [0m | quantity of mathematical knowledge.                   |
+| [96mMaple           [0m | Symbolic mathematics has acquired an interactive      |
+| [96m                [0m | workspace.                                            |
+| [96mSAS             [0m | Statistics has acquired an enterprise procurement     |
+| [96m                [0m | department.                                           |
++------------------+-------------------------------------------------------+
 
 Numerical programming languages are particularly entertaining because their
 users frequently care more about cache behavior, vectorization, memory
@@ -1118,22 +1008,22 @@ to explicitly write conventional loops.
 
 The resulting programs can be astonishingly concise.
 
-[96mConcept[0m
-  Description
-[96mReduction[0m
-  Apply an operation across a collection.
-[96mScan[0m
-  Reduction, but retain the intermediate historical records.
-[96mOuter product[0m
-  Every element would like to meet every other element.
-[96mInner product[0m
-  The meeting has acquired an aggregation procedure.
-[96mRank[0m
-  Operations have been assigned dimensional jurisdictions.
-[96mBroadcasting[0m
-  Smaller arrays have agreed to participate in larger arrangements.
-[96mTacit programming[0m
-  Functions have been composed without explicitly naming their arguments.
++-------------------+------------------------------------------------------+
+| [1;93mConcept          [0m | [1;93mDescription                                         [0m |
++-------------------+------------------------------------------------------+
+| [96mReduction        [0m | Apply an operation across a collection.              |
+| [96mScan             [0m | Reduction, but retain the intermediate historical    |
+| [96m                 [0m | records.                                             |
+| [96mOuter product    [0m | Every element would like to meet every other         |
+| [96m                 [0m | element.                                             |
+| [96mInner product    [0m | The meeting has acquired an aggregation procedure.   |
+| [96mRank             [0m | Operations have been assigned dimensional            |
+| [96m                 [0m | jurisdictions.                                       |
+| [96mBroadcasting     [0m | Smaller arrays have agreed to participate in larger  |
+| [96m                 [0m | arrangements.                                        |
+| [96mTacit programming[0m | Functions have been composed without explicitly      |
+| [96m                 [0m | naming their arguments.                              |
++-------------------+------------------------------------------------------+
 
 An APL programmer can solve a problem in twelve characters.
 
@@ -1144,48 +1034,40 @@ their solution.
 
 [1;93mXV. Type Systems: Administrative Identity[0m
 
-[96mType-system concept[0m
-  Description
-[96mStatic typing[0m
-  Establish the relevant identities before execution.
-[96mDynamic typing[0m
-  Establish the relevant identities during execution.
-[96mNominal typing[0m
-  Your declared ancestry matters.
-[96mStructural typing[0m
-  Your capabilities matter.
-[96mDuck typing[0m
-  We will investigate your capabilities when necessary.
-[96mType inference[0m
-  The compiler will complete the paperwork.
-[96mExplicit typing[0m
-  The programmer will complete the paperwork.
-[96mSubtyping[0m
-  This thing may substitute for that thing under specified conditions.
-[96mParametric polymorphism[0m
-  We can perform this operation without caring about the concrete type.
-[96mAd hoc polymorphism[0m
-  We care about the concrete type and have prepared separate arrangements.
-[96mCovariance[0m
-  The subtype relationship has been preserved.
-[96mContravariance[0m
-  The subtype relationship has been reversed.
-[96mInvariance[0m
-  We have declined to extend the subtype relationship.
-[96mAlgebraic data type[0m
-  Your possible values have been described using sums and products.
-[96mDependent type[0m
-  Your type has developed an interest in values.
-[96mRefinement type[0m
-  Your type has acquired additional logical restrictions.
-[96mLinear type[0m
-  This resource must be used according to a strict accounting discipline.
-[96mAffine type[0m
-  This resource may be used at most once.
-[96mBottom type[0m
-  There are no inhabitants.
-[96mTop type[0m
-  Everyone is invited.
++-------------------------+------------------------------------------------+
+| [1;93mType-system concept    [0m | [1;93mDescription                                   [0m |
++-------------------------+------------------------------------------------+
+| [96mStatic typing          [0m | Establish the relevant identities before       |
+| [96m                       [0m | execution.                                     |
+| [96mDynamic typing         [0m | Establish the relevant identities during       |
+| [96m                       [0m | execution.                                     |
+| [96mNominal typing         [0m | Your declared ancestry matters.                |
+| [96mStructural typing      [0m | Your capabilities matter.                      |
+| [96mDuck typing            [0m | We will investigate your capabilities when     |
+| [96m                       [0m | necessary.                                     |
+| [96mType inference         [0m | The compiler will complete the paperwork.      |
+| [96mExplicit typing        [0m | The programmer will complete the paperwork.    |
+| [96mSubtyping              [0m | This thing may substitute for that thing under |
+| [96m                       [0m | specified conditions.                          |
+| [96mParametric polymorphism[0m | We can perform this operation without caring   |
+| [96m                       [0m | about the concrete type.                       |
+| [96mAd hoc polymorphism    [0m | We care about the concrete type and have       |
+| [96m                       [0m | prepared separate arrangements.                |
+| [96mCovariance             [0m | The subtype relationship has been preserved.   |
+| [96mContravariance         [0m | The subtype relationship has been reversed.    |
+| [96mInvariance             [0m | We have declined to extend the subtype         |
+| [96m                       [0m | relationship.                                  |
+| [96mAlgebraic data type    [0m | Your possible values have been described using |
+| [96m                       [0m | sums and products.                             |
+| [96mDependent type         [0m | Your type has developed an interest in values. |
+| [96mRefinement type        [0m | Your type has acquired additional logical      |
+| [96m                       [0m | restrictions.                                  |
+| [96mLinear type            [0m | This resource must be used according to a      |
+| [96m                       [0m | strict accounting discipline.                  |
+| [96mAffine type            [0m | This resource may be used at most once.        |
+| [96mBottom type            [0m | There are no inhabitants.                      |
+| [96mTop type               [0m | Everyone is invited.                           |
++-------------------------+------------------------------------------------+
 
 [1;93mThe strong versus weak typing debate[0m
 
@@ -1202,28 +1084,26 @@ The type-system discussion itself has become dynamically typed.
 
 [1;93mXVI. Evaluation Strategies: When Are We Doing This?[0m
 
-[96mStrategy[0m
-  Description
-[96mEager evaluation[0m
-  Calculate it now.
-[96mLazy evaluation[0m
-  Calculate it when required. Remember the result where appropriate.
-[96mCall by value[0m
-  Evaluate the argument and pass the resulting value.
-[96mCall by reference[0m
-  The parameter refers to the caller's variable or storage.
-[96mCall by name[0m
-  Evaluate the argument expression when used, under the relevant
-  substitution semantics.
-[96mCall by need[0m
-  Evaluate when required, but don't unnecessarily repeat the work.
-[96mCall by sharing[0m
-  The object is shared. Reassigning your local binding does not reassign
-  mine.
-[96mShort-circuit evaluation[0m
-  We have enough information. Stop calculating.
-[96mSpeculative execution[0m
-  Calculate something before establishing whether it was necessary.
++--------------------------+-----------------------------------------------+
+| [1;93mStrategy                [0m | [1;93mDescription                                  [0m |
++--------------------------+-----------------------------------------------+
+| [96mEager evaluation        [0m | Calculate it now.                             |
+| [96mLazy evaluation         [0m | Calculate it when required. Remember the      |
+| [96m                        [0m | result where appropriate.                     |
+| [96mCall by value           [0m | Evaluate the argument and pass the resulting  |
+| [96m                        [0m | value.                                        |
+| [96mCall by reference       [0m | The parameter refers to the caller's variable |
+| [96m                        [0m | or storage.                                   |
+| [96mCall by name            [0m | Evaluate the argument expression when used,   |
+| [96m                        [0m | under the relevant substitution semantics.    |
+| [96mCall by need            [0m | Evaluate when required, but don't             |
+| [96m                        [0m | unnecessarily repeat the work.                |
+| [96mCall by sharing         [0m | The object is shared. Reassigning your local  |
+| [96m                        [0m | binding does not reassign mine.               |
+| [96mShort-circuit evaluation[0m | We have enough information. Stop calculating. |
+| [96mSpeculative execution   [0m | Calculate something before establishing       |
+| [96m                        [0m | whether it was necessary.                     |
++--------------------------+-----------------------------------------------+
 
 The evaluation strategy determines when expressions are evaluated and how
 their results are supplied.
@@ -1240,37 +1120,35 @@ The standard remembers making no such commitment.
 
 [1;93mXVII. Memory Management: Whose Problem Is It?[0m
 
-[96mStrategy[0m
-  Description
-[96mManual allocation[0m
-  Your memory. Your problem.
-[96mRAII[0m
-  Your object's lifetime determines its resource responsibilities.
-[96mOwnership[0m
-  Every resource has an accountable owner.
-[96mReference counting[0m
-  Your object maintains a record of its social relationships.
-[96mTracing GC[0m
-  We will investigate which objects remain reachable.
-[96mMark and sweep[0m
-  Identify the relevant objects. Remove the others.
-[96mMark and compact[0m
-  Identify the relevant objects. Rearrange the furniture.
-[96mGenerational GC[0m
-  Younger objects are statistically more likely to become irrelevant.
-[96mConcurrent GC[0m
-  The cleanup crew would prefer to work while the application remains
-  operational.
-[96mStop-the-world GC[0m
-  Everyone stop. We are cleaning.
-[96mArena allocation[0m
-  All these objects share a common retirement date.
-[96mRegion-based allocation[0m
-  Memory has been organized into territories with related lifetimes.
-[96mEscape analysis[0m
-  Does this object actually need to leave the function?
-[96mStack allocation[0m
-  Your temporary accommodation is tied to a call frame.
++-------------------------+------------------------------------------------+
+| [1;93mStrategy               [0m | [1;93mDescription                                   [0m |
++-------------------------+------------------------------------------------+
+| [96mManual allocation      [0m | Your memory. Your problem.                     |
+| [96mRAII                   [0m | Your object's lifetime determines its resource |
+| [96m                       [0m | responsibilities.                              |
+| [96mOwnership              [0m | Every resource has an accountable owner.       |
+| [96mReference counting     [0m | Your object maintains a record of its social   |
+| [96m                       [0m | relationships.                                 |
+| [96mTracing GC             [0m | We will investigate which objects remain       |
+| [96m                       [0m | reachable.                                     |
+| [96mMark and sweep         [0m | Identify the relevant objects. Remove the      |
+| [96m                       [0m | others.                                        |
+| [96mMark and compact       [0m | Identify the relevant objects. Rearrange the   |
+| [96m                       [0m | furniture.                                     |
+| [96mGenerational GC        [0m | Younger objects are statistically more likely  |
+| [96m                       [0m | to become irrelevant.                          |
+| [96mConcurrent GC          [0m | The cleanup crew would prefer to work while    |
+| [96m                       [0m | the application remains operational.           |
+| [96mStop-the-world GC      [0m | Everyone stop. We are cleaning.                |
+| [96mArena allocation       [0m | All these objects share a common retirement    |
+| [96m                       [0m | date.                                          |
+| [96mRegion-based allocation[0m | Memory has been organized into territories     |
+| [96m                       [0m | with related lifetimes.                        |
+| [96mEscape analysis        [0m | Does this object actually need to leave the    |
+| [96m                       [0m | function?                                      |
+| [96mStack allocation       [0m | Your temporary accommodation is tied to a call |
+| [96m                       [0m | frame.                                         |
++-------------------------+------------------------------------------------+
 
 There are two major schools of thought regarding memory management.
 
@@ -1286,25 +1164,29 @@ Programming languages distinguish between several categories of behavior.
 
 The distinction matters.
 
-[96mCategory[0m
-  Description
-[96mWell-defined behavior[0m
-  The standard has made a commitment.
-[96mImplementation-defined behavior[0m
-  The implementation must choose and document an allowed interpretation.
-[96mUnspecified behavior[0m
-  Several interpretations are permitted. We need not tell you which was
-  selected.
-[96mUndefined behavior[0m
-  The standard imposes no requirements on the resulting behavior.
-[96mIll-formed program[0m
-  Your program does not satisfy the language's requirements.
-[96mIll-formed, no diagnostic required[0m
-  Your program does not satisfy the requirements, and the implementation may
-  decline to tell you.
-[96mUndefined value[0m
-  We need to discuss the precise language or intermediate-representation
-  semantics before proceeding.
++------------------------------------+-------------------------------------+
+| [1;93mCategory                          [0m | [1;93mDescription                        [0m |
++------------------------------------+-------------------------------------+
+| [96mWell-defined behavior             [0m | The standard has made a commitment. |
+| [96mImplementation-defined behavior   [0m | The implementation must choose and  |
+| [96m                                  [0m | document an allowed interpretation. |
+| [96mUnspecified behavior              [0m | Several interpretations are         |
+| [96m                                  [0m | permitted. We need not tell you     |
+| [96m                                  [0m | which was selected.                 |
+| [96mUndefined behavior                [0m | The standard imposes no             |
+| [96m                                  [0m | requirements on the resulting       |
+| [96m                                  [0m | behavior.                           |
+| [96mIll-formed program                [0m | Your program does not satisfy the   |
+| [96m                                  [0m | language's requirements.            |
+| [96mIll-formed, no diagnostic required[0m | Your program does not satisfy the   |
+| [96m                                  [0m | requirements, and the               |
+| [96m                                  [0m | implementation may decline to tell  |
+| [96m                                  [0m | you.                                |
+| [96mUndefined value                   [0m | We need to discuss the precise      |
+| [96m                                  [0m | language or                         |
+| [96m                                  [0m | intermediate-representation         |
+| [96m                                  [0m | semantics before proceeding.        |
++------------------------------------+-------------------------------------+
 
 [1;93mThe optimization dispute[0m
 
@@ -1344,34 +1226,30 @@ constraints.
 
 [1;93mXIX. Error Handling: Documented Disappointment[0m
 
-[96mMechanism[0m
-  Description
-[96mError code[0m
-  Something went wrong. Here is a number.
-[96merrno[0m
-  Something went wrong. Consult the relevant administrative variable.
-[96mException[0m
-  Normal control flow has been interrupted.
-[96mChecked exception[0m
-  We have documented certain possible interruptions in advance.
-[96mResult type[0m
-  The outcome is either success or a structured failure.
-[96mOptional type[0m
-  The outcome may not exist.
-[96mPanic[0m
-  The program has encountered a circumstance it is unwilling to handle
-  normally.
-[96mAssertion[0m
-  This must be true.
-[96mContract[0m
-  This operation has formal preconditions or postconditions.
-[96mSentinel value[0m
-  This particular otherwise representable value has been assigned additional
-  meaning.
-[96mNaN[0m
-  Floating-point arithmetic has produced a special non-numeric result.
-[96mNull[0m
-  We have represented absence using a value that can itself cause problems.
++-------------------+------------------------------------------------------+
+| [1;93mMechanism        [0m | [1;93mDescription                                         [0m |
++-------------------+------------------------------------------------------+
+| [96mError code       [0m | Something went wrong. Here is a number.              |
+| [96merrno            [0m | Something went wrong. Consult the relevant           |
+| [96m                 [0m | administrative variable.                             |
+| [96mException        [0m | Normal control flow has been interrupted.            |
+| [96mChecked exception[0m | We have documented certain possible interruptions in |
+| [96m                 [0m | advance.                                             |
+| [96mResult type      [0m | The outcome is either success or a structured        |
+| [96m                 [0m | failure.                                             |
+| [96mOptional type    [0m | The outcome may not exist.                           |
+| [96mPanic            [0m | The program has encountered a circumstance it is     |
+| [96m                 [0m | unwilling to handle normally.                        |
+| [96mAssertion        [0m | This must be true.                                   |
+| [96mContract         [0m | This operation has formal preconditions or           |
+| [96m                 [0m | postconditions.                                      |
+| [96mSentinel value   [0m | This particular otherwise representable value has    |
+| [96m                 [0m | been assigned additional meaning.                    |
+| [96mNaN              [0m | Floating-point arithmetic has produced a special     |
+| [96m                 [0m | non-numeric result.                                  |
+| [96mNull             [0m | We have represented absence using a value that can   |
+| [96m                 [0m | itself cause problems.                               |
++-------------------+------------------------------------------------------+
 
 A robust program handles failures.
 
@@ -1383,36 +1261,39 @@ exception, sends it to a monitoring system, and eventually returns HTTP 500.
 
 [1;93mXX. Metaprogramming: The Program Has Started Writing Programs[0m
 
-[96mMechanism[0m
-  Description
-[96mC preprocessor[0m
-  Your source code is text. We will modify the text.
-[96mC++ templates[0m
-  Your types and values have become parameters to code generation.
-[96mTemplate metaprogramming[0m
-  Compilation has become a computational environment.
-[96mRust declarative macros[0m
-  Source transformations have acquired pattern-matching rules.
-[96mRust procedural macros[0m
-  Your compiler has recruited additional Rust programs.
-[96mLisp macros[0m
-  Code is data. We have decided to take this seriously.
-[96mPython metaclasses[0m
-  Class construction has become programmable.
-[96mJava reflection[0m
-  Your program can investigate aspects of its own structure.
-[96mJava annotation processing[0m
-  Compilation has acquired administrative document generation.
-[96mTypeScript type-level programming[0m
-  The type checker has become an execution environment for elaborate
-  computations.
-[96mZig comptime[0m
-  We have incorporated compile-time computation into the ordinary language.
-[96mNim macros[0m
-  The abstract syntax tree is available for reconsideration.
-[96mCode generation[0m
-  We have written a program because writing the original program was
-  becoming repetitive.
++-----------------------------------+--------------------------------------+
+| [1;93mMechanism                        [0m | [1;93mDescription                         [0m |
++-----------------------------------+--------------------------------------+
+| [96mC preprocessor                   [0m | Your source code is text. We will    |
+| [96m                                 [0m | modify the text.                     |
+| [96mC++ templates                    [0m | Your types and values have become    |
+| [96m                                 [0m | parameters to code generation.       |
+| [96mTemplate metaprogramming         [0m | Compilation has become a             |
+| [96m                                 [0m | computational environment.           |
+| [96mRust declarative macros          [0m | Source transformations have acquired |
+| [96m                                 [0m | pattern-matching rules.              |
+| [96mRust procedural macros           [0m | Your compiler has recruited          |
+| [96m                                 [0m | additional Rust programs.            |
+| [96mLisp macros                      [0m | Code is data. We have decided to     |
+| [96m                                 [0m | take this seriously.                 |
+| [96mPython metaclasses               [0m | Class construction has become        |
+| [96m                                 [0m | programmable.                        |
+| [96mJava reflection                  [0m | Your program can investigate aspects |
+| [96m                                 [0m | of its own structure.                |
+| [96mJava annotation processing       [0m | Compilation has acquired             |
+| [96m                                 [0m | administrative document generation.  |
+| [96mTypeScript type-level programming[0m | The type checker has become an       |
+| [96m                                 [0m | execution environment for elaborate  |
+| [96m                                 [0m | computations.                        |
+| [96mZig comptime                     [0m | We have incorporated compile-time    |
+| [96m                                 [0m | computation into the ordinary        |
+| [96m                                 [0m | language.                            |
+| [96mNim macros                       [0m | The abstract syntax tree is          |
+| [96m                                 [0m | available for reconsideration.       |
+| [96mCode generation                  [0m | We have written a program because    |
+| [96m                                 [0m | writing the original program was     |
+| [96m                                 [0m | becoming repetitive.                 |
++-----------------------------------+--------------------------------------+
 
 Metaprogramming is an exceptionally powerful technique.
 
@@ -1427,44 +1308,36 @@ The original function was never reused.
 
 [1;93mXXI. Build Systems: Before the Program Can Exist[0m
 
-[96mTool[0m
-  Description
-[96mMake[0m
-  Your build is a dependency graph with historically significant whitespace.
-[96mCMake[0m
-  Your build system generates another build system.
-[96mNinja[0m
-  We would like the generated build system to stop having opinions and
-  execute quickly.
-[96mMeson[0m
-  Build configuration should be readable by human beings.
-[96mAutotools[0m
-  We have developed a portable system for discovering which historical Unix
-  features exist.
-[96mBazel[0m
-  Your build graph has acquired industrial-scale infrastructure.
-[96mBuck[0m
-  Your build graph has acquired a different industrial-scale infrastructure.
-[96mCargo[0m
-  The language has brought a competent package manager and build tool.
-[96mMaven[0m
-  Your build has become an XML document.
-[96mGradle[0m
-  Your build has become a program.
-[96msetuptools[0m
-  Python packaging has accumulated historical obligations.
-[96mPoetry[0m
-  Python dependency management has acquired literary branding.
-[96muv[0m
-  Python tooling would like to finish before you lose interest.
-[96mnpm scripts[0m
-  Your package metadata has acquired shell commands.
-[96mWebpack[0m
-  Your frontend has become a graph of transformable modules.
-[96mVite[0m
-  Your development server would like to start this century.
-[96mesbuild[0m
-  We have reconsidered how long JavaScript tooling should take.
++-------------+------------------------------------------------------------+
+| [1;93mTool       [0m | [1;93mDescription                                               [0m |
++-------------+------------------------------------------------------------+
+| [96mMake       [0m | Your build is a dependency graph with historically         |
+| [96m           [0m | significant whitespace.                                    |
+| [96mCMake      [0m | Your build system generates another build system.          |
+| [96mNinja      [0m | We would like the generated build system to stop having    |
+| [96m           [0m | opinions and execute quickly.                              |
+| [96mMeson      [0m | Build configuration should be readable by human beings.    |
+| [96mAutotools  [0m | We have developed a portable system for discovering which  |
+| [96m           [0m | historical Unix features exist.                            |
+| [96mBazel      [0m | Your build graph has acquired industrial-scale             |
+| [96m           [0m | infrastructure.                                            |
+| [96mBuck       [0m | Your build graph has acquired a different industrial-scale |
+| [96m           [0m | infrastructure.                                            |
+| [96mCargo      [0m | The language has brought a competent package manager and   |
+| [96m           [0m | build tool.                                                |
+| [96mMaven      [0m | Your build has become an XML document.                     |
+| [96mGradle     [0m | Your build has become a program.                           |
+| [96msetuptools [0m | Python packaging has accumulated historical obligations.   |
+| [96mPoetry     [0m | Python dependency management has acquired literary         |
+| [96m           [0m | branding.                                                  |
+| [96muv         [0m | Python tooling would like to finish before you lose        |
+| [96m           [0m | interest.                                                  |
+| [96mnpm scripts[0m | Your package metadata has acquired shell commands.         |
+| [96mWebpack    [0m | Your frontend has become a graph of transformable modules. |
+| [96mVite       [0m | Your development server would like to start this century.  |
+| [96mesbuild    [0m | We have reconsidered how long JavaScript tooling should    |
+| [96m           [0m | take.                                                      |
++-------------+------------------------------------------------------------+
 
 The programmer writes a program.
 
@@ -1482,43 +1355,36 @@ The programmer has modified one line.
 
 [1;93mXXII. Programming Paradigms: Ideological Commitments[0m
 
-[96mParadigm[0m
-  Description
-[96mImperative[0m
-  Do this. Then do that.
-[96mProcedural[0m
-  Put the instructions into reusable groups.
-[96mObject-oriented[0m
-  The instructions belong to objects.
-[96mFunctional[0m
-  Describe the computation through functions and expressions.
-[96mDeclarative[0m
-  Describe the desired outcome.
-[96mLogic[0m
-  Describe the relationships that must hold.
-[96mConstraint programming[0m
-  Here are the restrictions. Find an acceptable reality.
-[96mReactive[0m
-  Something changed. Propagate the consequences.
-[96mEvent-driven[0m
-  Something happened. Find the appropriate handler.
-[96mData-oriented[0m
-  Organize the data according to how the machine actually processes it.
-[96mAspect-oriented[0m
-  This concern affects everything. We would prefer not to write it
-  everywhere.
-[96mGeneric[0m
-  We would like this implementation to accommodate several types.
-[96mConcurrent[0m
-  Several things are in progress.
-[96mParallel[0m
-  Several things are actually executing simultaneously.
-[96mActor model[0m
-  Every component has its own mailbox and administrative independence.
-[96mStack-oriented[0m
-  Put things on the stack. Take things off the stack.
-[96mConcatenative[0m
-  Function composition has become juxtaposition.
++------------------------+-------------------------------------------------+
+| [1;93mParadigm              [0m | [1;93mDescription                                    [0m |
++------------------------+-------------------------------------------------+
+| [96mImperative            [0m | Do this. Then do that.                          |
+| [96mProcedural            [0m | Put the instructions into reusable groups.      |
+| [96mObject-oriented       [0m | The instructions belong to objects.             |
+| [96mFunctional            [0m | Describe the computation through functions and  |
+| [96m                      [0m | expressions.                                    |
+| [96mDeclarative           [0m | Describe the desired outcome.                   |
+| [96mLogic                 [0m | Describe the relationships that must hold.      |
+| [96mConstraint programming[0m | Here are the restrictions. Find an acceptable   |
+| [96m                      [0m | reality.                                        |
+| [96mReactive              [0m | Something changed. Propagate the consequences.  |
+| [96mEvent-driven          [0m | Something happened. Find the appropriate        |
+| [96m                      [0m | handler.                                        |
+| [96mData-oriented         [0m | Organize the data according to how the machine  |
+| [96m                      [0m | actually processes it.                          |
+| [96mAspect-oriented       [0m | This concern affects everything. We would       |
+| [96m                      [0m | prefer not to write it everywhere.              |
+| [96mGeneric               [0m | We would like this implementation to            |
+| [96m                      [0m | accommodate several types.                      |
+| [96mConcurrent            [0m | Several things are in progress.                 |
+| [96mParallel              [0m | Several things are actually executing           |
+| [96m                      [0m | simultaneously.                                 |
+| [96mActor model           [0m | Every component has its own mailbox and         |
+| [96m                      [0m | administrative independence.                    |
+| [96mStack-oriented        [0m | Put things on the stack. Take things off the    |
+| [96m                      [0m | stack.                                          |
+| [96mConcatenative         [0m | Function composition has become juxtaposition.  |
++------------------------+-------------------------------------------------+
 
 The most successful programming languages generally support several
 paradigms.
@@ -1531,39 +1397,34 @@ changing languages.
 
 [1;93mXXIII. Esoteric Languages: Open Hostility[0m
 
-[96mLanguage[0m
-  Description
-[96mBrainfuck[0m
-  We have reduced programming to eight instructions and increased suffering
-  proportionally.
-[96mMalbolge[0m
-  The language designer has expressed open hostility toward the programmer.
-[96mINTERCAL[0m
-  We have reconsidered every reasonable programming convention.
-[96mBefunge[0m
-  Your instruction pointer has discovered two-dimensional movement.
-[96mWhitespace[0m
-  The source code is invisible. Your editor has become an adversary.
-[96mPiet[0m
-  Your program is a painting.
-[96mLOLCODE[0m
-  Programming language design has encountered internet culture.
-[96mShakespeare[0m
-  Your program is a theatrical production.
-[96mChef[0m
-  Your program is a recipe.
-[96mArnoldC[0m
-  Your program communicates through action-movie references.
-[96mOok![0m
-  Brainfuck has acquired a primate-themed lexical representation.
-[96mUnlambda[0m
-  We have removed several conveniences from functional programming.
-[96mGolfScript[0m
-  Your program has been placed on a character budget.
-[96mJelly[0m
-  Code golf has acquired an extraordinarily dense vocabulary.
-[96m05AB1E[0m
-  The character budget has become an ideological commitment.
++-------------+------------------------------------------------------------+
+| [1;93mLanguage   [0m | [1;93mDescription                                               [0m |
++-------------+------------------------------------------------------------+
+| [96mBrainfuck  [0m | We have reduced programming to eight instructions and      |
+| [96m           [0m | increased suffering proportionally.                        |
+| [96mMalbolge   [0m | The language designer has expressed open hostility toward  |
+| [96m           [0m | the programmer.                                            |
+| [96mINTERCAL   [0m | We have reconsidered every reasonable programming          |
+| [96m           [0m | convention.                                                |
+| [96mBefunge    [0m | Your instruction pointer has discovered two-dimensional    |
+| [96m           [0m | movement.                                                  |
+| [96mWhitespace [0m | The source code is invisible. Your editor has become an    |
+| [96m           [0m | adversary.                                                 |
+| [96mPiet       [0m | Your program is a painting.                                |
+| [96mLOLCODE    [0m | Programming language design has encountered internet       |
+| [96m           [0m | culture.                                                   |
+| [96mShakespeare[0m | Your program is a theatrical production.                   |
+| [96mChef       [0m | Your program is a recipe.                                  |
+| [96mArnoldC    [0m | Your program communicates through action-movie references. |
+| [96mOok!       [0m | Brainfuck has acquired a primate-themed lexical            |
+| [96m           [0m | representation.                                            |
+| [96mUnlambda   [0m | We have removed several conveniences from functional       |
+| [96m           [0m | programming.                                               |
+| [96mGolfScript [0m | Your program has been placed on a character budget.        |
+| [96mJelly      [0m | Code golf has acquired an extraordinarily dense            |
+| [96m           [0m | vocabulary.                                                |
+| [96m05AB1E     [0m | The character budget has become an ideological commitment. |
++-------------+------------------------------------------------------------+
 
 Esoteric programming languages demonstrate that Turing completeness is not
 necessarily an indication of usability.
@@ -1575,43 +1436,35 @@ The programmer's patience is not included in the formal definition.
 
 [1;93mXXIV. Assembly: No More Intermediaries[0m
 
-[96mInstruction or concept[0m
-  Description
-[96mmov[0m
-  Copy this thing to that place.
-[96mlea[0m
-  Calculate an effective address. Potentially use it for arithmetic because
-  the hardware allows it.
-[96madd[0m
-  Addition. Finally.
-[96msub[0m
-  Addition's disappointed sibling.
-[96mxor[0m
-  Bits disagreeing with one another.
-[96mcmp[0m
-  Compare these values and update the relevant flags.
-[96mtest[0m
-  Perform a bitwise examination without retaining the ordinary result.
-[96mjmp[0m
-  We are going elsewhere.
-[96mConditional jump[0m
-  We are going elsewhere, subject to the current flags.
-[96mcall[0m
-  We are going elsewhere and would like to return.
-[96mret[0m
-  We would like to return.
-[96mpush[0m
-  The stack has acquired another responsibility.
-[96mpop[0m
-  The stack has relinquished a responsibility.
-[96mnop[0m
-  Nothing. Deliberately.
-[96mud2[0m
-  An explicitly invalid x86 instruction.
-[96mSIMD[0m
-  Several values have agreed to undergo the same operation simultaneously.
-[96mCalling convention[0m
-  Please do not destroy the registers that someone else was relying on.
++------------------------+-------------------------------------------------+
+| [1;93mInstruction or concept[0m | [1;93mDescription                                    [0m |
++------------------------+-------------------------------------------------+
+| [96mmov                   [0m | Copy this thing to that place.                  |
+| [96mlea                   [0m | Calculate an effective address. Potentially use |
+| [96m                      [0m | it for arithmetic because the hardware allows   |
+| [96m                      [0m | it.                                             |
+| [96madd                   [0m | Addition. Finally.                              |
+| [96msub                   [0m | Addition's disappointed sibling.                |
+| [96mxor                   [0m | Bits disagreeing with one another.              |
+| [96mcmp                   [0m | Compare these values and update the relevant    |
+| [96m                      [0m | flags.                                          |
+| [96mtest                  [0m | Perform a bitwise examination without retaining |
+| [96m                      [0m | the ordinary result.                            |
+| [96mjmp                   [0m | We are going elsewhere.                         |
+| [96mConditional jump      [0m | We are going elsewhere, subject to the current  |
+| [96m                      [0m | flags.                                          |
+| [96mcall                  [0m | We are going elsewhere and would like to        |
+| [96m                      [0m | return.                                         |
+| [96mret                   [0m | We would like to return.                        |
+| [96mpush                  [0m | The stack has acquired another responsibility.  |
+| [96mpop                   [0m | The stack has relinquished a responsibility.    |
+| [96mnop                   [0m | Nothing. Deliberately.                          |
+| [96mud2                   [0m | An explicitly invalid x86 instruction.          |
+| [96mSIMD                  [0m | Several values have agreed to undergo the same  |
+| [96m                      [0m | operation simultaneously.                       |
+| [96mCalling convention    [0m | Please do not destroy the registers that        |
+| [96m                      [0m | someone else was relying on.                    |
++------------------------+-------------------------------------------------+
 
 Assembly programming removes many of the abstractions found in high-level
 languages.
@@ -1625,29 +1478,27 @@ afternoon.
 
 [1;93mInstruction set architectures[0m
 
-[96mArchitecture[0m
-  Description
-[96mx86[0m
-  Several decades of backward compatibility have become silicon.
-[96mx86-64[0m
-  We have expanded the address space and acquired additional registers. The
-  history remains.
-[96mAArch64[0m
-  A relatively clean architectural vocabulary with modern ambitions.
-[96mRISC-V[0m
-  The instruction set has become an open standard with optional extensions.
-[96mMIPS[0m
-  The architecture has become an educational institution.
-[96mPowerPC[0m
-  RISC with substantial historical ambitions.
-[96m6502[0m
-  Several registers and an extraordinary amount of ingenuity.
-[96mZ80[0m
-  Your retrocomputer has considerable historical significance.
-[96m8051[0m
-  The embedded system has refused to retire.
-[96mAVR[0m
-  Your microcontroller has acquired a generation of Arduino users.
++--------------+-----------------------------------------------------------+
+| [1;93mArchitecture[0m | [1;93mDescription                                              [0m |
++--------------+-----------------------------------------------------------+
+| [96mx86         [0m | Several decades of backward compatibility have become     |
+| [96m            [0m | silicon.                                                  |
+| [96mx86-64      [0m | We have expanded the address space and acquired           |
+| [96m            [0m | additional registers. The history remains.                |
+| [96mAArch64     [0m | A relatively clean architectural vocabulary with modern   |
+| [96m            [0m | ambitions.                                                |
+| [96mRISC-V      [0m | The instruction set has become an open standard with      |
+| [96m            [0m | optional extensions.                                      |
+| [96mMIPS        [0m | The architecture has become an educational institution.   |
+| [96mPowerPC     [0m | RISC with substantial historical ambitions.               |
+| [96m6502        [0m | Several registers and an extraordinary amount of          |
+| [96m            [0m | ingenuity.                                                |
+| [96mZ80         [0m | Your retrocomputer has considerable historical            |
+| [96m            [0m | significance.                                             |
+| [96m8051        [0m | The embedded system has refused to retire.                |
+| [96mAVR         [0m | Your microcontroller has acquired a generation of Arduino |
+| [96m            [0m | users.                                                    |
++--------------+-----------------------------------------------------------+
 
 The distinction between RISC and CISC is fascinating.
 
@@ -1661,34 +1512,31 @@ of engineering.
 
 [1;93mXXV. Language Runtimes: The Other Program[0m
 
-[96mRuntime[0m
-  Description
-[96mCPython[0m
-  Python's reference implementation, largely written in C.
-[96mJVM[0m
-  Your bytecode has entered a managed computational environment.
-[96mCLR[0m
-  Your managed code has entered a Microsoft-managed computational
-  environment.
-[96mV8[0m
-  JavaScript has acquired an extremely ambitious optimization pipeline.
-[96mSpiderMonkey[0m
-  JavaScript has acquired another extremely ambitious optimization pipeline.
-[96mJavaScriptCore[0m
-  JavaScript has acquired an Apple-maintained optimization pipeline.
-[96mLuaJIT[0m
-  Lua has developed remarkable performance ambitions.
-[96mBEAM[0m
-  Lightweight processes, message passing, and the expectation that
-  components will fail.
-[96mWebAssembly[0m
-  A portable low-level instruction format with explicitly defined execution
-  semantics.
-[96mWASI[0m
-  WebAssembly would like standardized access to capabilities outside its
-  computational environment.
-[96mGraalVM[0m
-  Several languages have been invited into a common runtime infrastructure.
++----------------+---------------------------------------------------------+
+| [1;93mRuntime       [0m | [1;93mDescription                                            [0m |
++----------------+---------------------------------------------------------+
+| [96mCPython       [0m | Python's reference implementation, largely written in   |
+| [96m              [0m | C.                                                      |
+| [96mJVM           [0m | Your bytecode has entered a managed computational       |
+| [96m              [0m | environment.                                            |
+| [96mCLR           [0m | Your managed code has entered a Microsoft-managed       |
+| [96m              [0m | computational environment.                              |
+| [96mV8            [0m | JavaScript has acquired an extremely ambitious          |
+| [96m              [0m | optimization pipeline.                                  |
+| [96mSpiderMonkey  [0m | JavaScript has acquired another extremely ambitious     |
+| [96m              [0m | optimization pipeline.                                  |
+| [96mJavaScriptCore[0m | JavaScript has acquired an Apple-maintained             |
+| [96m              [0m | optimization pipeline.                                  |
+| [96mLuaJIT        [0m | Lua has developed remarkable performance ambitions.     |
+| [96mBEAM          [0m | Lightweight processes, message passing, and the         |
+| [96m              [0m | expectation that components will fail.                  |
+| [96mWebAssembly   [0m | A portable low-level instruction format with explicitly |
+| [96m              [0m | defined execution semantics.                            |
+| [96mWASI          [0m | WebAssembly would like standardized access to           |
+| [96m              [0m | capabilities outside its computational environment.     |
+| [96mGraalVM       [0m | Several languages have been invited into a common       |
+| [96m              [0m | runtime infrastructure.                                 |
++----------------+---------------------------------------------------------+
 
 A runtime can provide garbage collection, dynamic dispatch, exception
 handling, scheduling, optimization, and access to external services.
@@ -1702,38 +1550,33 @@ intentions.
 
 [1;93mXXVI. Language Ecosystems: Dependency-Based Civilization[0m
 
-[96mEcosystem[0m
-  Description
-[96mPyPI[0m
-  Someone has probably written a Python package for that.
-[96mnpm[0m
-  Someone has probably written a JavaScript package for that, depending on
-  several other packages.
-[96mcrates.io[0m
-  Someone has probably written a Rust crate for that, with considerable
-  documentation.
-[96mMaven Central[0m
-  Your dependency has an organizational identity, an artifact identity, and
-  a version.
-[96mNuGet[0m
-  Your .NET application has acquired external administrative components.
-[96mRubyGems[0m
-  Your Ruby application has acquired additional gems.
-[96mCPAN[0m
-  Perl's package ecosystem has been doing this since before several
-  competitors existed.
-[96mHackage[0m
-  Your mathematical abstractions have acquired a distribution mechanism.
-[96mStackage[0m
-  We have selected package versions that are supposed to coexist.
-[96mConan[0m
-  C++ dependencies have acquired package management.
-[96mvcpkg[0m
-  C++ dependencies have acquired another package management arrangement.
-[96mGo modules[0m
-  Dependency identities are associated with module paths and versions.
-[96mZig packages[0m
-  The build system has acquired dependency-management responsibilities.
++---------------+----------------------------------------------------------+
+| [1;93mEcosystem    [0m | [1;93mDescription                                             [0m |
++---------------+----------------------------------------------------------+
+| [96mPyPI         [0m | Someone has probably written a Python package for that.  |
+| [96mnpm          [0m | Someone has probably written a JavaScript package for    |
+| [96m             [0m | that, depending on several other packages.               |
+| [96mcrates.io    [0m | Someone has probably written a Rust crate for that, with |
+| [96m             [0m | considerable documentation.                              |
+| [96mMaven Central[0m | Your dependency has an organizational identity, an       |
+| [96m             [0m | artifact identity, and a version.                        |
+| [96mNuGet        [0m | Your .NET application has acquired external              |
+| [96m             [0m | administrative components.                               |
+| [96mRubyGems     [0m | Your Ruby application has acquired additional gems.      |
+| [96mCPAN         [0m | Perl's package ecosystem has been doing this since       |
+| [96m             [0m | before several competitors existed.                      |
+| [96mHackage      [0m | Your mathematical abstractions have acquired a           |
+| [96m             [0m | distribution mechanism.                                  |
+| [96mStackage     [0m | We have selected package versions that are supposed to   |
+| [96m             [0m | coexist.                                                 |
+| [96mConan        [0m | C++ dependencies have acquired package management.       |
+| [96mvcpkg        [0m | C++ dependencies have acquired another package           |
+| [96m             [0m | management arrangement.                                  |
+| [96mGo modules   [0m | Dependency identities are associated with module paths   |
+| [96m             [0m | and versions.                                            |
+| [96mZig packages [0m | The build system has acquired dependency-management      |
+| [96m             [0m | responsibilities.                                        |
++---------------+----------------------------------------------------------+
 
 A modern programmer can construct an application using relatively little
 original code.
@@ -1749,33 +1592,33 @@ The ecosystem responds.
 
 [1;93mXXVII. Syntax: The Least Important Thing Everyone Argues About[0m
 
-[96mSyntax decision[0m
-  Description
-[96mSemicolons[0m
-  This statement has concluded.
-[96mAutomatic semicolon insertion[0m
-  The language has inferred where the statement concluded.
-[96mCurly braces[0m
-  This block has defined boundaries.
-[96mSignificant indentation[0m
-  The boundaries have become a formatting obligation.
-[96mbegin / end[0m
-  The boundaries have been documented in English.
-[96mParentheses[0m
-  The boundaries have become recursive.
-[96mPrefix notation[0m
-  The operation announces itself before its operands.
-[96mInfix notation[0m
-  The operation sits between its operands, subject to precedence rules.
-[96mPostfix notation[0m
-  The operation arrives after the operands have assembled.
-[96mPattern matching[0m
-  The value must satisfy one of several structural descriptions.
-[96mOperator precedence[0m
-  The language has selected an interpretation of your missing parentheses.
-[96mOperator associativity[0m
-  The language has selected an interpretation of your other missing
-  parentheses.
++-------------------------------+------------------------------------------+
+| [1;93mSyntax decision              [0m | [1;93mDescription                             [0m |
++-------------------------------+------------------------------------------+
+| [96mSemicolons                   [0m | This statement has concluded.            |
+| [96mAutomatic semicolon insertion[0m | The language has inferred where the      |
+| [96m                             [0m | statement concluded.                     |
+| [96mCurly braces                 [0m | This block has defined boundaries.       |
+| [96mSignificant indentation      [0m | The boundaries have become a formatting  |
+| [96m                             [0m | obligation.                              |
+| [96mbegin / end                  [0m | The boundaries have been documented in   |
+| [96m                             [0m | English.                                 |
+| [96mParentheses                  [0m | The boundaries have become recursive.    |
+| [96mPrefix notation              [0m | The operation announces itself before    |
+| [96m                             [0m | its operands.                            |
+| [96mInfix notation               [0m | The operation sits between its operands, |
+| [96m                             [0m | subject to precedence rules.             |
+| [96mPostfix notation             [0m | The operation arrives after the operands |
+| [96m                             [0m | have assembled.                          |
+| [96mPattern matching             [0m | The value must satisfy one of several    |
+| [96m                             [0m | structural descriptions.                 |
+| [96mOperator precedence          [0m | The language has selected an             |
+| [96m                             [0m | interpretation of your missing           |
+| [96m                             [0m | parentheses.                             |
+| [96mOperator associativity       [0m | The language has selected an             |
+| [96m                             [0m | interpretation of your other missing     |
+| [96m                             [0m | parentheses.                             |
++-------------------------------+------------------------------------------+
 
 Programming language syntax is an interface between human thought and formal
 computation.
@@ -1794,37 +1637,33 @@ The next installment will examine compilers in considerably greater detail.
 
 For now, consider their primary methods of communicating with programmers.
 
-[96mDiagnostic[0m
-  Translation
-[96mSyntax error[0m
-  Your statement is not grammatically acceptable.
-[96mType mismatch[0m
-  These things are not compatible under the applicable rules.
-[96mUndeclared identifier[0m
-  Who?
-[96mAmbiguous overload[0m
-  Several interpretations are plausible. Please make a decision.
-[96mUndefined reference[0m
-  You promised that this thing existed.
-[96mMultiple definition[0m
-  Several people have claimed responsibility for the same thing.
-[96mUnreachable code[0m
-  Why did you write this?
-[96mUnused variable[0m
-  Why did you declare this?
-[96mDeprecated feature[0m
-  Please stop doing this. Eventually.
-[96mInternal compiler error[0m
-  We have encountered a problem on our side of the arrangement.
-[96mSegmentation fault[0m
-  Your program's interpretation of memory has been rejected.
-[96mStack overflow[0m
-  Your recursive ambitions have exceeded the available accommodation.
-[96mOut of memory[0m
-  Your computational ambitions have exceeded the available resources.
-[96mAssertion failed[0m
-  Your program has discovered that one of its fundamental beliefs is
-  incorrect.
++-------------------------+------------------------------------------------+
+| [1;93mDiagnostic             [0m | [1;93mTranslation                                   [0m |
++-------------------------+------------------------------------------------+
+| [96mSyntax error           [0m | Your statement is not grammatically            |
+| [96m                       [0m | acceptable.                                    |
+| [96mType mismatch          [0m | These things are not compatible under the      |
+| [96m                       [0m | applicable rules.                              |
+| [96mUndeclared identifier  [0m | Who?                                           |
+| [96mAmbiguous overload     [0m | Several interpretations are plausible. Please  |
+| [96m                       [0m | make a decision.                               |
+| [96mUndefined reference    [0m | You promised that this thing existed.          |
+| [96mMultiple definition    [0m | Several people have claimed responsibility for |
+| [96m                       [0m | the same thing.                                |
+| [96mUnreachable code       [0m | Why did you write this?                        |
+| [96mUnused variable        [0m | Why did you declare this?                      |
+| [96mDeprecated feature     [0m | Please stop doing this. Eventually.            |
+| [96mInternal compiler error[0m | We have encountered a problem on our side of   |
+| [96m                       [0m | the arrangement.                               |
+| [96mSegmentation fault     [0m | Your program's interpretation of memory has    |
+| [96m                       [0m | been rejected.                                 |
+| [96mStack overflow         [0m | Your recursive ambitions have exceeded the     |
+| [96m                       [0m | available accommodation.                       |
+| [96mOut of memory          [0m | Your computational ambitions have exceeded the |
+| [96m                       [0m | available resources.                           |
+| [96mAssertion failed       [0m | Your program has discovered that one of its    |
+| [96m                       [0m | fundamental beliefs is incorrect.              |
++-------------------------+------------------------------------------------+
 
 The most comforting diagnostic is a compilation error.
 
@@ -1835,36 +1674,31 @@ The most concerning diagnostic is sometimes no diagnostic at all.
 
 [1;93mXXIX. Programming Language Communities: Tribal Identity[0m
 
-[96mCommunity[0m
-  Recurring position
-[96mC[0m
-  Abstraction has a cost.
-[96mC++[0m
-  Our abstractions can have zero additional runtime cost.
-[96mRust[0m
-  Memory safety should not require sacrificing low-level control.
-[96mPython[0m
-  Developer time is valuable.
-[96mJava[0m
-  Maintainability at enterprise scale is valuable.
-[96mGo[0m
-  Simplicity is valuable.
-[96mHaskell[0m
-  Mathematical correctness is valuable.
-[96mJavaScript[0m
-  Being able to run the application everywhere is valuable.
-[96mLisp[0m
-  Your language should allow you to extend the language.
-[96mZig[0m
-  Explicit control and predictable behavior are valuable.
-[96mFortran[0m
-  The simulation has finished.
-[96mCOBOL[0m
-  The transaction has cleared.
-[96mAssembly[0m
-  I know exactly which instruction caused the problem.
-[96mCompetitive programmers[0m
-  It passed in 0.93 seconds.
++-------------------------+------------------------------------------------+
+| [1;93mCommunity              [0m | [1;93mRecurring position                            [0m |
++-------------------------+------------------------------------------------+
+| [96mC                      [0m | Abstraction has a cost.                        |
+| [96mC++                    [0m | Our abstractions can have zero additional      |
+| [96m                       [0m | runtime cost.                                  |
+| [96mRust                   [0m | Memory safety should not require sacrificing   |
+| [96m                       [0m | low-level control.                             |
+| [96mPython                 [0m | Developer time is valuable.                    |
+| [96mJava                   [0m | Maintainability at enterprise scale is         |
+| [96m                       [0m | valuable.                                      |
+| [96mGo                     [0m | Simplicity is valuable.                        |
+| [96mHaskell                [0m | Mathematical correctness is valuable.          |
+| [96mJavaScript             [0m | Being able to run the application everywhere   |
+| [96m                       [0m | is valuable.                                   |
+| [96mLisp                   [0m | Your language should allow you to extend the   |
+| [96m                       [0m | language.                                      |
+| [96mZig                    [0m | Explicit control and predictable behavior are  |
+| [96m                       [0m | valuable.                                      |
+| [96mFortran                [0m | The simulation has finished.                   |
+| [96mCOBOL                  [0m | The transaction has cleared.                   |
+| [96mAssembly               [0m | I know exactly which instruction caused the    |
+| [96m                       [0m | problem.                                       |
+| [96mCompetitive programmers[0m | It passed in 0.93 seconds.                     |
++-------------------------+------------------------------------------------+
 
 Each community has identified a legitimate engineering concern.
 

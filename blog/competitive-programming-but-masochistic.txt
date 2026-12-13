@@ -36,45 +36,46 @@ This is considered entertainment.
 
 [1;93mI. The Major Competitive Institutions[0m
 
-[96mPlatform[0m
-  Description
-[96mCodeforces[0m
-  Competitive mathematics with a publicly visible self-esteem metric.
-[96mAtCoder[0m
-  Elegant mathematical problems accompanied by extremely polite rejection.
-[96mUSACO[0m
-  Agricultural logistics have exceeded the computational capabilities of
-  conventional farming.
-[96mICPC[0m
-  Three programmers, one computer, and a resource-allocation problem.
-[96mIOI[0m
-  International diplomacy conducted through dynamic programming.
-[96mCSES[0m
-  A systematic collection of things you should probably know by now.
-[96mKattis[0m
-  The judge has developed a personality and it is a cat.
-[96mDMOJ[0m
-  Canadian computational suffering with international participation.
-[96mSPOJ[0m
-  An archaeological repository of algorithmic obligations.
-[96mCodeChef[0m
-  Competitive programming with culinary branding and no food.
-[96mTopcoder[0m
-  Competitive programming has historical infrastructure.
-[96mLeetCode[0m
-  Competitive programming has acquired employment-related consequences.
-[96mProject Euler[0m
-  Mathematics has been provided with a programming language.
-[96mHackerRank[0m
-  Your employment prospects have been converted into test cases.
-[96mHackerEarth[0m
-  The planet has acquired a coding assessment.
-[96mYosupo Library Checker[0m
-  Your data structure has been summoned for independent verification.
-[96mLuogu[0m
-  An entire algorithmic ecosystem with its own educational infrastructure.
-[96mUniversal Cup[0m
-  ICPC teams have decided that the regular contest season was insufficient.
++------------------------+-------------------------------------------------+
+| [1;93mPlatform              [0m | [1;93mDescription                                    [0m |
++------------------------+-------------------------------------------------+
+| [96mCodeforces            [0m | Competitive mathematics with a publicly visible |
+| [96m                      [0m | self-esteem metric.                             |
+| [96mAtCoder               [0m | Elegant mathematical problems accompanied by    |
+| [96m                      [0m | extremely polite rejection.                     |
+| [96mUSACO                 [0m | Agricultural logistics have exceeded the        |
+| [96m                      [0m | computational capabilities of conventional      |
+| [96m                      [0m | farming.                                        |
+| [96mICPC                  [0m | Three programmers, one computer, and a          |
+| [96m                      [0m | resource-allocation problem.                    |
+| [96mIOI                   [0m | International diplomacy conducted through       |
+| [96m                      [0m | dynamic programming.                            |
+| [96mCSES                  [0m | A systematic collection of things you should    |
+| [96m                      [0m | probably know by now.                           |
+| [96mKattis                [0m | The judge has developed a personality and it is |
+| [96m                      [0m | a cat.                                          |
+| [96mDMOJ                  [0m | Canadian computational suffering with           |
+| [96m                      [0m | international participation.                    |
+| [96mSPOJ                  [0m | An archaeological repository of algorithmic     |
+| [96m                      [0m | obligations.                                    |
+| [96mCodeChef              [0m | Competitive programming with culinary branding  |
+| [96m                      [0m | and no food.                                    |
+| [96mTopcoder              [0m | Competitive programming has historical          |
+| [96m                      [0m | infrastructure.                                 |
+| [96mLeetCode              [0m | Competitive programming has acquired            |
+| [96m                      [0m | employment-related consequences.                |
+| [96mProject Euler         [0m | Mathematics has been provided with a            |
+| [96m                      [0m | programming language.                           |
+| [96mHackerRank            [0m | Your employment prospects have been converted   |
+| [96m                      [0m | into test cases.                                |
+| [96mHackerEarth           [0m | The planet has acquired a coding assessment.    |
+| [96mYosupo Library Checker[0m | Your data structure has been summoned for       |
+| [96m                      [0m | independent verification.                       |
+| [96mLuogu                 [0m | An entire algorithmic ecosystem with its own    |
+| [96m                      [0m | educational infrastructure.                     |
+| [96mUniversal Cup         [0m | ICPC teams have decided that the regular        |
+| [96m                      [0m | contest season was insufficient.                |
++------------------------+-------------------------------------------------+
 
 LeetCode asks whether you can solve a problem.
 
@@ -88,41 +89,38 @@ These are different emotional experiences.
 
 [1;93mII. The Codeforces Social Hierarchy[0m
 
-[96mRank[0m
-  Rating
-  Description
-[96mNewbie[0m
-  Below 1200
-  The compiler has become an acquaintance.
-[96mPupil[0m
-  1200–1399
-  The participant has discovered sorting.
-[96mSpecialist[0m
-  1400–1599
-  The participant has discovered that sorting is not always sufficient.
-[96mExpert[0m
-  1600–1899
-  The participant can identify several standard algorithmic patterns.
-[96mCandidate Master[0m
-  1900–2099
-  The participant has acquired a purple username and additional
-  expectations.
-[96mMaster[0m
-  2100–2299
-  The participant has become orange and mathematically concerning.
-[96mInternational Master[0m
-  2300–2399
-  The mathematical concerns have become internationally recognized.
-[96mGrandmaster[0m
-  2400–2599
-  The participant solves problems that other participants read
-  recreationally.
-[96mInternational Grandmaster[0m
-  2600–2999
-  The participant's submissions constitute educational material.
-[96mLegendary Grandmaster[0m
-  3000+
-  The participant has become part of the platform's natural environment.
++---------------------------+------------+---------------------------------+
+| [1;93mRank                     [0m | [1;93mRating    [0m | [1;93mDescription                    [0m |
++---------------------------+------------+---------------------------------+
+| [96mNewbie                   [0m | Below 1200 | The compiler has become an      |
+| [96m                         [0m |            | acquaintance.                   |
+| [96mPupil                    [0m | 1200–1399  | The participant has discovered  |
+| [96m                         [0m |            | sorting.                        |
+| [96mSpecialist               [0m | 1400–1599  | The participant has discovered  |
+| [96m                         [0m |            | that sorting is not always      |
+| [96m                         [0m |            | sufficient.                     |
+| [96mExpert                   [0m | 1600–1899  | The participant can identify    |
+| [96m                         [0m |            | several standard algorithmic    |
+| [96m                         [0m |            | patterns.                       |
+| [96mCandidate Master         [0m | 1900–2099  | The participant has acquired a  |
+| [96m                         [0m |            | purple username and additional  |
+| [96m                         [0m |            | expectations.                   |
+| [96mMaster                   [0m | 2100–2299  | The participant has become      |
+| [96m                         [0m |            | orange and mathematically       |
+| [96m                         [0m |            | concerning.                     |
+| [96mInternational Master     [0m | 2300–2399  | The mathematical concerns have  |
+| [96m                         [0m |            | become internationally          |
+| [96m                         [0m |            | recognized.                     |
+| [96mGrandmaster              [0m | 2400–2599  | The participant solves problems |
+| [96m                         [0m |            | that other participants read    |
+| [96m                         [0m |            | recreationally.                 |
+| [96mInternational Grandmaster[0m | 2600–2999  | The participant's submissions   |
+| [96m                         [0m |            | constitute educational          |
+| [96m                         [0m |            | material.                       |
+| [96mLegendary Grandmaster    [0m | 3000+      | The participant has become part |
+| [96m                         [0m |            | of the platform's natural       |
+| [96m                         [0m |            | environment.                    |
++---------------------------+------------+---------------------------------+
 
 The username changes color.
 
@@ -153,29 +151,28 @@ The participant would still like their purple username back.
 
 [1;93mIII. Codeforces Contest Divisions[0m
 
-[96mDivision[0m
-  Description
-[96mDiv. 4[0m
-  Can you interpret the statement and implement the answer?
-[96mDiv. 3[0m
-  Can you identify the observation before the implementation becomes
-  unnecessarily complicated?
-[96mDiv. 2[0m
-  Can you identify increasingly concealed mathematical structure?
-[96mDiv. 1[0m
-  The mathematical structure has been classified.
-[96mDiv. 1 + Div. 2[0m
-  Everybody has been invited to experience the same administrative event.
-[96mEducational Round[0m
-  The participant will receive an education, voluntarily or otherwise.
-[96mGlobal Round[0m
-  The entire planet has been summoned.
-[96mGood Bye Round[0m
-  The calendar year will conclude with additional rating volatility.
-[96mHello Round[0m
-  The calendar year will begin with additional rating volatility.
-[96mApril Fools Round[0m
-  The statement is no longer a reliable source of information.
++-------------------+------------------------------------------------------+
+| [1;93mDivision         [0m | [1;93mDescription                                         [0m |
++-------------------+------------------------------------------------------+
+| [96mDiv. 4           [0m | Can you interpret the statement and implement the    |
+| [96m                 [0m | answer?                                              |
+| [96mDiv. 3           [0m | Can you identify the observation before the          |
+| [96m                 [0m | implementation becomes unnecessarily complicated?    |
+| [96mDiv. 2           [0m | Can you identify increasingly concealed mathematical |
+| [96m                 [0m | structure?                                           |
+| [96mDiv. 1           [0m | The mathematical structure has been classified.      |
+| [96mDiv. 1 + Div. 2  [0m | Everybody has been invited to experience the same    |
+| [96m                 [0m | administrative event.                                |
+| [96mEducational Round[0m | The participant will receive an education,           |
+| [96m                 [0m | voluntarily or otherwise.                            |
+| [96mGlobal Round     [0m | The entire planet has been summoned.                 |
+| [96mGood Bye Round   [0m | The calendar year will conclude with additional      |
+| [96m                 [0m | rating volatility.                                   |
+| [96mHello Round      [0m | The calendar year will begin with additional rating  |
+| [96m                 [0m | volatility.                                          |
+| [96mApril Fools Round[0m | The statement is no longer a reliable source of      |
+| [96m                 [0m | information.                                         |
++-------------------+------------------------------------------------------+
 
 [1;93mThe typical Div. 2 experience[0m
 
@@ -209,57 +206,44 @@ problems through various agricultural scenarios.
 
 The agricultural scenarios have gradually become mathematically ambitious.
 
-[96mDivision[0m
-  Description
-[96mBronze[0m
-  Can you program the farm?
-[96mSilver[0m
-  Can you program the farm without examining every possible arrangement?
-[96mGold[0m
-  The farm has acquired graphs, dynamic programming, and substantial
-  combinatorial structure.
-[96mPlatinum[0m
-  The farm has acquired advanced data structures and a research department.
-[96mTraining camp[0m
-  The agricultural premise has become largely ceremonial.
++---------------+----------------------------------------------------------+
+| [1;93mDivision     [0m | [1;93mDescription                                             [0m |
++---------------+----------------------------------------------------------+
+| [96mBronze       [0m | Can you program the farm?                                |
+| [96mSilver       [0m | Can you program the farm without examining every         |
+| [96m             [0m | possible arrangement?                                    |
+| [96mGold         [0m | The farm has acquired graphs, dynamic programming, and   |
+| [96m             [0m | substantial combinatorial structure.                     |
+| [96mPlatinum     [0m | The farm has acquired advanced data structures and a     |
+| [96m             [0m | research department.                                     |
+| [96mTraining camp[0m | The agricultural premise has become largely ceremonial.  |
++---------------+----------------------------------------------------------+
 
 [1;93mThe major agricultural entities[0m
 
-[96mEntity[0m
-  Description
-[96mFarmer John[0m
-  The chief executive of an extraordinarily computationally inefficient
-  agricultural enterprise.
-[96mBessie[0m
-  A cow with substantial responsibilities in discrete mathematics.
-[96mElsie[0m
-  A cow frequently involved in adversarial arrangements.
-[96mN cows[0m
-  An array.
-[96mN barns[0m
-  A graph.
-[96mA fence[0m
-  An interval, a geometric boundary, or a disguised connectivity constraint.
-[96mA field[0m
-  A two-dimensional coordinate system.
-[96mA pasture[0m
-  A vertex with agricultural branding.
-[96mMilk production[0m
-  An objective function.
-[96mCow friendships[0m
-  An undirected graph.
-[96mCow preferences[0m
-  A matching problem waiting to happen.
-[96mCow movements[0m
-  A state transition system.
-[96mCow schedules[0m
-  An optimization problem.
-[96mCow ancestry[0m
-  A tree.
-[96mCow hierarchy[0m
-  A rooted tree.
-[96mCow bureaucracy[0m
-  Heavy-light decomposition.
++-----------------+--------------------------------------------------------+
+| [1;93mEntity         [0m | [1;93mDescription                                           [0m |
++-----------------+--------------------------------------------------------+
+| [96mFarmer John    [0m | The chief executive of an extraordinarily              |
+| [96m               [0m | computationally inefficient agricultural enterprise.   |
+| [96mBessie         [0m | A cow with substantial responsibilities in discrete    |
+| [96m               [0m | mathematics.                                           |
+| [96mElsie          [0m | A cow frequently involved in adversarial arrangements. |
+| [96mN cows         [0m | An array.                                              |
+| [96mN barns        [0m | A graph.                                               |
+| [96mA fence        [0m | An interval, a geometric boundary, or a disguised      |
+| [96m               [0m | connectivity constraint.                               |
+| [96mA field        [0m | A two-dimensional coordinate system.                   |
+| [96mA pasture      [0m | A vertex with agricultural branding.                   |
+| [96mMilk production[0m | An objective function.                                 |
+| [96mCow friendships[0m | An undirected graph.                                   |
+| [96mCow preferences[0m | A matching problem waiting to happen.                  |
+| [96mCow movements  [0m | A state transition system.                             |
+| [96mCow schedules  [0m | An optimization problem.                               |
+| [96mCow ancestry   [0m | A tree.                                                |
+| [96mCow hierarchy  [0m | A rooted tree.                                         |
+| [96mCow bureaucracy[0m | Heavy-light decomposition.                             |
++-----------------+--------------------------------------------------------+
 
 Farmer John owns N cows.
 
@@ -296,18 +280,17 @@ Farmer John has instead purchased a computational problem.
 
 [1;93mV. AtCoder: Mathematical Suffering with Excellent Typography[0m
 
-[96mContest[0m
-  Description
-[96mABC[0m
-  A carefully graduated sequence from basic implementation to unexpectedly
-  serious mathematics.
-[96mARC[0m
-  The observations have become more important than the implementation.
-[96mAGC[0m
-  The problem statement is short because the mathematical difficulty is not
-  located in the statement.
-[96mAHC[0m
-  Optimality has become negotiable. Performance is now a score.
++---------+----------------------------------------------------------------+
+| [1;93mContest[0m | [1;93mDescription                                                   [0m |
++---------+----------------------------------------------------------------+
+| [96mABC    [0m | A carefully graduated sequence from basic implementation to    |
+| [96m       [0m | unexpectedly serious mathematics.                              |
+| [96mARC    [0m | The observations have become more important than the           |
+| [96m       [0m | implementation.                                                |
+| [96mAGC    [0m | The problem statement is short because the mathematical        |
+| [96m       [0m | difficulty is not located in the statement.                    |
+| [96mAHC    [0m | Optimality has become negotiable. Performance is now a score.  |
++---------+----------------------------------------------------------------+
 
 [1;93mAtCoder Beginner Contest[0m
 
@@ -358,25 +341,27 @@ algorithmic problems.
 
 Resource scheduling.
 
-[96mTeam role[0m
-  Description
-[96mMathematics specialist[0m
-  Can derive a theorem on paper while the computer is occupied.
-[96mImplementation specialist[0m
-  Can convert a theorem into C++ before its author finishes explaining it.
-[96mData structure specialist[0m
-  Has brought a notebook containing several thousand lines of administrative
-  infrastructure.
-[96mGeometry specialist[0m
-  Has opinions about epsilon.
-[96mTeam captain[0m
-  Determines which disagreement receives immediate attention.
-[96mKeyboard occupant[0m
-  Currently possesses the team's principal computational resource.
-[96mPerson reading problem statements[0m
-  Performs speculative execution on the problem set.
-[96mPerson debugging printed code[0m
-  Has transferred computational work into physical space.
++-----------------------------------+--------------------------------------+
+| [1;93mTeam role                        [0m | [1;93mDescription                         [0m |
++-----------------------------------+--------------------------------------+
+| [96mMathematics specialist           [0m | Can derive a theorem on paper while  |
+| [96m                                 [0m | the computer is occupied.            |
+| [96mImplementation specialist        [0m | Can convert a theorem into C++       |
+| [96m                                 [0m | before its author finishes           |
+| [96m                                 [0m | explaining it.                       |
+| [96mData structure specialist        [0m | Has brought a notebook containing    |
+| [96m                                 [0m | several thousand lines of            |
+| [96m                                 [0m | administrative infrastructure.       |
+| [96mGeometry specialist              [0m | Has opinions about epsilon.          |
+| [96mTeam captain                     [0m | Determines which disagreement        |
+| [96m                                 [0m | receives immediate attention.        |
+| [96mKeyboard occupant                [0m | Currently possesses the team's       |
+| [96m                                 [0m | principal computational resource.    |
+| [96mPerson reading problem statements[0m | Performs speculative execution on    |
+| [96m                                 [0m | the problem set.                     |
+| [96mPerson debugging printed code    [0m | Has transferred computational work   |
+| [96m                                 [0m | into physical space.                 |
++-----------------------------------+--------------------------------------+
 
 These roles frequently overlap.
 
@@ -415,27 +400,26 @@ The scoreboard has become a suspense mechanism.
 The IOI emphasizes individual algorithmic problem solving, frequently
 through tasks with subtasks and partial scoring.
 
-[96mConcept[0m
-  Description
-[96mFull solution[0m
-  Every relevant computational requirement has been satisfied.
-[96mPartial solution[0m
-  Some of the computational requirements have been satisfied.
-[96mSubtask[0m
-  The original problem has been granted a more cooperative mathematical
-  environment.
-[96mInteractive task[0m
-  The participant must communicate with a program that knows something they
-  do not.
-[96mOutput-only task[0m
-  The participant has been granted computational freedom and an optimization
-  objective.
-[96mGrader[0m
-  The supplied interface has acquired authority over your implementation.
-[96mSample grader[0m
-  A locally available approximation of the administrative institution.
-[96mMedal cutoff[0m
-  A numerical boundary with substantial emotional significance.
++------------------+-------------------------------------------------------+
+| [1;93mConcept         [0m | [1;93mDescription                                          [0m |
++------------------+-------------------------------------------------------+
+| [96mFull solution   [0m | Every relevant computational requirement has been     |
+| [96m                [0m | satisfied.                                            |
+| [96mPartial solution[0m | Some of the computational requirements have been      |
+| [96m                [0m | satisfied.                                            |
+| [96mSubtask         [0m | The original problem has been granted a more          |
+| [96m                [0m | cooperative mathematical environment.                 |
+| [96mInteractive task[0m | The participant must communicate with a program that  |
+| [96m                [0m | knows something they do not.                          |
+| [96mOutput-only task[0m | The participant has been granted computational        |
+| [96m                [0m | freedom and an optimization objective.                |
+| [96mGrader          [0m | The supplied interface has acquired authority over    |
+| [96m                [0m | your implementation.                                  |
+| [96mSample grader   [0m | A locally available approximation of the              |
+| [96m                [0m | administrative institution.                           |
+| [96mMedal cutoff    [0m | A numerical boundary with substantial emotional       |
+| [96m                [0m | significance.                                         |
++------------------+-------------------------------------------------------+
 
 [1;93mThe partial scoring experience[0m
 
@@ -466,44 +450,45 @@ A competitive programming statement is not merely a description.
 
 It is an encoded specification of a mathematical problem.
 
-[96mStatement phrase[0m
-  Translation
-[96mYou are given an array[0m
-  The proceedings have begun.
-[96mInitially[0m
-  The state will not remain this way.
-[96mIn one operation[0m
-  A transition system has been established.
-[96mYou may perform the operation any number of times[0m
-  Investigate invariants and reachability.
-[96mExactly k times[0m
-  The operation count has become a constraint.
-[96mAt most k times[0m
-  There may be a monotonic optimization structure.
-[96mFind the minimum possible[0m
-  Optimization has entered the building.
-[96mFind the number of ways[0m
-  Combinatorics has entered the building.
-[96mDetermine whether it is possible[0m
-  The problem may have a surprisingly small characterization.
-[96mOutput any valid answer[0m
-  Construction, not necessarily optimization.
-[96mIt can be shown that an answer always exists[0m
-  The author possesses a theorem.
-[96mIf there are multiple answers, print any[0m
-  The checker has additional responsibilities.
-[96mPrint the answer modulo 998244353[0m
-  The exact integer has exceeded administrative expectations.
-[96mThe graph is connected[0m
-  At least one concern has been removed.
-[96mThe graph is a tree[0m
-  Many concerns have been removed. Several specialized ones have appeared.
-[96mThe graph is a DAG[0m
-  Cyclic dependencies have been prohibited.
-[96mThe permutation contains each integer exactly once[0m
-  The input has acquired exploitable structure.
-[96mThe sum of n over all test cases does not exceed[0m
-  The author has provided an aggregate computational budget.
++------------------------------------+-------------------------------------+
+| [1;93mStatement phrase                  [0m | [1;93mTranslation                        [0m |
++------------------------------------+-------------------------------------+
+| [96mYou are given an array            [0m | The proceedings have begun.         |
+| [96mInitially                         [0m | The state will not remain this way. |
+| [96mIn one operation                  [0m | A transition system has been        |
+| [96m                                  [0m | established.                        |
+| [96mYou may perform the operation any [0m | Investigate invariants and          |
+| [96mnumber of times                   [0m | reachability.                       |
+| [96mExactly k times                   [0m | The operation count has become a    |
+| [96m                                  [0m | constraint.                         |
+| [96mAt most k times                   [0m | There may be a monotonic            |
+| [96m                                  [0m | optimization structure.             |
+| [96mFind the minimum possible         [0m | Optimization has entered the        |
+| [96m                                  [0m | building.                           |
+| [96mFind the number of ways           [0m | Combinatorics has entered the       |
+| [96m                                  [0m | building.                           |
+| [96mDetermine whether it is possible  [0m | The problem may have a surprisingly |
+| [96m                                  [0m | small characterization.             |
+| [96mOutput any valid answer           [0m | Construction, not necessarily       |
+| [96m                                  [0m | optimization.                       |
+| [96mIt can be shown that an answer    [0m | The author possesses a theorem.     |
+| [96malways exists                     [0m |                                     |
+| [96mIf there are multiple answers,    [0m | The checker has additional          |
+| [96mprint any                         [0m | responsibilities.                   |
+| [96mPrint the answer modulo 998244353 [0m | The exact integer has exceeded      |
+| [96m                                  [0m | administrative expectations.        |
+| [96mThe graph is connected            [0m | At least one concern has been       |
+| [96m                                  [0m | removed.                            |
+| [96mThe graph is a tree               [0m | Many concerns have been removed.    |
+| [96m                                  [0m | Several specialized ones have       |
+| [96m                                  [0m | appeared.                           |
+| [96mThe graph is a DAG                [0m | Cyclic dependencies have been       |
+| [96m                                  [0m | prohibited.                         |
+| [96mThe permutation contains each     [0m | The input has acquired exploitable  |
+| [96minteger exactly once              [0m | structure.                          |
+| [96mThe sum of n over all test cases  [0m | The author has provided an          |
+| [96mdoes not exceed                   [0m | aggregate computational budget.     |
++------------------------------------+-------------------------------------+
 
 [1;93mThe narrative wrapper[0m
 
@@ -536,33 +521,24 @@ before fully reading the narrative.
 The constraints indicate which families of computational approaches may be
 viable.
 
-[96mApproximate N[0m
-  Candidate complexity
-[96m10[0m
-  O(N!) may be plausible.
-[96m20[0m
-  O(2^N), depending on work per state.
-[96m40[0m
-  Meet-in-the-middle may be appropriate.
-[96m100[0m
-  O(N³) may be reasonable.
-[96m500[0m
-  O(N³) has become a constant-factor discussion.
-[96m2,000[0m
-  O(N²) is often plausible.
-[96m100,000[0m
-  O(N log N) is frequently expected.
-[96m200,000[0m
-  O(N log N) or similar near-linear work.
-[96m1,000,000[0m
-  Linear or carefully implemented near-linear work.
-[96m10,000,000[0m
-  Linear work has acquired memory-bandwidth concerns.
-[96m10^9[0m
-  Iterating through the entire numerical domain is generally inappropriate.
-[96m10^18[0m
-  The problem is about mathematics, logarithmic structure, or a much smaller
-  implicit state space.
++---------------+----------------------------------------------------------+
+| [1;93mApproximate N[0m | [1;93mCandidate complexity                                    [0m |
++---------------+----------------------------------------------------------+
+| [96m10           [0m | O(N!) may be plausible.                                  |
+| [96m20           [0m | O(2^N), depending on work per state.                     |
+| [96m40           [0m | Meet-in-the-middle may be appropriate.                   |
+| [96m100          [0m | O(N³) may be reasonable.                                 |
+| [96m500          [0m | O(N³) has become a constant-factor discussion.           |
+| [96m2,000        [0m | O(N²) is often plausible.                                |
+| [96m100,000      [0m | O(N log N) is frequently expected.                       |
+| [96m200,000      [0m | O(N log N) or similar near-linear work.                  |
+| [96m1,000,000    [0m | Linear or carefully implemented near-linear work.        |
+| [96m10,000,000   [0m | Linear work has acquired memory-bandwidth concerns.      |
+| [96m10^9         [0m | Iterating through the entire numerical domain is         |
+| [96m             [0m | generally inappropriate.                                 |
+| [96m10^18        [0m | The problem is about mathematics, logarithmic structure, |
+| [96m             [0m | or a much smaller implicit state space.                  |
++---------------+----------------------------------------------------------+
 
 These are heuristics.
 
@@ -595,41 +571,35 @@ The constraints have already provided a preliminary diagnosis.
 
 [1;93mX. Complexity Analysis: The Mathematics of Administrative Deadlines[0m
 
-[96mComplexity[0m
-  Description
-[96mO(1)[0m
-  The input size has been denied influence over the operation count.
-[96mO(log N)[0m
-  Repeatedly reduce the remaining administrative territory.
-[96mO(√N)[0m
-  The algorithm has negotiated a geometric compromise.
-[96mO(N)[0m
-  Everybody receives approximately one appointment.
-[96mO(N log N)[0m
-  Everybody receives several hierarchically organized appointments.
-[96mO(N log² N)[0m
-  The appointments have acquired nested organizational structure.
-[96mO(N√N)[0m
-  The algorithm has made a block-based compromise.
-[96mO(N²)[0m
-  Every participant would like to meet every other participant.
-[96mO(N³)[0m
-  Every meeting requires a third participant.
-[96mO(2^N)[0m
-  Every possible subset has received representation.
-[96mO(N!)[0m
-  Every possible seating arrangement has been investigated.
-[96mO(α(N))[0m
-  The inverse Ackermann function has become practically constant while
-  retaining theoretical dignity.
-[96mAmortized O(1)[0m
-  Some operations are expensive. The accounting department has averaged the
-  consequences.
-[96mExpected O(N)[0m
-  The algorithm has negotiated with probability theory.
-[96mPseudopolynomial[0m
-  The numerical value has been mistaken for the size of its representation,
-  with mathematically legitimate consequences.
++------------------+-------------------------------------------------------+
+| [1;93mComplexity      [0m | [1;93mDescription                                          [0m |
++------------------+-------------------------------------------------------+
+| [96mO(1)            [0m | The input size has been denied influence over the     |
+| [96m                [0m | operation count.                                      |
+| [96mO(log N)        [0m | Repeatedly reduce the remaining administrative        |
+| [96m                [0m | territory.                                            |
+| [96mO(√N)           [0m | The algorithm has negotiated a geometric compromise.  |
+| [96mO(N)            [0m | Everybody receives approximately one appointment.     |
+| [96mO(N log N)      [0m | Everybody receives several hierarchically organized   |
+| [96m                [0m | appointments.                                         |
+| [96mO(N log² N)     [0m | The appointments have acquired nested organizational  |
+| [96m                [0m | structure.                                            |
+| [96mO(N√N)          [0m | The algorithm has made a block-based compromise.      |
+| [96mO(N²)           [0m | Every participant would like to meet every other      |
+| [96m                [0m | participant.                                          |
+| [96mO(N³)           [0m | Every meeting requires a third participant.           |
+| [96mO(2^N)          [0m | Every possible subset has received representation.    |
+| [96mO(N!)           [0m | Every possible seating arrangement has been           |
+| [96m                [0m | investigated.                                         |
+| [96mO(α(N))         [0m | The inverse Ackermann function has become practically |
+| [96m                [0m | constant while retaining theoretical dignity.         |
+| [96mAmortized O(1)  [0m | Some operations are expensive. The accounting         |
+| [96m                [0m | department has averaged the consequences.             |
+| [96mExpected O(N)   [0m | The algorithm has negotiated with probability theory. |
+| [96mPseudopolynomial[0m | The numerical value has been mistaken for the size of |
+| [96m                [0m | its representation, with mathematically legitimate    |
+| [96m                [0m | consequences.                                         |
++------------------+-------------------------------------------------------+
 
 [1;93mThe operation-count estimate[0m
 
@@ -653,45 +623,37 @@ The processor would like to discuss the constants.
 
 [1;93mXI. The Algorithm Recognition Department[0m
 
-[96mProblem characteristic[0m
-  Immediate suspicion
-[96mSorted sequence[0m
-  Binary search or two pointers.
-[96mContiguous subarray[0m
-  Prefix sums, sliding window, or a related structure.
-[96mRange queries[0m
-  Prefix sums, sparse table, Fenwick tree, segment tree, or offline
-  processing.
-[96mPoint updates[0m
-  Fenwick tree or segment tree.
-[96mRange updates[0m
-  Lazy propagation, difference arrays, or a more specialized structure.
-[96mDynamic connectivity[0m
-  DSU, rollback DSU, or something considerably less pleasant.
-[96mTree paths[0m
-  LCA, HLD, centroid decomposition, or a tree-specific observation.
-[96mShortest path[0m
-  BFS, Dijkstra, Bellman–Ford, or a transformation.
-[96mDependencies[0m
-  Topological sorting or DAG DP.
-[96mSmall N[0m
-  Exponential algorithms have received temporary authorization.
-[96mCount arrangements[0m
-  Combinatorics or dynamic programming.
-[96mOptimal adversarial play[0m
-  Game theory.
-[96mMonotonic feasibility[0m
-  Binary search on the answer.
-[96mMinimum of linear functions[0m
-  Convex hull trick or Li Chao tree.
-[96mHistorical versions[0m
-  Persistence.
-[96mOffline queries[0m
-  Sorting, sweeps, divide-and-conquer, or Mo's algorithm.
-[96mLarge polynomial products[0m
-  FFT or NTT.
-[96mRepeated string comparisons[0m
-  Hashing, suffix structures, or other string algorithms.
++-----------------------------+--------------------------------------------+
+| [1;93mProblem characteristic     [0m | [1;93mImmediate suspicion                       [0m |
++-----------------------------+--------------------------------------------+
+| [96mSorted sequence            [0m | Binary search or two pointers.             |
+| [96mContiguous subarray        [0m | Prefix sums, sliding window, or a related  |
+| [96m                           [0m | structure.                                 |
+| [96mRange queries              [0m | Prefix sums, sparse table, Fenwick tree,   |
+| [96m                           [0m | segment tree, or offline processing.       |
+| [96mPoint updates              [0m | Fenwick tree or segment tree.              |
+| [96mRange updates              [0m | Lazy propagation, difference arrays, or a  |
+| [96m                           [0m | more specialized structure.                |
+| [96mDynamic connectivity       [0m | DSU, rollback DSU, or something            |
+| [96m                           [0m | considerably less pleasant.                |
+| [96mTree paths                 [0m | LCA, HLD, centroid decomposition, or a     |
+| [96m                           [0m | tree-specific observation.                 |
+| [96mShortest path              [0m | BFS, Dijkstra, Bellman–Ford, or a          |
+| [96m                           [0m | transformation.                            |
+| [96mDependencies               [0m | Topological sorting or DAG DP.             |
+| [96mSmall N                    [0m | Exponential algorithms have received       |
+| [96m                           [0m | temporary authorization.                   |
+| [96mCount arrangements         [0m | Combinatorics or dynamic programming.      |
+| [96mOptimal adversarial play   [0m | Game theory.                               |
+| [96mMonotonic feasibility      [0m | Binary search on the answer.               |
+| [96mMinimum of linear functions[0m | Convex hull trick or Li Chao tree.         |
+| [96mHistorical versions        [0m | Persistence.                               |
+| [96mOffline queries            [0m | Sorting, sweeps, divide-and-conquer, or    |
+| [96m                           [0m | Mo's algorithm.                            |
+| [96mLarge polynomial products  [0m | FFT or NTT.                                |
+| [96mRepeated string comparisons[0m | Hashing, suffix structures, or other       |
+| [96m                           [0m | string algorithms.                         |
++-----------------------------+--------------------------------------------+
 
 The participant identifies a plausible algorithm.
 
@@ -710,22 +672,23 @@ A greedy algorithm makes locally motivated decisions according to a rule.
 The difficulty is establishing that those decisions preserve global
 optimality.
 
-[96mTechnique[0m
-  Description
-[96mExchange argument[0m
-  Replace part of an optimal solution without making it worse.
-[96mStaying-ahead argument[0m
-  Demonstrate that the greedy construction remains at least as good under an
-  appropriate measure.
-[96mCut property[0m
-  A locally selected edge has received global authorization.
-[96mMatroid[0m
-  Greedy selection has acquired abstract algebraic employment.
-[96mSorting-based greedy[0m
-  The participants have been placed into an order that makes decisions
-  easier.
-[96mPriority-queue greedy[0m
-  The current most attractive candidate has received immediate attention.
++------------------------+-------------------------------------------------+
+| [1;93mTechnique             [0m | [1;93mDescription                                    [0m |
++------------------------+-------------------------------------------------+
+| [96mExchange argument     [0m | Replace part of an optimal solution without     |
+| [96m                      [0m | making it worse.                                |
+| [96mStaying-ahead argument[0m | Demonstrate that the greedy construction        |
+| [96m                      [0m | remains at least as good under an appropriate   |
+| [96m                      [0m | measure.                                        |
+| [96mCut property          [0m | A locally selected edge has received global     |
+| [96m                      [0m | authorization.                                  |
+| [96mMatroid               [0m | Greedy selection has acquired abstract          |
+| [96m                      [0m | algebraic employment.                           |
+| [96mSorting-based greedy  [0m | The participants have been placed into an order |
+| [96m                      [0m | that makes decisions easier.                    |
+| [96mPriority-queue greedy [0m | The current most attractive candidate has       |
+| [96m                      [0m | received immediate attention.                   |
++------------------------+-------------------------------------------------+
 
 [1;93mThe interval scheduling problem[0m
 
@@ -777,39 +740,39 @@ relationships.
 
 The central difficulty is frequently choosing the state representation.
 
-[96mDP family[0m
-  Description
-[96mLinear DP[0m
-  The past has been summarized into an appropriate state.
-[96mGrid DP[0m
-  Two-dimensional geography has acquired a recurrence.
-[96mKnapsack DP[0m
-  The budget has become an array index.
-[96mTree DP[0m
-  The organizational hierarchy has acquired recursive aggregation.
-[96mBitmask DP[0m
-  A subset has been compressed into an integer.
-[96mDigit DP[0m
-  Decimal notation has become a state machine.
-[96mInterval DP[0m
-  Every contiguous portion of the input has acquired responsibilities.
-[96mProfile DP[0m
-  The frontier of a geometric construction has become a bitmask.
-[96mRerooting DP[0m
-  Every vertex would like to be management.
-[96mSOS DP[0m
-  Every subset would like information from its subordinates.
-[96mProbability DP[0m
-  The recurrence has acquired uncertainty.
-[96mExpectation DP[0m
-  The answer is a weighted account of possible futures.
-[96mDivide-and-conquer optimization[0m
-  Optimal transition indices have agreed to behave monotonically.
-[96mKnuth optimization[0m
-  The interval recurrence has satisfied additional mathematical
-  prerequisites.
-[96mConvex hull optimization[0m
-  A recurrence has secretly been performing geometric queries.
++---------------------------------+----------------------------------------+
+| [1;93mDP family                      [0m | [1;93mDescription                           [0m |
++---------------------------------+----------------------------------------+
+| [96mLinear DP                      [0m | The past has been summarized into an   |
+| [96m                               [0m | appropriate state.                     |
+| [96mGrid DP                        [0m | Two-dimensional geography has acquired |
+| [96m                               [0m | a recurrence.                          |
+| [96mKnapsack DP                    [0m | The budget has become an array index.  |
+| [96mTree DP                        [0m | The organizational hierarchy has       |
+| [96m                               [0m | acquired recursive aggregation.        |
+| [96mBitmask DP                     [0m | A subset has been compressed into an   |
+| [96m                               [0m | integer.                               |
+| [96mDigit DP                       [0m | Decimal notation has become a state    |
+| [96m                               [0m | machine.                               |
+| [96mInterval DP                    [0m | Every contiguous portion of the input  |
+| [96m                               [0m | has acquired responsibilities.         |
+| [96mProfile DP                     [0m | The frontier of a geometric            |
+| [96m                               [0m | construction has become a bitmask.     |
+| [96mRerooting DP                   [0m | Every vertex would like to be          |
+| [96m                               [0m | management.                            |
+| [96mSOS DP                         [0m | Every subset would like information    |
+| [96m                               [0m | from its subordinates.                 |
+| [96mProbability DP                 [0m | The recurrence has acquired            |
+| [96m                               [0m | uncertainty.                           |
+| [96mExpectation DP                 [0m | The answer is a weighted account of    |
+| [96m                               [0m | possible futures.                      |
+| [96mDivide-and-conquer optimization[0m | Optimal transition indices have agreed |
+| [96m                               [0m | to behave monotonically.               |
+| [96mKnuth optimization             [0m | The interval recurrence has satisfied  |
+| [96m                               [0m | additional mathematical prerequisites. |
+| [96mConvex hull optimization       [0m | A recurrence has secretly been         |
+| [96m                               [0m | performing geometric queries.          |
++---------------------------------+----------------------------------------+
 
 [1;93mThe state-design problem[0m
 
@@ -850,44 +813,42 @@ The judge has a very specific opinion.
 
 [1;93mXIV. Graph Theory: Everything Is a Vertex If You Try Hard Enough[0m
 
-[96mAlgorithm[0m
-  Description
-[96mDFS[0m
-  Investigate one direction until the consequences become unavoidable.
-[96mBFS[0m
-  Investigate everybody at the current distance before proceeding.
-[96mDijkstra[0m
-  Greedy shortest paths with nonnegative edge-weight requirements.
-[96mBellman–Ford[0m
-  Shortest paths have acquired negative emotional content.
-[96mFloyd–Warshall[0m
-  Three nested loops have received mathematical authorization.
-[96mKruskal[0m
-  Edges have been sorted and submitted to the connectivity department.
-[96mPrim[0m
-  A growing tree recruits its cheapest available connection.
-[96mBorůvka[0m
-  Every component has been instructed to seek a merger.
-[96mKosaraju[0m
-  Directed connectivity requires two investigations and a reversal.
-[96mTarjan SCC[0m
-  Directed connectivity has been consolidated into one DFS-based
-  investigation.
-[96mTopological sort[0m
-  Dependencies have been arranged into an acceptable schedule.
-[96mEulerian path[0m
-  Every edge would like exactly one appointment.
-[96mHamiltonian path[0m
-  Every vertex would like exactly one appointment. The computational
-  consequences are substantial.
-[96mDinic[0m
-  Network flow has acquired layered administrative infrastructure.
-[96mMin-cost max-flow[0m
-  Flow has acquired financial consequences.
-[96mHopcroft–Karp[0m
-  Bipartite matching has received batched augmenting-path responsibilities.
-[96m2-SAT[0m
-  Boolean implications have been transferred to the graph department.
++-------------------+------------------------------------------------------+
+| [1;93mAlgorithm        [0m | [1;93mDescription                                         [0m |
++-------------------+------------------------------------------------------+
+| [96mDFS              [0m | Investigate one direction until the consequences     |
+| [96m                 [0m | become unavoidable.                                  |
+| [96mBFS              [0m | Investigate everybody at the current distance before |
+| [96m                 [0m | proceeding.                                          |
+| [96mDijkstra         [0m | Greedy shortest paths with nonnegative edge-weight   |
+| [96m                 [0m | requirements.                                        |
+| [96mBellman–Ford     [0m | Shortest paths have acquired negative emotional      |
+| [96m                 [0m | content.                                             |
+| [96mFloyd–Warshall   [0m | Three nested loops have received mathematical        |
+| [96m                 [0m | authorization.                                       |
+| [96mKruskal          [0m | Edges have been sorted and submitted to the          |
+| [96m                 [0m | connectivity department.                             |
+| [96mPrim             [0m | A growing tree recruits its cheapest available       |
+| [96m                 [0m | connection.                                          |
+| [96mBorůvka          [0m | Every component has been instructed to seek a        |
+| [96m                 [0m | merger.                                              |
+| [96mKosaraju         [0m | Directed connectivity requires two investigations    |
+| [96m                 [0m | and a reversal.                                      |
+| [96mTarjan SCC       [0m | Directed connectivity has been consolidated into one |
+| [96m                 [0m | DFS-based investigation.                             |
+| [96mTopological sort [0m | Dependencies have been arranged into an acceptable   |
+| [96m                 [0m | schedule.                                            |
+| [96mEulerian path    [0m | Every edge would like exactly one appointment.       |
+| [96mHamiltonian path [0m | Every vertex would like exactly one appointment. The |
+| [96m                 [0m | computational consequences are substantial.          |
+| [96mDinic            [0m | Network flow has acquired layered administrative     |
+| [96m                 [0m | infrastructure.                                      |
+| [96mMin-cost max-flow[0m | Flow has acquired financial consequences.            |
+| [96mHopcroft–Karp    [0m | Bipartite matching has received batched              |
+| [96m                 [0m | augmenting-path responsibilities.                    |
+| [96m2-SAT            [0m | Boolean implications have been transferred to the    |
+| [96m                 [0m | graph department.                                    |
++-------------------+------------------------------------------------------+
 
 [1;93mThe hidden graph[0m
 
@@ -946,33 +907,33 @@ The data structure has become a small historical archive.
 
 [1;93mXV. Tree Algorithms: Corporate Restructuring[0m
 
-[96mTechnique[0m
-  Description
-[96mEuler tour[0m
-  The hierarchy has been converted into a chronological record.
-[96mBinary lifting[0m
-  An employee can contact management exponentially faster.
-[96mLCA[0m
-  Two employees would like to identify their lowest shared supervisor.
-[96mSubtree sizes[0m
-  Every manager has counted their entire department.
-[96mHeavy-light decomposition[0m
-  The organization has been divided into preferred reporting chains.
-[96mCentroid decomposition[0m
-  Middle management has been introduced recursively.
-[96mDSU on tree[0m
-  Smaller departments have been merged into larger ones for accounting
-  efficiency.
-[96mVirtual tree[0m
-  Only the employees relevant to this particular meeting have been invited.
-[96mRerooting[0m
-  Every employee would like to know what the organization looks like under
-  their leadership.
-[96mLink-cut tree[0m
-  The organizational chart changes during business hours.
-[96mTop tree[0m
-  Dynamic tree aggregation has acquired a sophisticated clustering
-  architecture.
++---------------------------+----------------------------------------------+
+| [1;93mTechnique                [0m | [1;93mDescription                                 [0m |
++---------------------------+----------------------------------------------+
+| [96mEuler tour               [0m | The hierarchy has been converted into a      |
+| [96m                         [0m | chronological record.                        |
+| [96mBinary lifting           [0m | An employee can contact management           |
+| [96m                         [0m | exponentially faster.                        |
+| [96mLCA                      [0m | Two employees would like to identify their   |
+| [96m                         [0m | lowest shared supervisor.                    |
+| [96mSubtree sizes            [0m | Every manager has counted their entire       |
+| [96m                         [0m | department.                                  |
+| [96mHeavy-light decomposition[0m | The organization has been divided into       |
+| [96m                         [0m | preferred reporting chains.                  |
+| [96mCentroid decomposition   [0m | Middle management has been introduced        |
+| [96m                         [0m | recursively.                                 |
+| [96mDSU on tree              [0m | Smaller departments have been merged into    |
+| [96m                         [0m | larger ones for accounting efficiency.       |
+| [96mVirtual tree             [0m | Only the employees relevant to this          |
+| [96m                         [0m | particular meeting have been invited.        |
+| [96mRerooting                [0m | Every employee would like to know what the   |
+| [96m                         [0m | organization looks like under their          |
+| [96m                         [0m | leadership.                                  |
+| [96mLink-cut tree            [0m | The organizational chart changes during      |
+| [96m                         [0m | business hours.                              |
+| [96mTop tree                 [0m | Dynamic tree aggregation has acquired a      |
+| [96m                         [0m | sophisticated clustering architecture.       |
++---------------------------+----------------------------------------------+
 
 [1;93mBinary lifting[0m
 
@@ -1009,43 +970,40 @@ about cows.
 
 [1;93mXVI. Mathematics: The Intended Solution Is Six Lines[0m
 
-[96mTopic[0m
-  Description
-[96mGCD[0m
-  Two integers have been investigated for shared affiliations.
-[96mLCM[0m
-  Two periodic obligations have been scheduled simultaneously.
-[96mModular inverse[0m
-  Division has acquired number-theoretic prerequisites.
-[96mCombinatorics[0m
-  Counting without explicitly counting everything.
-[96mInclusion-exclusion[0m
-  Count everybody, then repair the administrative overcounting.
-[96mMöbius inversion[0m
-  Inclusion-exclusion has received an abstract mathematical promotion.
-[96mBurnside's lemma[0m
-  Symmetric arrangements have been investigated for duplicate identities.
-[96mPólya enumeration[0m
-  Symmetry counting has acquired generating functions.
-[96mCatalan numbers[0m
-  The same sequence has appeared in another apparently unrelated problem.
-[96mStirling numbers[0m
-  Partitions and permutations have acquired specialized counting
-  infrastructure.
-[96mGenerating functions[0m
-  A sequence has become a polynomial.
-[96mMatrix exponentiation[0m
-  A recurrence has become linear algebra.
-[96mGaussian elimination[0m
-  Linear equations have been subjected to organizational restructuring.
-[96mXOR basis[0m
-  Linear algebra has moved into GF(2).
-[96mSprague–Grundy theorem[0m
-  An impartial game has become an integer.
-[96mFFT[0m
-  Polynomial multiplication has acquired complex numbers.
-[96mNTT[0m
-  Polynomial multiplication has acquired modular arithmetic instead.
++------------------------+-------------------------------------------------+
+| [1;93mTopic                 [0m | [1;93mDescription                                    [0m |
++------------------------+-------------------------------------------------+
+| [96mGCD                   [0m | Two integers have been investigated for shared  |
+| [96m                      [0m | affiliations.                                   |
+| [96mLCM                   [0m | Two periodic obligations have been scheduled    |
+| [96m                      [0m | simultaneously.                                 |
+| [96mModular inverse       [0m | Division has acquired number-theoretic          |
+| [96m                      [0m | prerequisites.                                  |
+| [96mCombinatorics         [0m | Counting without explicitly counting            |
+| [96m                      [0m | everything.                                     |
+| [96mInclusion-exclusion   [0m | Count everybody, then repair the administrative |
+| [96m                      [0m | overcounting.                                   |
+| [96mMöbius inversion      [0m | Inclusion-exclusion has received an abstract    |
+| [96m                      [0m | mathematical promotion.                         |
+| [96mBurnside's lemma      [0m | Symmetric arrangements have been investigated   |
+| [96m                      [0m | for duplicate identities.                       |
+| [96mPólya enumeration     [0m | Symmetry counting has acquired generating       |
+| [96m                      [0m | functions.                                      |
+| [96mCatalan numbers       [0m | The same sequence has appeared in another       |
+| [96m                      [0m | apparently unrelated problem.                   |
+| [96mStirling numbers      [0m | Partitions and permutations have acquired       |
+| [96m                      [0m | specialized counting infrastructure.            |
+| [96mGenerating functions  [0m | A sequence has become a polynomial.             |
+| [96mMatrix exponentiation [0m | A recurrence has become linear algebra.         |
+| [96mGaussian elimination  [0m | Linear equations have been subjected to         |
+| [96m                      [0m | organizational restructuring.                   |
+| [96mXOR basis             [0m | Linear algebra has moved into GF(2).            |
+| [96mSprague–Grundy theorem[0m | An impartial game has become an integer.        |
+| [96mFFT                   [0m | Polynomial multiplication has acquired complex  |
+| [96m                      [0m | numbers.                                        |
+| [96mNTT                   [0m | Polynomial multiplication has acquired modular  |
+| [96m                      [0m | arithmetic instead.                             |
++------------------------+-------------------------------------------------+
 
 [1;93mThe modulo problem[0m
 
@@ -1118,20 +1076,20 @@ should be mid or mid+1.
 
 [1;93mThe major binary search incidents[0m
 
-[96mIncident[0m
-  Description
-[96mInfinite loop[0m
-  The search interval has declined to shrink.
-[96mOff-by-one[0m
-  The answer is located immediately outside the selected jurisdiction.
-[96mInvalid upper bound[0m
-  The answer was never invited to the search.
-[96mNonmonotonic predicate[0m
-  The entire mathematical premise has collapsed.
-[96mOverflowing midpoint[0m
-  Two valid endpoints have produced an invalid intermediate value.
-[96mFloating-point termination[0m
-  The numerical representation has declined further subdivision.
++----------------------------+---------------------------------------------+
+| [1;93mIncident                  [0m | [1;93mDescription                                [0m |
++----------------------------+---------------------------------------------+
+| [96mInfinite loop             [0m | The search interval has declined to shrink. |
+| [96mOff-by-one                [0m | The answer is located immediately outside   |
+| [96m                          [0m | the selected jurisdiction.                  |
+| [96mInvalid upper bound       [0m | The answer was never invited to the search. |
+| [96mNonmonotonic predicate    [0m | The entire mathematical premise has         |
+| [96m                          [0m | collapsed.                                  |
+| [96mOverflowing midpoint      [0m | Two valid endpoints have produced an        |
+| [96m                          [0m | invalid intermediate value.                 |
+| [96mFloating-point termination[0m | The numerical representation has declined   |
+| [96m                          [0m | further subdivision.                        |
++----------------------------+---------------------------------------------+
 
 Binary search is one of the simplest algorithms in computer science.
 
@@ -1148,25 +1106,27 @@ complete query collection.
 The original chronological order may not be the most computationally
 convenient order.
 
-[96mTechnique[0m
-  Description
-[96mSweep line[0m
-  Events have been sorted into a geographically meaningful schedule.
-[96mMo's algorithm[0m
-  Queries have been reorganized to minimize changes in the maintained state.
-[96mParallel binary search[0m
-  Several independent searches have negotiated shared administrative work.
-[96mRollback DSU[0m
-  Connectivity decisions have acquired reversible historical records.
-[96mSegment tree over time[0m
-  Time itself has become a segment tree.
-[96mCDQ divide-and-conquer[0m
-  Chronological dependencies have been divided into recursively manageable
-  jurisdictions.
-[96mOffline coordinate compression[0m
-  Numerical territory has been replaced by its relative ordering.
-[96mReverse processing[0m
-  The consequences are easier to understand backward.
++--------------------------------+-----------------------------------------+
+| [1;93mTechnique                     [0m | [1;93mDescription                            [0m |
++--------------------------------+-----------------------------------------+
+| [96mSweep line                    [0m | Events have been sorted into a          |
+| [96m                              [0m | geographically meaningful schedule.     |
+| [96mMo's algorithm                [0m | Queries have been reorganized to        |
+| [96m                              [0m | minimize changes in the maintained      |
+| [96m                              [0m | state.                                  |
+| [96mParallel binary search        [0m | Several independent searches have       |
+| [96m                              [0m | negotiated shared administrative work.  |
+| [96mRollback DSU                  [0m | Connectivity decisions have acquired    |
+| [96m                              [0m | reversible historical records.          |
+| [96mSegment tree over time        [0m | Time itself has become a segment tree.  |
+| [96mCDQ divide-and-conquer        [0m | Chronological dependencies have been    |
+| [96m                              [0m | divided into recursively manageable     |
+| [96m                              [0m | jurisdictions.                          |
+| [96mOffline coordinate compression[0m | Numerical territory has been replaced   |
+| [96m                              [0m | by its relative ordering.               |
+| [96mReverse processing            [0m | The consequences are easier to          |
+| [96m                              [0m | understand backward.                    |
++--------------------------------+-----------------------------------------+
 
 [1;93mCoordinate compression[0m
 
@@ -1198,37 +1158,35 @@ The coordinate compression has been accused of a crime it did not commit.
 
 [1;93mXIX. Computational Geometry: Floating Point Has Entered the Courtroom[0m
 
-[96mConcept[0m
-  Description
-[96mPoint[0m
-  Two numbers with geometric responsibilities.
-[96mVector[0m
-  A displacement with algebraic ambitions.
-[96mDot product[0m
-  Two directions have been evaluated for alignment.
-[96mCross product[0m
-  Orientation has acquired an arithmetic representation.
-[96mConvex hull[0m
-  The points have been surrounded by the smallest convex administrative
-  boundary.
-[96mRotating calipers[0m
-  Geometry has acquired a monotonic traversal mechanism.
-[96mLine intersection[0m
-  Two equations have negotiated a shared location.
-[96mSegment intersection[0m
-  The shared location must belong to both participants' actual territories.
-[96mPolygon area[0m
-  A geometric region has been subjected to arithmetic accounting.
-[96mClosest pair[0m
-  Two points would like to minimize their separation.
-[96mMinkowski sum[0m
-  Geometric objects have acquired addition.
-[96mVoronoi diagram[0m
-  Territory has been allocated according to proximity.
-[96mDelaunay triangulation[0m
-  The point set has acquired a sophisticated neighborhood structure.
-[96mEpsilon[0m
-  Numerical uncertainty has been granted a tolerance.
++------------------------+-------------------------------------------------+
+| [1;93mConcept               [0m | [1;93mDescription                                    [0m |
++------------------------+-------------------------------------------------+
+| [96mPoint                 [0m | Two numbers with geometric responsibilities.    |
+| [96mVector                [0m | A displacement with algebraic ambitions.        |
+| [96mDot product           [0m | Two directions have been evaluated for          |
+| [96m                      [0m | alignment.                                      |
+| [96mCross product         [0m | Orientation has acquired an arithmetic          |
+| [96m                      [0m | representation.                                 |
+| [96mConvex hull           [0m | The points have been surrounded by the smallest |
+| [96m                      [0m | convex administrative boundary.                 |
+| [96mRotating calipers     [0m | Geometry has acquired a monotonic traversal     |
+| [96m                      [0m | mechanism.                                      |
+| [96mLine intersection     [0m | Two equations have negotiated a shared          |
+| [96m                      [0m | location.                                       |
+| [96mSegment intersection  [0m | The shared location must belong to both         |
+| [96m                      [0m | participants' actual territories.               |
+| [96mPolygon area          [0m | A geometric region has been subjected to        |
+| [96m                      [0m | arithmetic accounting.                          |
+| [96mClosest pair          [0m | Two points would like to minimize their         |
+| [96m                      [0m | separation.                                     |
+| [96mMinkowski sum         [0m | Geometric objects have acquired addition.       |
+| [96mVoronoi diagram       [0m | Territory has been allocated according to       |
+| [96m                      [0m | proximity.                                      |
+| [96mDelaunay triangulation[0m | The point set has acquired a sophisticated      |
+| [96m                      [0m | neighborhood structure.                         |
+| [96mEpsilon               [0m | Numerical uncertainty has been granted a        |
+| [96m                      [0m | tolerance.                                      |
++------------------------+-------------------------------------------------+
 
 [1;93mOrientation[0m
 
@@ -1277,35 +1235,34 @@ Additional decimal places have not resolved the mathematical omission.
 
 [1;93mXX. String Algorithms: Text Has Become a Data Structure[0m
 
-[96mAlgorithm[0m
-  Description
-[96mKMP[0m
-  Pattern matching has acquired historical knowledge of failed comparisons.
-[96mZ-function[0m
-  Every suffix has been asked about its relationship with the prefix.
-[96mRolling hash[0m
-  Substrings have acquired probabilistic fingerprints.
-[96mTrie[0m
-  Shared prefixes have been consolidated into organizational infrastructure.
-[96mAho–Corasick[0m
-  Several patterns have formed a cooperative search institution.
-[96mSuffix array[0m
-  Every suffix has been placed into lexicographical order.
-[96mLCP array[0m
-  Neighboring suffixes have documented their similarities.
-[96mSuffix automaton[0m
-  All substrings have been represented through a compact state machine.
-[96mSuffix tree[0m
-  The suffixes have acquired compressed hierarchical accommodation.
-[96mManacher[0m
-  Palindromes have been investigated without repeatedly rediscovering their
-  centers.
-[96mEertree[0m
-  Palindromes have acquired their own dedicated organizational structure.
-[96mDuval's algorithm[0m
-  A string has been decomposed into Lyndon words.
-[96mBooth's algorithm[0m
-  Circular arrangements have acquired a canonical starting position.
++-------------------+------------------------------------------------------+
+| [1;93mAlgorithm        [0m | [1;93mDescription                                         [0m |
++-------------------+------------------------------------------------------+
+| [96mKMP              [0m | Pattern matching has acquired historical knowledge   |
+| [96m                 [0m | of failed comparisons.                               |
+| [96mZ-function       [0m | Every suffix has been asked about its relationship   |
+| [96m                 [0m | with the prefix.                                     |
+| [96mRolling hash     [0m | Substrings have acquired probabilistic fingerprints. |
+| [96mTrie             [0m | Shared prefixes have been consolidated into          |
+| [96m                 [0m | organizational infrastructure.                       |
+| [96mAho–Corasick     [0m | Several patterns have formed a cooperative search    |
+| [96m                 [0m | institution.                                         |
+| [96mSuffix array     [0m | Every suffix has been placed into lexicographical    |
+| [96m                 [0m | order.                                               |
+| [96mLCP array        [0m | Neighboring suffixes have documented their           |
+| [96m                 [0m | similarities.                                        |
+| [96mSuffix automaton [0m | All substrings have been represented through a       |
+| [96m                 [0m | compact state machine.                               |
+| [96mSuffix tree      [0m | The suffixes have acquired compressed hierarchical   |
+| [96m                 [0m | accommodation.                                       |
+| [96mManacher         [0m | Palindromes have been investigated without           |
+| [96m                 [0m | repeatedly rediscovering their centers.              |
+| [96mEertree          [0m | Palindromes have acquired their own dedicated        |
+| [96m                 [0m | organizational structure.                            |
+| [96mDuval's algorithm[0m | A string has been decomposed into Lyndon words.      |
+| [96mBooth's algorithm[0m | Circular arrangements have acquired a canonical      |
+| [96m                 [0m | starting position.                                   |
++-------------------+------------------------------------------------------+
 
 [1;93mThe hashing disclaimer[0m
 
@@ -1369,40 +1326,38 @@ The first integer has been misappropriated.
 
 [1;93mTemplate evolution[0m
 
-[96mComponent[0m
-  Description
-[96musing ll = long long[0m
-  The participant has become tired of typing.
-[96m#define int long long[0m
-  The type system has been subjected to emergency legislation.
-[96m__int128[0m
-  The emergency legislation was insufficient.
-[96mall(x)[0m
-  Two iterator expressions have been consolidated.
-[96mchmin[0m
-  Conditional assignment has received an official procedure.
-[96mchmax[0m
-  The complementary procedure has been established.
-[96mCustom hash[0m
-  The hash table has acquired defensive randomization.
-[96mDebug printer[0m
-  Arbitrary nested containers have become observable.
-[96mRNG[0m
-  Randomized algorithms have acquired a source of statistical uncertainty.
-[96mModular integer class[0m
-  Modular arithmetic has received its own type system.
-[96mDSU[0m
-  Connectivity infrastructure is permanently available.
-[96mFenwick tree[0m
-  Prefix aggregation infrastructure is permanently available.
-[96mSegment tree[0m
-  General interval infrastructure is permanently available.
-[96mLazy segment tree[0m
-  The interval infrastructure has acquired deferred obligations.
-[96mGeometry library[0m
-  Numerical conventions have been centralized.
-[96mFast I/O[0m
-  The operating system has been asked to reduce administrative overhead.
++-----------------------+--------------------------------------------------+
+| [1;93mComponent            [0m | [1;93mDescription                                     [0m |
++-----------------------+--------------------------------------------------+
+| [96musing ll = long long [0m | The participant has become tired of typing.      |
+| [96m#define int long long[0m | The type system has been subjected to emergency  |
+| [96m                     [0m | legislation.                                     |
+| [96m__int128             [0m | The emergency legislation was insufficient.      |
+| [96mall(x)               [0m | Two iterator expressions have been consolidated. |
+| [96mchmin                [0m | Conditional assignment has received an official  |
+| [96m                     [0m | procedure.                                       |
+| [96mchmax                [0m | The complementary procedure has been             |
+| [96m                     [0m | established.                                     |
+| [96mCustom hash          [0m | The hash table has acquired defensive            |
+| [96m                     [0m | randomization.                                   |
+| [96mDebug printer        [0m | Arbitrary nested containers have become          |
+| [96m                     [0m | observable.                                      |
+| [96mRNG                  [0m | Randomized algorithms have acquired a source of  |
+| [96m                     [0m | statistical uncertainty.                         |
+| [96mModular integer class[0m | Modular arithmetic has received its own type     |
+| [96m                     [0m | system.                                          |
+| [96mDSU                  [0m | Connectivity infrastructure is permanently       |
+| [96m                     [0m | available.                                       |
+| [96mFenwick tree         [0m | Prefix aggregation infrastructure is permanently |
+| [96m                     [0m | available.                                       |
+| [96mSegment tree         [0m | General interval infrastructure is permanently   |
+| [96m                     [0m | available.                                       |
+| [96mLazy segment tree    [0m | The interval infrastructure has acquired         |
+| [96m                     [0m | deferred obligations.                            |
+| [96mGeometry library     [0m | Numerical conventions have been centralized.     |
+| [96mFast I/O             [0m | The operating system has been asked to reduce    |
+| [96m                     [0m | administrative overhead.                         |
++-----------------------+--------------------------------------------------+
 
 Eventually, the template contains 800 lines.
 
@@ -1412,51 +1367,42 @@ The compiler has received the entire organization.
 
 [1;93mXXII. The Standard Template Library: Outsourced Algorithmic Labor[0m
 
-[96mFacility[0m
-  Description
-[96mvector[0m
-  An array that has negotiated dynamic accommodation.
-[96marray[0m
-  An array that has declined dynamic accommodation.
-[96mdeque[0m
-  Both ends have acquired insertion responsibilities.
-[96mqueue[0m
-  Participants are processed in arrival order.
-[96mstack[0m
-  The most recent participant receives immediate attention.
-[96mpriority_queue[0m
-  The most important participant receives immediate attention.
-[96mset[0m
-  Ordered uniqueness has acquired logarithmic administration.
-[96mmultiset[0m
-  Ordered uniqueness has been reconsidered.
-[96mmap[0m
-  Keys and values have been placed into an ordered relationship.
-[96munordered_map[0m
-  Ordering has been exchanged for average-case performance.
-[96mbitset[0m
-  Boolean operations have been consolidated into machine-word
-  infrastructure.
-[96msort[0m
-  The population has been reorganized.
-[96mstable_sort[0m
-  Equal participants retain their previous relative hierarchy.
-[96mlower_bound[0m
-  Locate the first participant who is not smaller than the requested value.
-[96mupper_bound[0m
-  Locate the first participant who is strictly larger.
-[96mnth_element[0m
-  One participant has been assigned its correct rank without fully
-  organizing everybody else.
-[96maccumulate[0m
-  A sequence has been reduced through repeated accumulation.
-[96miota[0m
-  Consecutive numerical identities have been distributed.
-[96munique[0m
-  Adjacent duplicates have been consolidated, but the container has not
-  physically shrunk.
-[96merase[0m
-  The container has finally removed the unwanted participants.
++----------------+---------------------------------------------------------+
+| [1;93mFacility      [0m | [1;93mDescription                                            [0m |
++----------------+---------------------------------------------------------+
+| [96mvector        [0m | An array that has negotiated dynamic accommodation.     |
+| [96marray         [0m | An array that has declined dynamic accommodation.       |
+| [96mdeque         [0m | Both ends have acquired insertion responsibilities.     |
+| [96mqueue         [0m | Participants are processed in arrival order.            |
+| [96mstack         [0m | The most recent participant receives immediate          |
+| [96m              [0m | attention.                                              |
+| [96mpriority_queue[0m | The most important participant receives immediate       |
+| [96m              [0m | attention.                                              |
+| [96mset           [0m | Ordered uniqueness has acquired logarithmic             |
+| [96m              [0m | administration.                                         |
+| [96mmultiset      [0m | Ordered uniqueness has been reconsidered.               |
+| [96mmap           [0m | Keys and values have been placed into an ordered        |
+| [96m              [0m | relationship.                                           |
+| [96munordered_map [0m | Ordering has been exchanged for average-case            |
+| [96m              [0m | performance.                                            |
+| [96mbitset        [0m | Boolean operations have been consolidated into          |
+| [96m              [0m | machine-word infrastructure.                            |
+| [96msort          [0m | The population has been reorganized.                    |
+| [96mstable_sort   [0m | Equal participants retain their previous relative       |
+| [96m              [0m | hierarchy.                                              |
+| [96mlower_bound   [0m | Locate the first participant who is not smaller than    |
+| [96m              [0m | the requested value.                                    |
+| [96mupper_bound   [0m | Locate the first participant who is strictly larger.    |
+| [96mnth_element   [0m | One participant has been assigned its correct rank      |
+| [96m              [0m | without fully organizing everybody else.                |
+| [96maccumulate    [0m | A sequence has been reduced through repeated            |
+| [96m              [0m | accumulation.                                           |
+| [96miota          [0m | Consecutive numerical identities have been distributed. |
+| [96munique        [0m | Adjacent duplicates have been consolidated, but the     |
+| [96m              [0m | container has not physically shrunk.                    |
+| [96merase         [0m | The container has finally removed the unwanted          |
+| [96m              [0m | participants.                                           |
++----------------+---------------------------------------------------------+
 
 [1;93mThe multiset incident[0m
 
@@ -1498,27 +1444,26 @@ The rating consequences may be considerably larger.
 
 [1;93mXXIII. GNU Extensions: Portability Has Been Temporarily Suspended[0m
 
-[96mFacility[0m
-  Description
-[96mbits/stdc++.h[0m
-  Include nearly the entire available standard-library institution.
-[96m__int128[0m
-  Ordinary integer accommodation was insufficient.
-[96m__builtin_popcount[0m
-  Count set bits with compiler assistance.
-[96m__builtin_clz[0m
-  Investigate leading zeros, subject to input requirements.
-[96m__builtin_ctz[0m
-  Investigate trailing zeros, subject to input requirements.
-[96mPBDS[0m
-  The standard library's ordered containers have acquired rank-related
-  ambitions.
-[96mgp_hash_table[0m
-  Hash-table implementation preferences have escaped the standard library.
-[96m#pragma GCC optimize[0m
-  The participant has requested additional compiler involvement.
-[96m#pragma GCC target[0m
-  The participant has made assumptions about the judge's processor.
++----------------------+---------------------------------------------------+
+| [1;93mFacility            [0m | [1;93mDescription                                      [0m |
++----------------------+---------------------------------------------------+
+| [96mbits/stdc++.h       [0m | Include nearly the entire available               |
+| [96m                    [0m | standard-library institution.                     |
+| [96m__int128            [0m | Ordinary integer accommodation was insufficient.  |
+| [96m__builtin_popcount  [0m | Count set bits with compiler assistance.          |
+| [96m__builtin_clz       [0m | Investigate leading zeros, subject to input       |
+| [96m                    [0m | requirements.                                     |
+| [96m__builtin_ctz       [0m | Investigate trailing zeros, subject to input      |
+| [96m                    [0m | requirements.                                     |
+| [96mPBDS                [0m | The standard library's ordered containers have    |
+| [96m                    [0m | acquired rank-related ambitions.                  |
+| [96mgp_hash_table       [0m | Hash-table implementation preferences have        |
+| [96m                    [0m | escaped the standard library.                     |
+| [96m#pragma GCC optimize[0m | The participant has requested additional compiler |
+| [96m                    [0m | involvement.                                      |
+| [96m#pragma GCC target  [0m | The participant has made assumptions about the    |
+| [96m                    [0m | judge's processor.                                |
++----------------------+---------------------------------------------------+
 
 These facilities are useful where supported.
 
@@ -1566,35 +1511,33 @@ The template found on the internet has omitted this discussion.
 
 [1;93mXXIV. Optimization: The Algorithm Has Requested Hardware Assistance[0m
 
-[96mTechnique[0m
-  Description
-[96mFast I/O[0m
-  Reduce communication overhead with the input infrastructure.
-[96mContiguous storage[0m
-  The cache would prefer that related information live together.
-[96mCoordinate compression[0m
-  Reduce the administrative territory.
-[96mPreallocation[0m
-  Memory allocation has been scheduled in advance.
-[96mRolling arrays[0m
-  Historical states have been removed from active accommodation.
-[96mBitset optimization[0m
-  Several Boolean operations have been consolidated into machine-word
-  operations.
-[96mLoop unrolling[0m
-  The compiler or programmer has reduced loop-control overhead.
-[96mSIMD[0m
-  Multiple data elements have received simultaneous computational attention.
-[96mCustom allocator[0m
-  The memory-management department has been replaced with a specialized
-  institution.
-[96mMemory pool[0m
-  Objects have been granted accommodation in a shared preallocated region.
-[96mSmall-to-large merging[0m
-  Smaller organizations join larger organizations to reduce repeated
-  relocation.
-[96mCache-friendly layout[0m
-  The algorithm has acknowledged the physical architecture of the machine.
++------------------------+-------------------------------------------------+
+| [1;93mTechnique             [0m | [1;93mDescription                                    [0m |
++------------------------+-------------------------------------------------+
+| [96mFast I/O              [0m | Reduce communication overhead with the input    |
+| [96m                      [0m | infrastructure.                                 |
+| [96mContiguous storage    [0m | The cache would prefer that related information |
+| [96m                      [0m | live together.                                  |
+| [96mCoordinate compression[0m | Reduce the administrative territory.            |
+| [96mPreallocation         [0m | Memory allocation has been scheduled in         |
+| [96m                      [0m | advance.                                        |
+| [96mRolling arrays        [0m | Historical states have been removed from active |
+| [96m                      [0m | accommodation.                                  |
+| [96mBitset optimization   [0m | Several Boolean operations have been            |
+| [96m                      [0m | consolidated into machine-word operations.      |
+| [96mLoop unrolling        [0m | The compiler or programmer has reduced          |
+| [96m                      [0m | loop-control overhead.                          |
+| [96mSIMD                  [0m | Multiple data elements have received            |
+| [96m                      [0m | simultaneous computational attention.           |
+| [96mCustom allocator      [0m | The memory-management department has been       |
+| [96m                      [0m | replaced with a specialized institution.        |
+| [96mMemory pool           [0m | Objects have been granted accommodation in a    |
+| [96m                      [0m | shared preallocated region.                     |
+| [96mSmall-to-large merging[0m | Smaller organizations join larger organizations |
+| [96m                      [0m | to reduce repeated relocation.                  |
+| [96mCache-friendly layout [0m | The algorithm has acknowledged the physical     |
+| [96m                      [0m | architecture of the machine.                    |
++------------------------+-------------------------------------------------+
 
 [1;93mThe optimization hierarchy[0m
 
@@ -1633,24 +1576,23 @@ Big-O notation was not asked to model the complete machine.
 
 [1;93mXXV. Integer Overflow: Mathematics Meets a Fixed-Width Institution[0m
 
-[96mType[0m
-  Description
-[96mint[0m
-  Usually sufficient until suddenly not.
-[96mlong long[0m
-  Usually sufficient for contest arithmetic until multiplication becomes
-  ambitious.
-[96munsigned long long[0m
-  Modular arithmetic modulo a power of two has acquired language-level
-  support.
-[96m__int128[0m
-  The arithmetic department has requested additional territory.
-[96mArbitrary precision[0m
-  The territory can grow, subject to memory and computational costs.
-[96mdouble[0m
-  Numerical magnitude has been exchanged for finite precision.
-[96mlong double[0m
-  Additional precision may be available, depending on the platform.
++---------------------+----------------------------------------------------+
+| [1;93mType               [0m | [1;93mDescription                                       [0m |
++---------------------+----------------------------------------------------+
+| [96mint                [0m | Usually sufficient until suddenly not.             |
+| [96mlong long          [0m | Usually sufficient for contest arithmetic until    |
+| [96m                   [0m | multiplication becomes ambitious.                  |
+| [96munsigned long long [0m | Modular arithmetic modulo a power of two has       |
+| [96m                   [0m | acquired language-level support.                   |
+| [96m__int128           [0m | The arithmetic department has requested additional |
+| [96m                   [0m | territory.                                         |
+| [96mArbitrary precision[0m | The territory can grow, subject to memory and      |
+| [96m                   [0m | computational costs.                               |
+| [96mdouble             [0m | Numerical magnitude has been exchanged for finite  |
+| [96m                   [0m | precision.                                         |
+| [96mlong double        [0m | Additional precision may be available, depending   |
+| [96m                   [0m | on the platform.                                   |
++---------------------+----------------------------------------------------+
 
 [1;93mThe multiplication incident[0m
 
@@ -1692,27 +1634,28 @@ selecting the largest integer.
 
 [1;93mXXVI. Undefined Behavior: The Language Has Declined Responsibility[0m
 
-[96mIncident[0m
-  Description
-[96mOut-of-bounds access[0m
-  The array has been asked about territory it does not own.
-[96mSigned overflow[0m
-  Arithmetic has exceeded the language's defined signed range.
-[96mInvalid iterator[0m
-  A historical container position has been mistaken for a current one.
-[96mUse after free[0m
-  An object has been consulted after its accommodation was relinquished.
-[96mUninitialized scalar read[0m
-  The variable has been asked for information that was never properly
-  established.
-[96mInvalid shift[0m
-  The bitwise operation has exceeded its defined jurisdiction.
-[96mNull dereference[0m
-  The absence of an object has been treated as an object.
-[96mInvalid comparator[0m
-  Sorting has been given contradictory organizational instructions.
-[96mExcessive recursion[0m
-  The call stack has exhausted its accommodation.
++---------------------------+----------------------------------------------+
+| [1;93mIncident                 [0m | [1;93mDescription                                 [0m |
++---------------------------+----------------------------------------------+
+| [96mOut-of-bounds access     [0m | The array has been asked about territory it  |
+| [96m                         [0m | does not own.                                |
+| [96mSigned overflow          [0m | Arithmetic has exceeded the language's       |
+| [96m                         [0m | defined signed range.                        |
+| [96mInvalid iterator         [0m | A historical container position has been     |
+| [96m                         [0m | mistaken for a current one.                  |
+| [96mUse after free           [0m | An object has been consulted after its       |
+| [96m                         [0m | accommodation was relinquished.              |
+| [96mUninitialized scalar read[0m | The variable has been asked for information  |
+| [96m                         [0m | that was never properly established.         |
+| [96mInvalid shift            [0m | The bitwise operation has exceeded its       |
+| [96m                         [0m | defined jurisdiction.                        |
+| [96mNull dereference         [0m | The absence of an object has been treated as |
+| [96m                         [0m | an object.                                   |
+| [96mInvalid comparator       [0m | Sorting has been given contradictory         |
+| [96m                         [0m | organizational instructions.                 |
+| [96mExcessive recursion      [0m | The call stack has exhausted its             |
+| [96m                         [0m | accommodation.                               |
++---------------------------+----------------------------------------------+
 
 [1;93mThe comparator incident[0m
 
@@ -1785,24 +1728,24 @@ necessary instead.
 
 [1;93mThe major testing departments[0m
 
-[96mComponent[0m
-  Description
-[96mGenerator[0m
-  Manufacture plausible circumstances.
-[96mBrute force[0m
-  Solve the circumstances through computationally expensive honesty.
-[96mOptimized solution[0m
-  Solve the circumstances through mathematical sophistication.
-[96mComparator[0m
-  Determine whether the institutions agree.
-[96mValidator[0m
-  Determine whether the generated input is actually legal.
-[96mChecker[0m
-  Determine whether the produced answer satisfies the specification.
-[96mSeed[0m
-  Preserve the historical circumstances of the disagreement.
-[96mMinimizer[0m
-  Reduce the disagreement to a smaller and more comprehensible example.
++--------------------+-----------------------------------------------------+
+| [1;93mComponent         [0m | [1;93mDescription                                        [0m |
++--------------------+-----------------------------------------------------+
+| [96mGenerator         [0m | Manufacture plausible circumstances.                |
+| [96mBrute force       [0m | Solve the circumstances through computationally     |
+| [96m                  [0m | expensive honesty.                                  |
+| [96mOptimized solution[0m | Solve the circumstances through mathematical        |
+| [96m                  [0m | sophistication.                                     |
+| [96mComparator        [0m | Determine whether the institutions agree.           |
+| [96mValidator         [0m | Determine whether the generated input is actually   |
+| [96m                  [0m | legal.                                              |
+| [96mChecker           [0m | Determine whether the produced answer satisfies the |
+| [96m                  [0m | specification.                                      |
+| [96mSeed              [0m | Preserve the historical circumstances of the        |
+| [96m                  [0m | disagreement.                                       |
+| [96mMinimizer         [0m | Reduce the disagreement to a smaller and more       |
+| [96m                  [0m | comprehensible example.                             |
++--------------------+-----------------------------------------------------+
 
 The optimized solution fails on a seven-element array.
 
@@ -1825,42 +1768,36 @@ Independent verification has itself acquired verification requirements.
 
 [1;93mXXVIII. Test Case Design: The Author Knows What You Forgot[0m
 
-[96mTest category[0m
-  Purpose
-[96mMinimum input[0m
-  Determine whether the solution handles the smallest legal instance.
-[96mMaximum input[0m
-  Determine whether the solution respects computational limits.
-[96mAll equal[0m
-  Investigate duplicate handling.
-[96mStrictly increasing[0m
-  Investigate directional assumptions.
-[96mStrictly decreasing[0m
-  Investigate complementary directional assumptions.
-[96mAlternating values[0m
-  Investigate local-pattern assumptions.
-[96mExtreme values[0m
-  Investigate arithmetic limits.
-[96mEmpty legal structure[0m
-  Investigate initialization and identity elements.
-[96mSingle-element structure[0m
-  Investigate base cases.
-[96mPath-shaped tree[0m
-  Investigate recursion depth and worst-case tree structure.
-[96mStar-shaped tree[0m
-  Investigate high-degree vertices.
-[96mBalanced tree[0m
-  Investigate hierarchical assumptions.
-[96mDisconnected graph[0m
-  Investigate component handling, where permitted.
-[96mRepeated updates[0m
-  Investigate state maintenance.
-[96mMultiple test cases[0m
-  Investigate whether global state has been properly reset.
-[96mRandom small input[0m
-  Investigate correctness through differential testing.
-[96mAdversarial structured input[0m
-  Investigate assumptions that ordinary random inputs rarely challenge.
++------------------------------+-------------------------------------------+
+| [1;93mTest category               [0m | [1;93mPurpose                                  [0m |
++------------------------------+-------------------------------------------+
+| [96mMinimum input               [0m | Determine whether the solution handles    |
+| [96m                            [0m | the smallest legal instance.              |
+| [96mMaximum input               [0m | Determine whether the solution respects   |
+| [96m                            [0m | computational limits.                     |
+| [96mAll equal                   [0m | Investigate duplicate handling.           |
+| [96mStrictly increasing         [0m | Investigate directional assumptions.      |
+| [96mStrictly decreasing         [0m | Investigate complementary directional     |
+| [96m                            [0m | assumptions.                              |
+| [96mAlternating values          [0m | Investigate local-pattern assumptions.    |
+| [96mExtreme values              [0m | Investigate arithmetic limits.            |
+| [96mEmpty legal structure       [0m | Investigate initialization and identity   |
+| [96m                            [0m | elements.                                 |
+| [96mSingle-element structure    [0m | Investigate base cases.                   |
+| [96mPath-shaped tree            [0m | Investigate recursion depth and           |
+| [96m                            [0m | worst-case tree structure.                |
+| [96mStar-shaped tree            [0m | Investigate high-degree vertices.         |
+| [96mBalanced tree               [0m | Investigate hierarchical assumptions.     |
+| [96mDisconnected graph          [0m | Investigate component handling, where     |
+| [96m                            [0m | permitted.                                |
+| [96mRepeated updates            [0m | Investigate state maintenance.            |
+| [96mMultiple test cases         [0m | Investigate whether global state has been |
+| [96m                            [0m | properly reset.                           |
+| [96mRandom small input          [0m | Investigate correctness through           |
+| [96m                            [0m | differential testing.                     |
+| [96mAdversarial structured input[0m | Investigate assumptions that ordinary     |
+| [96m                            [0m | random inputs rarely challenge.           |
++------------------------------+-------------------------------------------+
 
 [1;93mThe multiple-test-case incident[0m
 
@@ -1893,25 +1830,23 @@ program and an interactor.
 The interactor possesses information that the participant must discover or
 use through a specified query interface.
 
-[96mConcept[0m
-  Description
-[96mQuery[0m
-  Request an authorized piece of information.
-[96mResponse[0m
-  The interactor has answered the question.
-[96mQuery limit[0m
-  Information acquisition has been placed under a budget.
-[96mFinal answer[0m
-  The participant has concluded the investigation.
-[96mFlush[0m
-  The outgoing message must actually leave the program.
-[96mInteractor[0m
-  A program with privileged knowledge and strict communication requirements.
-[96mLocal interactor[0m
-  A development approximation of the privileged institution.
-[96mAdaptive interactor[0m
-  The institution may respond according to the permitted evolving
-  interaction model.
++---------------------+----------------------------------------------------+
+| [1;93mConcept            [0m | [1;93mDescription                                       [0m |
++---------------------+----------------------------------------------------+
+| [96mQuery              [0m | Request an authorized piece of information.        |
+| [96mResponse           [0m | The interactor has answered the question.          |
+| [96mQuery limit        [0m | Information acquisition has been placed under a    |
+| [96m                   [0m | budget.                                            |
+| [96mFinal answer       [0m | The participant has concluded the investigation.   |
+| [96mFlush              [0m | The outgoing message must actually leave the       |
+| [96m                   [0m | program.                                           |
+| [96mInteractor         [0m | A program with privileged knowledge and strict     |
+| [96m                   [0m | communication requirements.                        |
+| [96mLocal interactor   [0m | A development approximation of the privileged      |
+| [96m                   [0m | institution.                                       |
+| [96mAdaptive interactor[0m | The institution may respond according to the       |
+| [96m                   [0m | permitted evolving interaction model.              |
++---------------------+----------------------------------------------------+
 
 [1;93mThe flush incident[0m
 
@@ -1953,25 +1888,26 @@ The object may not be unique.
 
 The participant does not necessarily need to find an optimal object.
 
-[96mTechnique[0m
-  Description
-[96mInvariant[0m
-  A property that survives the construction's operations.
-[96mInduction[0m
-  Construct the larger object using the smaller object's established
-  existence.
-[96mPairing[0m
-  Participants have been placed into mathematically convenient partnerships.
-[96mParity[0m
-  Oddness and evenness have acquired structural responsibilities.
-[96mPermutation construction[0m
-  Every integer has been assigned an appropriate position.
-[96mGraph construction[0m
-  Edges have been distributed to satisfy a collection of obligations.
-[96mReverse construction[0m
-  Build the object in the direction that makes the constraints easier.
-[96mExtremal construction[0m
-  Arrange the participants at mathematically convenient boundaries.
++--------------------------+-----------------------------------------------+
+| [1;93mTechnique               [0m | [1;93mDescription                                  [0m |
++--------------------------+-----------------------------------------------+
+| [96mInvariant               [0m | A property that survives the construction's   |
+| [96m                        [0m | operations.                                   |
+| [96mInduction               [0m | Construct the larger object using the smaller |
+| [96m                        [0m | object's established existence.               |
+| [96mPairing                 [0m | Participants have been placed into            |
+| [96m                        [0m | mathematically convenient partnerships.       |
+| [96mParity                  [0m | Oddness and evenness have acquired structural |
+| [96m                        [0m | responsibilities.                             |
+| [96mPermutation construction[0m | Every integer has been assigned an            |
+| [96m                        [0m | appropriate position.                         |
+| [96mGraph construction      [0m | Edges have been distributed to satisfy a      |
+| [96m                        [0m | collection of obligations.                    |
+| [96mReverse construction    [0m | Build the object in the direction that makes  |
+| [96m                        [0m | the constraints easier.                       |
+| [96mExtremal construction   [0m | Arrange the participants at mathematically    |
+| [96m                        [0m | convenient boundaries.                        |
++--------------------------+-----------------------------------------------+
 
 [1;93mThe constructive experience[0m
 
@@ -1989,27 +1925,27 @@ The word "any" was present throughout the proceedings.
 
 [1;93mXXXI. Game Theory: Alice and Bob Require Different Hobbies[0m
 
-[96mConcept[0m
-  Description
-[96mWinning state[0m
-  At least one move transfers the problem to a losing state.
-[96mLosing state[0m
-  Every legal move transfers the problem to a winning state, under the usual
-  finite normal-play assumptions.
-[96mNim[0m
-  Several piles have acquired an XOR-based collective identity.
-[96mGrundy number[0m
-  An impartial game position has been assigned an equivalent nimber.
-[96mMex[0m
-  The smallest excluded nonnegative integer has acquired game-theoretic
-  authority.
-[96mMinimax[0m
-  Every participant assumes the other participant is maximally inconvenient.
-[96mAlpha-beta pruning[0m
-  Some branches have been declared incapable of affecting the final
-  decision.
-[96mRetrograde analysis[0m
-  The end of the game has been investigated before the beginning.
++---------------------+----------------------------------------------------+
+| [1;93mConcept            [0m | [1;93mDescription                                       [0m |
++---------------------+----------------------------------------------------+
+| [96mWinning state      [0m | At least one move transfers the problem to a       |
+| [96m                   [0m | losing state.                                      |
+| [96mLosing state       [0m | Every legal move transfers the problem to a        |
+| [96m                   [0m | winning state, under the usual finite normal-play  |
+| [96m                   [0m | assumptions.                                       |
+| [96mNim                [0m | Several piles have acquired an XOR-based           |
+| [96m                   [0m | collective identity.                               |
+| [96mGrundy number      [0m | An impartial game position has been assigned an    |
+| [96m                   [0m | equivalent nimber.                                 |
+| [96mMex                [0m | The smallest excluded nonnegative integer has      |
+| [96m                   [0m | acquired game-theoretic authority.                 |
+| [96mMinimax            [0m | Every participant assumes the other participant is |
+| [96m                   [0m | maximally inconvenient.                            |
+| [96mAlpha-beta pruning [0m | Some branches have been declared incapable of      |
+| [96m                   [0m | affecting the final decision.                      |
+| [96mRetrograde analysis[0m | The end of the game has been investigated before   |
+| [96m                   [0m | the beginning.                                     |
++---------------------+----------------------------------------------------+
 
 [1;93mThe parity game[0m
 
@@ -2049,28 +1985,28 @@ according to their quality.
 The participant must negotiate between solution quality and computational
 budget.
 
-[96mTechnique[0m
-  Description
-[96mHill climbing[0m
-  Make improvements until the surrounding neighborhood declines further
-  progress.
-[96mSimulated annealing[0m
-  Occasionally accept deterioration to escape an inconvenient local optimum.
-[96mBeam search[0m
-  Retain a limited population of promising partial futures.
-[96mGenetic algorithm[0m
-  Candidate solutions have acquired reproductive infrastructure.
-[96mRandom restart[0m
-  The current civilization has been abandoned in favor of another attempt.
-[96mLocal search[0m
-  Modify the current arrangement through nearby alternatives.
-[96mLarge neighborhood search[0m
-  A substantial portion of the arrangement has been reopened for
-  negotiation.
-[96mIncremental evaluation[0m
-  Recalculate only the consequences of the proposed modification.
-[96mParameter tuning[0m
-  The algorithm has acquired its own optimization problem.
++---------------------------+----------------------------------------------+
+| [1;93mTechnique                [0m | [1;93mDescription                                 [0m |
++---------------------------+----------------------------------------------+
+| [96mHill climbing            [0m | Make improvements until the surrounding      |
+| [96m                         [0m | neighborhood declines further progress.      |
+| [96mSimulated annealing      [0m | Occasionally accept deterioration to escape  |
+| [96m                         [0m | an inconvenient local optimum.               |
+| [96mBeam search              [0m | Retain a limited population of promising     |
+| [96m                         [0m | partial futures.                             |
+| [96mGenetic algorithm        [0m | Candidate solutions have acquired            |
+| [96m                         [0m | reproductive infrastructure.                 |
+| [96mRandom restart           [0m | The current civilization has been abandoned  |
+| [96m                         [0m | in favor of another attempt.                 |
+| [96mLocal search             [0m | Modify the current arrangement through       |
+| [96m                         [0m | nearby alternatives.                         |
+| [96mLarge neighborhood search[0m | A substantial portion of the arrangement has |
+| [96m                         [0m | been reopened for negotiation.               |
+| [96mIncremental evaluation   [0m | Recalculate only the consequences of the     |
+| [96m                         [0m | proposed modification.                       |
+| [96mParameter tuning         [0m | The algorithm has acquired its own           |
+| [96m                         [0m | optimization problem.                        |
++---------------------------+----------------------------------------------+
 
 [1;93mThe score[0m
 
@@ -2102,36 +2038,35 @@ The programmer has also gradually become less tolerant of inconvenience.
 
 [1;93mXXXIII. The Judge: An Institution Without Explanatory Obligations[0m
 
-[96mVerdict[0m
-  Translation
-[96mAccepted[0m
-  Your submission satisfied the current evaluation requirements.
-[96mWrong Answer[0m
-  No.
-[96mTime Limit Exceeded[0m
-  Your computational ambitions exceeded the available time.
-[96mMemory Limit Exceeded[0m
-  Your data structures exceeded their allocated territory.
-[96mRuntime Error[0m
-  The program encountered an operational incident.
-[96mCompilation Error[0m
-  The proceedings did not begin.
-[96mPresentation Error[0m
-  The output was administratively unacceptable under the applicable checker.
-[96mOutput Limit Exceeded[0m
-  The program has become excessively communicative.
-[96mIdleness Limit Exceeded[0m
-  The program has declined meaningful participation.
-[96mJudgement Failed[0m
-  The institution has encountered its own operational incident.
-[96mPartial Score[0m
-  Some jurisdictions have approved the submission.
-[96mSkipped[0m
-  The submission has not received an ordinary complete evaluation.
-[96mIn Queue[0m
-  Your uncertainty has been placed into a data structure.
-[96mRunning[0m
-  Your uncertainty is being processed.
++-------------------------+------------------------------------------------+
+| [1;93mVerdict                [0m | [1;93mTranslation                                   [0m |
++-------------------------+------------------------------------------------+
+| [96mAccepted               [0m | Your submission satisfied the current          |
+| [96m                       [0m | evaluation requirements.                       |
+| [96mWrong Answer           [0m | No.                                            |
+| [96mTime Limit Exceeded    [0m | Your computational ambitions exceeded the      |
+| [96m                       [0m | available time.                                |
+| [96mMemory Limit Exceeded  [0m | Your data structures exceeded their allocated  |
+| [96m                       [0m | territory.                                     |
+| [96mRuntime Error          [0m | The program encountered an operational         |
+| [96m                       [0m | incident.                                      |
+| [96mCompilation Error      [0m | The proceedings did not begin.                 |
+| [96mPresentation Error     [0m | The output was administratively unacceptable   |
+| [96m                       [0m | under the applicable checker.                  |
+| [96mOutput Limit Exceeded  [0m | The program has become excessively             |
+| [96m                       [0m | communicative.                                 |
+| [96mIdleness Limit Exceeded[0m | The program has declined meaningful            |
+| [96m                       [0m | participation.                                 |
+| [96mJudgement Failed       [0m | The institution has encountered its own        |
+| [96m                       [0m | operational incident.                          |
+| [96mPartial Score          [0m | Some jurisdictions have approved the           |
+| [96m                       [0m | submission.                                    |
+| [96mSkipped                [0m | The submission has not received an ordinary    |
+| [96m                       [0m | complete evaluation.                           |
+| [96mIn Queue               [0m | Your uncertainty has been placed into a data   |
+| [96m                       [0m | structure.                                     |
+| [96mRunning                [0m | Your uncertainty is being processed.           |
++-------------------------+------------------------------------------------+
 
 [1;93mWrong Answer on test 2[0m
 
@@ -2185,21 +2120,20 @@ collection before performing a more complete evaluation.
 Other participants may also be able to submit valid counterexamples through
 the contest's authorized hacking mechanism.
 
-[96mConcept[0m
-  Description
-[96mPretests[0m
-  Preliminary administrative approval.
-[96mSystem tests[0m
-  The complete institution has arrived.
-[96mSuccessful hack[0m
-  Another participant has supplied a valid counterexample.
-[96mUnsuccessful hack[0m
-  The proposed counterexample has failed to establish the intended
-  disagreement.
-[96mOpen hacking[0m
-  The contest has entered an authorized collective testing phase.
-[96mFinal verdict[0m
-  Preliminary optimism has been subjected to complete evaluation.
++-------------------+------------------------------------------------------+
+| [1;93mConcept          [0m | [1;93mDescription                                         [0m |
++-------------------+------------------------------------------------------+
+| [96mPretests         [0m | Preliminary administrative approval.                 |
+| [96mSystem tests     [0m | The complete institution has arrived.                |
+| [96mSuccessful hack  [0m | Another participant has supplied a valid             |
+| [96m                 [0m | counterexample.                                      |
+| [96mUnsuccessful hack[0m | The proposed counterexample has failed to establish  |
+| [96m                 [0m | the intended disagreement.                           |
+| [96mOpen hacking     [0m | The contest has entered an authorized collective     |
+| [96m                 [0m | testing phase.                                       |
+| [96mFinal verdict    [0m | Preliminary optimism has been subjected to complete  |
+| [96m                 [0m | evaluation.                                          |
++-------------------+------------------------------------------------------+
 
 [1;93mPretests passed[0m
 
@@ -2241,30 +2175,34 @@ reasoning.
 It does not necessarily document every unsuccessful approach considered by
 the author or participants.
 
-[96mEditorial phrase[0m
-  Translation
-[96mClearly[0m
-  A mathematical step has been delegated to the reader.
-[96mObviously[0m
-  The author has spent more time with this problem than you have.
-[96mIt is easy to see[0m
-  The observation is easy to see after seeing it.
-[96mWe can prove[0m
-  The proof is located somewhere nearby, hopefully.
-[96mThe following lemma[0m
-  The actual difficulty has acquired a formal title.
-[96mConsider the optimal solution[0m
-  We will now investigate an object whose structure is not yet known.
-[96mWithout loss of generality[0m
-  A symmetry or transformation has been granted mathematical authorization.
-[96mBy a standard argument[0m
-  Prior educational obligations have been invoked.
-[96mApply a segment tree[0m
-  The data structure has been introduced without specifying the node state.
-[96mThe implementation is straightforward[0m
-  The implementation is not the author's present responsibility.
-[96mDetails are left to the reader[0m
-  The institution has transferred the remaining work.
++------------------------------------+-------------------------------------+
+| [1;93mEditorial phrase                  [0m | [1;93mTranslation                        [0m |
++------------------------------------+-------------------------------------+
+| [96mClearly                           [0m | A mathematical step has been        |
+| [96m                                  [0m | delegated to the reader.            |
+| [96mObviously                         [0m | The author has spent more time with |
+| [96m                                  [0m | this problem than you have.         |
+| [96mIt is easy to see                 [0m | The observation is easy to see      |
+| [96m                                  [0m | after seeing it.                    |
+| [96mWe can prove                      [0m | The proof is located somewhere      |
+| [96m                                  [0m | nearby, hopefully.                  |
+| [96mThe following lemma               [0m | The actual difficulty has acquired  |
+| [96m                                  [0m | a formal title.                     |
+| [96mConsider the optimal solution     [0m | We will now investigate an object   |
+| [96m                                  [0m | whose structure is not yet known.   |
+| [96mWithout loss of generality        [0m | A symmetry or transformation has    |
+| [96m                                  [0m | been granted mathematical           |
+| [96m                                  [0m | authorization.                      |
+| [96mBy a standard argument            [0m | Prior educational obligations have  |
+| [96m                                  [0m | been invoked.                       |
+| [96mApply a segment tree              [0m | The data structure has been         |
+| [96m                                  [0m | introduced without specifying the   |
+| [96m                                  [0m | node state.                         |
+| [96mThe implementation is             [0m | The implementation is not the       |
+| [96mstraightforward                   [0m | author's present responsibility.    |
+| [96mDetails are left to the reader    [0m | The institution has transferred the |
+| [96m                                  [0m | remaining work.                     |
++------------------------------------+-------------------------------------+
 
 [1;93mThe observation[0m
 
@@ -2308,24 +2246,23 @@ The rating consequences have already been determined.
 
 The educational opportunity remains available.
 
-[96mStage[0m
-  Description
-[96mIndependent retry[0m
-  Revisit the problem without the original time pressure.
-[96mSmall hint[0m
-  Acquire one additional observation.
-[96mEditorial reading[0m
-  Investigate the intended mathematical structure.
-[96mProof reconstruction[0m
-  Establish why the solution actually works.
-[96mImplementation[0m
-  Convert the mathematical structure into executable behavior.
-[96mDebugging[0m
-  Resolve disagreements between the mathematics and the program.
-[96mAccepted[0m
-  The original computational requirement has finally been satisfied.
-[96mReview[0m
-  Identify what made the problem difficult in the first place.
++----------------------+---------------------------------------------------+
+| [1;93mStage               [0m | [1;93mDescription                                      [0m |
++----------------------+---------------------------------------------------+
+| [96mIndependent retry   [0m | Revisit the problem without the original time     |
+| [96m                    [0m | pressure.                                         |
+| [96mSmall hint          [0m | Acquire one additional observation.               |
+| [96mEditorial reading   [0m | Investigate the intended mathematical structure.  |
+| [96mProof reconstruction[0m | Establish why the solution actually works.        |
+| [96mImplementation      [0m | Convert the mathematical structure into           |
+| [96m                    [0m | executable behavior.                              |
+| [96mDebugging           [0m | Resolve disagreements between the mathematics and |
+| [96m                    [0m | the program.                                      |
+| [96mAccepted            [0m | The original computational requirement has        |
+| [96m                    [0m | finally been satisfied.                           |
+| [96mReview              [0m | Identify what made the problem difficult in the   |
+| [96m                    [0m | first place.                                      |
++----------------------+---------------------------------------------------+
 
 [1;93mThe important distinction[0m
 
@@ -2348,30 +2285,30 @@ Understanding and retrieval are related but distinct capabilities.
 
 [1;93mXXXVII. Training: The Algorithmic Curriculum Has No Natural Endpoint[0m
 
-[96mTraining method[0m
-  Description
-[96mTopic practice[0m
-  Investigate a particular algorithmic family repeatedly.
-[96mMixed practice[0m
-  Identify the algorithm without being told which department is responsible.
-[96mVirtual contest[0m
-  Recreate a previous contest under its approximate time constraints.
-[96mUpsolving[0m
-  Resolve unfinished educational obligations.
-[96mImplementation practice[0m
-  Convert theoretical knowledge into reliable executable infrastructure.
-[96mProof practice[0m
-  Reduce dependence on optimistic algorithm selection.
-[96mStress testing[0m
-  Improve the ability to identify implementation discrepancies.
-[96mError log[0m
-  Historical mistakes have acquired searchable documentation.
-[96mLibrary maintenance[0m
-  Reusable implementations have acquired long-term engineering
-  responsibilities.
-[96mRest[0m
-  The participant has acknowledged that the biological execution environment
-  has resource limits.
++-------------------------+------------------------------------------------+
+| [1;93mTraining method        [0m | [1;93mDescription                                   [0m |
++-------------------------+------------------------------------------------+
+| [96mTopic practice         [0m | Investigate a particular algorithmic family    |
+| [96m                       [0m | repeatedly.                                    |
+| [96mMixed practice         [0m | Identify the algorithm without being told      |
+| [96m                       [0m | which department is responsible.               |
+| [96mVirtual contest        [0m | Recreate a previous contest under its          |
+| [96m                       [0m | approximate time constraints.                  |
+| [96mUpsolving              [0m | Resolve unfinished educational obligations.    |
+| [96mImplementation practice[0m | Convert theoretical knowledge into reliable    |
+| [96m                       [0m | executable infrastructure.                     |
+| [96mProof practice         [0m | Reduce dependence on optimistic algorithm      |
+| [96m                       [0m | selection.                                     |
+| [96mStress testing         [0m | Improve the ability to identify implementation |
+| [96m                       [0m | discrepancies.                                 |
+| [96mError log              [0m | Historical mistakes have acquired searchable   |
+| [96m                       [0m | documentation.                                 |
+| [96mLibrary maintenance    [0m | Reusable implementations have acquired         |
+| [96m                       [0m | long-term engineering responsibilities.        |
+| [96mRest                   [0m | The participant has acknowledged that the      |
+| [96m                       [0m | biological execution environment has resource  |
+| [96m                       [0m | limits.                                        |
++-------------------------+------------------------------------------------+
 
 [1;93mTopic tags[0m
 
@@ -2408,24 +2345,26 @@ time.
 An experienced contestant may maintain a library of reusable algorithms and
 mathematical results.
 
-[96mNotebook section[0m
-  Description
-[96mNumber theory[0m
-  Integers have acquired reusable administrative procedures.
-[96mGraph algorithms[0m
-  Connectivity has acquired reusable administrative procedures.
-[96mData structures[0m
-  Information has acquired reusable administrative procedures.
-[96mGeometry[0m
-  Coordinates have acquired reusable administrative procedures.
-[96mStrings[0m
-  Text has acquired reusable administrative procedures.
-[96mPolynomial algorithms[0m
-  Coefficients have acquired reusable administrative procedures.
-[96mOptimization[0m
-  Recurrences have acquired reusable administrative procedures.
-[96mMiscellaneous[0m
-  The author has declined to establish another category.
++-----------------------+--------------------------------------------------+
+| [1;93mNotebook section     [0m | [1;93mDescription                                     [0m |
++-----------------------+--------------------------------------------------+
+| [96mNumber theory        [0m | Integers have acquired reusable administrative   |
+| [96m                     [0m | procedures.                                      |
+| [96mGraph algorithms     [0m | Connectivity has acquired reusable               |
+| [96m                     [0m | administrative procedures.                       |
+| [96mData structures      [0m | Information has acquired reusable administrative |
+| [96m                     [0m | procedures.                                      |
+| [96mGeometry             [0m | Coordinates have acquired reusable               |
+| [96m                     [0m | administrative procedures.                       |
+| [96mStrings              [0m | Text has acquired reusable administrative        |
+| [96m                     [0m | procedures.                                      |
+| [96mPolynomial algorithms[0m | Coefficients have acquired reusable              |
+| [96m                     [0m | administrative procedures.                       |
+| [96mOptimization         [0m | Recurrences have acquired reusable               |
+| [96m                     [0m | administrative procedures.                       |
+| [96mMiscellaneous        [0m | The author has declined to establish another     |
+| [96m                     [0m | category.                                        |
++-----------------------+--------------------------------------------------+
 
 [1;93mThe library problem[0m
 
@@ -2471,45 +2410,45 @@ Most competitive programming submissions consist of one source file.
 The contestant's local environment may nevertheless acquire considerably
 more infrastructure.
 
-[96mTool[0m
-  Description
-[96mGCC[0m
-  Compile the submission according to familiar competitive programming
-  conventions.
-[96mClang[0m
-  Compile the submission and occasionally provide a more informative
-  diagnosis.
-[96mMake[0m
-  A source file has acquired a dependency graph.
-[96mCMake[0m
-  The dependency graph has acquired a generation procedure.
-[96mNinja[0m
-  The generated dependency graph would like to execute efficiently.
-[96mBazel[0m
-  The contestant has established reproducible organizational infrastructure
-  for a single translation unit.
-[96mBuck2[0m
-  The contestant's competitive programming repository has acquired
-  enterprise-scale build ambitions.
-[96mccache[0m
-  Previously completed compilation work would prefer not to be repeated.
-[96mGDB[0m
-  The executable has been summoned for questioning.
-[96mLLDB[0m
-  The executable has been summoned through LLVM infrastructure.
-[96mAddressSanitizer[0m
-  Memory-access incidents have acquired detailed documentation.
-[96mUndefinedBehaviorSanitizer[0m
-  The program's disagreements with the language specification have become
-  observable.
-[96mperf[0m
-  The processor has submitted a performance report.
-[96mCompetitive Companion[0m
-  Problem metadata has been transferred automatically into the development
-  environment.
-[96mOnline judge tools[0m
-  Submission and testing workflows have acquired command-line
-  infrastructure.
++----------------------------+---------------------------------------------+
+| [1;93mTool                      [0m | [1;93mDescription                                [0m |
++----------------------------+---------------------------------------------+
+| [96mGCC                       [0m | Compile the submission according to         |
+| [96m                          [0m | familiar competitive programming            |
+| [96m                          [0m | conventions.                                |
+| [96mClang                     [0m | Compile the submission and occasionally     |
+| [96m                          [0m | provide a more informative diagnosis.       |
+| [96mMake                      [0m | A source file has acquired a dependency     |
+| [96m                          [0m | graph.                                      |
+| [96mCMake                     [0m | The dependency graph has acquired a         |
+| [96m                          [0m | generation procedure.                       |
+| [96mNinja                     [0m | The generated dependency graph would like   |
+| [96m                          [0m | to execute efficiently.                     |
+| [96mBazel                     [0m | The contestant has established reproducible |
+| [96m                          [0m | organizational infrastructure for a single  |
+| [96m                          [0m | translation unit.                           |
+| [96mBuck2                     [0m | The contestant's competitive programming    |
+| [96m                          [0m | repository has acquired enterprise-scale    |
+| [96m                          [0m | build ambitions.                            |
+| [96mccache                    [0m | Previously completed compilation work would |
+| [96m                          [0m | prefer not to be repeated.                  |
+| [96mGDB                       [0m | The executable has been summoned for        |
+| [96m                          [0m | questioning.                                |
+| [96mLLDB                      [0m | The executable has been summoned through    |
+| [96m                          [0m | LLVM infrastructure.                        |
+| [96mAddressSanitizer          [0m | Memory-access incidents have acquired       |
+| [96m                          [0m | detailed documentation.                     |
+| [96mUndefinedBehaviorSanitizer[0m | The program's disagreements with the        |
+| [96m                          [0m | language specification have become          |
+| [96m                          [0m | observable.                                 |
+| [96mperf                      [0m | The processor has submitted a performance   |
+| [96m                          [0m | report.                                     |
+| [96mCompetitive Companion     [0m | Problem metadata has been transferred       |
+| [96m                          [0m | automatically into the development          |
+| [96m                          [0m | environment.                                |
+| [96mOnline judge tools        [0m | Submission and testing workflows have       |
+| [96m                          [0m | acquired command-line infrastructure.       |
++----------------------------+---------------------------------------------+
 
 [1;93mThe Bazel competitive programming repository[0m
 
@@ -2551,34 +2490,28 @@ The contestant has discovered software engineering.
 
 [1;93mXL. Linux: The Competitive Programmer's Natural Habitat[0m
 
-[96mTool[0m
-  Description
-[96mg++[0m
-  Convert mathematical intentions into executable consequences.
-[96mtime[0m
-  Determine how long the consequences require.
-[96mdiff[0m
-  Investigate disagreements between output files.
-[96mcmp[0m
-  Investigate disagreements at the byte level.
-[96mtimeout[0m
-  Establish an external deadline for local execution.
-[96mulimit[0m
-  The shell has acquired resource-governance responsibilities.
-[96mgdb[0m
-  Inspect the consequences of an implementation incident.
-[96mvalgrind[0m
-  Memory behavior has been placed under detailed investigation.
-[96mperf stat[0m
-  The processor has been asked for quantitative evidence.
-[96mtaskset[0m
-  The process has been assigned particular computational territory.
-[96mtee[0m
-  Output has been granted multiple destinations.
-[96mmktemp[0m
-  Temporary test artifacts have acquired appropriate accommodation.
-[96mgit[0m
-  Historical versions of the implementation have been preserved.
++-----------+--------------------------------------------------------------+
+| [1;93mTool     [0m | [1;93mDescription                                                 [0m |
++-----------+--------------------------------------------------------------+
+| [96mg++      [0m | Convert mathematical intentions into executable              |
+| [96m         [0m | consequences.                                                |
+| [96mtime     [0m | Determine how long the consequences require.                 |
+| [96mdiff     [0m | Investigate disagreements between output files.              |
+| [96mcmp      [0m | Investigate disagreements at the byte level.                 |
+| [96mtimeout  [0m | Establish an external deadline for local execution.          |
+| [96mulimit   [0m | The shell has acquired resource-governance responsibilities. |
+| [96mgdb      [0m | Inspect the consequences of an implementation incident.      |
+| [96mvalgrind [0m | Memory behavior has been placed under detailed               |
+| [96m         [0m | investigation.                                               |
+| [96mperf stat[0m | The processor has been asked for quantitative evidence.      |
+| [96mtaskset  [0m | The process has been assigned particular computational       |
+| [96m         [0m | territory.                                                   |
+| [96mtee      [0m | Output has been granted multiple destinations.               |
+| [96mmktemp   [0m | Temporary test artifacts have acquired appropriate           |
+| [96m         [0m | accommodation.                                               |
+| [96mgit      [0m | Historical versions of the implementation have been          |
+| [96m         [0m | preserved.                                                   |
++-----------+--------------------------------------------------------------+
 
 [1;93mThe local test[0m
 
@@ -2617,44 +2550,36 @@ The operating system was not the limiting factor.
 
 [1;93mXLI. Programming Languages in Competitive Programming[0m
 
-[96mLanguage[0m
-  Description
-[96mC++[0m
-  The traditional compromise between performance, expressiveness, and
-  historical complexity.
-[96mPython[0m
-  Implement the observation immediately, then negotiate with the time limit.
-[96mPyPy[0m
-  Python has acquired a different execution strategy.
-[96mJava[0m
-  The program has acquired substantial object-oriented infrastructure and a
-  capable runtime.
-[96mKotlin[0m
-  Java's ecosystem has acquired more concise syntax and additional
-  performance considerations.
-[96mRust[0m
-  The implementation must satisfy the borrow checker before satisfying the
-  judge.
-[96mGo[0m
-  Concurrency infrastructure has arrived at a predominantly single-threaded
-  competition.
-[96mC[0m
-  The contestant has accepted direct responsibility for nearly everything.
-[96mC#[0m
-  A sophisticated runtime has entered the contest.
-[96mHaskell[0m
-  The problem has been expressed through mathematical abstractions and
-  evaluation-strategy considerations.
-[96mOCaml[0m
-  Functional programming has acquired efficient compiled implementation
-  options.
-[96mJavaScript[0m
-  The numerical representation requires immediate consideration.
-[96mJulia[0m
-  Numerical programming has entered a contest with startup-time constraints.
-[96mAssembly[0m
-  The contestant has mistaken the compiler's responsibilities for a
-  recreational challenge.
++------------+-------------------------------------------------------------+
+| [1;93mLanguage  [0m | [1;93mDescription                                                [0m |
++------------+-------------------------------------------------------------+
+| [96mC++       [0m | The traditional compromise between performance,             |
+| [96m          [0m | expressiveness, and historical complexity.                  |
+| [96mPython    [0m | Implement the observation immediately, then negotiate with  |
+| [96m          [0m | the time limit.                                             |
+| [96mPyPy      [0m | Python has acquired a different execution strategy.         |
+| [96mJava      [0m | The program has acquired substantial object-oriented        |
+| [96m          [0m | infrastructure and a capable runtime.                       |
+| [96mKotlin    [0m | Java's ecosystem has acquired more concise syntax and       |
+| [96m          [0m | additional performance considerations.                      |
+| [96mRust      [0m | The implementation must satisfy the borrow checker before   |
+| [96m          [0m | satisfying the judge.                                       |
+| [96mGo        [0m | Concurrency infrastructure has arrived at a predominantly   |
+| [96m          [0m | single-threaded competition.                                |
+| [96mC         [0m | The contestant has accepted direct responsibility for       |
+| [96m          [0m | nearly everything.                                          |
+| [96mC#        [0m | A sophisticated runtime has entered the contest.            |
+| [96mHaskell   [0m | The problem has been expressed through mathematical         |
+| [96m          [0m | abstractions and evaluation-strategy considerations.        |
+| [96mOCaml     [0m | Functional programming has acquired efficient compiled      |
+| [96m          [0m | implementation options.                                     |
+| [96mJavaScript[0m | The numerical representation requires immediate             |
+| [96m          [0m | consideration.                                              |
+| [96mJulia     [0m | Numerical programming has entered a contest with            |
+| [96m          [0m | startup-time constraints.                                   |
+| [96mAssembly  [0m | The contestant has mistaken the compiler's responsibilities |
+| [96m          [0m | for a recreational challenge.                               |
++------------+-------------------------------------------------------------+
 
 [1;93mPython versus C++[0m
 
@@ -2697,32 +2622,28 @@ Algorithmic correctness remains a separate department.
 
 [1;93mXLII. The Leaderboard: Distributed Emotional Telemetry[0m
 
-[96mStatistic[0m
-  Description
-[96mRank[0m
-  Relative performance within the current competition.
-[96mScore[0m
-  The contest's numerical evaluation of completed work.
-[96mPenalty[0m
-  Time and unsuccessful submissions have acquired administrative
-  consequences.
-[96mSolve count[0m
-  The number of participants who have satisfied a particular problem's
-  requirements.
-[96mFirst solve[0m
-  Somebody has completed the problem before most participants have finished
-  reading it.
-[96mRating delta[0m
-  The contest has produced a change in the participant's public numerical
-  classification.
-[96mRating predictor[0m
-  The participant's uncertainty has acquired an unofficial numerical
-  estimate.
-[96mFriends standings[0m
-  The comparison population has been made personally relevant.
-[96mPerformance rating[0m
-  The contest result has been translated into an estimated rating-level
-  performance.
++--------------------+-----------------------------------------------------+
+| [1;93mStatistic         [0m | [1;93mDescription                                        [0m |
++--------------------+-----------------------------------------------------+
+| [96mRank              [0m | Relative performance within the current             |
+| [96m                  [0m | competition.                                        |
+| [96mScore             [0m | The contest's numerical evaluation of completed     |
+| [96m                  [0m | work.                                               |
+| [96mPenalty           [0m | Time and unsuccessful submissions have acquired     |
+| [96m                  [0m | administrative consequences.                        |
+| [96mSolve count       [0m | The number of participants who have satisfied a     |
+| [96m                  [0m | particular problem's requirements.                  |
+| [96mFirst solve       [0m | Somebody has completed the problem before most      |
+| [96m                  [0m | participants have finished reading it.              |
+| [96mRating delta      [0m | The contest has produced a change in the            |
+| [96m                  [0m | participant's public numerical classification.      |
+| [96mRating predictor  [0m | The participant's uncertainty has acquired an       |
+| [96m                  [0m | unofficial numerical estimate.                      |
+| [96mFriends standings [0m | The comparison population has been made personally  |
+| [96m                  [0m | relevant.                                           |
+| [96mPerformance rating[0m | The contest result has been translated into an      |
+| [96m                  [0m | estimated rating-level performance.                 |
++--------------------+-----------------------------------------------------+
 
 [1;93mThe solve-count problem[0m
 
@@ -2766,24 +2687,26 @@ Each problem has an uncertain completion time and a possible score.
 
 Contest strategy is itself an online optimization problem.
 
-[96mDecision[0m
-  Description
-[96mRead another problem[0m
-  Investigate an alternative allocation of remaining time.
-[96mContinue the current approach[0m
-  Preserve existing intellectual investment.
-[96mAbandon the current approach[0m
-  Acknowledge that the investment may not produce the intended result.
-[96mSubmit a partial solution[0m
-  Obtain available credit where the format permits it.
-[96mStress test[0m
-  Exchange some remaining time for increased correctness confidence.
-[96mRe-read the statement[0m
-  Verify that the current institution is solving the correct problem.
-[96mReview arithmetic[0m
-  Investigate numerical-domain discrepancies.
-[96mReview constraints[0m
-  Verify that the algorithm belongs within the computational budget.
++-------------------------------+------------------------------------------+
+| [1;93mDecision                     [0m | [1;93mDescription                             [0m |
++-------------------------------+------------------------------------------+
+| [96mRead another problem         [0m | Investigate an alternative allocation of |
+| [96m                             [0m | remaining time.                          |
+| [96mContinue the current approach[0m | Preserve existing intellectual           |
+| [96m                             [0m | investment.                              |
+| [96mAbandon the current approach [0m | Acknowledge that the investment may not  |
+| [96m                             [0m | produce the intended result.             |
+| [96mSubmit a partial solution    [0m | Obtain available credit where the format |
+| [96m                             [0m | permits it.                              |
+| [96mStress test                  [0m | Exchange some remaining time for         |
+| [96m                             [0m | increased correctness confidence.        |
+| [96mRe-read the statement        [0m | Verify that the current institution is   |
+| [96m                             [0m | solving the correct problem.             |
+| [96mReview arithmetic            [0m | Investigate numerical-domain             |
+| [96m                             [0m | discrepancies.                           |
+| [96mReview constraints           [0m | Verify that the algorithm belongs within |
+| [96m                             [0m | the computational budget.                |
++-------------------------------+------------------------------------------+
 
 [1;93mSunk-cost fallacy[0m
 
@@ -2823,34 +2746,31 @@ The strategy department has discovered uncertainty.
 
 [1;93mXLIV. The Psychological Architecture of a Contest[0m
 
-[96mStage[0m
-  Description
-[96mRegistration[0m
-  Optimism.
-[96mFive minutes before start[0m
-  Anticipation.
-[96mProblem A accepted[0m
-  Administrative reassurance.
-[96mProblem B rejected[0m
-  Unexpected administrative disagreement.
-[96mProblem B accepted[0m
-  Restored confidence.
-[96mProblem C observation[0m
-  The mathematics department has become cooperative.
-[96mProblem D investigation[0m
-  The mathematics department has become less cooperative.
-[96mFirst TLE[0m
-  The hardware department has expressed concerns.
-[96mFinal submission[0m
-  The remaining uncertainty has been transferred to the judge.
-[96mContest end[0m
-  Computational authority has been relinquished.
-[96mSystem testing[0m
-  Historical decisions have been subjected to further review.
-[96mRating update[0m
-  The institution has issued its numerical assessment.
-[96mEditorial[0m
-  The institution has finally explained itself.
++---------------------------+----------------------------------------------+
+| [1;93mStage                    [0m | [1;93mDescription                                 [0m |
++---------------------------+----------------------------------------------+
+| [96mRegistration             [0m | Optimism.                                    |
+| [96mFive minutes before start[0m | Anticipation.                                |
+| [96mProblem A accepted       [0m | Administrative reassurance.                  |
+| [96mProblem B rejected       [0m | Unexpected administrative disagreement.      |
+| [96mProblem B accepted       [0m | Restored confidence.                         |
+| [96mProblem C observation    [0m | The mathematics department has become        |
+| [96m                         [0m | cooperative.                                 |
+| [96mProblem D investigation  [0m | The mathematics department has become less   |
+| [96m                         [0m | cooperative.                                 |
+| [96mFirst TLE                [0m | The hardware department has expressed        |
+| [96m                         [0m | concerns.                                    |
+| [96mFinal submission         [0m | The remaining uncertainty has been           |
+| [96m                         [0m | transferred to the judge.                    |
+| [96mContest end              [0m | Computational authority has been             |
+| [96m                         [0m | relinquished.                                |
+| [96mSystem testing           [0m | Historical decisions have been subjected to  |
+| [96m                         [0m | further review.                              |
+| [96mRating update            [0m | The institution has issued its numerical     |
+| [96m                         [0m | assessment.                                  |
+| [96mEditorial                [0m | The institution has finally explained        |
+| [96m                         [0m | itself.                                      |
++---------------------------+----------------------------------------------+
 
 A bad contest does not erase previously acquired knowledge.
 
@@ -2867,28 +2787,30 @@ The username color is nevertheless a very effective user-interface design.
 
 [1;93mXLV. Competitive Programming Versus Software Engineering[0m
 
-[96mCompetitive programming[0m
-  Software engineering
-[96mInput is guaranteed to satisfy the constraints.[0m
-  Input may have been supplied by somebody who has not read the constraints.
-[96mThe program usually runs once.[0m
-  The program may operate continuously for years.
-[96mA single source file is often sufficient.[0m
-  The repository has organizational history.
-[96mShort identifiers are common.[0m
-  Future maintainers would like contextual information.
-[96mGlobal arrays are convenient.[0m
-  Shared mutable state has acquired architectural consequences.
-[96mThe judge provides a verdict.[0m
-  Users provide bug reports.
-[96mPerformance limits are explicitly stated.[0m
-  Performance requirements may emerge after deployment.
-[96mCorrectness is evaluated on supplied tests.[0m
-  Correctness includes operational, security, and maintenance concerns.
-[96mThe specification is relatively fixed.[0m
-  The specification may change during implementation.
-[96mThe problem ends after acceptance.[0m
-  Acceptance is frequently the beginning of maintenance.
++------------------------------------+-------------------------------------+
+| [1;93mCompetitive programming           [0m | [1;93mSoftware engineering               [0m |
++------------------------------------+-------------------------------------+
+| [96mInput is guaranteed to satisfy the[0m | Input may have been supplied by     |
+| [96mconstraints.                      [0m | somebody who has not read the       |
+| [96m                                  [0m | constraints.                        |
+| [96mThe program usually runs once.    [0m | The program may operate             |
+| [96m                                  [0m | continuously for years.             |
+| [96mA single source file is often     [0m | The repository has organizational   |
+| [96msufficient.                       [0m | history.                            |
+| [96mShort identifiers are common.     [0m | Future maintainers would like       |
+| [96m                                  [0m | contextual information.             |
+| [96mGlobal arrays are convenient.     [0m | Shared mutable state has acquired   |
+| [96m                                  [0m | architectural consequences.         |
+| [96mThe judge provides a verdict.     [0m | Users provide bug reports.          |
+| [96mPerformance limits are explicitly [0m | Performance requirements may emerge |
+| [96mstated.                           [0m | after deployment.                   |
+| [96mCorrectness is evaluated on       [0m | Correctness includes operational,   |
+| [96msupplied tests.                   [0m | security, and maintenance concerns. |
+| [96mThe specification is relatively   [0m | The specification may change during |
+| [96mfixed.                            [0m | implementation.                     |
+| [96mThe problem ends after acceptance.[0m | Acceptance is frequently the        |
+| [96m                                  [0m | beginning of maintenance.           |
++------------------------------------+-------------------------------------+
 
 Competitive programming develops useful skills in algorithmic reasoning,
 mathematical modeling, implementation, and debugging.
@@ -2914,32 +2836,30 @@ Different computational institutions have different responsibilities.
 Advanced competitive programming frequently introduces ideas that also
 appear in mathematical research and systems engineering.
 
-[96mContest technique[0m
-  Broader relationship
-[96mFFT and NTT[0m
-  Signal processing, polynomial arithmetic, cryptography.
-[96mNetwork flow[0m
-  Operations research, scheduling, resource allocation.
-[96mMatching[0m
-  Assignment problems and combinatorial optimization.
-[96mConvex hull optimization[0m
-  Computational geometry and optimization.
-[96mPersistent data structures[0m
-  Versioned information systems and functional programming.
-[96mRandomized algorithms[0m
-  Probabilistic analysis and efficient computation.
-[96mDynamic programming[0m
-  Control theory, planning, inference, optimization.
-[96mMatrix exponentiation[0m
-  Linear dynamical systems and recurrence evaluation.
-[96mLinear programming[0m
-  Optimization and mathematical modeling.
-[96mGraph algorithms[0m
-  Networking, dependency management, distributed systems.
-[96mComplexity theory[0m
-  Formal limits of computational efficiency.
-[96mDifferential testing[0m
-  Compiler testing and software verification.
++----------------------------+---------------------------------------------+
+| [1;93mContest technique         [0m | [1;93mBroader relationship                       [0m |
++----------------------------+---------------------------------------------+
+| [96mFFT and NTT               [0m | Signal processing, polynomial arithmetic,   |
+| [96m                          [0m | cryptography.                               |
+| [96mNetwork flow              [0m | Operations research, scheduling, resource   |
+| [96m                          [0m | allocation.                                 |
+| [96mMatching                  [0m | Assignment problems and combinatorial       |
+| [96m                          [0m | optimization.                               |
+| [96mConvex hull optimization  [0m | Computational geometry and optimization.    |
+| [96mPersistent data structures[0m | Versioned information systems and           |
+| [96m                          [0m | functional programming.                     |
+| [96mRandomized algorithms     [0m | Probabilistic analysis and efficient        |
+| [96m                          [0m | computation.                                |
+| [96mDynamic programming       [0m | Control theory, planning, inference,        |
+| [96m                          [0m | optimization.                               |
+| [96mMatrix exponentiation     [0m | Linear dynamical systems and recurrence     |
+| [96m                          [0m | evaluation.                                 |
+| [96mLinear programming        [0m | Optimization and mathematical modeling.     |
+| [96mGraph algorithms          [0m | Networking, dependency management,          |
+| [96m                          [0m | distributed systems.                        |
+| [96mComplexity theory         [0m | Formal limits of computational efficiency.  |
+| [96mDifferential testing      [0m | Compiler testing and software verification. |
++----------------------------+---------------------------------------------+
 
 The contest provides a simplified computational environment.
 
