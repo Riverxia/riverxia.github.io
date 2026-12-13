@@ -13,9 +13,7 @@ i captain idktheflag, one of the top high school CTF teams in the US, and mostly
 
 started programming at 7 and never stopped. competitive programming (USACO Platinum), algorithms, data structures, web dev. also osu! (top 200k global). this blog is where the writeups, rants and build logs end up.
 
-## contact
-
-* email: river@riverxia.sh
+## elsewhere
 
 * github: https://github.com/TogiFerretFerret
 
