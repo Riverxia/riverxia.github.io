@@ -1,5 +1,5 @@
 # Plugs, but Geopolitical
-2026-11-29  [hardware, power, humor]
+2026-12-02  [hardware, power, humor]
 
 *An unnecessarily disrespectful analysis of international electrical infrastructure.*
 

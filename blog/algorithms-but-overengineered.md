@@ -1,5 +1,5 @@
 # Algorithms, but Overengineered
-2026-12-05  [algorithms, competitive programming, humor]
+2026-12-08  [algorithms, competitive programming, humor]
 
 *An unnecessarily disrespectful examination of humanity's attempts to perform fewer operations.*
 

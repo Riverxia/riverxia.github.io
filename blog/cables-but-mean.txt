@@ -1,0 +1,369 @@
+[1;93mCables, but Mean[0m
+2026-12-01 [hardware, cables, humor]
+
+An unnecessarily disrespectful compendium of physical connectivity.
+
+Thousands of engineers have spent decades developing sophisticated methods
+of transferring information and energy between electronic devices.
+
+Unfortunately, the result is a drawer full of cables that look identical,
+perform differently, and somehow never include the one you need.
+
+[1;93mI. Universal Serial Bus (Allegedly Universal)[0m
+
+[96mConnector[0m
+  Description
+[96mUSB-A[0m
+  You will insert it incorrectly three times, despite there being only two
+  orientations.
+[96mUSB-B[0m
+  I am a printer and I demand respect.
+[96mMini-USB[0m
+  We made Micro-USB CHONK.
+[96mMicro-USB[0m
+  What if we made it clicky?
+[96mMicro-USB 3.0[0m
+  Two Micro-USB connectors experiencing a medical emergency.
+[96mUSB-C[0m
+  The nineteenth USB standard, until the next one comes along.
+[96mUSB 3.2 Gen 2×2[0m
+  The marketing department has gained access to mathematical notation.
+[96mUSB4[0m
+  Thunderbolt after a corporate rebranding exercise.
+[96mThunderbolt[0m
+  It's just USB-C with an extra name and fast.
+[96mUSB OTG[0m
+  Congratulations. Your peripheral is now the computer.
+
+  USB-C standardized the geometry and outsourced the confusion to the
+  consumer.
+
+[1;93mII. Apple's Crimes Against Connectivity[0m
+
+[96mConnector[0m
+  Description
+[96mApple 30-pin[0m
+  One port, the size of a small koala, that delivered little power and cost
+  a fortune.
+[96mLightning[0m
+  Excellent mechanical engineering held hostage by the licensing department.
+[96mMagSafe[0m
+  What if your charging cable had a survival instinct?
+[96mMagSafe 2[0m
+  MagSafe, but thinner and incompatible with your existing accessories.
+[96mMagSafe 3[0m
+  We have rediscovered the concept of a dedicated charging port.
+[96miPhone MagSafe[0m
+  What if charging your phone also heated your phone?
+[96mApple Desktop Bus[0m
+  USB before USB, featuring the revolutionary ability to daisy-chain your
+  mouse through your keyboard.
+
+Apple helped develop USB-C, put it on its laptops, and then spent eight
+years apparently forgetting that it manufactured phones.
+
+[1;93mIII. Display Connectors[0m
+
+[96mConnector[0m
+  Description
+[96mDisplayPort[0m
+  HDMI but better.
+[96mHDMI[0m
+  DisplayPort but your television understands it.
+[96mVGA[0m
+  HDMI but worse.
+[96mDVI[0m
+  VGA went to university and gained 40 pounds.
+[96mMini DisplayPort[0m
+  DisplayPort for people who don't believe in full-sized connectors.
+[96mMini HDMI[0m
+  HDMI, but you brought the wrong cable.
+[96mMicro HDMI[0m
+  Mini HDMI, but you brought the wrong cable again.
+[96mSCART[0m
+  A connector designed by someone who fundamentally disagreed with the
+  concept of compactness.
+[96mComposite video[0m
+  Yellow wire. Good luck with the resolution.
+[96mComponent video[0m
+  Three wires. We have discovered color separation.
+[96mS-Video[0m
+  Composite video, but slightly less upsetting.
+[96mDisplayPort with locking tabs[0m
+  Your monitor cable is now a hostage situation.
+
+VGA is particularly impressive because it has survived multiple
+technological revolutions through the sheer determination of school
+projectors.
+
+[1;93mIV. Audio: Wire, but Expensive[0m
+
+[96mConnector[0m
+  Description
+[96m3.5 mm TRS[0m
+  It works. Stop trying to replace it.
+[96m3.5 mm TRRS[0m
+  We added a microphone and two incompatible wiring conventions.
+[96m2.5 mm balanced[0m
+  4.4 mm with structural anxiety.
+[96m4.4 mm Pentaconn[0m
+  What if we messed with the audiophiles using a cable that isn't inherently
+  better?
+[96m6.35 mm TS[0m
+  Let's make musicians less anxious about their cables breaking and more
+  anxious about ground loops.
+[96m6.35 mm TRS[0m
+  Quarter-inch, but we discovered noise rejection.
+[96mXLR[0m
+  Three wire. Fancy. Click.
+[96mMini XLR[0m
+  Three wire. Fancy. Small.
+[96mRCA[0m
+  Red and white. Your grounding problems are your own business.
+[96mTOSLINK[0m
+  What if audio was literally light?
+[96mAES3[0m
+  XLR, but the musicians have discovered binary.
+[96mSpeakon[0m
+  What if unplugging a speaker required a deliberate decision?
+[96mBanana plug[0m
+  Wire, but fruit.
+[96mBare speaker wire[0m
+  Wire.
+[96mMMCX[0m
+  Your expensive IEMs are now a fidget spinner.
+[96m0.78 mm two-pin[0m
+  Two tiny metal sticks supporting hundreds of dollars of audio equipment.
+
+Balanced headphone outputs are particularly entertaining. You can spend
+considerably more money on a cable to achieve the revolutionary acoustic
+improvement of having to turn down the volume.
+
+[1;93mV. The Wires Have Escaped the Motherboard[0m
+
+[96mConnector[0m
+  Description
+[96mOCuLink[0m
+  What if we just exposed the PCIe bus?
+[96mPCIe[0m
+  An entire computer's worth of bandwidth, delivered through a row of gold
+  rectangles.
+[96mSATA[0m
+  We made storage cables reasonable.
+[96meSATA[0m
+  SATA has escaped the motherboard. Nobody noticed.
+[96mPATA/IDE[0m
+  What if a cable obstructed the airflow of your entire computer?
+[96mSCSI[0m
+  The acronym is pronounced "scuzzy," and the cabling experience reflects
+  this.
+[96mSAS[0m
+  SATA wearing a corporate lanyard.
+[96mM.2[0m
+  Your SSD is now a stick of chewing gum.
+[96mU.2[0m
+  What if your SSD needed enterprise credentials?
+[96mMolex[0m
+  Insert with moderate force. Remove with divine intervention.
+[96m24-pin ATX[0m
+  The motherboard demands tribute.
+[96m12V-2x6[0m
+  Graphics cards have developed increasingly ambitious electricity
+  requirements.
+[96mFront-panel headers[0m
+  Build an entire computer in twenty minutes. Spend another twenty
+  identifying which two pins turn it on.
+
+OCuLink is perhaps the purest expression of engineering minimalism.
+
+  Here are your PCIe lanes. There is no elaborate protocol abstraction, no
+  integrated charging ecosystem, and very little marketing.
+  
+  Figure it out.
+
+[1;93mVI. Networking and Radio Frequency[0m
+
+[96mConnector[0m
+  Description
+[96mRJ45[0m
+  Clicky connector engineering done correctly. Until the tab breaks.
+[96mRJ11[0m
+  Ethernet's younger sibling who still lives in 1998.
+[96mCoax[0m
+  Wire inside another wire. Extremely concerned about personal space.
+[96mTwinax[0m
+  Coax, but the inner wire brought a friend.
+[96mTriax[0m
+  Coax wearing additional protective equipment because the engineers are
+  paranoid.
+[96mBNC[0m
+  Coax with a satisfying twist.
+[96mSMA[0m
+  Coax for people who own torque wrenches.
+[96mRP-SMA[0m
+  SMA, but we reversed the contact arrangement to ruin your afternoon.
+[96mU.FL[0m
+  Coax for people who enjoy suffering.
+[96mF-type[0m
+  Your television receives signals through a threaded plumbing fitting.
+[96mN-type[0m
+  SMA CHONK edition.
+[96mFiber optic[0m
+  Electricity is inconvenient. Wire is now glass.
+[96mLC fiber[0m
+  Glass, but clicky.
+[96mSC fiber[0m
+  Glass, but CHONK.
+[96mMPO fiber[0m
+  We put an entire bundle of glass inside one connector. Please keep it
+  clean.
+[96mSFP+ DAC[0m
+  We removed the optical conversion because the other switch is literally
+  right there.
+
+Ethernet is eight wires in a trench coat pretending to be a network.
+
+[1;93mVII. Embedded Systems: Wire.[0m
+
+[96mInterface[0m
+  Description
+[96mSerial[0m
+  Wire.
+[96mRS-232[0m
+  Wire. Occasionally nine wires. Negative voltage for comedic effect.
+[96mRS-485[0m
+  Serial, but the wires have learned to tolerate industrial environments.
+[96mUART[0m
+  Two signal wires and a mutual agreement about time.
+[96mI²C[0m
+  Two signal wires and a mutual agreement about who's talking.
+[96mSPI[0m
+  Wires are cheap. Timing is expensive.
+[96mCAN bus[0m
+  What if the wires could settle arguments themselves?
+[96mLIN bus[0m
+  CAN, but the car manufacturer wanted to save money.
+[96mJTAG[0m
+  Your processor has been summoned for questioning.
+[96mSWD[0m
+  JTAG, but we have a limited wire budget.
+[96mGPIO[0m
+  Wire. Programmable.
+[96mPWM[0m
+  Wire, but aggressively indecisive.
+[96m1-Wire[0m
+  Wire. Singular. Ground doesn't count.
+[96mDupont jumper[0m
+  Electrical connectivity held together by optimism.
+[96mJST[0m
+  Approximately a thousand connectors that look almost identical.
+[96mPogo pins[0m
+  What if electrical contact was achieved through tiny spring-loaded
+  violence?
+[96mBreadboard[0m
+  Your circuit is held together by friction and faith.
+
+Embedded engineers will happily construct an entire communications protocol
+from two pieces of copper, a clock and a PDF written in 1987.
+
+[1;93mVIII. Legacy Technology That Refuses to Die[0m
+
+[96mConnector[0m
+  Description
+[96mPS/2[0m
+  Hot-plugging is a privilege, not a right.
+[96mFireWire[0m
+  USB's technically impressive but commercially unsuccessful cousin.
+[96mParallel port[0m
+  Serial was taking too long.
+[96mCentronics[0m
+  USB-B's enormous grandfather.
+[96mMIDI DIN[0m
+  Five pins, 31.25 kbps, and somehow still relevant.
+[96mGame port[0m
+  Before USB, joysticks required their own diplomatic relations with the
+  motherboard.
+[96mFloppy ribbon[0m
+  IDE, but for 1.44 MB of disappointment.
+[96mPCMCIA[0m
+  Your laptop eats credit cards.
+[96mExpressCard[0m
+  PCMCIA discovered PCIe and immediately became obsolete.
+[96mKensington lock[0m
+  A port whose sole purpose is to prevent the computer from leaving.
+
+Somewhere, a laboratory is running a multimillion-dollar machine through an
+RS-232 connection to a computer running Windows XP.
+
+Nobody is allowed to touch it.
+
+[1;93mIX. Power: Wire, but Consequential[0m
+
+[96mConnector[0m
+  Description
+[96mDC barrel jack[0m
+  Guess the diameter. Guess the voltage. Guess the polarity.
+[96mIEC C13[0m
+  Computer power cable. Civilization got this one right.
+[96mIEC C5[0m
+  Mickey Mouse has entered the electrical engineering department.
+[96mIEC C7[0m
+  Figure eight. Finally, a connector named after something recognizable.
+[96mNEMA 5-15[0m
+  Two flat metal sticks and a commitment to grounding.
+[96mUK Type G[0m
+  A power connector designed with the structural integrity of a military
+  bunker.
+[96mEuroplug[0m
+  Two sticks. Elegant.
+[96mSchuko[0m
+  Two sticks, but Germany has concerns about grounding.
+[96mUSB Power Delivery[0m
+  Your charger and laptop must negotiate a small international treaty before
+  exchanging electricity.
+[96mWireless charging[0m
+  We have eliminated the wire by adding a wire to a small circular object.
+
+[1;93mX. The Fundamental Laws of Cabling[0m
+
+First law: Every universal connector will eventually require an adapter.
+
+Second law: The cable you need is always the cable you threw away six months
+ago.
+
+Third law: Two physically identical USB-C cables need not share any
+interesting capabilities.
+
+  \text{same connector} \not\Rightarrow \text{same capabilities}
+
+Fourth law: Every proprietary connector is introduced with the promise of
+simplifying connectivity.
+
+Fifth law: The price of an audiophile cable is inversely proportional to the
+amount of engineering required to justify it.
+
+Sixth law: Any sufficiently old connector will remain in active use at an
+educational institution.
+
+Seventh law: If a connector has a locking mechanism, you will forget about
+it exactly once.
+
+Eighth law: The number of available ports is always one fewer than the
+number required.
+
+Ninth law: Given enough adapters, any two devices can be physically
+connected. Whether they communicate is a separate research problem.
+
+Tenth law: All sufficiently advanced cables are indistinguishable from wire.
+
+
+
+In conclusion, humanity has successfully developed cables capable of
+transferring hundreds of gigabits per second, delivering hundreds of watts,
+transmitting uncompressed video, exposing entire peripheral buses and
+carrying information using light.
+
+And yet, somewhere, someone is still rotating a USB-A connector for the
+third time.
+
+Wire. Fancy.

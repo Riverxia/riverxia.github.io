@@ -1,0 +1,3268 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CTFs, but Suspicious - riverxia</title>
+<meta name="description" content="An unnecessarily disrespectful investigation into humanity&#x27;s recreational distrust of computer systems.">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon.png">
+<link rel="stylesheet" href="/style.css">
+</head><body>
+<div class="top"><div class="logo"><a href="/">riverxia<span>.sh</span></a></div>
+<div class="marq"><span>welcome to riverxia.sh &#9733; CTF player &#9733; competitive programmer &#9733; osu! enjoyer &#9733; rust haver &#9733; thanks for visiting &#9733; welcome to riverxia.sh &#9733; CTF player &#9733; competitive programmer &#9733; osu! enjoyer &#9733; rust haver &#9733; thanks for visiting</span></div></div>
+<div class="frame">
+<aside>
+<div class="box"><h3>~ menu ~</h3><ul class="menu"><li><a class="" href="/">home</a></li><li><a class="on" href="/blog/">blog</a></li><li><a class="" href="/projects/">projects</a></li><li><a class="" href="/uses/">uses</a></li><li><a class="" href="/dots/">dots</a></li><li><a class="" href="/guestbook/">guestbook</a></li></ul></div>
+<div class="box"><h3>email me</h3><p class="mailme"><a href="mailto:river&#64;riverxia.sh">river&#64;riverxia.sh</a></p></div>
+<div class="box"><h3>elsewhere</h3><div class="btns"><a class="b88" style="background:#000;color:#fff" href="https://github.com/TogiFerretFerret">GitHub</a><a class="b88" style="background:#900;color:#fff" href="https://ctftime.org/user/249194">CTFtime</a><a class="b88" style="background:#e4a;color:#fff" href="https://osu.ppy.sh/users/34415790">osu!</a><a class="b88" style="background:#900;color:#fc9" href="https://archiveofourown.org/users/Riverxia">AO3</a></div></div>
+<div class="box mybtn"><h3>link to me</h3><p><picture><source media="(prefers-reduced-motion: reduce)" srcset="/riverxia.png"><img src="/riverxia.gif" width="88" height="31" alt="riverxia.sh"></picture></p>
+<details><summary class="dim">copy the html</summary><textarea readonly rows="5" onfocus="this.select()">&lt;a href=&quot;https://riverxia.sh/&quot;&gt;&lt;img src=&quot;https://riverxia.sh/riverxia.gif&quot; width=&quot;88&quot; height=&quot;31&quot; alt=&quot;riverxia.sh&quot;&gt;&lt;/a&gt;</textarea></details></div>
+<div class="box"><h3>stats</h3><p class="cnt">you are visitor<br><b id="hits">???????</b></p></div>
+</aside>
+<main>
+<p><a href='/blog/'>&lt;&lt; back to blog</a></p><h1>CTFs, but Suspicious</h1><p class='dim'>2026-12-12 &middot; 42 min read <a class='tag' href='/blog/?tag=ctf'>ctf</a> <a class='tag' href='/blog/?tag=cybersecurity'>cybersecurity</a> <a class='tag' href='/blog/?tag=humor'>humor</a></p><nav class="box" aria-label="Series"><p><a href="series-computing-but-disrespectful.html">Computing, but Disrespectful</a> <span class="dim">(12 of 12)</span></p><ul><li>Previous: <a href="competitive-programming-but-masochistic.html">Competitive Programming, but Masochistic</a></li></ul></nav><article class='box'><p><em>An unnecessarily disrespectful investigation into humanity's recreational distrust of computer systems.</em></p>
+<p>Capture the Flag is a competitive discipline in which participants investigate intentionally vulnerable systems, mathematical constructions, mysterious files, and occasionally the questionable decisions of challenge authors.</p>
+<p>The objective is to retrieve a flag.</p>
+<p>The flag is usually a string.</p>
+<p>The string has no intrinsic value.</p>
+<p>Nevertheless, several hundred extremely competent individuals have reorganized their weekend around obtaining it.</p>
+<p>Competitive programming asks whether you can construct a correct program.</p>
+<p>Capture the Flag frequently asks whether somebody else constructed an incorrect one.</p>
+<p>The distinction has produced an entire industry.</p>
+<h2>I. The Major Departments</h2>
+<table>
+<thead>
+<tr>
+<th>Category</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Web</td>
+<td>The developer trusted something.</td>
+</tr>
+<tr>
+<td>Crypto</td>
+<td>The mathematician was correct. The implementation wasn't.</td>
+</tr>
+<tr>
+<td>Reverse engineering</td>
+<td>Somebody compiled a program. You would like them to uncompile it.</td>
+</tr>
+<tr>
+<td>Pwn</td>
+<td>Memory safety has become a competitive discipline.</td>
+</tr>
+<tr>
+<td>Forensics</td>
+<td>Digital archaeology with a deadline.</td>
+</tr>
+<tr>
+<td>OSINT</td>
+<td>Competitive Googling with methodological rigor.</td>
+</tr>
+<tr>
+<td>Steganography</td>
+<td>This PNG has no business being 47 MB.</td>
+</tr>
+<tr>
+<td>Misc</td>
+<td>The challenge author has an unusual hobby. It is now your problem.</td>
+</tr>
+<tr>
+<td>Blockchain</td>
+<td>The mistake has been permanently documented.</td>
+</tr>
+<tr>
+<td>Hardware</td>
+<td>The challenge exists physically.</td>
+</tr>
+<tr>
+<td>Radio</td>
+<td>The packets have escaped the cables.</td>
+</tr>
+<tr>
+<td>Jail</td>
+<td>The author has established rules concerning what a program may do.</td>
+</tr>
+<tr>
+<td>Programming</td>
+<td>Competitive programming has entered the wrong building.</td>
+</tr>
+<tr>
+<td>AI</td>
+<td>The challenge infrastructure has acquired nondeterministic opinions.</td>
+</tr>
+</tbody>
+</table>
+<p>The category is a preliminary classification.</p>
+<p>A crypto challenge may require reverse engineering.</p>
+<p>A reverse engineering challenge may require mathematics.</p>
+<p>A web challenge may require knowledge of browser rendering internals.</p>
+<p>A misc challenge may require an understanding of an obscure telecommunications standard discontinued in 1998.</p>
+<p>The classification system has done its best.</p>
+<h2>II. The Competitive Institutions</h2>
+<table>
+<thead>
+<tr>
+<th>Competition</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>DEF CON CTF</td>
+<td>Cybersecurity has acquired a world championship.</td>
+</tr>
+<tr>
+<td>Google CTF</td>
+<td>The challenge author may have professional experience making your afternoon difficult.</td>
+</tr>
+<tr>
+<td>PlaidCTF</td>
+<td>Academic sophistication with competitive consequences.</td>
+</tr>
+<tr>
+<td>SECCON</td>
+<td>Internationally distributed computational distrust.</td>
+</tr>
+<tr>
+<td>HITCON</td>
+<td>The executable has acquired substantial investigative requirements.</td>
+</tr>
+<tr>
+<td>SECCAI CTF</td>
+<td>Mathematics and infrastructure have entered a competitive partnership.</td>
+</tr>
+<tr>
+<td>picoCTF</td>
+<td>The gateway drug is hexadecimal.</td>
+</tr>
+<tr>
+<td>CSAW</td>
+<td>Cybersecurity has acquired academic extracurricular infrastructure.</td>
+</tr>
+<tr>
+<td>Hack The Box CTFs</td>
+<td>The lab environment has acquired a leaderboard.</td>
+</tr>
+<tr>
+<td>CTFtime</td>
+<td>The collective suffering has been indexed, ranked, and scheduled.</td>
+</tr>
+</tbody>
+</table>
+<h3>The CTFtime calendar</h3>
+<p>There is a competition this weekend.</p>
+<p>There is another competition this weekend.</p>
+<p>There are four competitions next weekend.</p>
+<p>The participant has discovered a scheduling problem.</p>
+<p>The <a href="competitive-programming-but-masochistic.html">competitive programming installment</a> has returned unexpectedly.</p>
+<h3>The team ranking</h3>
+<p>A team climbs into the global top ten.</p>
+<p>The team has demonstrated substantial technical competence across multiple competitions.</p>
+<p>The team subsequently spends an hour investigating a file that was included accidentally.</p>
+<p>Rankings are statistical summaries.</p>
+<p>They do not prevent individual incidents.</p>
+<h2>III. Competition Formats</h2>
+<table>
+<thead>
+<tr>
+<th>Format</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Jeopardy</td>
+<td>Select your preferred technical inconvenience from a menu.</td>
+</tr>
+<tr>
+<td>Attack-defense</td>
+<td>Maintain your own deliberately vulnerable services while competing against other teams in an authorized environment.</td>
+</tr>
+<tr>
+<td>King of the Hill</td>
+<td>Possession has become a temporary competitive achievement.</td>
+</tr>
+<tr>
+<td>Boot-to-root</td>
+<td>A laboratory machine has acquired a hierarchy of objectives.</td>
+</tr>
+<tr>
+<td>Hardware CTF</td>
+<td>The challenge distribution system may require shipping.</td>
+</tr>
+<tr>
+<td>On-site finals</td>
+<td>The Discord server has become a physical room.</td>
+</tr>
+<tr>
+<td>Online qualifiers</td>
+<td>International competition conducted through several time zones.</td>
+</tr>
+<tr>
+<td>Individual CTF</td>
+<td>Every department is staffed by the same person.</td>
+</tr>
+<tr>
+<td>Team CTF</td>
+<td>The investigation has acquired distributed scheduling requirements.</td>
+</tr>
+</tbody>
+</table>
+<h3>Jeopardy scoring</h3>
+<p>The challenge is worth 500 points.</p>
+<p>Another team solves it.</p>
+<p>The challenge is now worth 487 points.</p>
+<p>Several more teams solve it.</p>
+<p>The challenge is now worth 213 points.</p>
+<p>The mathematical difficulty has not changed.</p>
+<p>The economic value has.</p>
+<p>Dynamic scoring has introduced market forces into recreational cybersecurity.</p>
+<h2>IV. The Flag</h2>
+<table>
+<thead>
+<tr>
+<th>Format</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>flag{...}</code></td>
+<td>The traditional administrative enclosure.</td>
+</tr>
+<tr>
+<td><code>CTF{...}</code></td>
+<td>The competition has established its own branding.</td>
+</tr>
+<tr>
+<td><code>event_name{...}</code></td>
+<td>Branding has acquired additional characters.</td>
+</tr>
+<tr>
+<td>Case-sensitive flag</td>
+<td>Typography has become consequential.</td>
+</tr>
+<tr>
+<td>Per-team flag</td>
+<td>The answer has acquired individualized identity.</td>
+</tr>
+<tr>
+<td>Dynamic flag</td>
+<td>The answer has acquired temporal responsibilities.</td>
+</tr>
+<tr>
+<td>Fake flag</td>
+<td>The challenge author has introduced misinformation.</td>
+</tr>
+<tr>
+<td>Multiple flags</td>
+<td>The investigation has acquired several milestones.</td>
+</tr>
+</tbody>
+</table>
+<h3>Incorrect flag</h3>
+<p>The participant has discovered the intended answer.</p>
+<p>The participant submits the intended answer.</p>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code>Incorrect.
+</code></pre></div>
+
+<p>The participant checks the mathematics.</p>
+<p>The mathematics is correct.</p>
+<p>The participant checks the encoding.</p>
+<p>The encoding is correct.</p>
+<p>The participant checks the flag format.</p>
+<p>There is an additional underscore.</p>
+<p>The cybersecurity investigation has been defeated by punctuation.</p>
+<h2>V. Web: The Browser Has Become an Adversarial Environment</h2>
+<p>Modern web applications consist of browsers, servers, databases, caches, proxies, frameworks, authentication systems, and numerous assumptions about how those components interact.</p>
+<p>The assumptions are the interesting part.</p>
+<table>
+<thead>
+<tr>
+<th>Concept</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SQL injection</td>
+<td>Data and database instructions have not been adequately separated.</td>
+</tr>
+<tr>
+<td>XSS</td>
+<td>Untrusted content has acquired executable responsibilities.</td>
+</tr>
+<tr>
+<td>CSRF</td>
+<td>The browser's existing authority has been used in an unintended context.</td>
+</tr>
+<tr>
+<td>SSRF</td>
+<td>The server has been asked to communicate beyond its intended trust boundary.</td>
+</tr>
+<tr>
+<td>IDOR</td>
+<td>Object identity has been mistaken for authorization.</td>
+</tr>
+<tr>
+<td>Path traversal</td>
+<td>The application's concept of directory boundaries requires investigation.</td>
+</tr>
+<tr>
+<td>SSTI</td>
+<td>A presentation mechanism has acquired computational ambitions.</td>
+</tr>
+<tr>
+<td>Prototype pollution</td>
+<td>Object inheritance has acquired unexpected historical information.</td>
+</tr>
+<tr>
+<td>Deserialization vulnerability</td>
+<td>Reconstructing information has become more powerful than anticipated.</td>
+</tr>
+<tr>
+<td>Request smuggling</td>
+<td>Two HTTP-speaking institutions disagree about where a message ends.</td>
+</tr>
+<tr>
+<td>Cache poisoning</td>
+<td>Historical responses have become untrustworthy.</td>
+</tr>
+<tr>
+<td>Race condition</td>
+<td>Two legitimate operations have interacted in an illegitimate order.</td>
+</tr>
+<tr>
+<td>Open redirect</td>
+<td>The application has become an unexpectedly cooperative travel agent.</td>
+</tr>
+<tr>
+<td>Mass assignment</td>
+<td>The application has accepted more administrative information than intended.</td>
+</tr>
+</tbody>
+</table>
+<p>These vulnerabilities arise from failures in boundaries, validation, authorization, or interpretation.</p>
+<p>The developer intended to provide a feature.</p>
+<p>The feature has acquired additional functionality.</p>
+<h3>The modern web stack</h3>
+<p>A request passes through:</p>
+<ul>
+<li>A CDN.</li>
+<li>A reverse proxy.</li>
+<li>A load balancer.</li>
+<li>An application framework.</li>
+<li>Authentication middleware.</li>
+<li>A cache.</li>
+<li>A database abstraction layer.</li>
+<li>A database.</li>
+</ul>
+<p>Every component has a model of the request.</p>
+<p>The models are not necessarily identical.</p>
+<p>The <a href="protocols-but-passive-aggressive.html">protocols installment</a> has become relevant again.</p>
+<h3>The frontend developer</h3>
+<p>The frontend does not display the administrative button.</p>
+<p>The backend still requires independent authorization.</p>
+<p>The frontend and backend have different responsibilities.</p>
+<p>CSS is not an access-control mechanism.</p>
+<p>The browser has not signed a confidentiality agreement concerning its own interface.</p>
+<h2>VI. HTTP: Passive-Aggressive, Revisited</h2>
+<table>
+<thead>
+<tr>
+<th>Component</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Request method</td>
+<td>A statement of intended activity.</td>
+</tr>
+<tr>
+<td>Header</td>
+<td>Additional administrative information.</td>
+</tr>
+<tr>
+<td>Cookie</td>
+<td>The browser has remembered an affiliation.</td>
+</tr>
+<tr>
+<td>Session</td>
+<td>The server has remembered an affiliation.</td>
+</tr>
+<tr>
+<td>Bearer token</td>
+<td>Possession has acquired authentication significance.</td>
+</tr>
+<tr>
+<td>Content-Type</td>
+<td>The sender has announced an interpretation.</td>
+</tr>
+<tr>
+<td>Content-Length</td>
+<td>The sender has announced a boundary.</td>
+</tr>
+<tr>
+<td>Transfer-Encoding</td>
+<td>The boundary has acquired another representation.</td>
+</tr>
+<tr>
+<td>Origin</td>
+<td>The browser has identified the requesting security context.</td>
+</tr>
+<tr>
+<td>Referer</td>
+<td>Historical navigation information, with an inherited spelling mistake.</td>
+</tr>
+<tr>
+<td>CSP</td>
+<td>The document has been given a security policy.</td>
+</tr>
+<tr>
+<td>CORS</td>
+<td>Cross-origin response access has acquired browser-enforced rules.</td>
+</tr>
+<tr>
+<td>SameSite</td>
+<td>Cookie transmission has acquired contextual restrictions.</td>
+</tr>
+<tr>
+<td>HttpOnly</td>
+<td>JavaScript has been denied direct access to a cookie.</td>
+</tr>
+<tr>
+<td>Secure</td>
+<td>Cookie transmission has acquired a secure-transport requirement.</td>
+</tr>
+</tbody>
+</table>
+<h3>The CORS misunderstanding</h3>
+<p>The browser refuses to expose a cross-origin response.</p>
+<p>The developer announces that the API is secure.</p>
+<p>CORS governs particular browser-mediated interactions.</p>
+<p>It is not a general-purpose authentication system.</p>
+<p>The browser has fulfilled its responsibilities.</p>
+<p>The application has misunderstood them.</p>
+<h3>HTTP status codes, CTF edition</h3>
+<table>
+<thead>
+<tr>
+<th>Code</th>
+<th>Contest interpretation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>200</td>
+<td>Interesting.</td>
+</tr>
+<tr>
+<td>302</td>
+<td>Where are we going?</td>
+</tr>
+<tr>
+<td>400</td>
+<td>The server has opinions about syntax.</td>
+</tr>
+<tr>
+<td>401</td>
+<td>Identity required.</td>
+</tr>
+<tr>
+<td>403</td>
+<td>Authority required.</td>
+</tr>
+<tr>
+<td>404</td>
+<td>The resource may not exist.</td>
+</tr>
+<tr>
+<td>429</td>
+<td>The infrastructure would appreciate fewer appointments.</td>
+</tr>
+<tr>
+<td>500</td>
+<td>The application has encountered an incident.</td>
+</tr>
+<tr>
+<td>502</td>
+<td>The challenge infrastructure may have encountered an incident.</td>
+</tr>
+<tr>
+<td>503</td>
+<td>The organizers have encountered an incident.</td>
+</tr>
+</tbody>
+</table>
+<p>A server error is not automatically evidence of a security vulnerability.</p>
+<p>Sometimes the software is merely broken.</p>
+<p>Sometimes the challenge is merely broken.</p>
+<p>Distinguishing the two is part of the competition.</p>
+<h2>VII. Authentication: Who Are You, Allegedly?</h2>
+<table>
+<thead>
+<tr>
+<th>Mechanism</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Password</td>
+<td>Knowledge of a secret.</td>
+</tr>
+<tr>
+<td>Session cookie</td>
+<td>Possession of an established relationship.</td>
+</tr>
+<tr>
+<td>JWT</td>
+<td>Claims have acquired a portable representation.</td>
+</tr>
+<tr>
+<td>OAuth</td>
+<td>Delegated authorization has acquired an international specification.</td>
+</tr>
+<tr>
+<td>OpenID Connect</td>
+<td>Identity has been introduced into the OAuth ecosystem.</td>
+</tr>
+<tr>
+<td>SAML</td>
+<td>Corporate identity has become XML.</td>
+</tr>
+<tr>
+<td>WebAuthn</td>
+<td>Authentication has acquired public-key responsibilities.</td>
+</tr>
+<tr>
+<td>TOTP</td>
+<td>The secret has acquired a clock.</td>
+</tr>
+<tr>
+<td>Client certificate</td>
+<td>Identity has acquired a signed document.</td>
+</tr>
+<tr>
+<td>RBAC</td>
+<td>Authority has been organized into job descriptions.</td>
+</tr>
+<tr>
+<td>ABAC</td>
+<td>Authority has acquired contextual conditions.</td>
+</tr>
+<tr>
+<td>MFA</td>
+<td>One piece of evidence was considered insufficient.</td>
+</tr>
+</tbody>
+</table>
+<h3>Authentication versus authorization</h3>
+<p>Authentication establishes an identity.</p>
+<p>Authorization establishes what that identity may do.</p>
+<p>The two are related.</p>
+<p>They are not interchangeable.</p>
+<p>A valid passport does not grant ownership of the airport.</p>
+<h3>JWT</h3>
+<p>A JSON Web Token may contain claims protected by a cryptographic signature or MAC.</p>
+<p>Encoding is not encryption.</p>
+<p>A signature is not a confidentiality mechanism.</p>
+<p>A valid signature is not, by itself, proof that every claim should be trusted in every context.</p>
+<p>The token has provided information.</p>
+<p>The application still has responsibilities.</p>
+<h2>VIII. Cryptography: The Mathematics Was Probably Fine</h2>
+<p>Cryptographic challenges frequently begin with a construction that appears mathematically sophisticated.</p>
+<p>The participant investigates its assumptions.</p>
+<p>One assumption turns out not to hold.</p>
+<p>The entire institution becomes considerably less sophisticated.</p>
+<table>
+<thead>
+<tr>
+<th>Construction</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>RSA</td>
+<td>Multiplication is easy. Reversing the relevant operation should be difficult.</td>
+</tr>
+<tr>
+<td>AES</td>
+<td>Symmetric encryption has acquired an extremely respectable standard.</td>
+</tr>
+<tr>
+<td>ChaCha20</td>
+<td>The stream cipher has acquired additions, rotations, and XORs.</td>
+</tr>
+<tr>
+<td>ECC</td>
+<td>Geometry has acquired algebraic security responsibilities.</td>
+</tr>
+<tr>
+<td>Diffie–Hellman</td>
+<td>Two parties would like a shared secret without directly transmitting it.</td>
+</tr>
+<tr>
+<td>ECDSA</td>
+<td>Signatures have acquired elliptic curves and delicate randomness requirements.</td>
+</tr>
+<tr>
+<td>Schnorr</td>
+<td>A mathematical relationship has acquired a compact proof.</td>
+</tr>
+<tr>
+<td>HMAC</td>
+<td>A hash function has acquired a keyed authentication construction.</td>
+</tr>
+<tr>
+<td>Lattice cryptography</td>
+<td>Geometry has acquired high-dimensional computational difficulty.</td>
+</tr>
+<tr>
+<td>Zero-knowledge proof</td>
+<td>I know something. I decline to disclose the thing.</td>
+</tr>
+<tr>
+<td>Homomorphic encryption</td>
+<td>Computation would like to operate without seeing the underlying information.</td>
+</tr>
+<tr>
+<td>Secret sharing</td>
+<td>The secret has been distributed across several administrative jurisdictions.</td>
+</tr>
+</tbody>
+</table>
+<h3>The implementation</h3>
+<p>The paper is correct.</p>
+<p>The security proof is correct.</p>
+<p>The mathematical assumptions are appropriate.</p>
+<p>The implementation contains a different modulus.</p>
+<p>The cryptographic construction has not been implemented as described.</p>
+<p>The mathematician would like to be excluded from the incident report.</p>
+<h2>IX. Number Theory: Competitive Programming with Trust Issues</h2>
+<table>
+<thead>
+<tr>
+<th>Concept</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GCD</td>
+<td>Two integers have been investigated for shared affiliations.</td>
+</tr>
+<tr>
+<td>Extended Euclidean algorithm</td>
+<td>The shared affiliation has acquired a linear representation.</td>
+</tr>
+<tr>
+<td>Modular inverse</td>
+<td>Division requires appropriate mathematical credentials.</td>
+</tr>
+<tr>
+<td>Chinese remainder theorem</td>
+<td>Several modular jurisdictions have negotiated a shared solution.</td>
+</tr>
+<tr>
+<td>Euler's totient</td>
+<td>Integers have been counted according to their coprimality.</td>
+</tr>
+<tr>
+<td>Fermat's little theorem</td>
+<td>Prime moduli have acquired convenient exponentiation properties.</td>
+</tr>
+<tr>
+<td>Discrete logarithm</td>
+<td>Exponentiation would prefer not to be reversed.</td>
+</tr>
+<tr>
+<td>Integer factorization</td>
+<td>Multiplication would prefer not to be reversed either.</td>
+</tr>
+<tr>
+<td>Continued fractions</td>
+<td>Rational approximations have acquired an organized hierarchy.</td>
+</tr>
+<tr>
+<td>Finite fields</td>
+<td>Arithmetic has been relocated into a finite universe.</td>
+</tr>
+<tr>
+<td>Polynomial interpolation</td>
+<td>A collection of points has acquired a polynomial identity.</td>
+</tr>
+<tr>
+<td>Resultant</td>
+<td>Two polynomials have been investigated for shared roots.</td>
+</tr>
+<tr>
+<td>Gröbner basis</td>
+<td>A polynomial system has undergone algebraic restructuring.</td>
+</tr>
+</tbody>
+</table>
+<p>The participant has opened SageMath.</p>
+<p>The participant has not opened a compiler.</p>
+<p>The competitive programming background remains extremely relevant.</p>
+<p>The cows have been replaced by finite fields.</p>
+<h2>X. Lattices: Linear Algebra Has Become Suspicious</h2>
+<p>A lattice is a discrete mathematical structure generated by integer combinations of basis vectors.</p>
+<p>The same lattice can have many different bases.</p>
+<p>Some bases are considerably more convenient than others.</p>
+<table>
+<thead>
+<tr>
+<th>Concept</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Basis</td>
+<td>A collection of generators with organizational responsibilities.</td>
+</tr>
+<tr>
+<td>Gram–Schmidt</td>
+<td>The basis has been subjected to orthogonal accounting.</td>
+</tr>
+<tr>
+<td>LLL</td>
+<td>The basis has been made more manageable through polynomial-time reduction.</td>
+</tr>
+<tr>
+<td>BKZ</td>
+<td>Basis reduction has acquired more ambitious block-based responsibilities.</td>
+</tr>
+<tr>
+<td>SVP</td>
+<td>Find a shortest nonzero vector.</td>
+</tr>
+<tr>
+<td>CVP</td>
+<td>Find a lattice vector closest to a specified target.</td>
+</tr>
+<tr>
+<td>Babai's algorithm</td>
+<td>Approximate proximity through organized rounding.</td>
+</tr>
+<tr>
+<td>LWE</td>
+<td>Linear equations have acquired strategically inconvenient errors.</td>
+</tr>
+<tr>
+<td>SIS</td>
+<td>A short integer relation is required.</td>
+</tr>
+<tr>
+<td>Determinant</td>
+<td>The lattice's fundamental volume has acquired an algebraic representation.</td>
+</tr>
+</tbody>
+</table>
+<h3>The lattice challenge</h3>
+<p>The participant derives a mathematical model.</p>
+<p>The model is converted into a matrix.</p>
+<p>The matrix has 83 rows.</p>
+<p>SageMath begins computing.</p>
+<p>The processor becomes audible.</p>
+<p>The participant investigates whether the mathematical model is correct.</p>
+<p>The processor continues investigating the original model.</p>
+<h3>The reduction output</h3>
+<p>The reduced basis contains many vectors.</p>
+<p>One vector is unusually short.</p>
+<p>The participant examines it.</p>
+<p>It is mathematically interesting.</p>
+<p>It is not necessarily the desired answer.</p>
+<p>Lattice reduction has provided evidence.</p>
+<p>It has not signed a contract promising to solve the entire challenge.</p>
+<h2>XI. Randomness: The Computer Is Pretending to Be Unpredictable</h2>
+<table>
+<thead>
+<tr>
+<th>Generator or concept</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>PRNG</td>
+<td>Deterministic computation with statistically random-looking output.</td>
+</tr>
+<tr>
+<td>CSPRNG</td>
+<td>Deterministic computation with additional cryptographic security requirements.</td>
+</tr>
+<tr>
+<td>LCG</td>
+<td>Arithmetic progression has acquired modular recurrence.</td>
+</tr>
+<tr>
+<td>MT19937</td>
+<td>Statistical randomness has acquired an enormous period.</td>
+</tr>
+<tr>
+<td>Xorshift</td>
+<td>Random-looking output through inexpensive bitwise operations.</td>
+</tr>
+<tr>
+<td>Entropy</td>
+<td>Uncertainty has acquired a quantitative representation.</td>
+</tr>
+<tr>
+<td>Seed</td>
+<td>The deterministic universe has received its initial conditions.</td>
+</tr>
+<tr>
+<td>Internal state</td>
+<td>The generator's historical information.</td>
+</tr>
+<tr>
+<td>Nonce</td>
+<td>A value whose reuse restrictions depend on the construction.</td>
+</tr>
+<tr>
+<td>Salt</td>
+<td>Repeated inputs have been given individualized context.</td>
+</tr>
+</tbody>
+</table>
+<p>Statistical randomness and cryptographic unpredictability are different properties.</p>
+<p>A generator can produce excellent statistical distributions without being suitable for cryptographic secrets.</p>
+<p>The distinction is well documented.</p>
+<p>The challenge author has deliberately created circumstances in which it matters.</p>
+<h3>The random-number incident</h3>
+<p>The program generates random-looking integers.</p>
+<p>The integers pass statistical tests.</p>
+<p>The developer concludes that they are secure.</p>
+<p>The cryptographer asks about the generator's security model.</p>
+<p>The developer has not read that part of the documentation.</p>
+<p>The crypto category has received another challenge.</p>
+<h2>XII. Zero-Knowledge Proofs: Confidential Mathematics</h2>
+<p>A zero-knowledge proof allows a prover to establish a statement while satisfying a formal requirement concerning what the verifier learns beyond that statement.</p>
+<p>This is considerably more precise than merely hiding a password.</p>
+<table>
+<thead>
+<tr>
+<th>Concept</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Prover</td>
+<td>I possess the relevant mathematical knowledge.</td>
+</tr>
+<tr>
+<td>Verifier</td>
+<td>Demonstrate that assertion.</td>
+</tr>
+<tr>
+<td>Witness</td>
+<td>The information supporting the statement.</td>
+</tr>
+<tr>
+<td>Commitment</td>
+<td>A preliminary mathematical obligation.</td>
+</tr>
+<tr>
+<td>Challenge</td>
+<td>The verifier has requested an unpredictable response.</td>
+</tr>
+<tr>
+<td>Response</td>
+<td>The prover has fulfilled the protocol's next obligation.</td>
+</tr>
+<tr>
+<td>Completeness</td>
+<td>Honest participants should succeed.</td>
+</tr>
+<tr>
+<td>Soundness</td>
+<td>False claims should not ordinarily receive approval.</td>
+</tr>
+<tr>
+<td>Zero knowledge</td>
+<td>Approval should not require disclosure of the underlying witness.</td>
+</tr>
+<tr>
+<td>Fiat–Shamir</td>
+<td>Interaction has been replaced with an appropriate hash-based construction.</td>
+</tr>
+<tr>
+<td>SNARK</td>
+<td>Proofs have acquired succinct verification ambitions.</td>
+</tr>
+<tr>
+<td>STARK</td>
+<td>Proofs have acquired a different set of transparency and scalability ambitions.</td>
+</tr>
+</tbody>
+</table>
+<h3>The baby ZKP</h3>
+<p>The challenge title contains the word "baby."</p>
+<p>The challenge involves modular arithmetic, pseudorandom generators, linear algebra, and lattice reduction.</p>
+<p>The word "baby" describes the author's classification system.</p>
+<p>It does not constitute an estimate of the participant's remaining afternoon.</p>
+<h2>XIII. Reverse Engineering: Uncompiling, but Not Really</h2>
+<p>Compilation translates a program into another representation.</p>
+<p>Reverse engineering investigates the resulting artifact.</p>
+<p>The original source code is not generally recoverable in its exact original form.</p>
+<p>The participant would nevertheless like to know what the program does.</p>
+<table>
+<thead>
+<tr>
+<th>Artifact</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ELF</td>
+<td>Executable and Linkable Format. The sections have stories.</td>
+</tr>
+<tr>
+<td>PE</td>
+<td>Windows executables have acquired administrative paperwork.</td>
+</tr>
+<tr>
+<td>Mach-O</td>
+<td>Apple executables have acquired their own architectural traditions.</td>
+</tr>
+<tr>
+<td>JVM bytecode</td>
+<td>Java has provided a relatively structured intermediate representation.</td>
+</tr>
+<tr>
+<td>DEX</td>
+<td>Android has reorganized the Java ecosystem.</td>
+</tr>
+<tr>
+<td>WebAssembly</td>
+<td>The browser has acquired a portable computational substrate.</td>
+</tr>
+<tr>
+<td>Python bytecode</td>
+<td>The interpreter's responsibilities have become inspectable.</td>
+</tr>
+<tr>
+<td>.NET IL</td>
+<td>Managed code has acquired substantial metadata.</td>
+</tr>
+<tr>
+<td>Native library</td>
+<td>The implementation has moved beyond the original language's usual boundaries.</td>
+</tr>
+<tr>
+<td>Firmware</td>
+<td>Software has become closely affiliated with physical equipment.</td>
+</tr>
+</tbody>
+</table>
+<h3>The stripped binary</h3>
+<p>The executable contains no useful ordinary debugging symbols.</p>
+<p>The function names have disappeared.</p>
+<p>The variable names have disappeared.</p>
+<p>The comments have disappeared.</p>
+<p>The algorithm remains.</p>
+<p>The participant has been given a book from which somebody removed all chapter headings and replaced every character name with an integer.</p>
+<h2>XIV. Reverse Engineering Tools</h2>
+<table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ghidra</td>
+<td>The executable has been subjected to government-funded interpretation.</td>
+</tr>
+<tr>
+<td>IDA</td>
+<td>The executable has been subjected to professionally licensed interpretation.</td>
+</tr>
+<tr>
+<td>Binary Ninja</td>
+<td>Binary analysis has acquired a sophisticated intermediate-language architecture.</td>
+</tr>
+<tr>
+<td>radare2</td>
+<td>The executable has been subjected to an extensive command vocabulary.</td>
+</tr>
+<tr>
+<td>Cutter</td>
+<td>Binary analysis has acquired a graphical interface.</td>
+</tr>
+<tr>
+<td>objdump</td>
+<td>The instructions have been printed.</td>
+</tr>
+<tr>
+<td>readelf</td>
+<td>The executable's administrative paperwork has been inspected.</td>
+</tr>
+<tr>
+<td>strings</td>
+<td>The artifact has been asked whether it contains anything readable.</td>
+</tr>
+<tr>
+<td>GDB</td>
+<td>The program has been summoned for questioning.</td>
+</tr>
+<tr>
+<td>LLDB</td>
+<td>The program has been summoned through LLVM infrastructure.</td>
+</tr>
+<tr>
+<td>x64dbg</td>
+<td>Windows execution has acquired interactive supervision.</td>
+</tr>
+<tr>
+<td>Frida</td>
+<td>Runtime behavior has become instrumentable.</td>
+</tr>
+<tr>
+<td>JADX</td>
+<td>Android bytecode has acquired a source-like representation.</td>
+</tr>
+<tr>
+<td>angr</td>
+<td>Program behavior has acquired symbolic computational ambitions.</td>
+</tr>
+<tr>
+<td>Z3</td>
+<td>The participant would like the mathematics department to resolve several constraints.</td>
+</tr>
+</tbody>
+</table>
+<h3>The decompiler</h3>
+<p>The decompiler produces a C-like representation.</p>
+<p>The representation contains:</p>
+<ul>
+<li>Variables named <code>local_28</code>.</li>
+<li>Functions named <code>FUN_00101290</code>.</li>
+<li>Types inferred from incomplete evidence.</li>
+<li>Control flow that appears to have been organized during an administrative emergency.</li>
+</ul>
+<p>The decompiler is not necessarily wrong.</p>
+<p>It is reconstructing abstractions that the compiler was not required to preserve.</p>
+<p>The <a href="compilers-but-judgmental.html">compilers installment</a> has returned to explain why.</p>
+<h3>The rename function</h3>
+<p>The participant identifies a function.</p>
+<p>They rename it <code>decrypt</code>.</p>
+<p>Another function calls it.</p>
+<p>They rename that function <code>decrypt_wrapper</code>.</p>
+<p>Further analysis reveals that neither function decrypts anything.</p>
+<p>The naming system has preserved a historical misconception.</p>
+<h2>XV. Assembly: The Programming Language Has Removed Its Interior Decoration</h2>
+<table>
+<thead>
+<tr>
+<th>Instruction family</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>MOV</td>
+<td>Information has changed accommodation.</td>
+</tr>
+<tr>
+<td>ADD</td>
+<td>Two numerical obligations have been consolidated.</td>
+</tr>
+<tr>
+<td>SUB</td>
+<td>One obligation has been deducted from another.</td>
+</tr>
+<tr>
+<td>XOR</td>
+<td>Two bit patterns have been subjected to disagreement analysis.</td>
+</tr>
+<tr>
+<td>AND</td>
+<td>Only shared set bits have retained representation.</td>
+</tr>
+<tr>
+<td>OR</td>
+<td>Either participant may establish a set bit.</td>
+</tr>
+<tr>
+<td>CMP</td>
+<td>Two values have been investigated without preserving the arithmetic result as an ordinary destination.</td>
+</tr>
+<tr>
+<td>TEST</td>
+<td>Bitwise conditions have been evaluated.</td>
+</tr>
+<tr>
+<td>JMP</td>
+<td>The program has reconsidered its geographical location.</td>
+</tr>
+<tr>
+<td>CALL</td>
+<td>Another function has been assigned responsibilities.</td>
+</tr>
+<tr>
+<td>RET</td>
+<td>The current function has concluded its appointment.</td>
+</tr>
+<tr>
+<td>LEA</td>
+<td>Address calculation has acquired surprising arithmetic utility.</td>
+</tr>
+<tr>
+<td>NOP</td>
+<td>The processor has received an instruction to accomplish approximately nothing.</td>
+</tr>
+</tbody>
+</table>
+<h3>The architecture</h3>
+<p>The participant understands x86-64.</p>
+<p>The challenge uses ARM.</p>
+<p>The participant understands ARM.</p>
+<p>The challenge uses MIPS.</p>
+<p>The participant investigates MIPS.</p>
+<p>The challenge author has implemented a custom virtual machine.</p>
+<p>The architecture department has become a creative writing exercise.</p>
+<h2>XVI. Obfuscation: The Program Has Declined to Explain Itself</h2>
+<table>
+<thead>
+<tr>
+<th>Technique</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Symbol stripping</td>
+<td>Names have been removed.</td>
+</tr>
+<tr>
+<td>String obfuscation</td>
+<td>Readable information has acquired a transformation.</td>
+</tr>
+<tr>
+<td>Control-flow flattening</td>
+<td>Structured execution has been reorganized into centralized dispatch.</td>
+</tr>
+<tr>
+<td>Opaque predicate</td>
+<td>A predictable condition has been made difficult to recognize.</td>
+</tr>
+<tr>
+<td>Dead code</td>
+<td>Instructions have been included without meaningful contribution to the intended result.</td>
+</tr>
+<tr>
+<td>Instruction substitution</td>
+<td>Equivalent computation has acquired alternative syntax.</td>
+</tr>
+<tr>
+<td>Packing</td>
+<td>The executable has been placed inside another representation.</td>
+</tr>
+<tr>
+<td>Virtualization</td>
+<td>The original computation has acquired a custom instruction set.</td>
+</tr>
+<tr>
+<td>Native compilation</td>
+<td>Managed-language behavior has relocated into machine code.</td>
+</tr>
+<tr>
+<td>Anti-debugging</td>
+<td>The program has opinions about being observed.</td>
+</tr>
+</tbody>
+</table>
+<h3>The custom virtual machine</h3>
+<p>The participant discovers an interpreter.</p>
+<p>The interpreter contains a dispatch loop.</p>
+<p>The dispatch loop handles several dozen instruction types.</p>
+<p>The instructions operate on a custom register file.</p>
+<p>The challenge author has implemented a processor.</p>
+<p>The participant must now understand the processor.</p>
+<p>The operating systems, compilers, and programming languages installments have formed an interdisciplinary committee.</p>
+<h3>The Minecraft client</h3>
+<p>A Minecraft client contains Java code.</p>
+<p>The Java code calls native code.</p>
+<p>The native code was generated through an unusual compilation pipeline.</p>
+<p>The string representation involves floating-point arithmetic.</p>
+<p>The control flow resembles an argument against structured programming.</p>
+<p>Some of the functionality is unrelated to Minecraft.</p>
+<p>The participant has opened a game modification.</p>
+<p>The participant is now conducting malware analysis.</p>
+<p>The block game has acquired a threat model.</p>
+<h2>XVII. Binary Exploitation: Memory Has Legal Counsel</h2>
+<p>Binary exploitation challenges examine how implementation errors can violate assumptions about memory, control flow, and process isolation.</p>
+<table>
+<thead>
+<tr>
+<th>Concept</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Stack</td>
+<td>Function calls have hierarchical temporary accommodation.</td>
+</tr>
+<tr>
+<td>Heap</td>
+<td>Dynamically allocated objects have less predictable accommodation.</td>
+</tr>
+<tr>
+<td>Buffer overflow</td>
+<td>An operation has exceeded its assigned territory.</td>
+</tr>
+<tr>
+<td>Use after free</td>
+<td>An object has been consulted after its lifetime ended.</td>
+</tr>
+<tr>
+<td>Double free</td>
+<td>An allocation has been relinquished more than once.</td>
+</tr>
+<tr>
+<td>Integer overflow</td>
+<td>Arithmetic has exceeded its representable jurisdiction.</td>
+</tr>
+<tr>
+<td>Format-string vulnerability</td>
+<td>Data has been mistaken for formatting instructions.</td>
+</tr>
+<tr>
+<td>Type confusion</td>
+<td>An object has been interpreted under the wrong administrative classification.</td>
+</tr>
+<tr>
+<td>Stack canary</td>
+<td>A tamper-evident seal has been placed near sensitive stack information.</td>
+</tr>
+<tr>
+<td>NX</td>
+<td>Data accommodation has been denied ordinary execution privileges.</td>
+</tr>
+<tr>
+<td>ASLR</td>
+<td>Memory locations have acquired uncertainty.</td>
+</tr>
+<tr>
+<td>PIE</td>
+<td>The executable has become relocatable.</td>
+</tr>
+<tr>
+<td>RELRO</td>
+<td>Relocation-related memory has acquired additional protection.</td>
+</tr>
+<tr>
+<td>CFI</td>
+<td>Control transfers have acquired validity requirements.</td>
+</tr>
+<tr>
+<td>Shadow stack</td>
+<td>Return addresses have received independent accounting.</td>
+</tr>
+</tbody>
+</table>
+<h3>The pwn specialist</h3>
+<p>The crypto player opens SageMath.</p>
+<p>The reverse engineering player opens Ghidra.</p>
+<p>The web player opens a browser.</p>
+<p>The pwn player opens a debugger.</p>
+<p>The misc player opens every application simultaneously.</p>
+<p>Each department has developed its own professional vocabulary.</p>
+<p>The pwn department appears to be discussing furniture, plumbing, and gardening.</p>
+<p>Chunks.</p>
+<p>Bins.</p>
+<p>Arenas.</p>
+<p>Gadgets.</p>
+<p>Canaries.</p>
+<p>The terminology is technically meaningful.</p>
+<p>It is not particularly welcoming to visitors.</p>
+<h2>XVIII. Forensics: The Past Has Left Artifacts</h2>
+<p>Digital forensics investigates evidence preserved by computer systems.</p>
+<p>The systems were not necessarily designed to make that evidence easy to understand.</p>
+<table>
+<thead>
+<tr>
+<th>Artifact</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Disk image</td>
+<td>A storage device has been preserved as an investigable representation.</td>
+</tr>
+<tr>
+<td>Memory dump</td>
+<td>The computer's temporary thoughts have been documented.</td>
+</tr>
+<tr>
+<td>PCAP</td>
+<td>Network communication has acquired historical records.</td>
+</tr>
+<tr>
+<td>Event log</td>
+<td>The operating system has maintained administrative correspondence.</td>
+</tr>
+<tr>
+<td>Browser history</td>
+<td>Navigation has acquired historical documentation.</td>
+</tr>
+<tr>
+<td>Registry hive</td>
+<td>Windows configuration has acquired archaeological significance.</td>
+</tr>
+<tr>
+<td>EXIF metadata</td>
+<td>A photograph has retained additional information.</td>
+</tr>
+<tr>
+<td>Filesystem journal</td>
+<td>Storage operations have acquired historical traces.</td>
+</tr>
+<tr>
+<td>SQLite database</td>
+<td>Application state has been organized into portable bureaucracy.</td>
+</tr>
+<tr>
+<td>WAL file</td>
+<td>Recent database activity may exist outside the main database file.</td>
+</tr>
+<tr>
+<td>Deleted file</td>
+<td>The filesystem has withdrawn an ordinary reference, not necessarily every underlying artifact.</td>
+</tr>
+<tr>
+<td>Timeline</td>
+<td>Several independent historical records have been placed into chronological order.</td>
+</tr>
+</tbody>
+</table>
+<h3>The disk image</h3>
+<p>The challenge download is 4 GB.</p>
+<p>The participant extracts it.</p>
+<p>The extracted image is 32 GB.</p>
+<p>The participant has 19 GB of available storage.</p>
+<p>The <a href="filesystems-but-existential.html">filesystems installment</a> has become an immediate prerequisite.</p>
+<h3>The timestamps</h3>
+<p>One artifact uses UTC.</p>
+<p>Another uses local time.</p>
+<p>Another uses Unix seconds.</p>
+<p>Another uses milliseconds.</p>
+<p>Another uses Windows FILETIME.</p>
+<p>The challenge asks what happened at a particular moment.</p>
+<p>The participant has not yet established what time it is.</p>
+<h2>XIX. Forensic Tools</h2>
+<table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Wireshark</td>
+<td>The packets have been invited to testify.</td>
+</tr>
+<tr>
+<td>tshark</td>
+<td>The packets have been invited to testify without graphical infrastructure.</td>
+</tr>
+<tr>
+<td>Volatility</td>
+<td>Memory has acquired archaeological tooling.</td>
+</tr>
+<tr>
+<td>Autopsy</td>
+<td>Disk artifacts have been organized into an investigative environment.</td>
+</tr>
+<tr>
+<td>The Sleuth Kit</td>
+<td>Filesystems have been subjected to independent examination.</td>
+</tr>
+<tr>
+<td>ExifTool</td>
+<td>Metadata has been asked to identify itself.</td>
+</tr>
+<tr>
+<td>binwalk</td>
+<td>Embedded binary structures have been investigated.</td>
+</tr>
+<tr>
+<td>file</td>
+<td>The artifact has been asked what it really is.</td>
+</tr>
+<tr>
+<td>xxd</td>
+<td>The bytes have been displayed without interpretive ambitions.</td>
+</tr>
+<tr>
+<td>CyberChef</td>
+<td>Data transformations have acquired a culinary interface.</td>
+</tr>
+<tr>
+<td>SQLite</td>
+<td>The application database has been opened for inspection.</td>
+</tr>
+<tr>
+<td>jq</td>
+<td>JSON has been subjected to selective administrative processing.</td>
+</tr>
+</tbody>
+</table>
+<h3>The magic number</h3>
+<p>The filename ends in <code>.jpg</code>.</p>
+<p>The file begins with a PNG signature.</p>
+<p>The extension has expressed an opinion.</p>
+<p>The bytes have supplied evidence.</p>
+<p>The <a href="filesystems-but-existential.html">filesystems installment</a> has already explained the distinction.</p>
+<h2>XX. Network Forensics: Protocols, but Under Oath</h2>
+<table>
+<thead>
+<tr>
+<th>Protocol or artifact</th>
+<th>Investigative significance</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>DNS</td>
+<td>Historical name-resolution activity.</td>
+</tr>
+<tr>
+<td>HTTP</td>
+<td>Application-layer communication.</td>
+</tr>
+<tr>
+<td>TLS</td>
+<td>Encrypted communication with observable surrounding metadata.</td>
+</tr>
+<tr>
+<td>TCP</td>
+<td>A connection-oriented byte stream with transport-level history.</td>
+</tr>
+<tr>
+<td>UDP</td>
+<td>Independent datagrams with fewer transport-level guarantees.</td>
+</tr>
+<tr>
+<td>DHCP</td>
+<td>Historical address-allocation activity.</td>
+</tr>
+<tr>
+<td>ARP</td>
+<td>Local address-resolution activity.</td>
+</tr>
+<tr>
+<td>ICMP</td>
+<td>Network diagnostics and control information.</td>
+</tr>
+<tr>
+<td>SMTP</td>
+<td>Mail-transfer activity.</td>
+</tr>
+<tr>
+<td>FTP</td>
+<td>File-transfer activity.</td>
+</tr>
+<tr>
+<td>Bluetooth</td>
+<td>Nearby devices have attempted to establish communication.</td>
+</tr>
+<tr>
+<td>USB captures</td>
+<td>The <a href="cables-but-mean.html">cables installment</a> has acquired evidence.</td>
+</tr>
+</tbody>
+</table>
+<h3>The packet capture</h3>
+<p>There are 280,000 packets.</p>
+<p>Most are irrelevant.</p>
+<p>Some are retransmissions.</p>
+<p>Some are ordinary background traffic.</p>
+<p>Some belong to the conversation under investigation.</p>
+<p>The participant has opened Wireshark.</p>
+<p>The participant has not yet established which conversation matters.</p>
+<p>The challenge is partly about networking.</p>
+<p>It is also about filtering information.</p>
+<h2>XXI. Steganography: The File Has Additional Responsibilities</h2>
+<p>Steganography concerns concealing information within another medium.</p>
+<p>Encryption attempts to protect the meaning of information.</p>
+<p>Steganography attempts to conceal its presence.</p>
+<p>The techniques can coexist.</p>
+<table>
+<thead>
+<tr>
+<th>Medium</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>PNG</td>
+<td>The image has acquired additional numerical responsibilities.</td>
+</tr>
+<tr>
+<td>JPEG</td>
+<td>The image's compression representation has become relevant.</td>
+</tr>
+<tr>
+<td>WAV</td>
+<td>The samples may have responsibilities beyond audible sound.</td>
+</tr>
+<tr>
+<td>MP3</td>
+<td>The audio has acquired compression-related complexity.</td>
+</tr>
+<tr>
+<td>GIF</td>
+<td>Several images have negotiated temporal presentation.</td>
+</tr>
+<tr>
+<td>PDF</td>
+<td>The document has acquired an internal object ecosystem.</td>
+</tr>
+<tr>
+<td>ZIP</td>
+<td>The archive may contain more organizational history than expected.</td>
+</tr>
+<tr>
+<td>Text</td>
+<td>Typography and representation have become investigable.</td>
+</tr>
+<tr>
+<td>Unicode</td>
+<td>Visually similar characters may have distinct numerical identities.</td>
+</tr>
+<tr>
+<td>Metadata</td>
+<td>Information about the information has acquired information of its own.</td>
+</tr>
+</tbody>
+</table>
+<h3>The suspicious image</h3>
+<p>The participant opens the image.</p>
+<p>It is a picture of a cat.</p>
+<p>The challenge description contains no useful information.</p>
+<p>The file is unusually large.</p>
+<p>The participant investigates the image's structure.</p>
+<p>The cat has become a storage medium.</p>
+<p>The cat was not consulted.</p>
+<h3>The spectrogram</h3>
+<p>The audio sounds unusual.</p>
+<p>The participant visualizes its frequency content over time.</p>
+<p>The resulting image contains an unexpected pattern.</p>
+<p>The audio has acquired typography.</p>
+<p>The <a href="cables-but-mean.html">cables installment</a> would like to know why sound is now text.</p>
+<h2>XXII. Encoding: Not Cryptography</h2>
+<table>
+<thead>
+<tr>
+<th>Representation</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ASCII</td>
+<td>Characters have acquired small integer identities.</td>
+</tr>
+<tr>
+<td>UTF-8</td>
+<td>Characters have acquired variable-length byte representations.</td>
+</tr>
+<tr>
+<td>UTF-16</td>
+<td>Unicode has acquired a different code-unit arrangement.</td>
+</tr>
+<tr>
+<td>Hexadecimal</td>
+<td>Bytes have become pairs of conveniently readable symbols.</td>
+</tr>
+<tr>
+<td>Base64</td>
+<td>Binary information has acquired text-compatible accommodation.</td>
+</tr>
+<tr>
+<td>Base32</td>
+<td>The alphabet has been reduced for a different set of practical requirements.</td>
+</tr>
+<tr>
+<td>Base85</td>
+<td>Text-compatible representation has acquired greater density.</td>
+</tr>
+<tr>
+<td>URL encoding</td>
+<td>Reserved and other bytes have acquired an escaped representation.</td>
+</tr>
+<tr>
+<td>HTML entities</td>
+<td>Characters have acquired markup-compatible identities.</td>
+</tr>
+<tr>
+<td>Morse code</td>
+<td>Text has been represented through short and long signals.</td>
+</tr>
+<tr>
+<td>Braille</td>
+<td>Text has acquired a tactile representation.</td>
+</tr>
+<tr>
+<td>QR code</td>
+<td>Information has become a square.</td>
+</tr>
+<tr>
+<td>Binary</td>
+<td>Information has declined decorative notation.</td>
+</tr>
+</tbody>
+</table>
+<p>Encoding changes representation.</p>
+<p>Encryption protects confidentiality under an appropriate security model.</p>
+<p>Hashing maps information into a digest according to a particular function.</p>
+<p>These are distinct operations.</p>
+<p>The challenge author has applied Base64 seven times.</p>
+<p>The result has not become seven times more cryptographically secure.</p>
+<p>It has become longer.</p>
+<h2>XXIII. OSINT: Competitive Research with a Stopwatch</h2>
+<p>Open-source intelligence involves collecting and evaluating publicly available information.</p>
+<p>In CTFs, the intended evidence is ordinarily provided through public artifacts, fictional identities, or challenge-controlled resources.</p>
+<p>The participant must distinguish evidence from speculation.</p>
+<table>
+<thead>
+<tr>
+<th>Discipline</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Geolocation</td>
+<td>The image has been asked where it was taken.</td>
+</tr>
+<tr>
+<td>Chronolocation</td>
+<td>The image has been asked when it was taken.</td>
+</tr>
+<tr>
+<td>Image provenance</td>
+<td>The artifact has been investigated for its historical origins.</td>
+</tr>
+<tr>
+<td>Reverse image search</td>
+<td>The internet has been asked whether it remembers the image.</td>
+</tr>
+<tr>
+<td>Public archives</td>
+<td>Historical versions of public information have been preserved.</td>
+</tr>
+<tr>
+<td>Metadata analysis</td>
+<td>The artifact has retained contextual information.</td>
+</tr>
+<tr>
+<td>Cartographic analysis</td>
+<td>Geography has acquired investigative responsibilities.</td>
+</tr>
+<tr>
+<td>Language identification</td>
+<td>The text has been asked about its linguistic affiliations.</td>
+</tr>
+<tr>
+<td>Source corroboration</td>
+<td>One piece of evidence has been introduced to another.</td>
+</tr>
+<tr>
+<td>Timeline reconstruction</td>
+<td>Independent observations have been organized chronologically.</td>
+</tr>
+</tbody>
+</table>
+<h3>The geolocation challenge</h3>
+<p>The supplied photograph contains:</p>
+<p>A road.</p>
+<p>A tree.</p>
+<p>A building.</p>
+<p>A sign with approximately four readable pixels.</p>
+<p>The participant examines the available environmental clues.</p>
+<p>The participant develops a geographical hypothesis.</p>
+<p>The participant discovers that the hypothesis was based on an incorrect assumption about the sign.</p>
+<p>The tree has not provided further comment.</p>
+<h3>The twenty-hop rabbit hole</h3>
+<p>One public clue leads to another public clue.</p>
+<p>The second clue leads to a historical artifact.</p>
+<p>The historical artifact contains a reference to another challenge-controlled resource.</p>
+<p>The investigation continues.</p>
+<p>Twenty steps later, the participant retrieves the flag.</p>
+<p>The original clue has become a distant historical memory.</p>
+<p>This is not a challenge.</p>
+<p>This is a directed graph with hyperlinks.</p>
+<p>The <a href="competitive-programming-but-masochistic.html">competitive programming installment</a> would like to run BFS.</p>
+<h3>Evidence versus coincidence</h3>
+<p>Two artifacts contain similar information.</p>
+<p>That similarity may be meaningful.</p>
+<p>It may also be coincidental.</p>
+<p>A reliable conclusion requires appropriate corroboration.</p>
+<p>The participant has discovered a plausible answer.</p>
+<p>The participant has not yet discovered proof.</p>
+<p>The distinction is particularly important when research concerns real people.</p>
+<h2>XXIV. Misc: The Department Without a Department</h2>
+<p>Miscellaneous challenges contain material that does not fit comfortably into the established classification system.</p>
+<p>The category has consequently become a repository of unusual intellectual obligations.</p>
+<table>
+<thead>
+<tr>
+<th>Possible subject</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Esoteric languages</td>
+<td>The programming language was created under unusual circumstances.</td>
+</tr>
+<tr>
+<td>Unicode</td>
+<td>Characters have acquired hidden administrative distinctions.</td>
+</tr>
+<tr>
+<td>Puzzle solving</td>
+<td>The author has brought recreational mathematics.</td>
+</tr>
+<tr>
+<td>Automata</td>
+<td>The challenge has become a state machine.</td>
+</tr>
+<tr>
+<td>Cellular automata</td>
+<td>The state machine has acquired neighbors.</td>
+</tr>
+<tr>
+<td>Chess</td>
+<td>The challenge author has brought a different competitive discipline.</td>
+</tr>
+<tr>
+<td>Music</td>
+<td>Audio has acquired mathematical notation.</td>
+</tr>
+<tr>
+<td>Signal processing</td>
+<td>The waveform has been transferred to the mathematics department.</td>
+</tr>
+<tr>
+<td>Compression</td>
+<td>Information has acquired a smaller representation.</td>
+</tr>
+<tr>
+<td>File formats</td>
+<td>The specification has become recreational reading.</td>
+</tr>
+<tr>
+<td>Networking</td>
+<td>The challenge author has unusual protocol preferences.</td>
+</tr>
+<tr>
+<td>Logic puzzles</td>
+<td>The statements have been submitted to the consistency department.</td>
+</tr>
+<tr>
+<td>Constraint solving</td>
+<td>The mathematics department has been asked to resolve several simultaneous obligations.</td>
+</tr>
+<tr>
+<td>Entirely custom formats</td>
+<td>The author has declined to use an existing standard.</td>
+</tr>
+</tbody>
+</table>
+<h3>The misc experience</h3>
+<p>The participant reads the description.</p>
+<p>The participant opens the attachment.</p>
+<p>The participant researches a file format.</p>
+<p>The file format belongs to an obsolete piece of software.</p>
+<p>The software's documentation exists only as a scanned manual.</p>
+<p>The participant is now reading page 147 of a document published before they were born.</p>
+<p>The challenge is worth 100 points.</p>
+<h2>XXV. Radio: Wire, but Absent</h2>
+<table>
+<thead>
+<tr>
+<th>Concept</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SDR</td>
+<td>Radio processing has acquired software-defined responsibilities.</td>
+</tr>
+<tr>
+<td>I/Q samples</td>
+<td>The signal has acquired complex-valued representation.</td>
+</tr>
+<tr>
+<td>FFT</td>
+<td>The signal has been transferred into the frequency domain.</td>
+</tr>
+<tr>
+<td>AM</td>
+<td>Information has acquired amplitude-related representation.</td>
+</tr>
+<tr>
+<td>FM</td>
+<td>Information has acquired frequency-related representation.</td>
+</tr>
+<tr>
+<td>FSK</td>
+<td>Symbols have been assigned different frequencies.</td>
+</tr>
+<tr>
+<td>PSK</td>
+<td>Symbols have been assigned different phases.</td>
+</tr>
+<tr>
+<td>QAM</td>
+<td>Amplitude and phase have negotiated shared responsibilities.</td>
+</tr>
+<tr>
+<td>Symbol rate</td>
+<td>The transmission has acquired temporal structure.</td>
+</tr>
+<tr>
+<td>Noise</td>
+<td>The universe has contributed unsolicited information.</td>
+</tr>
+<tr>
+<td>Synchronization</td>
+<td>The receiver would like to establish where the symbols begin.</td>
+</tr>
+<tr>
+<td>Error correction</td>
+<td>The transmission has anticipated disagreement with reality.</td>
+</tr>
+</tbody>
+</table>
+<p>The supplied recording contains a signal.</p>
+<p>The signal contains symbols.</p>
+<p>The symbols contain information.</p>
+<p>The information contains a message.</p>
+<p>The message contains a flag.</p>
+<p>The participant would like the intermediate departments to cooperate.</p>
+<h2>XXVI. Hardware: The Challenge Has Mass</h2>
+<table>
+<thead>
+<tr>
+<th>Component</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>UART</td>
+<td>Serial communication. Wire.</td>
+</tr>
+<tr>
+<td>SPI</td>
+<td>Several wires with coordinated timing responsibilities.</td>
+</tr>
+<tr>
+<td>I²C</td>
+<td>Two signal wires with shared addressing obligations.</td>
+</tr>
+<tr>
+<td>JTAG</td>
+<td>The processor has been summoned for authorized inspection.</td>
+</tr>
+<tr>
+<td>SWD</td>
+<td>Debugging has acquired fewer signal wires.</td>
+</tr>
+<tr>
+<td>EEPROM</td>
+<td>Persistent information has acquired a small physical residence.</td>
+</tr>
+<tr>
+<td>Flash memory</td>
+<td>Persistent information has acquired erase-block considerations.</td>
+</tr>
+<tr>
+<td>Logic analyzer</td>
+<td>Digital signals have been asked to provide historical records.</td>
+</tr>
+<tr>
+<td>Oscilloscope</td>
+<td>Electrical behavior has acquired graphical evidence.</td>
+</tr>
+<tr>
+<td>FPGA</td>
+<td>Hardware has become configurable computational infrastructure.</td>
+</tr>
+<tr>
+<td>Microcontroller</td>
+<td>A small computer has acquired physical-world responsibilities.</td>
+</tr>
+<tr>
+<td>Datasheet</td>
+<td>The manufacturer's administrative description of the component.</td>
+</tr>
+</tbody>
+</table>
+<h3>The datasheet</h3>
+<p>The document contains 412 pages.</p>
+<p>The relevant information occupies half of page 287.</p>
+<p>The participant has discovered three different revisions of the document.</p>
+<p>The challenge uses the second revision.</p>
+<p>The manufacturer has not optimized the documentation for competitive cybersecurity.</p>
+<h2>XXVII. Blockchain: The Mistake Has Become Historical Record</h2>
+<table>
+<thead>
+<tr>
+<th>Concept</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Smart contract</td>
+<td>Code has acquired distributed execution and persistent state.</td>
+</tr>
+<tr>
+<td>Transaction</td>
+<td>A proposed state transition has acquired cryptographic authorization.</td>
+</tr>
+<tr>
+<td>Gas</td>
+<td>Computation has acquired an explicit economic cost.</td>
+</tr>
+<tr>
+<td>Consensus</td>
+<td>Distributed participants must agree on an accepted history.</td>
+</tr>
+<tr>
+<td>Solidity</td>
+<td>Programming has acquired financial and adversarial consequences.</td>
+</tr>
+<tr>
+<td>EVM</td>
+<td>Smart contracts have acquired a virtual execution environment.</td>
+</tr>
+<tr>
+<td>Oracle</td>
+<td>External information has entered the trust model.</td>
+</tr>
+<tr>
+<td>Reentrancy</td>
+<td>An external interaction has introduced unexpected nested execution.</td>
+</tr>
+<tr>
+<td>Access control</td>
+<td>The contract must distinguish authority from ordinary participation.</td>
+</tr>
+<tr>
+<td>Upgradeability</td>
+<td>Immutable infrastructure has acquired a mechanism for changing behavior.</td>
+</tr>
+</tbody>
+</table>
+<h3>The immutable contract</h3>
+<p>The contract has been deployed.</p>
+<p>The contract contains a defect.</p>
+<p>The contract's deployment model limits direct modification.</p>
+<p>The developer has discovered that immutability is not exclusively a benefit.</p>
+<p>The <a href="filesystems-but-existential.html">filesystems installment</a>'s discussion of historical persistence has acquired financial consequences.</p>
+<h2>XXVIII. AI Challenges: The Model Has Opinions</h2>
+<table>
+<thead>
+<tr>
+<th>Concept</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Prompt</td>
+<td>Instructions have been represented as natural language.</td>
+</tr>
+<tr>
+<td>System instruction</td>
+<td>The application has established behavioral requirements.</td>
+</tr>
+<tr>
+<td>Context window</td>
+<td>The model has finite informational accommodation.</td>
+</tr>
+<tr>
+<td>Tokenization</td>
+<td>Text has acquired model-specific numerical segmentation.</td>
+</tr>
+<tr>
+<td>Embedding</td>
+<td>Information has acquired a vector representation.</td>
+</tr>
+<tr>
+<td>Retrieval</td>
+<td>External information has entered the model's context.</td>
+</tr>
+<tr>
+<td>Tool calling</td>
+<td>Model output has acquired operational consequences.</td>
+</tr>
+<tr>
+<td>Prompt injection</td>
+<td>Untrusted content has attempted to influence application behavior.</td>
+</tr>
+<tr>
+<td>Hallucination</td>
+<td>The model has produced an unsupported assertion.</td>
+</tr>
+<tr>
+<td>Evaluation</td>
+<td>The application has attempted to measure the resulting behavior.</td>
+</tr>
+</tbody>
+</table>
+<h3>The nondeterministic challenge</h3>
+<p>The participant submits an input.</p>
+<p>The model produces a response.</p>
+<p>The participant submits the same input.</p>
+<p>The model produces a different response.</p>
+<p>The challenge has acquired statistical properties.</p>
+<p>The contestant would prefer a deterministic oracle.</p>
+<p>The challenge author would prefer a functioning scoring system.</p>
+<p>Both institutions have concerns.</p>
+<h2>XXIX. The Toolchain: Several Hundred Megabytes of Investigation</h2>
+<table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Python</td>
+<td>The investigation has acquired an executable notebook.</td>
+</tr>
+<tr>
+<td>SageMath</td>
+<td>The mathematics department has installed its entire office.</td>
+</tr>
+<tr>
+<td>SymPy</td>
+<td>Symbolic mathematics has entered Python.</td>
+</tr>
+<tr>
+<td>NumPy</td>
+<td>Numerical arrays have acquired efficient infrastructure.</td>
+</tr>
+<tr>
+<td>Z3</td>
+<td>Constraints have been submitted to a specialized reasoning institution.</td>
+</tr>
+<tr>
+<td>Ghidra</td>
+<td>The binary has been decompiled, approximately.</td>
+</tr>
+<tr>
+<td>Wireshark</td>
+<td>The network has been documented, extensively.</td>
+</tr>
+<tr>
+<td>Burp Suite</td>
+<td>Authorized web testing has acquired an integrated workbench.</td>
+</tr>
+<tr>
+<td>mitmproxy</td>
+<td>HTTP communication in a controlled environment has become inspectable.</td>
+</tr>
+<tr>
+<td>CyberChef</td>
+<td>Transformations have become recipes.</td>
+</tr>
+<tr>
+<td>Docker</td>
+<td>The challenge environment has acquired reproducible accommodation.</td>
+</tr>
+<tr>
+<td>Git</td>
+<td>The investigation has acquired historical records.</td>
+</tr>
+<tr>
+<td>tmux</td>
+<td>One terminal has become several terminals.</td>
+</tr>
+<tr>
+<td>Neovim</td>
+<td>The participant has installed an entire personalized development environment.</td>
+</tr>
+<tr>
+<td>Bash</td>
+<td>The investigative infrastructure has been connected with pipes.</td>
+</tr>
+</tbody>
+</table>
+<h3>The Python environment</h3>
+<p>The challenge requires a package.</p>
+<p>The package requires another package.</p>
+<p>The second package requires a native dependency.</p>
+<p>The native dependency requires a compiler.</p>
+<p>The compiler requires development headers.</p>
+<p>The participant has installed the development headers.</p>
+<p>The package requires a different Python version.</p>
+<p>The package managers installment has been requested.</p>
+<h3>The SageMath environment</h3>
+<p>The participant needs one mathematical operation.</p>
+<p>The operation is available in SageMath.</p>
+<p>SageMath provides several thousand other mathematical operations.</p>
+<p>The installation occupies substantial storage.</p>
+<p>The participant has obtained the required operation.</p>
+<p>The <a href="filesystems-but-existential.html">filesystems installment</a> has acquired additional evidence.</p>
+<h2>XXX. Symbolic Execution: The Program Has Become Mathematics</h2>
+<p>Symbolic execution represents certain program inputs and values symbolically, deriving constraints associated with possible execution paths.</p>
+<p>The resulting representation can support analysis of program behavior.</p>
+<table>
+<thead>
+<tr>
+<th>Concept</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Symbolic variable</td>
+<td>The value has not yet been assigned a concrete identity.</td>
+</tr>
+<tr>
+<td>Concrete value</td>
+<td>The variable has received a specific identity.</td>
+</tr>
+<tr>
+<td>Path constraint</td>
+<td>The execution path has established mathematical obligations.</td>
+</tr>
+<tr>
+<td>SAT solver</td>
+<td>Boolean conditions have been submitted for consistency analysis.</td>
+</tr>
+<tr>
+<td>SMT solver</td>
+<td>Boolean reasoning has acquired additional mathematical theories.</td>
+</tr>
+<tr>
+<td>Satisfiable</td>
+<td>At least one assignment meets the stated conditions.</td>
+</tr>
+<tr>
+<td>Unsatisfiable</td>
+<td>The conditions cannot all hold simultaneously.</td>
+</tr>
+<tr>
+<td>Unknown</td>
+<td>The solver has declined a definitive conclusion.</td>
+</tr>
+<tr>
+<td>Path explosion</td>
+<td>Branching has produced excessive administrative territory.</td>
+</tr>
+<tr>
+<td>Model</td>
+<td>A satisfying assignment has been supplied.</td>
+</tr>
+</tbody>
+</table>
+<h3>The solver</h3>
+<p>The participant expresses the problem as constraints.</p>
+<p>The solver returns <code>sat</code>.</p>
+<p>The participant examines the model.</p>
+<p>The model satisfies the supplied constraints.</p>
+<p>The model does not satisfy the intended challenge.</p>
+<p>The participant omitted a constraint.</p>
+<p>The solver has correctly solved the wrong mathematical problem.</p>
+<p>This is a recurring theme throughout computer science.</p>
+<h2>XXXI. The Challenge Attachment</h2>
+<table>
+<thead>
+<tr>
+<th>Attachment</th>
+<th>Initial interpretation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>chall.py</code></td>
+<td>Read the implementation.</td>
+</tr>
+<tr>
+<td><code>chall</code></td>
+<td>Determine the executable format.</td>
+</tr>
+<tr>
+<td><code>chall.zip</code></td>
+<td>Investigate the archive.</td>
+</tr>
+<tr>
+<td><code>chall.tar.gz</code></td>
+<td>The author uses Unix conventions.</td>
+</tr>
+<tr>
+<td><code>chall.pcapng</code></td>
+<td>The network department has received historical records.</td>
+</tr>
+<tr>
+<td><code>chall.png</code></td>
+<td>The image department has received a suspicious artifact.</td>
+</tr>
+<tr>
+<td><code>chall.wav</code></td>
+<td>The signal-processing department has been notified.</td>
+</tr>
+<tr>
+<td><code>chall.pdf</code></td>
+<td>The document may have internal responsibilities.</td>
+</tr>
+<tr>
+<td><code>chall.apk</code></td>
+<td>Android has entered the investigation.</td>
+</tr>
+<tr>
+<td><code>chall.iso</code></td>
+<td>The storage requirements may be substantial.</td>
+</tr>
+<tr>
+<td><code>chall.sage</code></td>
+<td>The mathematics department has been notified.</td>
+</tr>
+<tr>
+<td><code>chall.txt</code></td>
+<td>The author has declined to identify the actual representation.</td>
+</tr>
+<tr>
+<td>No attachment</td>
+<td>The description has acquired excessive responsibility.</td>
+</tr>
+</tbody>
+</table>
+<h3>The archive</h3>
+<p>The archive contains another archive.</p>
+<p>The second archive contains a directory.</p>
+<p>The directory contains another archive.</p>
+<p>The participant investigates the nested structure.</p>
+<p>The <a href="filesystems-but-existential.html">filesystems installment</a> has become recursive.</p>
+<h2>XXXII. Challenge Titles: Literature Without Reliable Difficulty Estimates</h2>
+<table>
+<thead>
+<tr>
+<th>Title</th>
+<th>Translation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Baby RSA</td>
+<td>RSA, under the author's definition of infancy.</td>
+</tr>
+<tr>
+<td>Easy Web</td>
+<td>The author knows the solution.</td>
+</tr>
+<tr>
+<td>Warmup</td>
+<td>Preliminary inconvenience.</td>
+</tr>
+<tr>
+<td>Sanity Check</td>
+<td>The participant must demonstrate basic communication with the institution.</td>
+</tr>
+<tr>
+<td>Beginner Friendly</td>
+<td>Some prerequisites have been considered.</td>
+</tr>
+<tr>
+<td>Impossible</td>
+<td>The title is not a formal complexity result.</td>
+</tr>
+<tr>
+<td>Revenge</td>
+<td>A previous challenge has acquired additional restrictions.</td>
+</tr>
+<tr>
+<td>Revenge Revenge</td>
+<td>The author has retained historical grievances.</td>
+</tr>
+<tr>
+<td>Final Boss</td>
+<td>The challenge has acquired theatrical significance.</td>
+</tr>
+<tr>
+<td>Guess</td>
+<td>The specification may be experiencing difficulties.</td>
+</tr>
+<tr>
+<td>Free Points</td>
+<td>The infrastructure must first cooperate.</td>
+</tr>
+<tr>
+<td>Miscellaneous</td>
+<td>The author has declined further classification.</td>
+</tr>
+</tbody>
+</table>
+<h3>The baby challenge</h3>
+<p>The participant opens a challenge named <code>baby_crypto</code>.</p>
+<p>The challenge involves advanced algebra.</p>
+<p>The participant opens <code>adult_crypto</code>.</p>
+<p>The challenge has two solves.</p>
+<p>The naming convention has finally provided useful information.</p>
+<h2>XXXIII. Challenge Authors: The Other Side of the Institution</h2>
+<p>A challenge author designs an environment containing an intended problem.</p>
+<p>The author must balance difficulty, clarity, correctness, infrastructure reliability, and the possibility of alternative solutions.</p>
+<table>
+<thead>
+<tr>
+<th>Responsibility</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Intended solution</td>
+<td>The author has established a plausible investigative path.</td>
+</tr>
+<tr>
+<td>Difficulty calibration</td>
+<td>The author must estimate other people's knowledge.</td>
+</tr>
+<tr>
+<td>Challenge description</td>
+<td>The author must provide sufficient context without revealing the solution.</td>
+</tr>
+<tr>
+<td>Test solving</td>
+<td>Another individual investigates whether the challenge is actually solvable.</td>
+</tr>
+<tr>
+<td>Deployment</td>
+<td>The challenge has acquired operational infrastructure.</td>
+</tr>
+<tr>
+<td>Isolation</td>
+<td>Participants and services have been assigned appropriate boundaries.</td>
+</tr>
+<tr>
+<td>Flag validation</td>
+<td>The scoring institution must recognize correct answers.</td>
+</tr>
+<tr>
+<td>Hint design</td>
+<td>Additional information must be supplied without eliminating the intellectual problem.</td>
+</tr>
+<tr>
+<td>Unintended solutions</td>
+<td>The author must acknowledge that other reasoning paths exist.</td>
+</tr>
+<tr>
+<td>Writeup</td>
+<td>The author must eventually explain the institution.</td>
+</tr>
+</tbody>
+</table>
+<h3>The difficulty estimate</h3>
+<p>The author solves the challenge in twenty minutes.</p>
+<p>The author estimates that it is easy.</p>
+<p>The author has known the intended solution throughout those twenty minutes.</p>
+<p>The contestants do not.</p>
+<p>The estimate has a methodological problem.</p>
+<h3>The test solver</h3>
+<p>The test solver finds a valid solution.</p>
+<p>The author examines it.</p>
+<p>It is not the intended solution.</p>
+<p>The author modifies the challenge.</p>
+<p>The test solver finds another valid solution.</p>
+<p>The challenge has become an adversarial software development process.</p>
+<h2>XXXIV. Unintended Solves: The Author Has Received Peer Review</h2>
+<p>An unintended solve satisfies the challenge's objective through a route other than the author's planned solution.</p>
+<p>Some unintended solves are elegant alternative mathematical approaches.</p>
+<p>Others expose problems with the challenge's design or deployment.</p>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Alternative proof</td>
+<td>The participant has found another mathematical route.</td>
+</tr>
+<tr>
+<td>Simpler algorithm</td>
+<td>The intended complexity was unnecessary.</td>
+</tr>
+<tr>
+<td>Overlooked assumption</td>
+<td>The author has received additional specification feedback.</td>
+</tr>
+<tr>
+<td>Artifact leakage</td>
+<td>Information was preserved in an unintended location.</td>
+</tr>
+<tr>
+<td>Deployment defect</td>
+<td>The challenge infrastructure has introduced a separate problem.</td>
+</tr>
+<tr>
+<td>Checker discrepancy</td>
+<td>The evaluation institution and challenge specification disagree.</td>
+</tr>
+</tbody>
+</table>
+<h3>The elegant unintended solve</h3>
+<p>The intended solution requires sophisticated mathematics.</p>
+<p>The participant discovers a simpler invariant.</p>
+<p>The challenge is solved.</p>
+<p>The author reads the explanation.</p>
+<p>The author has received a research result.</p>
+<h3>The administrative unintended solve</h3>
+<p>The intended solution is excellent.</p>
+<p>The challenge's packaging is not.</p>
+<p>The organizer corrects the packaging.</p>
+<p>The challenge author updates the deployment.</p>
+<p>The software engineering installment has acquired another case study.</p>
+<h2>XXXV. Hints: The Author Has Agreed to Communicate</h2>
+<table>
+<thead>
+<tr>
+<th>Hint</th>
+<th>Interpretation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Read the source carefully.</td>
+<td>Something in the source is consequential.</td>
+</tr>
+<tr>
+<td>Think about the implementation.</td>
+<td>The abstract construction may not be the problem.</td>
+</tr>
+<tr>
+<td>Consider the edge cases.</td>
+<td>The author has prepared a particular mathematical circumstance.</td>
+</tr>
+<tr>
+<td>Look at the metadata.</td>
+<td>The artifact has additional information.</td>
+</tr>
+<tr>
+<td>You don't need to brute force.</td>
+<td>The search space has a more useful structure.</td>
+</tr>
+<tr>
+<td>The title is a hint.</td>
+<td>Literature has acquired technical responsibilities.</td>
+</tr>
+<tr>
+<td>This is not a guessing challenge.</td>
+<td>The author would like the intended reasoning to be discoverable.</td>
+</tr>
+<tr>
+<td>The challenge has been updated.</td>
+<td>Previous assumptions may require reconsideration.</td>
+</tr>
+</tbody>
+</table>
+<h3>The hint economy</h3>
+<p>The participant spends two hours investigating a challenge.</p>
+<p>The organizers release a hint.</p>
+<p>The hint confirms an observation made during the first five minutes.</p>
+<p>The participant abandoned that observation ninety minutes ago.</p>
+<p>The investigation has returned to an earlier state.</p>
+<p>The <a href="data-structures-but-dysfunctional.html">data structures installment</a> has discovered persistence.</p>
+<h2>XXXVI. CTF Infrastructure: Distributed Systems, but Everyone Is Testing Them</h2>
+<p>A CTF platform must distribute challenges, authenticate participants, manage teams, validate flags, maintain scoring, and frequently provide isolated challenge environments.</p>
+<p>The users are unusually interested in unexpected system behavior.</p>
+<p>This has operational consequences.</p>
+<table>
+<thead>
+<tr>
+<th>Component</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Challenge database</td>
+<td>The inconveniences have been indexed.</td>
+</tr>
+<tr>
+<td>Team management</td>
+<td>Investigators have been organized into administrative units.</td>
+</tr>
+<tr>
+<td>Flag checker</td>
+<td>Answers have acquired automated evaluation.</td>
+</tr>
+<tr>
+<td>Dynamic scoring</td>
+<td>Challenge value has become dependent on competition history.</td>
+</tr>
+<tr>
+<td>Instance manager</td>
+<td>Participants have received isolated computational accommodation.</td>
+</tr>
+<tr>
+<td>Container runtime</td>
+<td>Challenge processes have been organized into constrained environments.</td>
+</tr>
+<tr>
+<td>Kubernetes</td>
+<td>The challenge instances have acquired municipal infrastructure.</td>
+</tr>
+<tr>
+<td>Reverse proxy</td>
+<td>Network traffic has acquired centralized routing.</td>
+</tr>
+<tr>
+<td>Rate limiter</td>
+<td>The infrastructure has established participation budgets.</td>
+</tr>
+<tr>
+<td>Queue</td>
+<td>Requests have been placed into chronological or prioritized accommodation.</td>
+</tr>
+<tr>
+<td>SSE</td>
+<td>The scoreboard has acquired a one-directional notification mechanism.</td>
+</tr>
+<tr>
+<td>Audit log</td>
+<td>Administrative activity has acquired historical records.</td>
+</tr>
+<tr>
+<td>Monitoring</td>
+<td>The organizers would like to know whether anything is on fire, computationally speaking.</td>
+</tr>
+</tbody>
+</table>
+<h3>The infrastructure incident</h3>
+<p>The challenge is unavailable.</p>
+<p>The participant assumes this is part of the challenge.</p>
+<p>The participant investigates for forty minutes.</p>
+<p>The organizers announce that the challenge is unavailable.</p>
+<p>The participant has spent forty minutes solving a distributed systems incident without access to the distributed system.</p>
+<h2>XXXVII. CTFd: The Platform Has Become a Platform</h2>
+<p>CTFd provides infrastructure for organizing capture-the-flag competitions.</p>
+<p>It supports challenge management, scoring, participants, teams, and extensions.</p>
+<p>Naturally, somebody eventually decides to write their own.</p>
+<table>
+<thead>
+<tr>
+<th>Component</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CTFd</td>
+<td>The existing institution.</td>
+</tr>
+<tr>
+<td>Plugin</td>
+<td>The institution has acquired additional responsibilities.</td>
+</tr>
+<tr>
+<td>Theme</td>
+<td>The institution has acquired visual opinions.</td>
+</tr>
+<tr>
+<td>API</td>
+<td>The institution can be addressed programmatically.</td>
+</tr>
+<tr>
+<td>Database</td>
+<td>The institution remembers its participants.</td>
+</tr>
+<tr>
+<td>Redis</td>
+<td>The institution remembers selected information more quickly.</td>
+</tr>
+<tr>
+<td>Docker</td>
+<td>The institution has acquired deployable accommodation.</td>
+</tr>
+<tr>
+<td>Custom platform</td>
+<td>The organizer has reconsidered every architectural decision.</td>
+</tr>
+</tbody>
+</table>
+<h3>The Rust rewrite</h3>
+<p>The existing platform works.</p>
+<p>The developer would prefer a different architecture.</p>
+<p>The developer creates a Rust project.</p>
+<p>The project acquires authentication.</p>
+<p>The authentication acquires token management.</p>
+<p>The platform acquires email delivery.</p>
+<p>The platform acquires a scripting language.</p>
+<p>The platform acquires per-team challenge instances.</p>
+<p>The instances acquire Kubernetes orchestration.</p>
+<p>The platform acquires real-time notifications.</p>
+<p>The platform acquires a headless API.</p>
+<p>The original objective was to host a CTF.</p>
+<p>The developer has built a distributed application platform.</p>
+<p>The original objective has technically been satisfied.</p>
+<h2>XXXVIII. Hosting: The Challenge Has Acquired a Public Address</h2>
+<table>
+<thead>
+<tr>
+<th>Infrastructure</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>VPS</td>
+<td>A remote computer has been rented.</td>
+</tr>
+<tr>
+<td>DNS</td>
+<td>The remote computer has acquired a memorable identity.</td>
+</tr>
+<tr>
+<td>TLS certificate</td>
+<td>The identity has acquired cryptographic credentials.</td>
+</tr>
+<tr>
+<td>Cloudflare Tunnel</td>
+<td>The service has acquired an alternative connectivity arrangement.</td>
+</tr>
+<tr>
+<td>Reverse proxy</td>
+<td>Several services have been organized behind common infrastructure.</td>
+</tr>
+<tr>
+<td>WebSocket bridge</td>
+<td>Interactive communication has acquired browser-compatible transportation.</td>
+</tr>
+<tr>
+<td>Container image</td>
+<td>The challenge environment has acquired a reproducible package.</td>
+</tr>
+<tr>
+<td>Resource limits</td>
+<td>The challenge has received computational boundaries.</td>
+</tr>
+<tr>
+<td>Network policy</td>
+<td>Communication between environments has acquired explicit restrictions.</td>
+</tr>
+<tr>
+<td>Cleanup controller</td>
+<td>Expired instances have been assigned a retirement procedure.</td>
+</tr>
+</tbody>
+</table>
+<h3>The self-hosting experience</h3>
+<p>The organizer has deployed the competition.</p>
+<p>The website works.</p>
+<p>The challenge instances work.</p>
+<p>The database works.</p>
+<p>The scoreboard works.</p>
+<p>The first hundred participants register.</p>
+<p>The organizer discovers that production traffic differs from local testing.</p>
+<p>The competitive event has acquired a load test.</p>
+<p>The participants did not explicitly register for the load test.</p>
+<h2>XXXIX. Team Dynamics: Distributed Intelligence</h2>
+<table>
+<thead>
+<tr>
+<th>Team member</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Web specialist</td>
+<td>Reads framework documentation recreationally.</td>
+</tr>
+<tr>
+<td>Crypto specialist</td>
+<td>Has several simultaneous SageMath processes.</td>
+</tr>
+<tr>
+<td>Reverse engineer</td>
+<td>Renames functions for extended periods.</td>
+</tr>
+<tr>
+<td>Pwn specialist</td>
+<td>Discusses allocator internals with concerning fluency.</td>
+</tr>
+<tr>
+<td>Forensics specialist</td>
+<td>Owns substantial storage capacity.</td>
+</tr>
+<tr>
+<td>OSINT specialist</td>
+<td>Has developed unusually effective research habits.</td>
+</tr>
+<tr>
+<td>Misc specialist</td>
+<td>Cannot be assigned a conventional job description.</td>
+</tr>
+<tr>
+<td>Infrastructure specialist</td>
+<td>Would prefer that the competition remain available.</td>
+</tr>
+<tr>
+<td>Generalist</td>
+<td>Has opened a challenge in every category.</td>
+</tr>
+<tr>
+<td>Team captain</td>
+<td>Coordinates the distributed investigation.</td>
+</tr>
+</tbody>
+</table>
+<h3>The generalist</h3>
+<p>The generalist solves a web challenge.</p>
+<p>Then a crypto challenge.</p>
+<p>Then a reverse engineering challenge.</p>
+<p>Then a forensic challenge.</p>
+<p>Then an OSINT challenge.</p>
+<p>Then several misc challenges.</p>
+<p>The generalist opens a pwn challenge.</p>
+<p>The generalist decides that specialization is an important organizational principle.</p>
+<h3>The shared channel</h3>
+<p>One participant posts a mathematical observation.</p>
+<p>Another posts a source-code observation.</p>
+<p>Another posts a screenshot.</p>
+<p>Another posts a potential counterexample.</p>
+<p>Another posts a message saying they have solved the challenge.</p>
+<p>The preceding conversation immediately becomes historical documentation.</p>
+<h2>XL. Discord: The Actual Distributed Computing Platform</h2>
+<table>
+<thead>
+<tr>
+<th>Channel</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>#general</code></td>
+<td>The organization has acquired an informal meeting room.</td>
+</tr>
+<tr>
+<td><code>#web</code></td>
+<td>Browser-related investigations.</td>
+</tr>
+<tr>
+<td><code>#crypto</code></td>
+<td>Mathematical investigations.</td>
+</tr>
+<tr>
+<td><code>#rev</code></td>
+<td>Executable investigations.</td>
+</tr>
+<tr>
+<td><code>#pwn</code></td>
+<td>Memory-related investigations.</td>
+</tr>
+<tr>
+<td><code>#forensics</code></td>
+<td>Historical investigations.</td>
+</tr>
+<tr>
+<td><code>#osint</code></td>
+<td>Public-source investigations.</td>
+</tr>
+<tr>
+<td><code>#misc</code></td>
+<td>The classification system has surrendered.</td>
+</tr>
+<tr>
+<td><code>#solves</code></td>
+<td>Administrative achievements.</td>
+</tr>
+<tr>
+<td><code>#writeups</code></td>
+<td>Historical reconstruction.</td>
+</tr>
+<tr>
+<td><code>#infra</code></td>
+<td>The organizers have received operational correspondence.</td>
+</tr>
+<tr>
+<td><code>#memes</code></td>
+<td>The team has preserved its cultural artifacts.</td>
+</tr>
+</tbody>
+</table>
+<h3>The thread</h3>
+<p>A participant creates a thread for a challenge.</p>
+<p>The thread accumulates 600 messages.</p>
+<p>The challenge is solved.</p>
+<p>The final writeup is twelve paragraphs.</p>
+<p>The information-compression ratio is extraordinary.</p>
+<h2>XLI. First Blood: Somebody Has Already Finished</h2>
+<p>First blood is the first successful solve of a challenge.</p>
+<p>It is frequently announced to the competition.</p>
+<p>The announcement can provide information about relative challenge difficulty.</p>
+<p>It can also be profoundly confusing.</p>
+<h3>The first-blood notification</h3>
+<p>The contest begins.</p>
+<p>The participant downloads the challenge attachment.</p>
+<p>The participant opens the attachment.</p>
+<p>A notification appears.</p>
+<p>Another team has solved the challenge.</p>
+<p>The participant has not yet determined the file format.</p>
+<h3>The explanation</h3>
+<p>The other team recognized a familiar construction.</p>
+<p>The participant had not encountered that construction before.</p>
+<p>The difference was prior experience.</p>
+<p>The participant now has an additional educational objective.</p>
+<p>The leaderboard has accidentally provided curriculum design.</p>
+<h2>XLII. The Zero-Solve Challenge</h2>
+<p>The challenge is worth 500 points.</p>
+<p>The challenge has zero solves.</p>
+<p>Several hours pass.</p>
+<p>The challenge still has zero solves.</p>
+<p>The possible explanations include:</p>
+<ul>
+<li>The challenge is difficult.</li>
+<li>The challenge is unfamiliar.</li>
+<li>The intended observation is unusually concealed.</li>
+<li>The infrastructure is malfunctioning.</li>
+<li>The specification is incomplete.</li>
+<li>The challenge is genuinely defective.</li>
+<li>The competition's participants have prioritized other problems.</li>
+</ul>
+<p>Zero solves is evidence of something.</p>
+<p>It is not sufficient evidence to determine which explanation applies.</p>
+<p>The participant has acquired a Bayesian inference problem.</p>
+<h2>XLIII. The Writeup: History Has Been Edited for Readability</h2>
+<p>A writeup explains how a challenge was solved.</p>
+<p>A good writeup documents relevant observations, reasoning, assumptions, and verification.</p>
+<p>It need not reproduce every unsuccessful investigation.</p>
+<table>
+<thead>
+<tr>
+<th>Writeup phrase</th>
+<th>Historical interpretation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>We immediately notice</td>
+<td>Eventually, somebody noticed.</td>
+</tr>
+<tr>
+<td>A quick inspection reveals</td>
+<td>The inspection was quick relative to the entire competition.</td>
+</tr>
+<tr>
+<td>After some analysis</td>
+<td>A substantial amount of history has been compressed.</td>
+</tr>
+<tr>
+<td>We can therefore conclude</td>
+<td>The intermediate reasoning has been organized retrospectively.</td>
+</tr>
+<tr>
+<td>The remaining steps are straightforward</td>
+<td>The author has already completed them.</td>
+</tr>
+<tr>
+<td>Using SageMath</td>
+<td>The mathematics department has been consulted.</td>
+</tr>
+<tr>
+<td>Using a small Python script</td>
+<td>The script may have had several historical versions.</td>
+</tr>
+<tr>
+<td>Finally, we obtain the flag</td>
+<td>The preceding uncertainty has been removed from the narrative.</td>
+</tr>
+</tbody>
+</table>
+<h3>The actual timeline</h3>
+<p>The participant opens the challenge.</p>
+<p>The participant develops a hypothesis.</p>
+<p>The hypothesis fails.</p>
+<p>The participant develops another hypothesis.</p>
+<p>The second hypothesis fails.</p>
+<p>The participant reads documentation.</p>
+<p>The participant discovers a relevant mathematical property.</p>
+<p>The participant writes a program.</p>
+<p>The program contains a bug.</p>
+<p>The participant fixes the bug.</p>
+<p>The participant discovers that the mathematical property applies under an additional condition.</p>
+<p>The participant checks the condition.</p>
+<p>The participant solves the challenge.</p>
+<h3>The published timeline</h3>
+<p>Observe the mathematical property.</p>
+<p>Apply it.</p>
+<p>Obtain the flag.</p>
+<p>The historical record has undergone optimization.</p>
+<h2>XLIV. The Personal Blog: Evidence of Previous Incidents</h2>
+<p>A technical blog frequently begins as a place to document useful information.</p>
+<p>It gradually becomes a historical record of the author's decisions.</p>
+<table>
+<thead>
+<tr>
+<th>Post subject</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Self-hosting email</td>
+<td>The author has become their own mail administrator.</td>
+</tr>
+<tr>
+<td>DKIM incident</td>
+<td>The mail continued arriving, which was part of the problem.</td>
+</tr>
+<tr>
+<td>Custom webmail theme</td>
+<td>CSS has acquired authority over the visibility of correspondence.</td>
+</tr>
+<tr>
+<td>VPS cleanup</td>
+<td>The storage department has undergone archaeological investigation.</td>
+</tr>
+<tr>
+<td>Build systems</td>
+<td>The author has established several opinions concerning dependency graphs.</td>
+</tr>
+<tr>
+<td>Neovim configuration</td>
+<td>The editor has acquired its own ecosystem.</td>
+</tr>
+<tr>
+<td>Desktop customization</td>
+<td>The operating system has become an artistic medium.</td>
+</tr>
+<tr>
+<td>Competitive programming writeups</td>
+<td>Mathematical disagreements have been documented.</td>
+</tr>
+<tr>
+<td>CTF writeups</td>
+<td>Security investigations have been documented.</td>
+</tr>
+<tr>
+<td>Custom CTF platform</td>
+<td>The author has become the infrastructure department.</td>
+</tr>
+</tbody>
+</table>
+<p>The blog is no longer merely a collection of articles.</p>
+<p>It is a longitudinal study of somebody repeatedly discovering that existing software is insufficiently customized.</p>
+<p>The author has responded by writing more software.</p>
+<h2>XLV. Competitive Programming Versus CTFs</h2>
+<table>
+<thead>
+<tr>
+<th>Competitive programming</th>
+<th>Capture the Flag</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The specification is intended to be complete.</td>
+<td>The available information may be incomplete.</td>
+</tr>
+<tr>
+<td>Construct a correct algorithm.</td>
+<td>Investigate the behavior of an existing construction.</td>
+</tr>
+<tr>
+<td>Constraints guide complexity selection.</td>
+<td>Artifacts and assumptions guide investigation.</td>
+</tr>
+<tr>
+<td>The judge evaluates program output.</td>
+<td>The platform evaluates the submitted flag.</td>
+</tr>
+<tr>
+<td>A brute-force reference can establish useful evidence.</td>
+<td>A controlled reproduction can establish useful evidence.</td>
+</tr>
+<tr>
+<td>The editorial explains the intended algorithm.</td>
+<td>The writeup explains the investigative path.</td>
+</tr>
+<tr>
+<td>A segment tree may solve the problem.</td>
+<td>A segment tree may appear unexpectedly in a crypto challenge.</td>
+</tr>
+<tr>
+<td>Alice and Bob play optimally.</td>
+<td>Alice and Bob have cryptographic trust issues.</td>
+</tr>
+<tr>
+<td>Farmer John has too many cows.</td>
+<td>The challenge author has too many dependencies.</td>
+</tr>
+<tr>
+<td>The sample tests are insufficient.</td>
+<td>The challenge description is insufficient.</td>
+</tr>
+<tr>
+<td>Wrong Answer.</td>
+<td>Incorrect flag.</td>
+</tr>
+</tbody>
+</table>
+<p>Both disciplines reward abstraction, careful reasoning, implementation competence, and the ability to recognize structure.</p>
+<p>Both disciplines punish unjustified assumptions.</p>
+<p>Both disciplines contain participants who solve apparently difficult problems quickly because they recognize a familiar mathematical pattern.</p>
+<p>The primary difference is which institution has supplied the uncertainty.</p>
+<h2>XLVI. CTFs Versus Real-World Security</h2>
+<p>A CTF is an intentionally constructed competitive environment.</p>
+<p>Real-world security work involves actual systems, organizations, users, data, legal obligations, and operational consequences.</p>
+<table>
+<thead>
+<tr>
+<th>CTF</th>
+<th>Professional security</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The challenge defines the authorized target.</td>
+<td>Authorization and scope must be established explicitly.</td>
+</tr>
+<tr>
+<td>A vulnerability is usually intended to exist.</td>
+<td>The system may or may not contain the suspected vulnerability.</td>
+</tr>
+<tr>
+<td>The objective is a flag.</td>
+<td>The objective may involve risk reduction, assurance, or incident investigation.</td>
+</tr>
+<tr>
+<td>The environment is designed for testing.</td>
+<td>The environment may support real users and critical operations.</td>
+</tr>
+<tr>
+<td>A successful solve earns points.</td>
+<td>A verified finding requires responsible documentation and remediation.</td>
+</tr>
+<tr>
+<td>The challenge ends after the solve.</td>
+<td>The organization must continue operating afterward.</td>
+</tr>
+</tbody>
+</table>
+<p>The technical skills can transfer.</p>
+<p>The authorization does not automatically transfer.</p>
+<p>Public accessibility is not equivalent to permission.</p>
+<p>A capable security researcher understands both computational boundaries and the boundaries of their authorized work.</p>
+<p>The latter are not optional challenge constraints.</p>
+<h2>XLVII. Responsible Disclosure: The Flag Has Become a Report</h2>
+<table>
+<thead>
+<tr>
+<th>Component</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Scope</td>
+<td>Establish which systems and activities are authorized.</td>
+</tr>
+<tr>
+<td>Finding</td>
+<td>Describe the observed security issue.</td>
+</tr>
+<tr>
+<td>Evidence</td>
+<td>Support the finding with appropriate, minimally invasive verification.</td>
+</tr>
+<tr>
+<td>Impact</td>
+<td>Explain the consequences under realistic assumptions.</td>
+</tr>
+<tr>
+<td>Severity</td>
+<td>Assess the significance using relevant context.</td>
+</tr>
+<tr>
+<td>Remediation</td>
+<td>Identify ways to correct the underlying problem.</td>
+</tr>
+<tr>
+<td>Retesting</td>
+<td>Determine whether the correction addresses the finding.</td>
+</tr>
+<tr>
+<td>Disclosure coordination</td>
+<td>Communicate through appropriate channels and timelines.</td>
+</tr>
+</tbody>
+</table>
+<p>A vulnerability report is not a scoreboard submission.</p>
+<p>The recipient must understand the problem sufficiently to address it.</p>
+<p>A technically impressive finding with inadequate documentation may be difficult to act upon.</p>
+<p>The researcher has solved the technical problem.</p>
+<p>The communication problem remains.</p>
+<p>The <a href="protocols-but-passive-aggressive.html">protocols installment</a> has returned one final time.</p>
+<h2>XLVIII. The Fundamental Laws of Capture the Flag</h2>
+<p><strong>First law:</strong> The filename is an assertion, not proof.</p>
+<p><strong>Second law:</strong> The challenge category is a suggestion, not a mathematical classification.</p>
+<p><strong>Third law:</strong> The word "baby" has no standardized difficulty semantics.</p>
+<p><strong>Fourth law:</strong> Encoding is not encryption.</p>
+<p><strong>Fifth law:</strong> Hashing is not encryption either.</p>
+<p><strong>Sixth law:</strong> Statistical randomness is not necessarily cryptographic unpredictability.</p>
+<p><strong>Seventh law:</strong> A cryptographic primitive is not the same thing as a secure protocol.</p>
+<p><strong>Eighth law:</strong> A secure protocol is not the same thing as a secure implementation.</p>
+<p><strong>Ninth law:</strong> Authentication is not authorization.</p>
+<p><strong>Tenth law:</strong> The frontend is not the security boundary.</p>
+<p><strong>Eleventh law:</strong> A signed statement still requires contextual validation.</p>
+<p><strong>Twelfth law:</strong> The browser and server may interpret the same information differently.</p>
+<p><strong>Thirteenth law:</strong> Two servers may interpret the same information differently.</p>
+<p><strong>Fourteenth law:</strong> A parser is an implementation of assumptions.</p>
+<p><strong>Fifteenth law:</strong> A file extension is metadata.</p>
+<p><strong>Sixteenth law:</strong> Metadata is evidence, not necessarily truth.</p>
+<p><strong>Seventeenth law:</strong> A decompiler produces an interpretation, not the original source code.</p>
+<p><strong>Eighteenth law:</strong> A function name supplied by an analyst may preserve an incorrect hypothesis.</p>
+<p><strong>Nineteenth law:</strong> A successful symbolic solution satisfies the constraints you actually supplied.</p>
+<p><strong>Twentieth law:</strong> The constraints you supplied may not be the constraints you intended.</p>
+<p><strong>Twenty-first law:</strong> A short lattice vector is not automatically the desired answer.</p>
+<p><strong>Twenty-second law:</strong> A plausible OSINT conclusion requires corroboration.</p>
+<p><strong>Twenty-third law:</strong> The absence of evidence is not universally evidence of absence.</p>
+<p><strong>Twenty-fourth law:</strong> A server error does not automatically establish a vulnerability.</p>
+<p><strong>Twenty-fifth law:</strong> Sometimes the challenge is broken.</p>
+<p><strong>Twenty-sixth law:</strong> Sometimes the infrastructure is broken.</p>
+<p><strong>Twenty-seventh law:</strong> Sometimes the investigation is based on a broken assumption.</p>
+<p><strong>Twenty-eighth law:</strong> Determine which institution is broken before spending another hour investigating it.</p>
+<p><strong>Twenty-ninth law:</strong> The intended solution is not necessarily the only valid solution.</p>
+<p><strong>Thirtieth law:</strong> The challenge author has prior knowledge that contestants do not.</p>
+<p><strong>Thirty-first law:</strong> Difficulty estimates are consequently imperfect.</p>
+<p><strong>Thirty-second law:</strong> A first blood is not evidence that everybody should have solved the challenge immediately.</p>
+<p><strong>Thirty-third law:</strong> The leaderboard is not a comprehensive measure of technical competence.</p>
+<p><strong>Thirty-fourth law:</strong> Specialization is useful.</p>
+<p><strong>Thirty-fifth law:</strong> Generalization is also useful.</p>
+<p><strong>Thirty-sixth law:</strong> A team benefits from both.</p>
+<p><strong>Thirty-seventh law:</strong> Every sophisticated investigation eventually benefits from basic verification.</p>
+<p><strong>Thirty-eighth law:</strong> The smallest useful experiment is frequently preferable to the largest possible experiment.</p>
+<p><strong>Thirty-ninth law:</strong> Preserve enough information to reproduce your observations.</p>
+<p><strong>Fortieth law:</strong> A writeup should explain why the solution works, not merely that it worked.</p>
+<p><strong>Forty-first law:</strong> A successful solve does not establish that every underlying assumption was correct.</p>
+<p><strong>Forty-second law:</strong> A failed approach may still provide useful information.</p>
+<p><strong>Forty-third law:</strong> Public accessibility does not establish authorization.</p>
+<p><strong>Forty-fourth law:</strong> The boundaries of a CTF environment are consequential.</p>
+<p><strong>Forty-fifth law:</strong> The most valuable security skill is frequently identifying the assumption that failed.</p>
+<p><strong>Forty-sixth law:</strong> The second most valuable skill is explaining that failure clearly.</p>
+<p><strong>Forty-seventh law:</strong> Somewhere, a challenge author has implemented an entire custom virtual machine.</p>
+<p><strong>Forty-eighth law:</strong> Somewhere, a participant has solved that challenge without needing to understand the entire virtual machine.</p>
+<p><strong>Forty-ninth law:</strong> The misc category will never have a satisfactory definition.</p>
+<p><strong>Fiftieth law:</strong> Check the flag format.</p>
+<h2>XLIX. The Fundamental Laws of Computer Science, Reconsidered</h2>
+<p>This series began with <a href="cables-but-mean.html">cables</a>.</p>
+<p>A cable connects two things.</p>
+<p>Humanity developed several hundred ways to accomplish this.</p>
+<p>The connections required electrical compatibility.</p>
+<p>We developed plugs.</p>
+<p>The connections required agreed representations.</p>
+<p>We developed protocols.</p>
+<p>The information required persistent accommodation.</p>
+<p>We developed filesystems.</p>
+<p>The hardware required coordinated administration.</p>
+<p>We developed operating systems.</p>
+<p>The administration required instructions.</p>
+<p>We developed programming languages.</p>
+<p>The instructions required translation.</p>
+<p>We developed compilers.</p>
+<p>The resulting computations required efficiency.</p>
+<p>We developed algorithms.</p>
+<p>The algorithms required organized information.</p>
+<p>We developed data structures.</p>
+<p>The information required protection.</p>
+<p>We developed cryptography.</p>
+<p>The algorithms acquired competitive evaluation.</p>
+<p>We developed competitive programming.</p>
+<p>The protection mechanisms acquired competitive investigation.</p>
+<p>We developed capture the flag.</p>
+<p>At every stage, humanity constructed abstractions to manage complexity.</p>
+<p>At every stage, the abstractions introduced new complexity.</p>
+<p>At every stage, somebody wrote a specification.</p>
+<p>At every stage, somebody implemented the specification differently.</p>
+<p>At every stage, somebody wrote documentation.</p>
+<p>At every stage, somebody declined to read the documentation.</p>
+<p>And at every stage, somebody discovered an interesting problem.</p>
+<p>The disciplines are not independent.</p>
+<p>A cryptographic challenge can become a linear algebra problem.</p>
+<p>A linear algebra problem can become an algorithmic problem.</p>
+<p>An algorithmic problem can become a performance problem.</p>
+<p>A performance problem can become a compiler problem.</p>
+<p>A compiler problem can become an operating system problem.</p>
+<p>An operating system problem can become a hardware problem.</p>
+<p>A hardware problem can become a connectivity problem.</p>
+<p>A connectivity problem can become a cable problem.</p>
+<p>We have returned to the beginning.</p>
+<h2>L. The Final Incident</h2>
+<p>Somewhere, a competitive cybersecurity team is participating in an international CTF.</p>
+<p>The team has specialists in web security, cryptography, reverse engineering, forensics, and miscellaneous investigations.</p>
+<p>They have analyzed sophisticated mathematical constructions.</p>
+<p>They have investigated complex executable formats.</p>
+<p>They have reconstructed historical network activity.</p>
+<p>They have solved elaborate research puzzles.</p>
+<p>They have implemented custom tooling.</p>
+<p>They have configured reproducible development environments.</p>
+<p>They have built their own competition infrastructure.</p>
+<p>Their terminals are customized.</p>
+<p>Their editors are configured.</p>
+<p>Their build systems are unnecessarily advanced.</p>
+<p>Their collective knowledge spans several decades of computer science.</p>
+<p>A challenge instance stops responding.</p>
+<p>The team investigates the application.</p>
+<p>The team investigates the protocol.</p>
+<p>The team investigates the authentication.</p>
+<p>The team investigates the infrastructure.</p>
+<p>The team investigates the operating system.</p>
+<p>The team investigates the network.</p>
+<p>One participant looks underneath the desk.</p>
+<p>The Ethernet cable has become disconnected.</p>
+<hr />
+<p>Twelve articles.</p>
+<p>Several hundred abstractions.</p>
+<p>Thousands of technical terms.</p>
+<p>An extraordinary amount of computational sophistication.</p>
+<p>And, underneath all of it, the same fundamental problem:</p>
+<p>Two things would like to communicate.</p>
+<p><em>Wire.</em></p>
+<p><em>Fancy.</em></p>
+<p><em>Allegedly.</em></p>
+<p><strong><code>flag{it_was_the_cable_all_along}</code></strong></p>
+<hr />
+<p><em>End of series.</em></p></article><section class='box' id='comments' data-post='ctfs-but-suspicious'><noscript>comments need javascript.</noscript></section>
+<footer><hr>this page is best viewed in anything, at any resolution.<br>hand-made, no trackers. js only for the visitor counter and blog comments. &copy; 2026 riverxia &middot; <a href="https://github.com/TogiFerretFerret/Profile-Website">source</a></footer>
+</main>
+</div>
+<script>(function(){var P="riverxia-dev-portfolio",K="AIzaSyC1dC4f5h8_WeOQnvrblH3VJ8pdeU4Iey4",
+D="projects/"+P+"/databases/(default)/documents",U="https://firestore.googleapis.com/v1/",el=document.getElementById("hits");
+function show(n){el.textContent=String(n).padStart(7,"0")}
+function seen(){try{return sessionStorage.getItem("hit")}catch(x){return 1}}
+function mark(){try{sessionStorage.setItem("hit","1")}catch(x){}}
+if(seen()){fetch(U+D+"/counters/visits?key="+K).then(function(r){return r.json()}).then(function(d){show(d.fields.count.integerValue)}).catch(function(){})}
+else{fetch(U+D+":commit?key="+K,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({writes:[{transform:{document:D+"/counters/visits",fieldTransforms:[{fieldPath:"count",increment:{integerValue:"1"}}]}}]})})
+.then(function(r){return r.json()}).then(function(d){show(d.writeResults[0].transformResults[0].integerValue);mark()}).catch(function(){})}})();</script>
+<script type="module" src="comments.js"></script>
+</body></html>

@@ -1,0 +1,3156 @@
+[1;93mCompetitive Programming, but Masochistic[0m
+2026-12-11 [competitive programming, algorithms, humor]
+
+An unnecessarily disrespectful investigation into the voluntary pursuit of
+algorithmic suffering.
+
+Competitive programming is a sport in which participants solve computational
+problems under time constraints.
+
+Unlike conventional sports, the primary equipment consists of a keyboard, a
+compiler, and an increasingly complicated relationship with integers.
+
+The participant is given:
+
+  - A problem statement.
+  - Input and output specifications.
+  - Computational constraints.
+  - Several examples that deliberately fail to represent the full extent of
+  the problem.
+  - A limited amount of time.
+
+The participant must produce a program that satisfies an undisclosed
+collection of tests.
+
+The program may be mathematically correct.
+
+The implementation may be logically correct.
+
+The computational complexity may be appropriate.
+
+The judge may nevertheless return Wrong Answer.
+
+The judge is under no obligation to elaborate.
+
+This is considered entertainment.
+
+[1;93mI. The Major Competitive Institutions[0m
+
+[96mPlatform[0m
+  Description
+[96mCodeforces[0m
+  Competitive mathematics with a publicly visible self-esteem metric.
+[96mAtCoder[0m
+  Elegant mathematical problems accompanied by extremely polite rejection.
+[96mUSACO[0m
+  Agricultural logistics have exceeded the computational capabilities of
+  conventional farming.
+[96mICPC[0m
+  Three programmers, one computer, and a resource-allocation problem.
+[96mIOI[0m
+  International diplomacy conducted through dynamic programming.
+[96mCSES[0m
+  A systematic collection of things you should probably know by now.
+[96mKattis[0m
+  The judge has developed a personality and it is a cat.
+[96mDMOJ[0m
+  Canadian computational suffering with international participation.
+[96mSPOJ[0m
+  An archaeological repository of algorithmic obligations.
+[96mCodeChef[0m
+  Competitive programming with culinary branding and no food.
+[96mTopcoder[0m
+  Competitive programming has historical infrastructure.
+[96mLeetCode[0m
+  Competitive programming has acquired employment-related consequences.
+[96mProject Euler[0m
+  Mathematics has been provided with a programming language.
+[96mHackerRank[0m
+  Your employment prospects have been converted into test cases.
+[96mHackerEarth[0m
+  The planet has acquired a coding assessment.
+[96mYosupo Library Checker[0m
+  Your data structure has been summoned for independent verification.
+[96mLuogu[0m
+  An entire algorithmic ecosystem with its own educational infrastructure.
+[96mUniversal Cup[0m
+  ICPC teams have decided that the regular contest season was insufficient.
+
+LeetCode asks whether you can solve a problem.
+
+Codeforces asks whether you can solve a problem before several thousand
+other people.
+
+Library Checker asks whether your implementation of a theoretically
+sophisticated data structure actually works.
+
+These are different emotional experiences.
+
+[1;93mII. The Codeforces Social Hierarchy[0m
+
+[96mRank[0m
+  Rating
+  Description
+[96mNewbie[0m
+  Below 1200
+  The compiler has become an acquaintance.
+[96mPupil[0m
+  1200–1399
+  The participant has discovered sorting.
+[96mSpecialist[0m
+  1400–1599
+  The participant has discovered that sorting is not always sufficient.
+[96mExpert[0m
+  1600–1899
+  The participant can identify several standard algorithmic patterns.
+[96mCandidate Master[0m
+  1900–2099
+  The participant has acquired a purple username and additional
+  expectations.
+[96mMaster[0m
+  2100–2299
+  The participant has become orange and mathematically concerning.
+[96mInternational Master[0m
+  2300–2399
+  The mathematical concerns have become internationally recognized.
+[96mGrandmaster[0m
+  2400–2599
+  The participant solves problems that other participants read
+  recreationally.
+[96mInternational Grandmaster[0m
+  2600–2999
+  The participant's submissions constitute educational material.
+[96mLegendary Grandmaster[0m
+  3000+
+  The participant has become part of the platform's natural environment.
+
+The username changes color.
+
+The individual remains the same person.
+
+The individual nevertheless checks the rating predictor every forty seconds.
+
+[1;93mThe rating graph[0m
+
+A typical rating graph contains:
+
+  - A period of rapid improvement.
+  - A plateau.
+  - An unexpectedly successful contest.
+  - Several contests that invalidate the preceding optimism.
+  - Another plateau.
+  - A breakthrough.
+  - An incident involving Div. 2 B.
+
+Rating measures contest performance relative to other participants.
+
+It is not a comprehensive measurement of mathematical ability, software
+engineering competence, or intelligence.
+
+The participant understands this distinction.
+
+The participant would still like their purple username back.
+
+[1;93mIII. Codeforces Contest Divisions[0m
+
+[96mDivision[0m
+  Description
+[96mDiv. 4[0m
+  Can you interpret the statement and implement the answer?
+[96mDiv. 3[0m
+  Can you identify the observation before the implementation becomes
+  unnecessarily complicated?
+[96mDiv. 2[0m
+  Can you identify increasingly concealed mathematical structure?
+[96mDiv. 1[0m
+  The mathematical structure has been classified.
+[96mDiv. 1 + Div. 2[0m
+  Everybody has been invited to experience the same administrative event.
+[96mEducational Round[0m
+  The participant will receive an education, voluntarily or otherwise.
+[96mGlobal Round[0m
+  The entire planet has been summoned.
+[96mGood Bye Round[0m
+  The calendar year will conclude with additional rating volatility.
+[96mHello Round[0m
+  The calendar year will begin with additional rating volatility.
+[96mApril Fools Round[0m
+  The statement is no longer a reliable source of information.
+
+[1;93mThe typical Div. 2 experience[0m
+
+A: Implement the observation.
+
+B: Discover the observation.
+
+C: Discover the observation that makes the obvious observation useful.
+
+D: Discover a mathematical property that the author has declined to mention.
+
+E: Construct an algorithm around several interacting mathematical
+properties.
+
+F: The editorial contains references.
+
+G: The editorial contains references to other editorials.
+
+Problem letters do not constitute formal complexity classifications.
+
+This becomes particularly apparent when C has fewer solves than D.
+
+The participant has spent forty minutes respecting alphabetical order.
+
+Alphabetical order has not reciprocated.
+
+[1;93mIV. USACO: The Cows Have Acquired Computational Requirements[0m
+
+The United States of America Computing Olympiad presents algorithmic
+problems through various agricultural scenarios.
+
+The agricultural scenarios have gradually become mathematically ambitious.
+
+[96mDivision[0m
+  Description
+[96mBronze[0m
+  Can you program the farm?
+[96mSilver[0m
+  Can you program the farm without examining every possible arrangement?
+[96mGold[0m
+  The farm has acquired graphs, dynamic programming, and substantial
+  combinatorial structure.
+[96mPlatinum[0m
+  The farm has acquired advanced data structures and a research department.
+[96mTraining camp[0m
+  The agricultural premise has become largely ceremonial.
+
+[1;93mThe major agricultural entities[0m
+
+[96mEntity[0m
+  Description
+[96mFarmer John[0m
+  The chief executive of an extraordinarily computationally inefficient
+  agricultural enterprise.
+[96mBessie[0m
+  A cow with substantial responsibilities in discrete mathematics.
+[96mElsie[0m
+  A cow frequently involved in adversarial arrangements.
+[96mN cows[0m
+  An array.
+[96mN barns[0m
+  A graph.
+[96mA fence[0m
+  An interval, a geometric boundary, or a disguised connectivity constraint.
+[96mA field[0m
+  A two-dimensional coordinate system.
+[96mA pasture[0m
+  A vertex with agricultural branding.
+[96mMilk production[0m
+  An objective function.
+[96mCow friendships[0m
+  An undirected graph.
+[96mCow preferences[0m
+  A matching problem waiting to happen.
+[96mCow movements[0m
+  A state transition system.
+[96mCow schedules[0m
+  An optimization problem.
+[96mCow ancestry[0m
+  A tree.
+[96mCow hierarchy[0m
+  A rooted tree.
+[96mCow bureaucracy[0m
+  Heavy-light decomposition.
+
+Farmer John owns N cows.
+
+Each cow has a distinct integer personality value.
+
+Farmer John would like to maximize an expression involving the bitwise XOR
+of personality values across a collection of disjoint intervals.
+
+Farmer John has not explained why.
+
+The participant is expected to provide an O(N log N) solution.
+
+The Department of Agriculture has declined to comment.
+
+[1;93mThe Platinum problem[0m
+
+The statement describes a simple sequence of operations.
+
+There are 200,000 cows.
+
+There are 200,000 queries.
+
+Each query modifies a historical version of the farm.
+
+The participant must determine the minimum cost of an arrangement subject to
+a condition involving paths through a tree.
+
+The intended solution uses an offline transformation, a persistent segment
+tree, and a mathematical observation about monotonicity.
+
+Farmer John could have purchased fewer cows.
+
+Farmer John has instead purchased a computational problem.
+
+[1;93mV. AtCoder: Mathematical Suffering with Excellent Typography[0m
+
+[96mContest[0m
+  Description
+[96mABC[0m
+  A carefully graduated sequence from basic implementation to unexpectedly
+  serious mathematics.
+[96mARC[0m
+  The observations have become more important than the implementation.
+[96mAGC[0m
+  The problem statement is short because the mathematical difficulty is not
+  located in the statement.
+[96mAHC[0m
+  Optimality has become negotiable. Performance is now a score.
+
+[1;93mAtCoder Beginner Contest[0m
+
+Problem A asks for a straightforward arithmetic result.
+
+Problem B asks for straightforward simulation.
+
+Problem C asks for a standard observation.
+
+Problem D asks for an algorithm.
+
+Problem E asks for a less obvious algorithm.
+
+Problem F asks whether you have encountered a particular mathematical
+technique.
+
+Problem G asks whether you have encountered the technique's more ambitious
+cousin.
+
+The contest is called Beginner.
+
+The designation applies to the contest series, not necessarily every
+individual problem.
+
+[1;93mAtCoder Grand Contest[0m
+
+The statement contains four sentences.
+
+The solution contains a theorem.
+
+The implementation contains twenty lines.
+
+The participant has spent two hours discovering why those twenty lines are
+sufficient.
+
+The editorial begins:
+
+  First, we make the following observation.
+
+The observation is the entire problem.
+
+[1;93mVI. ICPC: Distributed Computing with One Terminal[0m
+
+An ICPC team consists of three participants sharing one computer.
+
+This introduces a second competitive problem alongside the supplied
+algorithmic problems.
+
+Resource scheduling.
+
+[96mTeam role[0m
+  Description
+[96mMathematics specialist[0m
+  Can derive a theorem on paper while the computer is occupied.
+[96mImplementation specialist[0m
+  Can convert a theorem into C++ before its author finishes explaining it.
+[96mData structure specialist[0m
+  Has brought a notebook containing several thousand lines of administrative
+  infrastructure.
+[96mGeometry specialist[0m
+  Has opinions about epsilon.
+[96mTeam captain[0m
+  Determines which disagreement receives immediate attention.
+[96mKeyboard occupant[0m
+  Currently possesses the team's principal computational resource.
+[96mPerson reading problem statements[0m
+  Performs speculative execution on the problem set.
+[96mPerson debugging printed code[0m
+  Has transferred computational work into physical space.
+
+These roles frequently overlap.
+
+The computer does not.
+
+[1;93mThe balloon system[0m
+
+A team solves a problem.
+
+A balloon appears.
+
+The balloon represents an accepted submission.
+
+The team looks across the room.
+
+Another team has more balloons.
+
+The distributed leaderboard has acquired a physical visualization.
+
+[1;93mThe scoreboard freeze[0m
+
+The scoreboard stops displaying certain late-contest submissions.
+
+The teams continue solving problems.
+
+The public loses complete knowledge of the standings.
+
+The contest has introduced partial observability.
+
+The awards ceremony resolves the uncertainty.
+
+The scoreboard has become a suspense mechanism.
+
+[1;93mVII. The International Olympiad in Informatics[0m
+
+The IOI emphasizes individual algorithmic problem solving, frequently
+through tasks with subtasks and partial scoring.
+
+[96mConcept[0m
+  Description
+[96mFull solution[0m
+  Every relevant computational requirement has been satisfied.
+[96mPartial solution[0m
+  Some of the computational requirements have been satisfied.
+[96mSubtask[0m
+  The original problem has been granted a more cooperative mathematical
+  environment.
+[96mInteractive task[0m
+  The participant must communicate with a program that knows something they
+  do not.
+[96mOutput-only task[0m
+  The participant has been granted computational freedom and an optimization
+  objective.
+[96mGrader[0m
+  The supplied interface has acquired authority over your implementation.
+[96mSample grader[0m
+  A locally available approximation of the administrative institution.
+[96mMedal cutoff[0m
+  A numerical boundary with substantial emotional significance.
+
+[1;93mThe partial scoring experience[0m
+
+The participant implements a quadratic solution.
+
+Twenty points.
+
+The participant observes that the input is sorted in one subtask.
+
+Another fifteen points.
+
+The participant identifies a tree-specific simplification.
+
+Another twenty points.
+
+The participant derives the full algorithm.
+
+The full algorithm fails a boundary case.
+
+The quadratic solution remains the most administratively successful
+submission.
+
+Partial scoring has rewarded engineering pragmatism.
+
+[1;93mVIII. Problem Statements: Literature with Hidden Computational Requirements[0m
+
+A competitive programming statement is not merely a description.
+
+It is an encoded specification of a mathematical problem.
+
+[96mStatement phrase[0m
+  Translation
+[96mYou are given an array[0m
+  The proceedings have begun.
+[96mInitially[0m
+  The state will not remain this way.
+[96mIn one operation[0m
+  A transition system has been established.
+[96mYou may perform the operation any number of times[0m
+  Investigate invariants and reachability.
+[96mExactly k times[0m
+  The operation count has become a constraint.
+[96mAt most k times[0m
+  There may be a monotonic optimization structure.
+[96mFind the minimum possible[0m
+  Optimization has entered the building.
+[96mFind the number of ways[0m
+  Combinatorics has entered the building.
+[96mDetermine whether it is possible[0m
+  The problem may have a surprisingly small characterization.
+[96mOutput any valid answer[0m
+  Construction, not necessarily optimization.
+[96mIt can be shown that an answer always exists[0m
+  The author possesses a theorem.
+[96mIf there are multiple answers, print any[0m
+  The checker has additional responsibilities.
+[96mPrint the answer modulo 998244353[0m
+  The exact integer has exceeded administrative expectations.
+[96mThe graph is connected[0m
+  At least one concern has been removed.
+[96mThe graph is a tree[0m
+  Many concerns have been removed. Several specialized ones have appeared.
+[96mThe graph is a DAG[0m
+  Cyclic dependencies have been prohibited.
+[96mThe permutation contains each integer exactly once[0m
+  The input has acquired exploitable structure.
+[96mThe sum of n over all test cases does not exceed[0m
+  The author has provided an aggregate computational budget.
+
+[1;93mThe narrative wrapper[0m
+
+Alice and Bob are playing a game.
+
+There are N stones.
+
+Alice removes stones according to a rule.
+
+Bob removes stones according to another rule.
+
+Both play optimally.
+
+Alice and Bob have no recreational interests outside adversarial game
+theory.
+
+The participant must determine the winner.
+
+The stones are a state space.
+
+The game is a recurrence.
+
+The friendship is irrelevant.
+
+[1;93mIX. Constraints: The Actual Problem Statement[0m
+
+Experienced competitive programmers frequently inspect the constraints
+before fully reading the narrative.
+
+The constraints indicate which families of computational approaches may be
+viable.
+
+[96mApproximate N[0m
+  Candidate complexity
+[96m10[0m
+  O(N!) may be plausible.
+[96m20[0m
+  O(2^N), depending on work per state.
+[96m40[0m
+  Meet-in-the-middle may be appropriate.
+[96m100[0m
+  O(N³) may be reasonable.
+[96m500[0m
+  O(N³) has become a constant-factor discussion.
+[96m2,000[0m
+  O(N²) is often plausible.
+[96m100,000[0m
+  O(N log N) is frequently expected.
+[96m200,000[0m
+  O(N log N) or similar near-linear work.
+[96m1,000,000[0m
+  Linear or carefully implemented near-linear work.
+[96m10,000,000[0m
+  Linear work has acquired memory-bandwidth concerns.
+[96m10^9[0m
+  Iterating through the entire numerical domain is generally inappropriate.
+[96m10^18[0m
+  The problem is about mathematics, logarithmic structure, or a much smaller
+  implicit state space.
+
+These are heuristics.
+
+They depend on the time limit, hardware, language, operation costs, memory
+behavior, and aggregate input size.
+
+O(N²) integer addition and O(N²) balanced-tree operations are not equivalent
+workloads.
+
+The asymptotic notation has concealed several important administrative
+details.
+
+[1;93mThe suspicious constraint[0m
+
+$N \le 18$.
+
+The participant immediately suspects bitmask DP.
+
+$N \le 40$.
+
+The participant immediately suspects meet-in-the-middle.
+
+$N \le 2 \times 10^5$.
+
+The participant suspects a segment tree.
+
+The participant has not yet read the problem.
+
+The constraints have already provided a preliminary diagnosis.
+
+[1;93mX. Complexity Analysis: The Mathematics of Administrative Deadlines[0m
+
+[96mComplexity[0m
+  Description
+[96mO(1)[0m
+  The input size has been denied influence over the operation count.
+[96mO(log N)[0m
+  Repeatedly reduce the remaining administrative territory.
+[96mO(√N)[0m
+  The algorithm has negotiated a geometric compromise.
+[96mO(N)[0m
+  Everybody receives approximately one appointment.
+[96mO(N log N)[0m
+  Everybody receives several hierarchically organized appointments.
+[96mO(N log² N)[0m
+  The appointments have acquired nested organizational structure.
+[96mO(N√N)[0m
+  The algorithm has made a block-based compromise.
+[96mO(N²)[0m
+  Every participant would like to meet every other participant.
+[96mO(N³)[0m
+  Every meeting requires a third participant.
+[96mO(2^N)[0m
+  Every possible subset has received representation.
+[96mO(N!)[0m
+  Every possible seating arrangement has been investigated.
+[96mO(α(N))[0m
+  The inverse Ackermann function has become practically constant while
+  retaining theoretical dignity.
+[96mAmortized O(1)[0m
+  Some operations are expensive. The accounting department has averaged the
+  consequences.
+[96mExpected O(N)[0m
+  The algorithm has negotiated with probability theory.
+[96mPseudopolynomial[0m
+  The numerical value has been mistaken for the size of its representation,
+  with mathematically legitimate consequences.
+
+[1;93mThe operation-count estimate[0m
+
+A common competitive programming heuristic estimates how many simple
+operations might fit within a time limit.
+
+This is not a universal machine specification.
+
+A hundred million contiguous integer operations may behave very differently
+from a hundred million hash-table accesses.
+
+Cache misses are not arithmetic operations.
+
+Memory allocation is not free.
+
+Modulo division is not addition.
+
+The processor has read the asymptotic analysis.
+
+The processor would like to discuss the constants.
+
+[1;93mXI. The Algorithm Recognition Department[0m
+
+[96mProblem characteristic[0m
+  Immediate suspicion
+[96mSorted sequence[0m
+  Binary search or two pointers.
+[96mContiguous subarray[0m
+  Prefix sums, sliding window, or a related structure.
+[96mRange queries[0m
+  Prefix sums, sparse table, Fenwick tree, segment tree, or offline
+  processing.
+[96mPoint updates[0m
+  Fenwick tree or segment tree.
+[96mRange updates[0m
+  Lazy propagation, difference arrays, or a more specialized structure.
+[96mDynamic connectivity[0m
+  DSU, rollback DSU, or something considerably less pleasant.
+[96mTree paths[0m
+  LCA, HLD, centroid decomposition, or a tree-specific observation.
+[96mShortest path[0m
+  BFS, Dijkstra, Bellman–Ford, or a transformation.
+[96mDependencies[0m
+  Topological sorting or DAG DP.
+[96mSmall N[0m
+  Exponential algorithms have received temporary authorization.
+[96mCount arrangements[0m
+  Combinatorics or dynamic programming.
+[96mOptimal adversarial play[0m
+  Game theory.
+[96mMonotonic feasibility[0m
+  Binary search on the answer.
+[96mMinimum of linear functions[0m
+  Convex hull trick or Li Chao tree.
+[96mHistorical versions[0m
+  Persistence.
+[96mOffline queries[0m
+  Sorting, sweeps, divide-and-conquer, or Mo's algorithm.
+[96mLarge polynomial products[0m
+  FFT or NTT.
+[96mRepeated string comparisons[0m
+  Hashing, suffix structures, or other string algorithms.
+
+The participant identifies a plausible algorithm.
+
+The participant implements the algorithm.
+
+The participant discovers that the problem required a different algorithm.
+
+Recognition is useful.
+
+Recognition is not proof.
+
+[1;93mXII. Greedy Algorithms: Confidence with a Proof Obligation[0m
+
+A greedy algorithm makes locally motivated decisions according to a rule.
+
+The difficulty is establishing that those decisions preserve global
+optimality.
+
+[96mTechnique[0m
+  Description
+[96mExchange argument[0m
+  Replace part of an optimal solution without making it worse.
+[96mStaying-ahead argument[0m
+  Demonstrate that the greedy construction remains at least as good under an
+  appropriate measure.
+[96mCut property[0m
+  A locally selected edge has received global authorization.
+[96mMatroid[0m
+  Greedy selection has acquired abstract algebraic employment.
+[96mSorting-based greedy[0m
+  The participants have been placed into an order that makes decisions
+  easier.
+[96mPriority-queue greedy[0m
+  The current most attractive candidate has received immediate attention.
+
+[1;93mThe interval scheduling problem[0m
+
+Sort intervals by finishing time.
+
+Select each compatible interval as early as possible.
+
+[96m  cpp[0m
+  sort(a.begin(), a.end(), [](auto x, auto y) {
+      return x.second < y.second;
+  });
+  
+  long long last = LLONG_MIN;
+  int ans = 0;
+  
+  for (auto [l, r] : a) {
+      if (l >= last) {
+          ++ans;
+          last = r;
+      }
+  }
+
+This assumes the usual unweighted interval scheduling problem, with touching
+endpoints permitted.
+
+Selecting the shortest interval is not generally equivalent.
+
+Selecting the earliest starting interval is not generally equivalent.
+
+Selecting the interval that looks emotionally promising is not a
+mathematical argument.
+
+[1;93mThe greedy proof process[0m
+
+  1. Invent a greedy rule.
+  2. Attempt to prove it.
+  3. Discover a counterexample.
+  4. Invent a slightly different rule.
+  5. Discover that the first rule worked after sorting by a different
+  quantity.
+  6. Produce a proof.
+
+The final editorial contains only step six.
+
+[1;93mXIII. Dynamic Programming: Recursion with Administrative Memory[0m
+
+Dynamic programming decomposes a problem into states with reusable
+relationships.
+
+The central difficulty is frequently choosing the state representation.
+
+[96mDP family[0m
+  Description
+[96mLinear DP[0m
+  The past has been summarized into an appropriate state.
+[96mGrid DP[0m
+  Two-dimensional geography has acquired a recurrence.
+[96mKnapsack DP[0m
+  The budget has become an array index.
+[96mTree DP[0m
+  The organizational hierarchy has acquired recursive aggregation.
+[96mBitmask DP[0m
+  A subset has been compressed into an integer.
+[96mDigit DP[0m
+  Decimal notation has become a state machine.
+[96mInterval DP[0m
+  Every contiguous portion of the input has acquired responsibilities.
+[96mProfile DP[0m
+  The frontier of a geometric construction has become a bitmask.
+[96mRerooting DP[0m
+  Every vertex would like to be management.
+[96mSOS DP[0m
+  Every subset would like information from its subordinates.
+[96mProbability DP[0m
+  The recurrence has acquired uncertainty.
+[96mExpectation DP[0m
+  The answer is a weighted account of possible futures.
+[96mDivide-and-conquer optimization[0m
+  Optimal transition indices have agreed to behave monotonically.
+[96mKnuth optimization[0m
+  The interval recurrence has satisfied additional mathematical
+  prerequisites.
+[96mConvex hull optimization[0m
+  A recurrence has secretly been performing geometric queries.
+
+[1;93mThe state-design problem[0m
+
+The participant writes:
+
+dp[i][j][k][mask][last][flag]
+
+The memory limit is 256 MB.
+
+The participant has accurately represented the problem.
+
+The participant has not accurately represented the available computer.
+
+[1;93mThe rolling array[0m
+
+[96m  cpp[0m
+  vector<long long> dp(W + 1);
+  
+  for (auto [w, v] : items)
+      for (int j = W; j >= w; --j)
+          dp[j] = max(dp[j], dp[j-w] + v);
+
+This is the standard one-dimensional 0/1 knapsack transition for maximizing
+value within capacity.
+
+The direction of iteration is consequential.
+
+Descending iteration prevents the current item from being reused within its
+own update.
+
+Ascending iteration may instead produce unbounded-knapsack behavior.
+
+The difference between two algorithmic problems is the direction of a loop.
+
+The compiler has no opinion.
+
+The judge has a very specific opinion.
+
+[1;93mXIV. Graph Theory: Everything Is a Vertex If You Try Hard Enough[0m
+
+[96mAlgorithm[0m
+  Description
+[96mDFS[0m
+  Investigate one direction until the consequences become unavoidable.
+[96mBFS[0m
+  Investigate everybody at the current distance before proceeding.
+[96mDijkstra[0m
+  Greedy shortest paths with nonnegative edge-weight requirements.
+[96mBellman–Ford[0m
+  Shortest paths have acquired negative emotional content.
+[96mFloyd–Warshall[0m
+  Three nested loops have received mathematical authorization.
+[96mKruskal[0m
+  Edges have been sorted and submitted to the connectivity department.
+[96mPrim[0m
+  A growing tree recruits its cheapest available connection.
+[96mBorůvka[0m
+  Every component has been instructed to seek a merger.
+[96mKosaraju[0m
+  Directed connectivity requires two investigations and a reversal.
+[96mTarjan SCC[0m
+  Directed connectivity has been consolidated into one DFS-based
+  investigation.
+[96mTopological sort[0m
+  Dependencies have been arranged into an acceptable schedule.
+[96mEulerian path[0m
+  Every edge would like exactly one appointment.
+[96mHamiltonian path[0m
+  Every vertex would like exactly one appointment. The computational
+  consequences are substantial.
+[96mDinic[0m
+  Network flow has acquired layered administrative infrastructure.
+[96mMin-cost max-flow[0m
+  Flow has acquired financial consequences.
+[96mHopcroft–Karp[0m
+  Bipartite matching has received batched augmenting-path responsibilities.
+[96m2-SAT[0m
+  Boolean implications have been transferred to the graph department.
+
+[1;93mThe hidden graph[0m
+
+The statement contains no graph.
+
+It describes a set of integers and an operation that transforms one integer
+into another.
+
+Each integer is a state.
+
+Each operation is a transition.
+
+The problem is a graph.
+
+The graph was not hidden particularly well.
+
+The participant was distracted by the narrative.
+
+[1;93mDijkstra's standard administrative procedure[0m
+
+[96m  cpp[0m
+  using P = pair<long long, int>;
+  
+  vector<long long> d(n, INF);
+  priority_queue<P, vector<P>, greater<P>> pq;
+  
+  d[s] = 0;
+  pq.push({0, s});
+  
+  while (!pq.empty()) {
+      auto [du, u] = pq.top();
+      pq.pop();
+  
+      if (du != d[u]) continue;
+  
+      for (auto [v, w] : adj[u]) {
+          if (du + w < d[v]) {
+              d[v] = du + w;
+              pq.push({d[v], v});
+          }
+      }
+  }
+
+Assumes nonnegative edge weights and a sufficiently large representable
+distance sentinel.
+
+The stale-entry check is not decorative.
+
+The priority queue contains historical information.
+
+The distance array contains current information.
+
+The algorithm must distinguish the two.
+
+The data structure has become a small historical archive.
+
+[1;93mXV. Tree Algorithms: Corporate Restructuring[0m
+
+[96mTechnique[0m
+  Description
+[96mEuler tour[0m
+  The hierarchy has been converted into a chronological record.
+[96mBinary lifting[0m
+  An employee can contact management exponentially faster.
+[96mLCA[0m
+  Two employees would like to identify their lowest shared supervisor.
+[96mSubtree sizes[0m
+  Every manager has counted their entire department.
+[96mHeavy-light decomposition[0m
+  The organization has been divided into preferred reporting chains.
+[96mCentroid decomposition[0m
+  Middle management has been introduced recursively.
+[96mDSU on tree[0m
+  Smaller departments have been merged into larger ones for accounting
+  efficiency.
+[96mVirtual tree[0m
+  Only the employees relevant to this particular meeting have been invited.
+[96mRerooting[0m
+  Every employee would like to know what the organization looks like under
+  their leadership.
+[96mLink-cut tree[0m
+  The organizational chart changes during business hours.
+[96mTop tree[0m
+  Dynamic tree aggregation has acquired a sophisticated clustering
+  architecture.
+
+[1;93mBinary lifting[0m
+
+[96m  cpp[0m
+  for (int j = 1; j < LOG; ++j)
+      for (int u = 0; u < n; ++u)
+          up[j][u] = up[j-1][up[j-1][u]];
+
+Assuming valid ancestor indices, including a suitable root convention, each
+entry represents a power-of-two ancestor.
+
+A jump of arbitrary length can be decomposed into binary components.
+
+The tree hierarchy has become an exponentiation problem.
+
+[1;93mThe Platinum tree problem[0m
+
+A query asks for the sum of a function over a path.
+
+The path intersects several heavy chains.
+
+Each chain corresponds to an interval.
+
+The interval is maintained by a segment tree.
+
+The segment tree stores a custom monoid.
+
+The monoid contains matrices.
+
+The matrices represent dynamic programming transitions.
+
+The participant has built five layers of abstraction to answer a question
+about cows.
+
+[1;93mXVI. Mathematics: The Intended Solution Is Six Lines[0m
+
+[96mTopic[0m
+  Description
+[96mGCD[0m
+  Two integers have been investigated for shared affiliations.
+[96mLCM[0m
+  Two periodic obligations have been scheduled simultaneously.
+[96mModular inverse[0m
+  Division has acquired number-theoretic prerequisites.
+[96mCombinatorics[0m
+  Counting without explicitly counting everything.
+[96mInclusion-exclusion[0m
+  Count everybody, then repair the administrative overcounting.
+[96mMöbius inversion[0m
+  Inclusion-exclusion has received an abstract mathematical promotion.
+[96mBurnside's lemma[0m
+  Symmetric arrangements have been investigated for duplicate identities.
+[96mPólya enumeration[0m
+  Symmetry counting has acquired generating functions.
+[96mCatalan numbers[0m
+  The same sequence has appeared in another apparently unrelated problem.
+[96mStirling numbers[0m
+  Partitions and permutations have acquired specialized counting
+  infrastructure.
+[96mGenerating functions[0m
+  A sequence has become a polynomial.
+[96mMatrix exponentiation[0m
+  A recurrence has become linear algebra.
+[96mGaussian elimination[0m
+  Linear equations have been subjected to organizational restructuring.
+[96mXOR basis[0m
+  Linear algebra has moved into GF(2).
+[96mSprague–Grundy theorem[0m
+  An impartial game has become an integer.
+[96mFFT[0m
+  Polynomial multiplication has acquired complex numbers.
+[96mNTT[0m
+  Polynomial multiplication has acquired modular arithmetic instead.
+
+[1;93mThe modulo problem[0m
+
+C++ remainder semantics do not automatically produce a nonnegative
+mathematical residue.
+
+[96m  cpp[0m
+  long long norm(long long x, long long mod) {
+      x %= mod;
+      if (x < 0) x += mod;
+      return x;
+  }
+
+Assumes a positive modulus.
+
+The mathematical expression was correct.
+
+The programming language implemented a different convention.
+
+The participant has received Wrong Answer on test 17.
+
+[1;93mThe combinatorics problem[0m
+
+The intended answer is:
+
+  \binom{n}{k}
+
+The modulus is prime.
+
+The participant precomputes factorials and inverse factorials under
+appropriate constraints.
+
+The implementation is twelve lines.
+
+The preceding derivation occupies three pages.
+
+The algorithmic difficulty was never the computation of the binomial
+coefficient.
+
+It was discovering what was being counted.
+
+[1;93mXVII. Binary Search: The Boundary Is the Problem[0m
+
+Binary search operates over a monotonic predicate or an appropriately
+ordered search space.
+
+The central difficulty is frequently not the search.
+
+It is defining the predicate.
+
+[96m  cpp[0m
+  long long lo = 0, hi = LIMIT;
+  
+  while (lo < hi) {
+      long long mid = lo + (hi-lo)/2;
+  
+      if (ok(mid))
+          hi = mid;
+      else
+          lo = mid+1;
+  }
+
+For a false-then-true monotonic predicate, with a feasible answer in the
+search interval, this finds the first true position.
+
+The participant has implemented binary search several hundred times.
+
+The participant still spends thirty seconds determining whether the update
+should be mid or mid+1.
+
+[1;93mThe major binary search incidents[0m
+
+[96mIncident[0m
+  Description
+[96mInfinite loop[0m
+  The search interval has declined to shrink.
+[96mOff-by-one[0m
+  The answer is located immediately outside the selected jurisdiction.
+[96mInvalid upper bound[0m
+  The answer was never invited to the search.
+[96mNonmonotonic predicate[0m
+  The entire mathematical premise has collapsed.
+[96mOverflowing midpoint[0m
+  Two valid endpoints have produced an invalid intermediate value.
+[96mFloating-point termination[0m
+  The numerical representation has declined further subdivision.
+
+Binary search is one of the simplest algorithms in computer science.
+
+Binary search is one of the most repeatedly debugged algorithms in
+competitive programming.
+
+These statements are compatible.
+
+[1;93mXVIII. Offline Algorithms: Time Is a Suggestion[0m
+
+An offline algorithm processes queries with advance knowledge of the
+complete query collection.
+
+The original chronological order may not be the most computationally
+convenient order.
+
+[96mTechnique[0m
+  Description
+[96mSweep line[0m
+  Events have been sorted into a geographically meaningful schedule.
+[96mMo's algorithm[0m
+  Queries have been reorganized to minimize changes in the maintained state.
+[96mParallel binary search[0m
+  Several independent searches have negotiated shared administrative work.
+[96mRollback DSU[0m
+  Connectivity decisions have acquired reversible historical records.
+[96mSegment tree over time[0m
+  Time itself has become a segment tree.
+[96mCDQ divide-and-conquer[0m
+  Chronological dependencies have been divided into recursively manageable
+  jurisdictions.
+[96mOffline coordinate compression[0m
+  Numerical territory has been replaced by its relative ordering.
+[96mReverse processing[0m
+  The consequences are easier to understand backward.
+
+[1;93mCoordinate compression[0m
+
+[96m  cpp[0m
+  auto vals = a;
+  sort(vals.begin(), vals.end());
+  
+  vals.erase(
+      unique(vals.begin(), vals.end()),
+      vals.end()
+  );
+  
+  for (auto& x : a)
+      x = lower_bound(vals.begin(), vals.end(), x)
+          - vals.begin();
+
+Values as large as 10^18 have been replaced by small indices.
+
+Relative ordering and equality have been preserved.
+
+Numerical distances have not.
+
+The participant has compressed the coordinates.
+
+The participant subsequently subtracts two compressed indices to obtain a
+physical distance.
+
+The coordinate compression has been accused of a crime it did not commit.
+
+[1;93mXIX. Computational Geometry: Floating Point Has Entered the Courtroom[0m
+
+[96mConcept[0m
+  Description
+[96mPoint[0m
+  Two numbers with geometric responsibilities.
+[96mVector[0m
+  A displacement with algebraic ambitions.
+[96mDot product[0m
+  Two directions have been evaluated for alignment.
+[96mCross product[0m
+  Orientation has acquired an arithmetic representation.
+[96mConvex hull[0m
+  The points have been surrounded by the smallest convex administrative
+  boundary.
+[96mRotating calipers[0m
+  Geometry has acquired a monotonic traversal mechanism.
+[96mLine intersection[0m
+  Two equations have negotiated a shared location.
+[96mSegment intersection[0m
+  The shared location must belong to both participants' actual territories.
+[96mPolygon area[0m
+  A geometric region has been subjected to arithmetic accounting.
+[96mClosest pair[0m
+  Two points would like to minimize their separation.
+[96mMinkowski sum[0m
+  Geometric objects have acquired addition.
+[96mVoronoi diagram[0m
+  Territory has been allocated according to proximity.
+[96mDelaunay triangulation[0m
+  The point set has acquired a sophisticated neighborhood structure.
+[96mEpsilon[0m
+  Numerical uncertainty has been granted a tolerance.
+
+[1;93mOrientation[0m
+
+[96m  cpp[0m
+  struct Pt {
+      long long x, y;
+  };
+  
+  __int128 cross(Pt a, Pt b, Pt c) {
+      return ((__int128)b.x-a.x) *
+             ((__int128)c.y-a.y)
+           - ((__int128)b.y-a.y) *
+             ((__int128)c.x-a.x);
+  }
+
+For coordinates within suitable bounds, the sign determines the orientation
+of the three points.
+
+Positive.
+
+Negative.
+
+Zero.
+
+Three mathematically distinct cases.
+
+The participant has implemented only two.
+
+The hidden test contains collinear points.
+
+[1;93mFloating-point precision[0m
+
+The statement permits an absolute or relative error of $10^{-6}$.
+
+The participant uses double.
+
+The participant uses long double.
+
+The participant changes the epsilon.
+
+The participant changes the epsilon again.
+
+The actual problem is a degenerate geometric case.
+
+Additional decimal places have not resolved the mathematical omission.
+
+[1;93mXX. String Algorithms: Text Has Become a Data Structure[0m
+
+[96mAlgorithm[0m
+  Description
+[96mKMP[0m
+  Pattern matching has acquired historical knowledge of failed comparisons.
+[96mZ-function[0m
+  Every suffix has been asked about its relationship with the prefix.
+[96mRolling hash[0m
+  Substrings have acquired probabilistic fingerprints.
+[96mTrie[0m
+  Shared prefixes have been consolidated into organizational infrastructure.
+[96mAho–Corasick[0m
+  Several patterns have formed a cooperative search institution.
+[96mSuffix array[0m
+  Every suffix has been placed into lexicographical order.
+[96mLCP array[0m
+  Neighboring suffixes have documented their similarities.
+[96mSuffix automaton[0m
+  All substrings have been represented through a compact state machine.
+[96mSuffix tree[0m
+  The suffixes have acquired compressed hierarchical accommodation.
+[96mManacher[0m
+  Palindromes have been investigated without repeatedly rediscovering their
+  centers.
+[96mEertree[0m
+  Palindromes have acquired their own dedicated organizational structure.
+[96mDuval's algorithm[0m
+  A string has been decomposed into Lyndon words.
+[96mBooth's algorithm[0m
+  Circular arrangements have acquired a canonical starting position.
+
+[1;93mThe hashing disclaimer[0m
+
+Rolling hashes are useful competitive programming tools.
+
+They can provide efficient substring comparisons with a suitably managed
+collision probability.
+
+They are not mathematical proof that two arbitrary strings are equal.
+
+The cryptography installment has returned to remind everyone that hash
+collisions exist.
+
+The participant would prefer that they not exist during the contest.
+
+[1;93mXXI. The C++ Template: Personal Infrastructure[0m
+
+A competitive programmer's template begins as a few convenient aliases.
+
+Over several years, it acquires substantial institutional complexity.
+
+[96m  cpp[0m
+  #include <bits/stdc++.h>
+  using namespace std;
+  
+  using ll = long long;
+  using ull = unsigned long long;
+  using i128 = __int128_t;
+  using pii = pair<int,int>;
+  using pll = pair<ll,ll>;
+  
+  #define all(x) begin(x), end(x)
+  #define sz(x) int((x).size())
+  
+  constexpr ll INF = 4'000'000'000'000'000'000LL;
+  constexpr int MOD = 998244353;
+  
+  void solve() {
+      // The actual problem.
+  }
+  
+  int main() {
+      ios::sync_with_stdio(false);
+      cin.tie(nullptr);
+  
+      int t = 1;
+      cin >> t;
+  
+      while (t--) solve();
+  }
+
+This template assumes that the input begins with a test-case count.
+
+The next problem does not.
+
+The participant forgets to remove cin >> t.
+
+The entire algorithm is correct.
+
+The first integer has been misappropriated.
+
+[1;93mTemplate evolution[0m
+
+[96mComponent[0m
+  Description
+[96musing ll = long long[0m
+  The participant has become tired of typing.
+[96m#define int long long[0m
+  The type system has been subjected to emergency legislation.
+[96m__int128[0m
+  The emergency legislation was insufficient.
+[96mall(x)[0m
+  Two iterator expressions have been consolidated.
+[96mchmin[0m
+  Conditional assignment has received an official procedure.
+[96mchmax[0m
+  The complementary procedure has been established.
+[96mCustom hash[0m
+  The hash table has acquired defensive randomization.
+[96mDebug printer[0m
+  Arbitrary nested containers have become observable.
+[96mRNG[0m
+  Randomized algorithms have acquired a source of statistical uncertainty.
+[96mModular integer class[0m
+  Modular arithmetic has received its own type system.
+[96mDSU[0m
+  Connectivity infrastructure is permanently available.
+[96mFenwick tree[0m
+  Prefix aggregation infrastructure is permanently available.
+[96mSegment tree[0m
+  General interval infrastructure is permanently available.
+[96mLazy segment tree[0m
+  The interval infrastructure has acquired deferred obligations.
+[96mGeometry library[0m
+  Numerical conventions have been centralized.
+[96mFast I/O[0m
+  The operating system has been asked to reduce administrative overhead.
+
+Eventually, the template contains 800 lines.
+
+The actual solution contains eleven.
+
+The compiler has received the entire organization.
+
+[1;93mXXII. The Standard Template Library: Outsourced Algorithmic Labor[0m
+
+[96mFacility[0m
+  Description
+[96mvector[0m
+  An array that has negotiated dynamic accommodation.
+[96marray[0m
+  An array that has declined dynamic accommodation.
+[96mdeque[0m
+  Both ends have acquired insertion responsibilities.
+[96mqueue[0m
+  Participants are processed in arrival order.
+[96mstack[0m
+  The most recent participant receives immediate attention.
+[96mpriority_queue[0m
+  The most important participant receives immediate attention.
+[96mset[0m
+  Ordered uniqueness has acquired logarithmic administration.
+[96mmultiset[0m
+  Ordered uniqueness has been reconsidered.
+[96mmap[0m
+  Keys and values have been placed into an ordered relationship.
+[96munordered_map[0m
+  Ordering has been exchanged for average-case performance.
+[96mbitset[0m
+  Boolean operations have been consolidated into machine-word
+  infrastructure.
+[96msort[0m
+  The population has been reorganized.
+[96mstable_sort[0m
+  Equal participants retain their previous relative hierarchy.
+[96mlower_bound[0m
+  Locate the first participant who is not smaller than the requested value.
+[96mupper_bound[0m
+  Locate the first participant who is strictly larger.
+[96mnth_element[0m
+  One participant has been assigned its correct rank without fully
+  organizing everybody else.
+[96maccumulate[0m
+  A sequence has been reduced through repeated accumulation.
+[96miota[0m
+  Consecutive numerical identities have been distributed.
+[96munique[0m
+  Adjacent duplicates have been consolidated, but the container has not
+  physically shrunk.
+[96merase[0m
+  The container has finally removed the unwanted participants.
+
+[1;93mThe multiset incident[0m
+
+[96m  cpp[0m
+  ms.erase(x);
+
+Removes all elements equivalent to x.
+
+[96m  cpp[0m
+  auto it = ms.find(x);
+  if (it != ms.end())
+      ms.erase(it);
+
+Removes one matching element.
+
+The programmer intended one.
+
+The standard library performed exactly what was requested.
+
+The hidden test contained duplicates.
+
+[1;93mThe accumulate incident[0m
+
+[96m  cpp[0m
+  long long s = accumulate(a.begin(), a.end(), 0);
+
+The initial value is an int.
+
+The accumulation type follows that initial value.
+
+[96m  cpp[0m
+  long long s = accumulate(a.begin(), a.end(), 0LL);
+
+The institution has corrected its arithmetic jurisdiction.
+
+The difference is two letters.
+
+The rating consequences may be considerably larger.
+
+[1;93mXXIII. GNU Extensions: Portability Has Been Temporarily Suspended[0m
+
+[96mFacility[0m
+  Description
+[96mbits/stdc++.h[0m
+  Include nearly the entire available standard-library institution.
+[96m__int128[0m
+  Ordinary integer accommodation was insufficient.
+[96m__builtin_popcount[0m
+  Count set bits with compiler assistance.
+[96m__builtin_clz[0m
+  Investigate leading zeros, subject to input requirements.
+[96m__builtin_ctz[0m
+  Investigate trailing zeros, subject to input requirements.
+[96mPBDS[0m
+  The standard library's ordered containers have acquired rank-related
+  ambitions.
+[96mgp_hash_table[0m
+  Hash-table implementation preferences have escaped the standard library.
+[96m#pragma GCC optimize[0m
+  The participant has requested additional compiler involvement.
+[96m#pragma GCC target[0m
+  The participant has made assumptions about the judge's processor.
+
+These facilities are useful where supported.
+
+They are not universally portable C++.
+
+The participant compiles locally with GCC.
+
+The judge uses a different compiler configuration.
+
+The implementation has acquired international compatibility concerns.
+
+[1;93mThe ordered set[0m
+
+[96m  cpp[0m
+  #include <ext/pb_ds/assoc_container.hpp>
+  #include <ext/pb_ds/tree_policy.hpp>
+  
+  using namespace __gnu_pbds;
+  
+  using ordered_set = tree<
+      int,
+      null_type,
+      less<int>,
+      rb_tree_tag,
+      tree_order_statistics_node_update
+  >;
+
+The structure provides order statistics over distinct keys.
+
+order_of_key(x) counts keys strictly smaller than x.
+
+find_by_order(k) retrieves the zero-indexed element of rank k, or the end
+iterator if the rank is invalid.
+
+The ordinary set has received an administrative promotion.
+
+Duplicate handling still requires an appropriate representation.
+
+Replacing less<int> with less_equal<int> does not create a properly ordered
+multiset.
+
+The comparator must satisfy its ordering requirements.
+
+The template found on the internet has omitted this discussion.
+
+[1;93mXXIV. Optimization: The Algorithm Has Requested Hardware Assistance[0m
+
+[96mTechnique[0m
+  Description
+[96mFast I/O[0m
+  Reduce communication overhead with the input infrastructure.
+[96mContiguous storage[0m
+  The cache would prefer that related information live together.
+[96mCoordinate compression[0m
+  Reduce the administrative territory.
+[96mPreallocation[0m
+  Memory allocation has been scheduled in advance.
+[96mRolling arrays[0m
+  Historical states have been removed from active accommodation.
+[96mBitset optimization[0m
+  Several Boolean operations have been consolidated into machine-word
+  operations.
+[96mLoop unrolling[0m
+  The compiler or programmer has reduced loop-control overhead.
+[96mSIMD[0m
+  Multiple data elements have received simultaneous computational attention.
+[96mCustom allocator[0m
+  The memory-management department has been replaced with a specialized
+  institution.
+[96mMemory pool[0m
+  Objects have been granted accommodation in a shared preallocated region.
+[96mSmall-to-large merging[0m
+  Smaller organizations join larger organizations to reduce repeated
+  relocation.
+[96mCache-friendly layout[0m
+  The algorithm has acknowledged the physical architecture of the machine.
+
+[1;93mThe optimization hierarchy[0m
+
+First, improve the algorithm.
+
+Then, improve the data representation.
+
+Then, improve the implementation.
+
+Then, measure.
+
+The participant has instead added:
+
+[96m  cpp[0m
+  #pragma GCC optimize("O3")
+
+The algorithm remains quadratic.
+
+The compiler has not discovered a new mathematical theorem.
+
+[1;93mThe cache problem[0m
+
+Two implementations have identical asymptotic complexity.
+
+One traverses contiguous memory.
+
+The other follows several layers of pointers.
+
+One passes.
+
+The other receives TLE.
+
+Big-O notation has not lied.
+
+Big-O notation was not asked to model the complete machine.
+
+[1;93mXXV. Integer Overflow: Mathematics Meets a Fixed-Width Institution[0m
+
+[96mType[0m
+  Description
+[96mint[0m
+  Usually sufficient until suddenly not.
+[96mlong long[0m
+  Usually sufficient for contest arithmetic until multiplication becomes
+  ambitious.
+[96munsigned long long[0m
+  Modular arithmetic modulo a power of two has acquired language-level
+  support.
+[96m__int128[0m
+  The arithmetic department has requested additional territory.
+[96mArbitrary precision[0m
+  The territory can grow, subject to memory and computational costs.
+[96mdouble[0m
+  Numerical magnitude has been exchanged for finite precision.
+[96mlong double[0m
+  Additional precision may be available, depending on the platform.
+
+[1;93mThe multiplication incident[0m
+
+[96m  cpp[0m
+  int a = 1000000000;
+  int b = 1000000000;
+  
+  long long c = a * b;
+
+The multiplication occurs using the operand types.
+
+Assigning the result to a larger type does not retroactively enlarge the
+multiplication.
+
+[96m  cpp[0m
+  long long c = 1LL * a * b;
+
+The arithmetic now takes place in the intended larger type.
+
+The destination variable was not the problem.
+
+The expression had already exceeded its jurisdiction.
+
+[1;93mThe infinity incident[0m
+
+[96m  cpp[0m
+  const long long INF = LLONG_MAX;
+
+The participant subsequently computes:
+
+INF + weight
+
+The sentinel has been treated as an ordinary finite distance.
+
+Signed overflow in C++ has undefined behavior.
+
+The mathematical concept of infinity has not been implemented merely by
+selecting the largest integer.
+
+[1;93mXXVI. Undefined Behavior: The Language Has Declined Responsibility[0m
+
+[96mIncident[0m
+  Description
+[96mOut-of-bounds access[0m
+  The array has been asked about territory it does not own.
+[96mSigned overflow[0m
+  Arithmetic has exceeded the language's defined signed range.
+[96mInvalid iterator[0m
+  A historical container position has been mistaken for a current one.
+[96mUse after free[0m
+  An object has been consulted after its accommodation was relinquished.
+[96mUninitialized scalar read[0m
+  The variable has been asked for information that was never properly
+  established.
+[96mInvalid shift[0m
+  The bitwise operation has exceeded its defined jurisdiction.
+[96mNull dereference[0m
+  The absence of an object has been treated as an object.
+[96mInvalid comparator[0m
+  Sorting has been given contradictory organizational instructions.
+[96mExcessive recursion[0m
+  The call stack has exhausted its accommodation.
+
+[1;93mThe comparator incident[0m
+
+[96m  cpp[0m
+  sort(a.begin(), a.end(), [](int x, int y) {
+      return x <= y;
+  });
+
+The comparator claims that an element precedes itself.
+
+The required strict ordering properties have been violated.
+
+The sort algorithm has received contradictory instructions.
+
+[96m  cpp[0m
+  sort(a.begin(), a.end(), [](int x, int y) {
+      return x < y;
+  });
+
+The institution has restored mathematical consistency.
+
+[1;93mLocal versus judge[0m
+
+The program works locally.
+
+The program fails on the judge.
+
+The participant changes optimization flags.
+
+The program now fails locally.
+
+The participant adds a debug print.
+
+The program works again.
+
+The compiler installment has been summoned for questioning.
+
+[1;93mXXVII. Stress Testing: Manufacture Evidence Against Yourself[0m
+
+A stress test compares an optimized solution against a trusted reference
+implementation on generated inputs.
+
+The reference implementation may be computationally inefficient.
+
+Its purpose is correctness on sufficiently small instances.
+
+The optimized implementation has been placed under independent
+investigation.
+
+[1;93mA minimal stress-testing loop[0m
+
+[96m  cpp[0m
+  for (int tc = 1; ; ++tc) {
+      auto input = gen();
+  
+      auto expected = brute(input);
+      auto actual = fast(input);
+  
+      if (expected != actual) {
+          cerr << "Mismatch at " << tc << '\n';
+          dump(input);
+          break;
+      }
+  }
+
+This assumes that the outputs can be compared directly.
+
+For problems with multiple valid answers, a suitable validator may be
+necessary instead.
+
+[1;93mThe major testing departments[0m
+
+[96mComponent[0m
+  Description
+[96mGenerator[0m
+  Manufacture plausible circumstances.
+[96mBrute force[0m
+  Solve the circumstances through computationally expensive honesty.
+[96mOptimized solution[0m
+  Solve the circumstances through mathematical sophistication.
+[96mComparator[0m
+  Determine whether the institutions agree.
+[96mValidator[0m
+  Determine whether the generated input is actually legal.
+[96mChecker[0m
+  Determine whether the produced answer satisfies the specification.
+[96mSeed[0m
+  Preserve the historical circumstances of the disagreement.
+[96mMinimizer[0m
+  Reduce the disagreement to a smaller and more comprehensible example.
+
+The optimized solution fails on a seven-element array.
+
+The participant has implemented a sophisticated data structure for 200,000
+elements.
+
+The data structure cannot correctly process seven.
+
+This is useful information.
+
+[1;93mThe brute-force problem[0m
+
+The optimized solution and the brute-force solution disagree.
+
+The participant investigates the optimized solution for twenty minutes.
+
+The brute-force solution is wrong.
+
+Independent verification has itself acquired verification requirements.
+
+[1;93mXXVIII. Test Case Design: The Author Knows What You Forgot[0m
+
+[96mTest category[0m
+  Purpose
+[96mMinimum input[0m
+  Determine whether the solution handles the smallest legal instance.
+[96mMaximum input[0m
+  Determine whether the solution respects computational limits.
+[96mAll equal[0m
+  Investigate duplicate handling.
+[96mStrictly increasing[0m
+  Investigate directional assumptions.
+[96mStrictly decreasing[0m
+  Investigate complementary directional assumptions.
+[96mAlternating values[0m
+  Investigate local-pattern assumptions.
+[96mExtreme values[0m
+  Investigate arithmetic limits.
+[96mEmpty legal structure[0m
+  Investigate initialization and identity elements.
+[96mSingle-element structure[0m
+  Investigate base cases.
+[96mPath-shaped tree[0m
+  Investigate recursion depth and worst-case tree structure.
+[96mStar-shaped tree[0m
+  Investigate high-degree vertices.
+[96mBalanced tree[0m
+  Investigate hierarchical assumptions.
+[96mDisconnected graph[0m
+  Investigate component handling, where permitted.
+[96mRepeated updates[0m
+  Investigate state maintenance.
+[96mMultiple test cases[0m
+  Investigate whether global state has been properly reset.
+[96mRandom small input[0m
+  Investigate correctness through differential testing.
+[96mAdversarial structured input[0m
+  Investigate assumptions that ordinary random inputs rarely challenge.
+
+[1;93mThe multiple-test-case incident[0m
+
+The first test case passes.
+
+The second test case fails.
+
+The participant has correctly implemented the algorithm.
+
+The global vector contains historical information from a previous
+civilization.
+
+The reset procedure was incomplete.
+
+[1;93mThe maximum-depth incident[0m
+
+The recursive DFS works on every randomly generated tree.
+
+The judge supplies a path containing 200,000 vertices.
+
+The mathematical recursion is valid.
+
+The physical call stack has declined the required accommodation.
+
+[1;93mXXIX. Interactive Problems: Networking, but Algorithmic[0m
+
+An interactive problem requires communication between the participant's
+program and an interactor.
+
+The interactor possesses information that the participant must discover or
+use through a specified query interface.
+
+[96mConcept[0m
+  Description
+[96mQuery[0m
+  Request an authorized piece of information.
+[96mResponse[0m
+  The interactor has answered the question.
+[96mQuery limit[0m
+  Information acquisition has been placed under a budget.
+[96mFinal answer[0m
+  The participant has concluded the investigation.
+[96mFlush[0m
+  The outgoing message must actually leave the program.
+[96mInteractor[0m
+  A program with privileged knowledge and strict communication requirements.
+[96mLocal interactor[0m
+  A development approximation of the privileged institution.
+[96mAdaptive interactor[0m
+  The institution may respond according to the permitted evolving
+  interaction model.
+
+[1;93mThe flush incident[0m
+
+[96m  cpp[0m
+  cout << "? " << x << endl;
+  cin >> response;
+
+The query has been emitted and flushed.
+
+Alternatively, an explicit flush can be used when required.
+
+The participant replaces endl with '\n' because endl is slower.
+
+The stream remains buffered.
+
+The interactor waits for the query.
+
+The participant waits for the response.
+
+The protocols installment has discovered a deadlock.
+
+[1;93mThe information-theoretic problem[0m
+
+The participant must identify an unknown value using a limited number of
+queries.
+
+Each response supplies information.
+
+The query strategy must reduce uncertainty efficiently.
+
+The cryptography installment has acquired a recreational application.
+
+[1;93mXXX. Constructive Algorithms: The Answer Exists. Find One.[0m
+
+A constructive problem asks the participant to produce an object satisfying
+specified conditions.
+
+The object may not be unique.
+
+The participant does not necessarily need to find an optimal object.
+
+[96mTechnique[0m
+  Description
+[96mInvariant[0m
+  A property that survives the construction's operations.
+[96mInduction[0m
+  Construct the larger object using the smaller object's established
+  existence.
+[96mPairing[0m
+  Participants have been placed into mathematically convenient partnerships.
+[96mParity[0m
+  Oddness and evenness have acquired structural responsibilities.
+[96mPermutation construction[0m
+  Every integer has been assigned an appropriate position.
+[96mGraph construction[0m
+  Edges have been distributed to satisfy a collection of obligations.
+[96mReverse construction[0m
+  Build the object in the direction that makes the constraints easier.
+[96mExtremal construction[0m
+  Arrange the participants at mathematically convenient boundaries.
+
+[1;93mThe constructive experience[0m
+
+The participant attempts to optimize an objective.
+
+The statement requests any valid arrangement.
+
+The participant has solved a more difficult problem than necessary.
+
+The participant has not solved it successfully.
+
+The editorial constructs the answer by reversing a subarray.
+
+The word "any" was present throughout the proceedings.
+
+[1;93mXXXI. Game Theory: Alice and Bob Require Different Hobbies[0m
+
+[96mConcept[0m
+  Description
+[96mWinning state[0m
+  At least one move transfers the problem to a losing state.
+[96mLosing state[0m
+  Every legal move transfers the problem to a winning state, under the usual
+  finite normal-play assumptions.
+[96mNim[0m
+  Several piles have acquired an XOR-based collective identity.
+[96mGrundy number[0m
+  An impartial game position has been assigned an equivalent nimber.
+[96mMex[0m
+  The smallest excluded nonnegative integer has acquired game-theoretic
+  authority.
+[96mMinimax[0m
+  Every participant assumes the other participant is maximally inconvenient.
+[96mAlpha-beta pruning[0m
+  Some branches have been declared incapable of affecting the final
+  decision.
+[96mRetrograde analysis[0m
+  The end of the game has been investigated before the beginning.
+
+[1;93mThe parity game[0m
+
+Alice moves first.
+
+Bob moves second.
+
+Both play optimally.
+
+The answer depends entirely on whether N is odd.
+
+The participant has implemented recursive minimax.
+
+The problem has been solved by the least significant bit.
+
+[1;93mThe Grundy-number experience[0m
+
+The game appears to involve a complicated collection of independent
+positions.
+
+Each position has a Grundy number.
+
+The combined normal-play impartial game is evaluated through XOR.
+
+The entire strategic institution has become an integer.
+
+Alice and Bob have been replaced by linear algebra's less formal cousin.
+
+[1;93mXXXII. Heuristic Contests: Accepted Is No Longer Sufficient[0m
+
+In a conventional contest, a submission is typically evaluated against
+correctness requirements.
+
+In a heuristic contest, valid solutions may receive different scores
+according to their quality.
+
+The participant must negotiate between solution quality and computational
+budget.
+
+[96mTechnique[0m
+  Description
+[96mHill climbing[0m
+  Make improvements until the surrounding neighborhood declines further
+  progress.
+[96mSimulated annealing[0m
+  Occasionally accept deterioration to escape an inconvenient local optimum.
+[96mBeam search[0m
+  Retain a limited population of promising partial futures.
+[96mGenetic algorithm[0m
+  Candidate solutions have acquired reproductive infrastructure.
+[96mRandom restart[0m
+  The current civilization has been abandoned in favor of another attempt.
+[96mLocal search[0m
+  Modify the current arrangement through nearby alternatives.
+[96mLarge neighborhood search[0m
+  A substantial portion of the arrangement has been reopened for
+  negotiation.
+[96mIncremental evaluation[0m
+  Recalculate only the consequences of the proposed modification.
+[96mParameter tuning[0m
+  The algorithm has acquired its own optimization problem.
+
+[1;93mThe score[0m
+
+The solution is valid.
+
+The score is 83,417.
+
+Another participant has a score of 96,205.
+
+The participant changes a constant from 0.97 to 0.985.
+
+The score improves.
+
+The participant does not fully understand why.
+
+The algorithm has become an experimental science.
+
+[1;93mThe annealing schedule[0m
+
+Temperature begins relatively high.
+
+Temperature decreases.
+
+The probability of accepting a worse move generally decreases accordingly.
+
+The optimizer has gradually become less tolerant of inconvenience.
+
+The programmer has also gradually become less tolerant of inconvenience.
+
+[1;93mXXXIII. The Judge: An Institution Without Explanatory Obligations[0m
+
+[96mVerdict[0m
+  Translation
+[96mAccepted[0m
+  Your submission satisfied the current evaluation requirements.
+[96mWrong Answer[0m
+  No.
+[96mTime Limit Exceeded[0m
+  Your computational ambitions exceeded the available time.
+[96mMemory Limit Exceeded[0m
+  Your data structures exceeded their allocated territory.
+[96mRuntime Error[0m
+  The program encountered an operational incident.
+[96mCompilation Error[0m
+  The proceedings did not begin.
+[96mPresentation Error[0m
+  The output was administratively unacceptable under the applicable checker.
+[96mOutput Limit Exceeded[0m
+  The program has become excessively communicative.
+[96mIdleness Limit Exceeded[0m
+  The program has declined meaningful participation.
+[96mJudgement Failed[0m
+  The institution has encountered its own operational incident.
+[96mPartial Score[0m
+  Some jurisdictions have approved the submission.
+[96mSkipped[0m
+  The submission has not received an ordinary complete evaluation.
+[96mIn Queue[0m
+  Your uncertainty has been placed into a data structure.
+[96mRunning[0m
+  Your uncertainty is being processed.
+
+[1;93mWrong Answer on test 2[0m
+
+The sample passes.
+
+The first hidden test passes.
+
+The second hidden test does not.
+
+The participant knows that the program is incorrect.
+
+The participant does not know why.
+
+The judge has supplied an integer identifying the disagreement.
+
+The integer is not a counterexample.
+
+[1;93mWrong Answer on test 47[0m
+
+The program has passed forty-six tests.
+
+The participant has become increasingly optimistic.
+
+The forty-seventh test has invalidated the optimism.
+
+Passing many tests is not proof of correctness.
+
+The judge has provided a practical demonstration.
+
+[1;93mTime Limit Exceeded on the final test[0m
+
+The algorithm appears to be almost sufficient.
+
+The participant removes a logarithmic factor.
+
+The participant replaces a map with a vector.
+
+The participant optimizes input processing.
+
+The participant removes unnecessary allocations.
+
+The program passes.
+
+The final test has performed an unpaid code review.
+
+[1;93mXXXIV. Pretests, System Tests, and Hacking[0m
+
+Some contest formats initially evaluate submissions using a smaller test
+collection before performing a more complete evaluation.
+
+Other participants may also be able to submit valid counterexamples through
+the contest's authorized hacking mechanism.
+
+[96mConcept[0m
+  Description
+[96mPretests[0m
+  Preliminary administrative approval.
+[96mSystem tests[0m
+  The complete institution has arrived.
+[96mSuccessful hack[0m
+  Another participant has supplied a valid counterexample.
+[96mUnsuccessful hack[0m
+  The proposed counterexample has failed to establish the intended
+  disagreement.
+[96mOpen hacking[0m
+  The contest has entered an authorized collective testing phase.
+[96mFinal verdict[0m
+  Preliminary optimism has been subjected to complete evaluation.
+
+[1;93mPretests passed[0m
+
+The participant receives a favorable preliminary result.
+
+The participant moves on.
+
+The contest ends.
+
+The system tests begin.
+
+The participant's solution fails.
+
+The distinction between preliminary and final approval has acquired rating
+consequences.
+
+[1;93mThe adversarial test case[0m
+
+A participant examines an eligible contest submission.
+
+They notice that the algorithm assumes all values are distinct.
+
+The statement permits duplicates.
+
+A legal input demonstrates the discrepancy.
+
+The contest has rewarded specification reading.
+
+The original participant has received a concise lesson in input-domain
+analysis.
+
+[1;93mXXXV. Editorials: The Problem Was Apparently Trivial[0m
+
+An editorial explains an intended solution after the contest.
+
+The explanation is generally organized around a successful line of
+reasoning.
+
+It does not necessarily document every unsuccessful approach considered by
+the author or participants.
+
+[96mEditorial phrase[0m
+  Translation
+[96mClearly[0m
+  A mathematical step has been delegated to the reader.
+[96mObviously[0m
+  The author has spent more time with this problem than you have.
+[96mIt is easy to see[0m
+  The observation is easy to see after seeing it.
+[96mWe can prove[0m
+  The proof is located somewhere nearby, hopefully.
+[96mThe following lemma[0m
+  The actual difficulty has acquired a formal title.
+[96mConsider the optimal solution[0m
+  We will now investigate an object whose structure is not yet known.
+[96mWithout loss of generality[0m
+  A symmetry or transformation has been granted mathematical authorization.
+[96mBy a standard argument[0m
+  Prior educational obligations have been invoked.
+[96mApply a segment tree[0m
+  The data structure has been introduced without specifying the node state.
+[96mThe implementation is straightforward[0m
+  The implementation is not the author's present responsibility.
+[96mDetails are left to the reader[0m
+  The institution has transferred the remaining work.
+
+[1;93mThe observation[0m
+
+During the contest, the participant considered:
+
+  - Dynamic programming.
+  - Greedy algorithms.
+  - Graph transformations.
+  - A segment tree.
+  - A persistent segment tree.
+  - A mathematical expression involving GCD.
+
+The editorial begins:
+
+  Observe that the answer is always either zero or one.
+
+The participant has constructed an entire computational institution to
+distinguish two integers.
+
+[1;93mThe proof reconstruction[0m
+
+The editorial is elegant.
+
+The derivation is linear.
+
+Every observation follows naturally from the preceding observation.
+
+The participant's actual thought process involved fourteen abandoned
+approaches and a drawing of a graph that turned out not to be relevant.
+
+The editorial describes the successful path.
+
+The search process has been omitted.
+
+[1;93mXXXVI. Upsolving: Education After the Administrative Consequences[0m
+
+Upsolving is the process of solving contest problems after the contest has
+ended.
+
+The rating consequences have already been determined.
+
+The educational opportunity remains available.
+
+[96mStage[0m
+  Description
+[96mIndependent retry[0m
+  Revisit the problem without the original time pressure.
+[96mSmall hint[0m
+  Acquire one additional observation.
+[96mEditorial reading[0m
+  Investigate the intended mathematical structure.
+[96mProof reconstruction[0m
+  Establish why the solution actually works.
+[96mImplementation[0m
+  Convert the mathematical structure into executable behavior.
+[96mDebugging[0m
+  Resolve disagreements between the mathematics and the program.
+[96mAccepted[0m
+  The original computational requirement has finally been satisfied.
+[96mReview[0m
+  Identify what made the problem difficult in the first place.
+
+[1;93mThe important distinction[0m
+
+Reading an editorial can make a solution understandable.
+
+Reconstructing the solution independently makes the reasoning more reusable.
+
+Implementing the solution tests whether the understanding extends to the
+operational details.
+
+The participant has read the editorial.
+
+The participant has understood the editorial.
+
+The participant closes the editorial.
+
+The participant cannot reproduce the recurrence.
+
+Understanding and retrieval are related but distinct capabilities.
+
+[1;93mXXXVII. Training: The Algorithmic Curriculum Has No Natural Endpoint[0m
+
+[96mTraining method[0m
+  Description
+[96mTopic practice[0m
+  Investigate a particular algorithmic family repeatedly.
+[96mMixed practice[0m
+  Identify the algorithm without being told which department is responsible.
+[96mVirtual contest[0m
+  Recreate a previous contest under its approximate time constraints.
+[96mUpsolving[0m
+  Resolve unfinished educational obligations.
+[96mImplementation practice[0m
+  Convert theoretical knowledge into reliable executable infrastructure.
+[96mProof practice[0m
+  Reduce dependence on optimistic algorithm selection.
+[96mStress testing[0m
+  Improve the ability to identify implementation discrepancies.
+[96mError log[0m
+  Historical mistakes have acquired searchable documentation.
+[96mLibrary maintenance[0m
+  Reusable implementations have acquired long-term engineering
+  responsibilities.
+[96mRest[0m
+  The participant has acknowledged that the biological execution environment
+  has resource limits.
+
+[1;93mTopic tags[0m
+
+The participant opens a problem tagged dp.
+
+The participant solves it using dynamic programming.
+
+The participant opens an untagged problem.
+
+The participant does not recognize that it requires dynamic programming.
+
+Knowing an algorithm and recognizing when to apply it are separate skills.
+
+The topic tag has performed part of the reasoning.
+
+[1;93mDifficulty selection[0m
+
+Problems that are too easy provide limited new information.
+
+Problems that are far beyond the participant's current prerequisites may
+provide limited independent progress.
+
+Problems at an appropriate challenge level allow existing knowledge to
+interact with new observations.
+
+The participant does not need to spend six consecutive hours on every
+difficult problem to establish that it is difficult.
+
+The training process is supposed to produce learning, not merely elapsed
+time.
+
+[1;93mXXXVIII. The Competitive Programming Notebook[0m
+
+An experienced contestant may maintain a library of reusable algorithms and
+mathematical results.
+
+[96mNotebook section[0m
+  Description
+[96mNumber theory[0m
+  Integers have acquired reusable administrative procedures.
+[96mGraph algorithms[0m
+  Connectivity has acquired reusable administrative procedures.
+[96mData structures[0m
+  Information has acquired reusable administrative procedures.
+[96mGeometry[0m
+  Coordinates have acquired reusable administrative procedures.
+[96mStrings[0m
+  Text has acquired reusable administrative procedures.
+[96mPolynomial algorithms[0m
+  Coefficients have acquired reusable administrative procedures.
+[96mOptimization[0m
+  Recurrences have acquired reusable administrative procedures.
+[96mMiscellaneous[0m
+  The author has declined to establish another category.
+
+[1;93mThe library problem[0m
+
+A segment tree implementation has been tested extensively.
+
+The participant copies it into a new solution.
+
+The original implementation uses half-open intervals.
+
+The new solution uses closed intervals.
+
+The segment tree is correct.
+
+The integration is not.
+
+A reliable library reduces implementation work.
+
+It does not eliminate interface obligations.
+
+[1;93mThe genuinely useful documentation[0m
+
+For every reusable structure, document:
+
+  - Indexing conventions.
+  - Interval conventions.
+  - Identity elements.
+  - Algebraic requirements.
+  - Complexity.
+  - Memory usage.
+  - Input restrictions.
+  - Known limitations.
+
+The participant has documented the name of the structure.
+
+The remaining information is stored in a previous version of their brain.
+
+The brain is not a version-controlled repository.
+
+[1;93mXXXIX. Build Systems: The Contestant Has Become an Engineer[0m
+
+Most competitive programming submissions consist of one source file.
+
+The contestant's local environment may nevertheless acquire considerably
+more infrastructure.
+
+[96mTool[0m
+  Description
+[96mGCC[0m
+  Compile the submission according to familiar competitive programming
+  conventions.
+[96mClang[0m
+  Compile the submission and occasionally provide a more informative
+  diagnosis.
+[96mMake[0m
+  A source file has acquired a dependency graph.
+[96mCMake[0m
+  The dependency graph has acquired a generation procedure.
+[96mNinja[0m
+  The generated dependency graph would like to execute efficiently.
+[96mBazel[0m
+  The contestant has established reproducible organizational infrastructure
+  for a single translation unit.
+[96mBuck2[0m
+  The contestant's competitive programming repository has acquired
+  enterprise-scale build ambitions.
+[96mccache[0m
+  Previously completed compilation work would prefer not to be repeated.
+[96mGDB[0m
+  The executable has been summoned for questioning.
+[96mLLDB[0m
+  The executable has been summoned through LLVM infrastructure.
+[96mAddressSanitizer[0m
+  Memory-access incidents have acquired detailed documentation.
+[96mUndefinedBehaviorSanitizer[0m
+  The program's disagreements with the language specification have become
+  observable.
+[96mperf[0m
+  The processor has submitted a performance report.
+[96mCompetitive Companion[0m
+  Problem metadata has been transferred automatically into the development
+  environment.
+[96mOnline judge tools[0m
+  Submission and testing workflows have acquired command-line
+  infrastructure.
+
+[1;93mThe Bazel competitive programming repository[0m
+
+The participant has:
+
+  - Hermetic toolchain configuration.
+  - Reusable algorithm libraries.
+  - Explicit build targets.
+  - Sanitized debug configurations.
+  - Optimized release configurations.
+  - Automated stress-testing targets.
+  - Cached compilation artifacts.
+  - Reproducible execution environments.
+
+The current problem asks whether an integer is divisible by three.
+
+The infrastructure is not strictly necessary.
+
+The infrastructure is magnificent.
+
+[1;93mA useful local debug build[0m
+
+[96m  bash[0m
+  g++ -std=c++20 -O1 -g \
+      -Wall -Wextra -Wshadow \
+      -fsanitize=address,undefined \
+      -fno-omit-frame-pointer \
+      main.cpp -o main
+
+Sanitizers can identify many implementation errors during local testing.
+
+They do not establish mathematical correctness.
+
+They also introduce runtime and memory overhead.
+
+The debug build and the submission build have different responsibilities.
+
+The contestant has discovered software engineering.
+
+[1;93mXL. Linux: The Competitive Programmer's Natural Habitat[0m
+
+[96mTool[0m
+  Description
+[96mg++[0m
+  Convert mathematical intentions into executable consequences.
+[96mtime[0m
+  Determine how long the consequences require.
+[96mdiff[0m
+  Investigate disagreements between output files.
+[96mcmp[0m
+  Investigate disagreements at the byte level.
+[96mtimeout[0m
+  Establish an external deadline for local execution.
+[96mulimit[0m
+  The shell has acquired resource-governance responsibilities.
+[96mgdb[0m
+  Inspect the consequences of an implementation incident.
+[96mvalgrind[0m
+  Memory behavior has been placed under detailed investigation.
+[96mperf stat[0m
+  The processor has been asked for quantitative evidence.
+[96mtaskset[0m
+  The process has been assigned particular computational territory.
+[96mtee[0m
+  Output has been granted multiple destinations.
+[96mmktemp[0m
+  Temporary test artifacts have acquired appropriate accommodation.
+[96mgit[0m
+  Historical versions of the implementation have been preserved.
+
+[1;93mThe local test[0m
+
+[96m  bash[0m
+  ./main < input.txt > actual.txt
+  diff -u expected.txt actual.txt
+
+The program has produced an output.
+
+The expected output has been supplied.
+
+The comparison reveals a discrepancy.
+
+The debugging process can now proceed using evidence.
+
+[1;93mThe Arch Linux contestant[0m
+
+The contestant uses a customized window manager.
+
+The editor is configured through several hundred lines of configuration.
+
+The terminal uses a carefully selected font.
+
+The shell provides specialized aliases for compiling, testing, and
+submitting solutions.
+
+The repository contains an advanced build system.
+
+The contestant spends forty minutes configuring a status bar.
+
+The contest begins.
+
+The contestant forgets to initialize the answer variable.
+
+The operating system was not the limiting factor.
+
+[1;93mXLI. Programming Languages in Competitive Programming[0m
+
+[96mLanguage[0m
+  Description
+[96mC++[0m
+  The traditional compromise between performance, expressiveness, and
+  historical complexity.
+[96mPython[0m
+  Implement the observation immediately, then negotiate with the time limit.
+[96mPyPy[0m
+  Python has acquired a different execution strategy.
+[96mJava[0m
+  The program has acquired substantial object-oriented infrastructure and a
+  capable runtime.
+[96mKotlin[0m
+  Java's ecosystem has acquired more concise syntax and additional
+  performance considerations.
+[96mRust[0m
+  The implementation must satisfy the borrow checker before satisfying the
+  judge.
+[96mGo[0m
+  Concurrency infrastructure has arrived at a predominantly single-threaded
+  competition.
+[96mC[0m
+  The contestant has accepted direct responsibility for nearly everything.
+[96mC#[0m
+  A sophisticated runtime has entered the contest.
+[96mHaskell[0m
+  The problem has been expressed through mathematical abstractions and
+  evaluation-strategy considerations.
+[96mOCaml[0m
+  Functional programming has acquired efficient compiled implementation
+  options.
+[96mJavaScript[0m
+  The numerical representation requires immediate consideration.
+[96mJulia[0m
+  Numerical programming has entered a contest with startup-time constraints.
+[96mAssembly[0m
+  The contestant has mistaken the compiler's responsibilities for a
+  recreational challenge.
+
+[1;93mPython versus C++[0m
+
+The Python solution contains eight lines.
+
+The C++ solution contains thirty.
+
+Both implement the same algorithm.
+
+Their performance depends on the workload and implementation.
+
+The Python contestant submits first.
+
+The C++ contestant may have more room within the execution budget.
+
+Neither language automatically provides the missing mathematical
+observation.
+
+[1;93mThe Rust contestant[0m
+
+The segment tree owns its storage.
+
+The query method borrows the segment tree.
+
+The update method mutably borrows the segment tree.
+
+The recursive implementation attempts several overlapping mutable borrows.
+
+The borrow checker has identified an ownership disagreement.
+
+The contestant restructures the implementation.
+
+The code compiles.
+
+The code receives Wrong Answer.
+
+Memory safety has fulfilled its responsibilities.
+
+Algorithmic correctness remains a separate department.
+
+[1;93mXLII. The Leaderboard: Distributed Emotional Telemetry[0m
+
+[96mStatistic[0m
+  Description
+[96mRank[0m
+  Relative performance within the current competition.
+[96mScore[0m
+  The contest's numerical evaluation of completed work.
+[96mPenalty[0m
+  Time and unsuccessful submissions have acquired administrative
+  consequences.
+[96mSolve count[0m
+  The number of participants who have satisfied a particular problem's
+  requirements.
+[96mFirst solve[0m
+  Somebody has completed the problem before most participants have finished
+  reading it.
+[96mRating delta[0m
+  The contest has produced a change in the participant's public numerical
+  classification.
+[96mRating predictor[0m
+  The participant's uncertainty has acquired an unofficial numerical
+  estimate.
+[96mFriends standings[0m
+  The comparison population has been made personally relevant.
+[96mPerformance rating[0m
+  The contest result has been translated into an estimated rating-level
+  performance.
+
+[1;93mThe solve-count problem[0m
+
+Problem D has 1,200 solves.
+
+Problem C has 800 solves.
+
+The participant continues attempting C because C appears before D.
+
+The leaderboard has provided evidence.
+
+The participant has respected alphabetical order instead.
+
+[1;93mThe rating predictor[0m
+
+The predictor estimates +117.
+
+The participant refreshes.
+
++104.
+
+The participant refreshes.
+
++109.
+
+The participant has not submitted anything during this period.
+
+Other participants are still competing.
+
+The rating predictor is observing a changing system.
+
+The participant has turned it into a real-time spectator sport.
+
+[1;93mXLIII. Contest Strategy: Scheduling Your Own Computation[0m
+
+A contest has a finite duration.
+
+The participant has multiple potential problems.
+
+Each problem has an uncertain completion time and a possible score.
+
+Contest strategy is itself an online optimization problem.
+
+[96mDecision[0m
+  Description
+[96mRead another problem[0m
+  Investigate an alternative allocation of remaining time.
+[96mContinue the current approach[0m
+  Preserve existing intellectual investment.
+[96mAbandon the current approach[0m
+  Acknowledge that the investment may not produce the intended result.
+[96mSubmit a partial solution[0m
+  Obtain available credit where the format permits it.
+[96mStress test[0m
+  Exchange some remaining time for increased correctness confidence.
+[96mRe-read the statement[0m
+  Verify that the current institution is solving the correct problem.
+[96mReview arithmetic[0m
+  Investigate numerical-domain discrepancies.
+[96mReview constraints[0m
+  Verify that the algorithm belongs within the computational budget.
+
+[1;93mSunk-cost fallacy[0m
+
+The participant has spent forty minutes developing an approach.
+
+The approach appears increasingly unlikely to work.
+
+The participant continues because forty minutes have already been spent.
+
+The forty minutes are not recoverable.
+
+The remaining contest time is still available.
+
+The optimization problem concerns future expected benefit, not historical
+expenditure.
+
+The contestant knows dynamic programming.
+
+The contestant has failed to discard an unproductive state.
+
+[1;93mThe last five minutes[0m
+
+A nearly complete solution remains.
+
+Another problem is unread.
+
+A previous submission has an uncertain verdict.
+
+The participant must allocate the remaining time.
+
+There is no universally correct decision.
+
+The appropriate choice depends on the contest format, available partial
+credit, confidence, and remaining work.
+
+The strategy department has discovered uncertainty.
+
+[1;93mXLIV. The Psychological Architecture of a Contest[0m
+
+[96mStage[0m
+  Description
+[96mRegistration[0m
+  Optimism.
+[96mFive minutes before start[0m
+  Anticipation.
+[96mProblem A accepted[0m
+  Administrative reassurance.
+[96mProblem B rejected[0m
+  Unexpected administrative disagreement.
+[96mProblem B accepted[0m
+  Restored confidence.
+[96mProblem C observation[0m
+  The mathematics department has become cooperative.
+[96mProblem D investigation[0m
+  The mathematics department has become less cooperative.
+[96mFirst TLE[0m
+  The hardware department has expressed concerns.
+[96mFinal submission[0m
+  The remaining uncertainty has been transferred to the judge.
+[96mContest end[0m
+  Computational authority has been relinquished.
+[96mSystem testing[0m
+  Historical decisions have been subjected to further review.
+[96mRating update[0m
+  The institution has issued its numerical assessment.
+[96mEditorial[0m
+  The institution has finally explained itself.
+
+A bad contest does not erase previously acquired knowledge.
+
+A good contest does not establish mastery of every algorithmic topic.
+
+Competitive programming performance varies with problem selection,
+preparation, execution, time management, and ordinary human variability.
+
+The rating is a statistic.
+
+It is not a personal identity.
+
+The username color is nevertheless a very effective user-interface design.
+
+[1;93mXLV. Competitive Programming Versus Software Engineering[0m
+
+[96mCompetitive programming[0m
+  Software engineering
+[96mInput is guaranteed to satisfy the constraints.[0m
+  Input may have been supplied by somebody who has not read the constraints.
+[96mThe program usually runs once.[0m
+  The program may operate continuously for years.
+[96mA single source file is often sufficient.[0m
+  The repository has organizational history.
+[96mShort identifiers are common.[0m
+  Future maintainers would like contextual information.
+[96mGlobal arrays are convenient.[0m
+  Shared mutable state has acquired architectural consequences.
+[96mThe judge provides a verdict.[0m
+  Users provide bug reports.
+[96mPerformance limits are explicitly stated.[0m
+  Performance requirements may emerge after deployment.
+[96mCorrectness is evaluated on supplied tests.[0m
+  Correctness includes operational, security, and maintenance concerns.
+[96mThe specification is relatively fixed.[0m
+  The specification may change during implementation.
+[96mThe problem ends after acceptance.[0m
+  Acceptance is frequently the beginning of maintenance.
+
+Competitive programming develops useful skills in algorithmic reasoning,
+mathematical modeling, implementation, and debugging.
+
+Software engineering additionally requires skills involving maintainability,
+interfaces, collaboration, deployment, security, and long-term operation.
+
+Neither discipline completely subsumes the other.
+
+The contestant has implemented a segment tree in nine minutes.
+
+The contestant has not necessarily designed a reliable distributed service.
+
+The software engineer has designed a reliable distributed service.
+
+The software engineer may not immediately recognize a divide-and-conquer DP
+optimization.
+
+Different computational institutions have different responsibilities.
+
+[1;93mXLVI. The Olympiad-to-Research Pipeline[0m
+
+Advanced competitive programming frequently introduces ideas that also
+appear in mathematical research and systems engineering.
+
+[96mContest technique[0m
+  Broader relationship
+[96mFFT and NTT[0m
+  Signal processing, polynomial arithmetic, cryptography.
+[96mNetwork flow[0m
+  Operations research, scheduling, resource allocation.
+[96mMatching[0m
+  Assignment problems and combinatorial optimization.
+[96mConvex hull optimization[0m
+  Computational geometry and optimization.
+[96mPersistent data structures[0m
+  Versioned information systems and functional programming.
+[96mRandomized algorithms[0m
+  Probabilistic analysis and efficient computation.
+[96mDynamic programming[0m
+  Control theory, planning, inference, optimization.
+[96mMatrix exponentiation[0m
+  Linear dynamical systems and recurrence evaluation.
+[96mLinear programming[0m
+  Optimization and mathematical modeling.
+[96mGraph algorithms[0m
+  Networking, dependency management, distributed systems.
+[96mComplexity theory[0m
+  Formal limits of computational efficiency.
+[96mDifferential testing[0m
+  Compiler testing and software verification.
+
+The contest provides a simplified computational environment.
+
+The underlying mathematics is frequently useful beyond that environment.
+
+The cows have accidentally provided an introduction to operations research.
+
+Farmer John has become an interdisciplinary educator.
+
+[1;93mXLVII. The Fundamental Laws of Competitive Programming[0m
+
+First law: Read the constraints.
+
+Second law: Read the statement.
+
+Third law: Read the part of the statement you assumed was unimportant.
+
+Fourth law: The sample tests are examples, not a correctness proof.
+
+Fifth law: A correct algorithm and a correct implementation are separate
+achievements.
+
+Sixth law: A fast implementation of an incorrect algorithm remains
+incorrect.
+
+Seventh law: An optimized quadratic algorithm remains quadratic.
+
+Eighth law: A greedy algorithm requires a reason to be greedy.
+
+Ninth law: Dynamic programming requires a sufficient state, not necessarily
+a large one.
+
+Tenth law: Every recurrence has base cases.
+
+Eleventh law: Every array has boundaries.
+
+Twelfth law: Every integer type has boundaries.
+
+Thirteenth law: Assigning an overflowing expression to a larger type does
+not repair the expression.
+
+Fourteenth law: Infinity is not the largest representable integer.
+
+Fifteenth law: Modular arithmetic and C++ remainder semantics are not
+identical conventions.
+
+Sixteenth law: Binary search requires an appropriate monotonic structure.
+
+Seventeenth law: The binary search interval must actually shrink.
+
+Eighteenth law: A tree containing N vertices may have depth N−1.
+
+Nineteenth law: The recursion limit is a physical resource constraint, not a
+mathematical theorem.
+
+Twentieth law: Coordinate compression preserves ordering, not distance.
+
+Twenty-first law: A hash collision remains possible even when inconvenient.
+
+Twenty-second law: A comparator must satisfy its ordering requirements.
+
+Twenty-third law: A multiset can contain multiple equivalent elements.
+
+Twenty-fourth law: Global variables remember previous test cases.
+
+Twenty-fifth law: The standard library performs the requested operation, not
+the intended operation.
+
+Twenty-sixth law: The compiler is not responsible for discovering the
+intended algorithm.
+
+Twenty-seventh law: Undefined behavior is not a performance optimization.
+
+Twenty-eighth law: The fastest debugging technique is frequently a small
+counterexample.
+
+Twenty-ninth law: The brute-force solution must also be correct.
+
+Thirtieth law: Random testing and adversarial testing investigate different
+parts of the input domain.
+
+Thirty-first law: A successful stress test increases confidence but does not
+constitute a universal proof.
+
+Thirty-second law: A library implementation is only as useful as your
+understanding of its interface.
+
+Thirty-third law: Half-open and closed intervals are different
+administrative jurisdictions.
+
+Thirty-fourth law: Zero is a valid number unless explicitly excluded.
+
+Thirty-fifth law: Negative values exist unless explicitly excluded.
+
+Thirty-sixth law: Duplicate values exist unless explicitly excluded.
+
+Thirty-seventh law: The word "distinct" is consequential.
+
+Thirty-eighth law: The word "exactly" is consequential.
+
+Thirty-ninth law: The word "any" may eliminate an entire optimization
+problem.
+
+Fortieth law: The editorial's first observation may contain most of the
+intellectual difficulty.
+
+Forty-first law: Understanding a solution after reading it is not equivalent
+to discovering it independently.
+
+Forty-second law: Upsolving converts an unsuccessful contest problem into
+educational material.
+
+Forty-third law: Problem letters are not formal prerequisites.
+
+Forty-fourth law: The solve count is evidence, not an obligation.
+
+Forty-fifth law: Time already spent on an approach does not make that
+approach more promising.
+
+Forty-sixth law: The rating predictor is not the final rating calculation.
+
+Forty-seventh law: A rating measures something useful, but it does not
+measure everything.
+
+Forty-eighth law: A difficult problem remains difficult regardless of how
+short its editorial implementation is.
+
+Forty-ninth law: There is always another algorithm.
+
+Fiftieth law: Somewhere, somebody has solved your extremely complicated
+problem using a parity observation.
+
+
+
+Humanity has developed an extraordinary collection of computational
+techniques.
+
+We can maintain connectivity under changing conditions.
+
+We can query historical versions of data structures.
+
+We can optimize recurrences using geometric properties.
+
+We can multiply enormous polynomials in near-linear time.
+
+We can compute maximum flows through complicated networks.
+
+We can answer path queries on dynamically changing trees.
+
+We can count combinatorial objects without explicitly constructing them.
+
+We can transform seemingly unrelated problems into equivalent mathematical
+representations.
+
+We have developed sophisticated compilers.
+
+We have high-performance standard libraries.
+
+We have randomized testing infrastructure.
+
+We have sanitizers, profilers, debuggers, reproducible build systems, and
+decades of published algorithmic research.
+
+And somewhere, a USACO Platinum contestant is participating in a Codeforces
+round.
+
+Their editor is configured.
+
+Their terminal is customized.
+
+Their C++ template contains several advanced data structures.
+
+Their library has been verified against Library Checker.
+
+Their build system is hermetic.
+
+Their stress-testing infrastructure is operational.
+
+They have implemented persistent segment trees.
+
+They understand heavy-light decomposition.
+
+They have studied number-theoretic transforms.
+
+They have solved problems involving convex hull optimization, offline
+dynamic connectivity, and sophisticated tree DP.
+
+They open Problem A.
+
+The statement asks whether a positive integer is even.
+
+They submit.
+
+[96m  text[0m
+  Wrong Answer on test 2.
+
+They inspect the code.
+
+[96m  cpp[0m
+  if (n & 1 == 0)
+
+Operator precedence.
+
+The entirety of modern computer science has been summoned.
+
+The parentheses were not.
+
+Algorithm. Correct.
+
+Complexity. Optimal.
+
+Implementation. Questionable.
+
+Rating. Pending.

@@ -1,0 +1,716 @@
+[1;93mProtocols, but Passive-Aggressive[0m
+2026-12-03 [networking, protocols, humor]
+
+An unnecessarily disrespectful compendium of computers attempting to
+communicate.
+
+Computers are extraordinarily capable machines. They can perform billions of
+calculations per second, simulate physical phenomena, and communicate across
+continents in milliseconds.
+
+Unfortunately, before two computers can communicate, they must agree on how
+to communicate.
+
+This has resulted in approximately half a century of RFCs, several layers of
+abstraction, and an entire profession dedicated to determining why two
+machines cannot see each other.
+
+[1;93mI. The OSI Model: Seven Layers of Blame[0m
+
+[96mLayer[0m
+  Description
+[96m7 — Application[0m
+  The user's problem.
+[96m6 — Presentation[0m
+  Your bytes are formatted incorrectly.
+[96m5 — Session[0m
+  Are we still talking?
+[96m4 — Transport[0m
+  Did you get that?
+[96m3 — Network[0m
+  Where are you?
+[96m2 — Data Link[0m
+  Who are you?
+[96m1 — Physical[0m
+  Wire.
+
+The OSI model is particularly useful because it provides seven distinct
+departments to which responsibility can be delegated.
+
+There is also Layer 8: the user.
+
+And Layer 9: management.
+
+Neither is adequately documented.
+
+[1;93mII. Transport: Commitment Issues[0m
+
+[96mProtocol[0m
+  Description
+[96mTCP[0m
+  Did you get that? Did you get that? Did you get that?
+[96mUDP[0m
+  Sent. Not my problem.
+[96mQUIC[0m
+  UDP has attended therapy and developed a sense of responsibility.
+[96mSCTP[0m
+  TCP, but we have several conversations going simultaneously.
+[96mMPTCP[0m
+  TCP, but we have abandonment issues and require multiple network
+  connections.
+[96mICMP[0m
+  Network infrastructure expressing its dissatisfaction.
+[96mRTP[0m
+  Here's your audio. Whether it arrives on time is between you and the
+  universe.
+[96mRTCP[0m
+  A performance review for RTP.
+
+[1;93mThe TCP three-way handshake[0m
+
+[96m  text[0m
+  Client  -> Server  SYN
+  Client <-  Server  SYN-ACK
+  Client  -> Server  ACK
+
+Congratulations. Two computers have successfully established that they
+exist.
+
+They may now begin discussing the actual problem.
+
+[1;93mUDP[0m
+
+[96m  text[0m
+  Client: Here.
+  Server:
+  Client: Excellent.
+
+UDP is particularly attractive for real-time gaming because information that
+arrives too late is frequently less useful than information that never
+arrives at all.
+
+Your packet has been lost. Your character has teleported. The protocol has
+fulfilled its contractual obligations.
+
+[1;93mIII. Addressing: Where Do You Live?[0m
+
+[96mProtocol[0m
+  Description
+[96mIPv4[0m
+  Four numbers. We ran out.
+[96mIPv6[0m
+  We will never run out again, and you will never memorize your address
+  again.
+[96mARP[0m
+  WHO HAS THIS IP ADDRESS?
+[96mNDP[0m
+  ARP, but IPv6 has developed a committee.
+[96mDHCP[0m
+  You live here now.
+[96mDHCPv6[0m
+  You live here now, unless you've already figured it out yourself.
+[96mSLAAC[0m
+  Find your own accommodation.
+[96mNAT[0m
+  An entire household pretending to be one person.
+[96mCGNAT[0m
+  An entire neighborhood pretending to be one person.
+[96mSTUN[0m
+  What do I look like from outside?
+[96mTURN[0m
+  Fine. I'll carry your packets myself.
+[96mICE[0m
+  We have assembled several possible ways of talking. Surely one of them
+  works.
+
+IPv4 provides $2^{32} = 4{,}294{,}967{,}296$ addresses.
+
+Humanity responded to exhausting this address space by developing IPv6, an
+extraordinarily elegant solution.
+
+Humanity then spent decades developing increasingly elaborate methods of
+avoiding using it.
+
+[1;93mIV. Routing: International Relations, but Packets[0m
+
+[96mProtocol[0m
+  Description
+[96mBGP[0m
+  Trust me, I know where the internet is.
+[96mOSPF[0m
+  I have constructed a map of the neighborhood.
+[96mIS-IS[0m
+  OSPF's cousin who works at an internet service provider.
+[96mRIP[0m
+  That destination is only fourteen routers away. We are still optimistic.
+[96mEIGRP[0m
+  Routing, but Cisco has entered the conversation.
+[96mMPLS[0m
+  Put a sticker on the packet and stop asking questions.
+[96mVRRP[0m
+  If I disappear, pretend to be me.
+[96mHSRP[0m
+  If I disappear, pretend to be me. Cisco edition.
+[96mSTP[0m
+  We have detected a loop. One of these cables must be emotionally
+  disconnected.
+[96mRSTP[0m
+  STP, but we have somewhere to be.
+
+The internet is fundamentally a collection of independently operated
+networks exchanging reachability information.
+
+BGP facilitates this arrangement through a sophisticated system of route
+advertisements, policies, and trust.
+
+The word *trust* is doing considerable work here.
+
+[1;93mV. DNS: I Know a Guy[0m
+
+[96mProtocol or mechanism[0m
+  Description
+[96mDNS[0m
+  I know a guy.
+[96mRecursive DNS[0m
+  I'll ask a guy who knows a guy.
+[96mAuthoritative DNS[0m
+  I am the guy.
+[96mDNSSEC[0m
+  The guy has provided identification.
+[96mDoH[0m
+  I asked the guy over HTTPS.
+[96mDoT[0m
+  I asked the guy over TLS.
+[96mmDNS[0m
+  DOES ANYONE IN THIS ROOM KNOW THE GUY?
+[96mLLMNR[0m
+  Does anyone know the guy? DNS isn't answering.
+[96mDynamic DNS[0m
+  The guy keeps moving.
+
+[1;93mDNS record types[0m
+
+[96mRecord[0m
+  Description
+[96mA[0m
+  He lives here.
+[96mAAAA[0m
+  He lives here, but the address is enormous.
+[96mCNAME[0m
+  He goes by another name.
+[96mMX[0m
+  Send his mail here.
+[96mTXT[0m
+  He has left a note.
+[96mPTR[0m
+  Who lives here?
+[96mNS[0m
+  Ask his landlord.
+[96mSOA[0m
+  Administrative paperwork.
+[96mSRV[0m
+  He's available at this particular establishment.
+[96mCAA[0m
+  Only these people may issue his certificates.
+[96mTTL[0m
+  Forget what I told you after this many seconds.
+
+DNS is a distributed hierarchical naming system that underpins nearly every
+modern internet service.
+
+It is also, statistically speaking, the first thing a systems administrator
+should suspect.
+
+It's always DNS.
+
+Except when it isn't.
+
+Then it's probably still DNS.
+
+[1;93mVI. HTTP: A Conversation with Customer Service[0m
+
+[96mProtocol[0m
+  Description
+[96mHTTP/1.0[0m
+  One request. One response. Goodbye.
+[96mHTTP/1.1[0m
+  We can remain on the phone.
+[96mHTTP/2[0m
+  We can discuss multiple problems simultaneously.
+[96mHTTP/3[0m
+  We have moved the conversation to QUIC because TCP was holding up the
+  queue.
+[96mHTTPS[0m
+  Customer service, but nobody else gets to read the conversation.
+[96mWebSocket[0m
+  What if we never hung up?
+[96mSSE[0m
+  What if I kept talking and you just listened?
+[96mWebTransport[0m
+  Web communication, but we would like more control over the transportation
+  arrangements.
+[96mREST[0m
+  HTTP has developed an architectural philosophy.
+[96mSOAP[0m
+  XML has developed an enterprise sales department.
+[96mGraphQL[0m
+  Please provide precisely what I asked for, in precisely this shape.
+[96mgRPC[0m
+  Remote procedure calls wearing a protobuf suit.
+
+[1;93mHTTP status codes, translated[0m
+
+[96mCode[0m
+  Actual meaning
+[96m100 Continue[0m
+  Go on.
+[96m101 Switching Protocols[0m
+  We are having a different conversation now.
+[96m200 OK[0m
+  Fine.
+[96m201 Created[0m
+  I made the thing.
+[96m202 Accepted[0m
+  I'll get around to it.
+[96m204 No Content[0m
+  Done. Nothing further to discuss.
+[96m301 Moved Permanently[0m
+  I moved. Update your contacts.
+[96m302 Found[0m
+  I'm somewhere else right now.
+[96m304 Not Modified[0m
+  You already have it. Stop asking.
+[96m400 Bad Request[0m
+  What are you talking about?
+[96m401 Unauthorized[0m
+  Who are you?
+[96m403 Forbidden[0m
+  I know who you are. No.
+[96m404 Not Found[0m
+  What thing?
+[96m405 Method Not Allowed[0m
+  Not like that.
+[96m408 Request Timeout[0m
+  You took too long.
+[96m409 Conflict[0m
+  We have a disagreement.
+[96m410 Gone[0m
+  It existed. It doesn't anymore. Move on.
+[96m413 Content Too Large[0m
+  Absolutely not.
+[96m418 I'm a Teapot[0m
+  The server has resigned from conventional computing.
+[96m422 Unprocessable Content[0m
+  Grammatically correct. Conceptually upsetting.
+[96m429 Too Many Requests[0m
+  Stop.
+[96m451 Unavailable For Legal Reasons[0m
+  The lawyers have entered the chat.
+[96m500 Internal Server Error[0m
+  Something has happened. We will not elaborate.
+[96m501 Not Implemented[0m
+  We haven't written that part yet.
+[96m502 Bad Gateway[0m
+  The other guy said something incomprehensible.
+[96m503 Service Unavailable[0m
+  Not now.
+[96m504 Gateway Timeout[0m
+  The other guy isn't answering.
+[96m505 HTTP Version Not Supported[0m
+  We are not having this conversation in that dialect.
+
+The entire modern web can be reduced to a client asking for something and a
+server responding with a three-digit expression of its emotional state.
+
+[1;93mVII. Cryptography: Trust Issues, Formalized[0m
+
+[96mProtocol or mechanism[0m
+  Description
+[96mSSL[0m
+  Encryption from a previous geological era.
+[96mTLS[0m
+  We would like this conversation to remain private.
+[96mTLS 1.3[0m
+  We would like this conversation to remain private without spending all
+  afternoon establishing that fact.
+[96mSSH[0m
+  A remote computer has granted you a terminal and a tremendous amount of
+  responsibility.
+[96mTelnet[0m
+  SSH, but everyone can read your password.
+[96mIPsec[0m
+  Encryption, but the network administrators must attend several meetings
+  first.
+[96mWireGuard[0m
+  What if a VPN configuration file was actually readable?
+[96mOpenVPN[0m
+  What if a VPN configuration file was an entire academic discipline?
+[96mKerberos[0m
+  You need a ticket to obtain a ticket.
+[96mOAuth 2.0[0m
+  I authorize this application to do something on my behalf.
+[96mOpenID Connect[0m
+  OAuth, but now we can establish who I actually am.
+[96mSAML[0m
+  Corporate authentication, sponsored by XML.
+[96mJWT[0m
+  Here are my credentials in a format that developers keep mistaking for
+  encryption.
+[96mmTLS[0m
+  Show me your identification. I'll show you mine.
+[96mCertificate Authority[0m
+  A third party has confirmed that you are probably who you claim to be.
+
+Modern cryptography is largely the science of establishing trust between
+entities that have no reason to trust each other.
+
+Enterprise authentication is the science of making the user enter the same
+password into four different browser windows.
+
+[1;93mVIII. Email: Distributed Bureaucracy[0m
+
+[96mProtocol or mechanism[0m
+  Description
+[96mSMTP[0m
+  Please deliver this letter.
+[96mPOP3[0m
+  Give me my letters. I may take them with me.
+[96mIMAP[0m
+  My letters live here. I would like to look at them.
+[96mMIME[0m
+  We have discovered attachments.
+[96mSPF[0m
+  These servers are authorized to send my mail.
+[96mDKIM[0m
+  I signed the letter.
+[96mDMARC[0m
+  If the signature and sender don't satisfy my policy, here's what to do.
+[96mSTARTTLS[0m
+  This conversation is becoming private, assuming everyone cooperates.
+[96mExchange ActiveSync[0m
+  Email, calendars, contacts, and your employer's administrative ambitions.
+
+Email is an incredible technological achievement.
+
+A message can traverse multiple independent networks, cross international
+borders, undergo cryptographic verification, and arrive in your spam folder
+within seconds.
+
+[1;93mIX. File Transfer: Bytes Have Places to Be[0m
+
+[96mProtocol[0m
+  Description
+[96mFTP[0m
+  One connection for discussing files. Another for actually transferring
+  them.
+[96mFTPS[0m
+  FTP, but someone remembered encryption.
+[96mSFTP[0m
+  SSH, but we are moving files. Not FTP. Please stop confusing them.
+[96mSCP[0m
+  Copy, but the destination is over there.
+[96mTFTP[0m
+  FTP without the emotional baggage or most of the features.
+[96mSMB[0m
+  Your files live on another computer, and Windows has opinions about it.
+[96mNFS[0m
+  Your files live on another computer, but Unix would prefer you didn't
+  notice.
+[96mWebDAV[0m
+  HTTP has become a filesystem. This will have consequences.
+[96mrsync[0m
+  I refuse to transfer bytes you already possess.
+[96mBitTorrent[0m
+  Everyone has a little bit of the thing. Let's cooperate.
+[96mIPFS[0m
+  I don't care where the thing lives. Here is what the thing hashes to.
+
+The fastest file transfer is the one that doesn't happen.
+
+This is the fundamental philosophy of rsync, caching, deduplication, and
+employees who have discovered that their attachment exceeds the email size
+limit.
+
+[1;93mX. Wi-Fi: Wire, but Unreliable[0m
+
+[96mStandard or mechanism[0m
+  Description
+[96m802.11b[0m
+  Wireless networking has been invented. Please be patient.
+[96m802.11g[0m
+  Wireless networking, but faster.
+[96m802.11n[0m
+  What if we had more antennas?
+[96m802.11ac[0m
+  What if we had wider channels and more antennas?
+[96m802.11ax[0m
+  What if the devices could share the available airtime more intelligently?
+[96m802.11be[0m
+  What if the devices used multiple links and the router cost as much as a
+  computer?
+[96mCSMA/CA[0m
+  Is anyone talking? No? Excellent. Oh, someone else had the same idea.
+[96mWPA2[0m
+  We have agreed not to let everyone read the wireless traffic.
+[96mWPA3[0m
+  We have improved the agreement.
+[96mWPS[0m
+  Security, but the marketing department wanted a button.
+[96m802.1X[0m
+  Please provide your credentials before using the network.
+[96mCaptive portal[0m
+  You are connected to the internet. This statement is administratively
+  premature.
+
+Wi-Fi is a sophisticated system for transmitting information using
+electromagnetic waves.
+
+Its performance is determined by signal strength, channel utilization,
+interference, antenna design, and whether someone has closed a door.
+
+Ethernet: Have you considered wire?
+
+[1;93mXI. Bluetooth: A Standards Committee with Attachment Issues[0m
+
+Bluetooth is not one protocol.
+
+Bluetooth is an ecosystem of protocols, profiles, codecs, transports,
+discovery mechanisms, and devices that insist they are connected while
+refusing to do anything useful.
+
+[96mProtocol or profile[0m
+  Description
+[96mBluetooth Classic[0m
+  Wireless connectivity, established through several formal introductions.
+[96mBLE[0m
+  Bluetooth, but the battery has filed a complaint.
+[96mSDP[0m
+  What exactly are you capable of doing?
+[96mL2CAP[0m
+  Several conversations wearing the same Bluetooth connection.
+[96mRFCOMM[0m
+  Serial. But the wire has been removed.
+[96mATT[0m
+  Your attributes are showing.
+[96mGATT[0m
+  Your attributes have been organized into a hierarchy.
+[96mGAP[0m
+  How do we meet?
+[96mA2DP[0m
+  I would like to listen to music.
+[96mAVRCP[0m
+  I would like to pause the music without touching the source device.
+[96mHFP[0m
+  You have enabled your microphone. Your audio quality has been placed on
+  administrative leave.
+[96mHSP[0m
+  HFP's considerably less ambitious predecessor.
+[96mSCO[0m
+  Audio has been granted a recurring appointment.
+[96meSCO[0m
+  Audio has been granted a recurring appointment with some allowance for
+  mistakes.
+[96mHID[0m
+  Your keyboard is now wireless. Please remember to charge it.
+[96mHOGP[0m
+  Your keyboard is now wireless, but the battery has been consulted.
+[96mPAN[0m
+  What if Bluetooth was also a network adapter?
+[96mLE Audio[0m
+  We have decided that wireless audio could be architected better.
+[96mAuracast[0m
+  What if Bluetooth audio was a radio station?
+
+[1;93mBluetooth audio codecs[0m
+
+[96mCodec[0m
+  Description
+[96mSBC[0m
+  The baseline. It works. Usually.
+[96mAAC[0m
+  Your phone has opinions about psychoacoustics.
+[96maptX[0m
+  Bluetooth audio has acquired a trademark.
+[96maptX HD[0m
+  The trademark has acquired additional bits.
+[96maptX Adaptive[0m
+  The trademark adapts to its surroundings.
+[96mLDAC[0m
+  We would like more bitrate, provided the radio environment cooperates.
+[96mLC3[0m
+  We have become considerably more efficient about this.
+[96mCVSD[0m
+  Telephone audio from the depths of history.
+[96mmSBC[0m
+  Telephone audio, but the consonants have been partially restored.
+
+[1;93mA practical Bluetooth debugging session[0m
+
+  1. Pair the device.
+  2. Confirm the device is connected.
+  3. Discover that connected does not mean operational.
+  4. Inspect its advertised UUIDs.
+  5. Query its SDP records.
+  6. Capture the HCI traffic.
+  7. Verify the HFP negotiation.
+  8. Confirm the eSCO connection.
+  9. Discover that the operating system has independently decided not to use
+  the microphone.
+  10. Purchase an adapter.
+
+The Bluetooth specification can tell you what two devices are capable of
+doing.
+
+It cannot necessarily persuade them to do it.
+
+[1;93mXII. Real-Time Communication: Time Is a Feature[0m
+
+[96mProtocol[0m
+  Description
+[96mSIP[0m
+  Would you like to have a conversation?
+[96mSDP — Session Description Protocol[0m
+  Here are the terms of the conversation. Not to be confused with Bluetooth
+  SDP, because acronyms are apparently scarce.
+[96mRTP[0m
+  Here is the conversation.
+[96mSRTP[0m
+  Here is the conversation, privately.
+[96mRTCP[0m
+  Here is a statistical analysis of the conversation.
+[96mRTSP[0m
+  I would like to control the stream.
+[96mWebRTC[0m
+  We have combined several networking standards so that two browsers can
+  talk to each other.
+[96mHLS[0m
+  Here is a playlist containing small pieces of the video.
+[96mMPEG-DASH[0m
+  Here are several versions of those pieces. Choose according to your
+  circumstances.
+[96mRTMP[0m
+  The livestreaming industry refuses to let me retire.
+
+A real-time communications stack is an elaborate engineering effort to make
+a conversation feel as though two people are in the same room.
+
+It is defeated by someone joining the call with their speakers on.
+
+[1;93mXIII. Distributed Systems: Agreement Is Expensive[0m
+
+[96mProtocol or mechanism[0m
+  Description
+[96mRaft[0m
+  We have elected someone to make decisions.
+[96mPaxos[0m
+  We have developed a mathematically rigorous method of disagreeing about
+  decisions.
+[96mTwo-phase commit[0m
+  Is everyone ready? Everyone? Excellent. Commit.
+[96mGossip[0m
+  I heard something. Tell the others.
+[96mMQTT[0m
+  Subscribe to this topic and stop asking me directly.
+[96mAMQP[0m
+  Your messages have entered a professionally managed queue.
+[96mKafka[0m
+  Your messages have become permanent historical records, subject to
+  retention policy.
+[96mRedis Pub/Sub[0m
+  I said something. You should have been listening.
+[96mNTP[0m
+  What time is it, really?
+[96mPTP[0m
+  What time is it, *really really?*
+
+Distributed systems engineers have discovered that the following are
+surprisingly difficult:
+
+  - Knowing whether another computer is alive.
+  - Knowing whether another computer received a message.
+  - Knowing whether two computers agree.
+  - Knowing what time it is.
+
+These are also the fundamental problems of organizing a group project.
+
+[1;93mXIV. Monitoring: Is It Broken Yet?[0m
+
+[96mProtocol or mechanism[0m
+  Description
+[96mSNMP[0m
+  Please provide your operational statistics.
+[96mSNMPv3[0m
+  Please provide your operational statistics securely this time.
+[96mSyslog[0m
+  Something happened. I have written it down.
+[96mNetFlow[0m
+  I have been keeping track of who talks to whom.
+[96mIPFIX[0m
+  NetFlow has acquired an international standard.
+[96mLLDP[0m
+  Hello, neighbor. Here is my business card.
+[96mCDP[0m
+  Hello, neighbor. Here is my Cisco business card.
+[96mICMP Echo[0m
+  Are you alive?
+[96mTraceroute[0m
+  Which intermediary is responsible for my suffering?
+[96mPrometheus exposition format[0m
+  Here are my numbers. Please scrape them.
+[96mOpenTelemetry[0m
+  We would like all our observability data to agree on something.
+
+A monitoring system is a sophisticated infrastructure for detecting failures
+before users report them.
+
+Its primary purpose is occasionally to inform you that the monitoring system
+itself has failed.
+
+[1;93mXV. The Fundamental Laws of Networking[0m
+
+First law: Connected does not imply communicating.
+
+Second law: Communicating does not imply communicating correctly.
+
+Third law: The packet will arrive eventually, unless it doesn't.
+
+Fourth law: Every sufficiently complicated networking problem is initially
+blamed on DNS.
+
+Fifth law: Every protocol designed to replace TCP will eventually rediscover
+why TCP has so many features.
+
+Sixth law: The number of abstractions between two devices is inversely
+proportional to your ability to determine why they aren't communicating.
+
+Seventh law: A successful ping proves that you can successfully ping
+something.
+
+Eighth law: The existence of an RFC does not guarantee that anyone has read
+it.
+
+Ninth law: The operating system reserves the right to disregard your
+perfectly valid hardware configuration.
+
+Tenth law: Every wireless networking problem can be made considerably less
+interesting by introducing a wire.
+
+Eleventh law: The documentation will describe what should happen. Wireshark
+will describe what did happen.
+
+Twelfth law: Given enough encapsulation, every protocol can become a payload
+for another protocol.
+
+
+
+Humanity has developed systems capable of reliably exchanging information
+across oceans, through satellites, between billions of independently
+operated devices, with cryptographically authenticated identities and
+sophisticated congestion control.
+
+And yet, somewhere, an engineer is staring at a terminal displaying:
+
+[96m  text[0m
+  Connection refused
+
+Wire. Negotiated.

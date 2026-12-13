@@ -1,5 +1,5 @@
 # Cables, but Mean
-2026-11-28  [hardware, cables, humor]
+2026-12-01  [hardware, cables, humor]
 
 *An unnecessarily disrespectful compendium of physical connectivity.*
 

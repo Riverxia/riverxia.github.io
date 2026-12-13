@@ -1,0 +1,267 @@
+[1;93mPlugs, but Geopolitical[0m
+2026-12-02 [hardware, power, humor]
+
+An unnecessarily disrespectful analysis of international electrical
+infrastructure.
+
+Humanity has agreed on the fundamental laws of electromagnetism, established
+international telecommunications networks, and constructed a global economy.
+
+We have not agreed on what shape a wall socket should be.
+
+[1;93mI. The United Nations of Electrical Connectivity[0m
+
+[96mPlug[0m
+  Description
+[96mType A — North America, Japan[0m
+  Two flat sticks that fall out.
+[96mType B — North America[0m
+  Two flat sticks and a commitment to grounding.
+[96mType C — Europlug[0m
+  Two sticks that fall out, but European.
+[96mType D — India[0m
+  Three round sticks arranged according to historical circumstances.
+[96mType E — France[0m
+  Schuko, but the wall has a stick too.
+[96mType F — Germany[0m
+  Two sticks, but Germany has concerns about grounding.
+[96mType G — United Kingdom[0m
+  A power connector with the structural integrity of a military bunker.
+[96mType H — Israel[0m
+  Three sticks. Proprietary geometry: national edition.
+[96mType I — Australia, China[0m
+  Two sticks disappointed in each other, plus an optional third.
+[96mType J — Switzerland[0m
+  Switzerland has decided to remain neutral on compatibility.
+[96mType K — Denmark[0m
+  The socket is smiling. You are not.
+[96mType L — Italy[0m
+  Three sticks in a straight line. Geometry has peaked.
+[96mType M — South Africa[0m
+  Type D: CHONK edition.
+[96mType N — Brazil[0m
+  Switzerland, but not quite.
+[96mType O — Thailand[0m
+  We looked at the existing fourteen types and decided we needed another.
+
+Fifteen standardized plug types.
+
+The word *standardized* is doing considerable work here.
+
+[1;93mII. The British Approach[0m
+
+The British plug contains:
+
+  - A fuse.
+  - Insulated live and neutral pin sections.
+  - A long earth pin.
+  - A mechanism for opening socket shutters.
+  - A substantial plastic enclosure.
+  - The approximate footprint of a small studio apartment.
+
+It is an exceptionally well-engineered electrical connector.
+
+It is also a LEGO brick designed by an electrical engineer, should you
+encounter one barefoot.
+
+Type G: What if a power connector had its own building regulations?
+
+[1;93mIII. Continental Europe: A Compatibility Negotiation[0m
+
+Europe has largely agreed on two round pins.
+
+Everything else remains subject to negotiation.
+
+[96mConnector[0m
+  Diplomatic position
+[96mEuroplug[0m
+  Two sticks that fall out.
+[96mSchuko[0m
+  We require grounding on the sides.
+[96mFrench Type E[0m
+  We require grounding through a pin in the socket.
+[96mCEE 7/7[0m
+  France and Germany have reached a diplomatic agreement.
+[96mSwiss Type J[0m
+  We appreciate the agreement but will not be participating fully.
+[96mItalian Type L[0m
+  We prefer our grounding in the middle.
+[96mDanish Type K[0m
+  :)
+
+The CEE 7/7 hybrid plug is arguably one of the most successful diplomatic
+achievements in electrical connector history.
+
+France and Germany agreed to put both grounding arrangements on the same
+plug.
+
+The rest of the continent continued doing its own thing.
+
+[1;93mIV. North America: Minimalist Infrastructure[0m
+
+The American plug is remarkably compact.
+
+Two flat blades, an optional grounding pin depending on the device, and very
+little additional geometry.
+
+[96mComponent[0m
+  Engineering philosophy
+[96mHot blade[0m
+  Stick.
+[96mNeutral blade[0m
+  Slightly wider stick, sometimes.
+[96mGround pin[0m
+  Third stick.
+[96mRetention mechanism[0m
+  Friction and optimism.
+[96mPolarization[0m
+  One stick is wider. We have solved orientation.
+
+Meanwhile, Japan uses a physically similar plug with a different nominal
+mains voltage and two regional grid frequencies.
+
+Japan: We standardized the plug. Nobody said anything about the electricity.
+
+[1;93mV. The Voltage Problem[0m
+
+Physical compatibility does not imply electrical compatibility.
+
+Humanity has independently decided that electricity should emerge from the
+wall at approximately 100, 120, 220, 230 or 240 volts, at either 50 or 60
+Hz.
+
+[96mElectrical standard[0m
+  Description
+[96m100 V[0m
+  Japan has selected a round number.
+[96m120 V[0m
+  North America has selected a slightly larger round number.
+[96m230 V[0m
+  Europe has negotiated a compromise.
+[96m240 V[0m
+  More voltage. Same fundamental concept.
+[96m50 Hz[0m
+  Electricity changes its mind fifty times per second, in complete cycles.
+[96m60 Hz[0m
+  Electricity changes its mind slightly faster.
+[96mUniversal-input power supply[0m
+  The engineers have decided to stop participating in this argument.
+
+The humble $100\text{–}240\,\mathrm{V}$, $50\text{–}60\,\mathrm{Hz}$
+switching power supply is doing more for international electrical
+interoperability than most travel adapters.
+
+[1;93mVI. The IEC Has Entered the Chat[0m
+
+While countries were arguing about wall sockets, the IEC standardized the
+other end of the cable.
+
+[96mConnector[0m
+  Description
+[96mIEC C5[0m
+  Mickey Mouse has entered the electrical engineering department.
+[96mIEC C6[0m
+  Mickey Mouse's corresponding socket.
+[96mIEC C7[0m
+  Figure eight. Please don't ask why it's not called a C8.
+[96mIEC C8[0m
+  The actual C8. Somehow less deserving of the name.
+[96mIEC C13[0m
+  Computer power cable. Civilization got this one right.
+[96mIEC C14[0m
+  The other end of civilization.
+[96mIEC C15[0m
+  C13, but things are getting heated.
+[96mIEC C19[0m
+  C13: CHONK edition.
+[96mIEC C20[0m
+  CHONK receptacle.
+
+The genius of the detachable IEC power cable is that manufacturers can sell
+the same computer worldwide and let the last meter of copper handle
+international relations.
+
+[1;93mVII. International Travel[0m
+
+[96mAccessory[0m
+  Description
+[96mTravel adapter[0m
+  A diplomatic intermediary between incompatible pieces of metal.
+[96mUniversal travel adapter[0m
+  A small plastic United Nations with questionable build quality.
+[96mVoltage converter[0m
+  A diplomatic intermediary between incompatible quantities of electricity.
+[96mTransformer[0m
+  Heavy diplomacy.
+[96mGaN charger[0m
+  Pr
+[96mUSB-C PD charger[0m
+  A multilateral agreement conducted over a configuration channel.
+[96mHotel universal socket[0m
+  An electrical receptacle attempting to maintain diplomatic relations with
+  everyone.
+[96mAirport charging station[0m
+  International infrastructure, occupied by someone charging six devices.
+
+  A travel adapter changes the geometry.
+  
+  A voltage converter changes the voltage.
+
+These are distinct functions, despite the considerable efforts of online
+product listings to suggest otherwise.
+
+[1;93mVIII. USB-C: The Esperanto of Electricity[0m
+
+USB-C promised a future in which a single connector could charge nearly
+every portable electronic device.
+
+This was an excellent idea.
+
+We then introduced:
+
+  - Multiple USB Power Delivery revisions.
+  - Programmable Power Supply.
+  - Extended Power Range.
+  - Electronically marked cables.
+  - Proprietary fast-charging protocols.
+  - Chargers that redistribute power when another device is connected.
+  - Physically identical cables with different electrical capabilities.
+
+We have replaced international disagreements about the shape of metal with
+international disagreements about firmware.
+
+Progress.
+
+[1;93mIX. The Fundamental Laws of International Power[0m
+
+First law: Every country believes its electrical connector is reasonable.
+
+Second law: Every international traveler eventually discovers that this
+belief is not universally shared.
+
+Third law: The more universal a travel adapter claims to be, the more moving
+plastic components it contains.
+
+Fourth law: Physical compatibility is not electrical compatibility.
+
+Fifth law: A British plug occupies approximately as much luggage space as
+the device it powers.
+
+Sixth law: Every sufficiently important international standard has a
+regional exception.
+
+Seventh law: The universal-input power supply is the closest thing
+electrical engineering has to a diplomatic passport.
+
+Eighth law: The correct adapter is at home.
+
+
+
+Humanity has connected continents using submarine fiber-optic cables,
+synchronized enormous electrical grids, and developed semiconductor devices
+with features measured in nanometers.
+
+And yet, when traveling abroad, we must carry a small plastic box that
+changes the orientation of two metal sticks.
+
+Wire. Sovereign.

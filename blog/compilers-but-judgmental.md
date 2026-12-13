@@ -1,5 +1,5 @@
 # Compilers, but Judgmental
-2026-12-04  [compilers, build systems, humor]
+2026-12-07  [compilers, build systems, humor]
 
 *An unnecessarily disrespectful examination of programs that criticize other programs.*
 

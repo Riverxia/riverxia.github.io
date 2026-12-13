@@ -1,0 +1,1323 @@
+[1;93mOperating Systems, but Religious[0m
+2026-12-05 [operating systems, linux, humor]
+
+An unnecessarily disrespectful examination of computational belief systems.
+
+An operating system is responsible for managing hardware resources,
+scheduling processes, enforcing security boundaries, and providing
+abstractions through which applications can interact with a computer.
+
+Naturally, people have made this their entire personality.
+
+[1;93mI. The Major Denominations[0m
+
+[96mOperating system[0m
+  Description
+[96mWindows[0m
+  Your computer belongs to you, subject to periodic administrative
+  clarification.
+[96mmacOS[0m
+  Unix, but the interior designer has root privileges.
+[96mLinux[0m
+  Here are the components. Establish your own civilization.
+[96mFreeBSD[0m
+  Unix, but we would like the components to have been designed together.
+[96mOpenBSD[0m
+  No. It's a security feature.
+[96mNetBSD[0m
+  Does it have a processor? We can probably install an operating system on
+  it.
+[96mDragonFly BSD[0m
+  FreeBSD, but we have architectural disagreements.
+[96mAndroid[0m
+  Linux underneath several layers of corporate interpretation.
+[96miOS[0m
+  Unix, but the user is a guest.
+[96mChromeOS[0m
+  Your computer is a browser with hardware responsibilities.
+[96mSolaris[0m
+  Unix wearing an enterprise lanyard.
+[96millumos[0m
+  Solaris has escaped corporate custody.
+[96mHaiku[0m
+  What if desktop computing had taken a different evolutionary path?
+[96mPlan 9[0m
+  Unix was insufficiently Unix.
+[96mInferno[0m
+  Plan 9 was insufficiently portable.
+[96mGNU Hurd[0m
+  The operating system is theoretically very interesting.
+[96mMINIX[0m
+  Your operating system is an educational resource.
+[96mQNX[0m
+  Your operating system has a deadline. An actual deadline.
+[96mTempleOS[0m
+  The title of this article has become unexpectedly literal.
+[96mMS-DOS[0m
+  One program at a time. Please organize your ambitions accordingly.
+
+The fundamental disagreement between operating systems is not whether the
+computer should perform useful work.
+
+It is how much authority the user should have over the process.
+
+[1;93mII. Linux Distributions: The Great Schism[0m
+
+Linux is a kernel.
+
+A Linux distribution is an opinion about what should surround that kernel.
+
+There are many opinions.
+
+[96mDistribution[0m
+  Description
+[96mDebian[0m
+  We have tested this software extensively. It is from another era.
+[96mUbuntu[0m
+  Debian, but your grandmother can install it.
+[96mLinux Mint[0m
+  Ubuntu, but we have concerns about Ubuntu.
+[96mFedora[0m
+  Tomorrow's Linux, available this afternoon.
+[96mRHEL[0m
+  Linux with contractual obligations.
+[96mRocky Linux[0m
+  RHEL without the invoice, with historical grievances.
+[96mAlmaLinux[0m
+  Enterprise Linux, but compatibility has become a community project.
+[96mCentOS Stream[0m
+  The enterprise software is approaching.
+[96mArch Linux[0m
+  Here are the parts. The wiki is over there.
+[96mEndeavourOS[0m
+  Arch, but we have assembled the initial parts for you.
+[96mManjaro[0m
+  Arch, but the packages have been asked to wait outside.
+[96mGentoo[0m
+  Your processor has been assigned homework.
+[96mSlackware[0m
+  We have been doing this correctly since 1993.
+[96mAlpine[0m
+  Linux has been placed on a strict binary-size budget.
+[96mVoid Linux[0m
+  We have rejected several prevailing theological doctrines.
+[96mNixOS[0m
+  Your operating system is a mathematical expression.
+[96mGuix System[0m
+  Your operating system is a mathematical expression, but Lisp.
+[96mopenSUSE Tumbleweed[0m
+  Rolling release, but someone is conducting quality assurance.
+[96mopenSUSE Leap[0m
+  We would prefer not to roll quite so aggressively.
+[96mKali Linux[0m
+  Debian with an unusually suspicious application menu.
+[96mParrot OS[0m
+  Security tooling, but the bird is different.
+[96mTails[0m
+  Your operating system would prefer not to remember you.
+[96mQubes OS[0m
+  Your applications have been placed in separate jurisdictions.
+[96mLinux From Scratch[0m
+  You have been given a textbook instead of an operating system.
+[96mPuppy Linux[0m
+  Your entire civilization fits on a USB stick.
+[96mTiny Core Linux[0m
+  We have reduced civilization to its essential components.
+
+[1;93mThe Arch Linux experience[0m
+
+Install the operating system.
+
+Configure the bootloader.
+
+Configure networking.
+
+Configure audio.
+
+Configure the display server.
+
+Configure the window manager.
+
+Configure the compositor.
+
+Configure the terminal emulator.
+
+Configure the shell.
+
+Configure the editor.
+
+Discover that you have spent six hours creating an environment in which to
+edit configuration files.
+
+I use Arch, btw.
+
+[1;93mThe Gentoo experience[0m
+
+Arch users believe that selecting their own packages constitutes freedom.
+
+Gentoo users believe that selecting their own compiler flags constitutes
+freedom.
+
+Their processors have not been consulted.
+
+[1;93mThe NixOS experience[0m
+
+Your operating system is reproducible.
+
+Your dependencies are isolated.
+
+Your configuration is declarative.
+
+Your configuration language has introduced an entirely new category of
+problems.
+
+You can reproduce the problem perfectly.
+
+[1;93mIII. Kernel Architecture: Theological Foundations[0m
+
+[96mArchitecture[0m
+  Description
+[96mMonolithic kernel[0m
+  Everything important lives together. Please behave.
+[96mModular monolithic kernel[0m
+  Everything important lives together, but some residents can move in and
+  out.
+[96mMicrokernel[0m
+  We have evicted most of the kernel into userspace.
+[96mHybrid kernel[0m
+  We have developed a nuanced interpretation of the previous two positions.
+[96mExokernel[0m
+  Here is the hardware. Please develop your own abstractions.
+[96mUnikernel[0m
+  What if the application and operating system were the same thing?
+[96mMultikernel[0m
+  Your CPU cores have become a distributed system.
+[96mLibrary OS[0m
+  Your application has brought its own operating system.
+
+[1;93mThe monolithic kernel[0m
+
+Drivers, filesystems, networking, memory management, and scheduling operate
+within a shared privileged environment.
+
+This is extremely efficient.
+
+It is also an arrangement in which a badly behaved driver can introduce its
+problems to the entire computer.
+
+[1;93mThe microkernel[0m
+
+Move as much functionality as possible into isolated userspace services.
+
+Communicate through message passing.
+
+Improve fault isolation.
+
+Develop exceptionally strong opinions about IPC overhead.
+
+[1;93mThe hybrid kernel[0m
+
+The architecture is somewhere between the previous two approaches.
+
+The terminology is sufficiently flexible that everyone can continue arguing.
+
+[1;93mIV. Privilege Levels: The Computational Social Hierarchy[0m
+
+[96mConcept[0m
+  Description
+[96mRing 0[0m
+  The hardware has granted you considerable authority.
+[96mRing 1[0m
+  An architectural feature most mainstream operating systems politely
+  ignore.
+[96mRing 2[0m
+  See Ring 1.
+[96mRing 3[0m
+  You are an application. Know your place.
+[96mHypervisor mode[0m
+  The operating system itself has been placed under supervision.
+[96mSMM[0m
+  The firmware has requested a private meeting with the processor.
+[96mARM EL0[0m
+  Applications.
+[96mARM EL1[0m
+  The operating system.
+[96mARM EL2[0m
+  The operating system's landlord.
+[96mARM EL3[0m
+  The secure monitor has entered the conversation.
+[96mSecure enclave[0m
+  A separate security domain with considerable trust issues.
+
+A userspace application cannot ordinarily execute privileged instructions.
+
+It must request that the kernel perform certain operations on its behalf.
+
+This is the computational equivalent of discovering that you need
+administrative approval to access your own filing cabinet.
+
+[1;93mV. System Calls: Petitioning a Higher Authority[0m
+
+[96mSystem call[0m
+  Description
+[96mread()[0m
+  May I have some bytes?
+[96mwrite()[0m
+  Please accept these bytes.
+[96mopen()[0m
+  I would like access to this thing.
+[96mclose()[0m
+  I am no longer interested in this thing.
+[96mfork()[0m
+  I have become two people.
+[96mexecve()[0m
+  I have become someone else.
+[96mclone()[0m
+  I would like to specify precisely which aspects of myself are shared.
+[96mwaitpid()[0m
+  I am waiting for my child to conclude its affairs.
+[96mexit()[0m
+  My affairs have concluded.
+[96mmmap()[0m
+  I would like this thing to become part of my address space.
+[96mmunmap()[0m
+  I have reconsidered that arrangement.
+[96mmprotect()[0m
+  These pages have been issued new permissions.
+[96mbrk()[0m
+  I require additional heap territory.
+[96mioctl()[0m
+  I would like to ask the device something extremely specific.
+[96mpoll()[0m
+  Is anything happening yet?
+[96mepoll()[0m
+  Tell me when something happens. I have other things to do.
+[96mio_uring[0m
+  We have constructed shared queues because entering the kernel repeatedly
+  was getting expensive.
+[96mfutex()[0m
+  We would prefer to resolve this synchronization problem without involving
+  you.
+[96mptrace()[0m
+  I would like to supervise another process's existence.
+[96mgetpid()[0m
+  Who am I?
+[96mgetppid()[0m
+  Who is responsible for me?
+[96mgetuid()[0m
+  Under whose authority do I exist?
+
+Unix process creation is particularly entertaining.
+
+First, create a child process that is substantially identical to the parent.
+
+Then replace the child's program image with something completely different.
+
+fork() + execve(): Reproduction followed by an immediate career change.
+
+[1;93mVI. Processes and Threads: Identity Is Complicated[0m
+
+[96mConcept[0m
+  Description
+[96mProcess[0m
+  A program has been granted its own address space and administrative
+  identity.
+[96mThread[0m
+  Several execution contexts have agreed to share a household.
+[96mPID[0m
+  Your temporary government-issued identity number.
+[96mTID[0m
+  Your identity within the household.
+[96mContext switch[0m
+  The CPU has temporarily lost interest in you.
+[96mPreemption[0m
+  The CPU has lost interest in you without asking permission.
+[96mCooperative multitasking[0m
+  Please voluntarily stop using the CPU occasionally.
+[96mZombie process[0m
+  The process has finished, but the paperwork remains.
+[96mOrphan process[0m
+  The parent has left. Administrative responsibility will be reassigned.
+[96mDaemon[0m
+  A background process with medieval branding.
+[96mKernel thread[0m
+  The kernel has its own employees.
+[96mProcess group[0m
+  Several processes have formed an association.
+[96mSession[0m
+  Several process groups have formed a larger association.
+[96mNamespace[0m
+  Your association has been given its own interpretation of reality.
+
+A zombie process is not consuming CPU time by continuing to execute.
+
+It has already terminated.
+
+Its parent simply hasn't collected its termination status.
+
+The operating system is retaining a small amount of administrative
+information because someone has neglected to complete a form.
+
+Even computers have bureaucracy.
+
+[1;93mVII. Scheduling: The CPU Has Favorites[0m
+
+[96mAlgorithm or mechanism[0m
+  Description
+[96mFCFS[0m
+  Whoever arrived first gets served first. We have not considered the
+  consequences.
+[96mSJF[0m
+  Small jobs receive preferential treatment.
+[96mSRTF[0m
+  Small jobs receive preferential treatment, even if someone else has
+  already started.
+[96mRound robin[0m
+  Everyone gets a turn. Please stop when the timer expires.
+[96mPriority scheduling[0m
+  Some processes are more important than others.
+[96mMLFQ[0m
+  Your scheduling privileges depend on your historical behavior.
+[96mCFS[0m
+  We have developed a mathematical interpretation of fairness.
+[96mEEVDF[0m
+  Fairness has acquired eligibility criteria and virtual deadlines.
+[96mEDF[0m
+  Whoever has the nearest deadline gets priority.
+[96mRate-monotonic scheduling[0m
+  Whoever needs to work more frequently gets priority.
+[96mCPU affinity[0m
+  You have been assigned a particular desk.
+[96mLoad balancing[0m
+  Some desks are busier than others.
+[96mWork stealing[0m
+  Your colleague has finished their work and would like some of yours.
+[96mNice value[0m
+  Please be considerate of the other processes.
+[96mReal-time scheduling[0m
+  This process's deadline is not a suggestion.
+[96mPriority inversion[0m
+  Management is waiting for an intern who is waiting for everyone else.
+[96mPriority inheritance[0m
+  The intern has temporarily been promoted.
+
+[1;93mScheduling and competitive programming[0m
+
+The scheduling problem looks deceptively familiar.
+
+You have jobs, processing times, priorities, deadlines, and a limited number
+of machines.
+
+Surely this is just a greedy algorithm.
+
+Unfortunately, the jobs can arrive dynamically, block on I/O, contend for
+locks, migrate between cores, interfere with caches, and acquire new
+priorities.
+
+The judge is the physical universe.
+
+There is no editorial.
+
+[1;93mVIII. Virtual Memory: The Address Is a Lie[0m
+
+[96mConcept[0m
+  Description
+[96mVirtual address[0m
+  Where your program believes something lives.
+[96mPhysical address[0m
+  Where something actually lives.
+[96mMMU[0m
+  The department responsible for reconciling these beliefs.
+[96mPage table[0m
+  The official correspondence between imagined and physical locations.
+[96mTLB[0m
+  A cache of the correspondence.
+[96mTLB miss[0m
+  We must consult the paperwork.
+[96mTLB shootdown[0m
+  Everyone must discard their outdated paperwork. Immediately.
+[96mPage fault[0m
+  Your requested memory requires administrative attention.
+[96mMinor page fault[0m
+  The memory is available without reading it from storage. We still have
+  paperwork.
+[96mMajor page fault[0m
+  We need to retrieve something from storage. Please wait.
+[96mDemand paging[0m
+  We will allocate resources when you actually need them.
+[96mCopy-on-write[0m
+  You and your child may share this memory until one of you changes it.
+[96mHuge pages[0m
+  The paperwork was becoming excessive.
+[96mSwap[0m
+  Your RAM has acquired a storage-based retirement facility.
+[96mzram[0m
+  Your RAM has acquired a compressed section of itself.
+[96mzswap[0m
+  Your swap system has acquired a compressed waiting room.
+[96mMemory overcommit[0m
+  We have promised more memory than we necessarily possess.
+[96mOOM killer[0m
+  Management has determined that not everyone can remain employed.
+
+Every process is presented with a largely independent virtual address space.
+
+Multiple processes can use the same virtual addresses while referring to
+entirely different physical memory.
+
+Two programs can therefore disagree about what exists at address 0x400000.
+
+Both are correct.
+
+The operating system is maintaining multiple simultaneous interpretations of
+reality.
+
+[1;93mThe page fault[0m
+
+A page fault is not necessarily an error.
+
+It may be a completely ordinary part of demand paging.
+
+A segmentation fault, on the other hand, is your program's interpretation of
+memory being formally rejected.
+
+[1;93mIX. Memory Allocation: Who Owns This?[0m
+
+[96mMechanism[0m
+  Description
+[96mStack[0m
+  Temporary storage organized according to your current call hierarchy.
+[96mHeap[0m
+  Storage whose administrative arrangements are more complicated.
+[96mmalloc()[0m
+  I would like some memory.
+[96mcalloc()[0m
+  I would like some memory that has been tidied up first.
+[96mrealloc()[0m
+  I have underestimated my requirements.
+[96mfree()[0m
+  I relinquish ownership.
+[96mDouble free[0m
+  I relinquish ownership again, despite no longer possessing it.
+[96mUse-after-free[0m
+  I continue using something after relinquishing ownership.
+[96mMemory leak[0m
+  I possess something, but have forgotten how to find or release it.
+[96mFragmentation[0m
+  We have sufficient space, distributed inconveniently.
+[96mBuddy allocator[0m
+  Memory blocks have been assigned mathematically convenient siblings.
+[96mSlab allocator[0m
+  Frequently used kernel objects have been granted prearranged
+  accommodation.
+[96mSLUB[0m
+  Slab allocation with different administrative arrangements.
+[96mjemalloc[0m
+  Your heap allocator has developed performance ambitions.
+[96mtcmalloc[0m
+  Your threads would prefer not to argue over every allocation.
+[96mGarbage collection[0m
+  The runtime has volunteered to manage your abandoned possessions.
+[96mReference counting[0m
+  Your objects must maintain a record of their social relationships.
+[96mRust ownership[0m
+  Your memory allocation decisions must survive judicial review before
+  execution.
+
+A C programmer manually manages memory.
+
+A Java programmer delegates much of the responsibility to the runtime.
+
+A Rust programmer argues with the compiler until the compiler is satisfied
+that the responsibility has been assigned correctly.
+
+A Python programmer discovers that the actual memory management is happening
+in C.
+
+[1;93mX. Interrupts: Excuse Me[0m
+
+[96mMechanism[0m
+  Description
+[96mHardware interrupt[0m
+  Excuse me. Something has happened.
+[96mTimer interrupt[0m
+  Excuse me. Your time is up.
+[96mSoftware interrupt[0m
+  Excuse me. I have deliberately interrupted myself.
+[96mException[0m
+  Excuse me. Your current instruction requires attention.
+[96mNMI[0m
+  Excuse me is not optional.
+[96mIRQ[0m
+  Something would like the processor's attention.
+[96mAPIC[0m
+  The processor's attention has become a managed resource.
+[96mMSI[0m
+  The device has submitted its interrupt electronically.
+[96mMSI-X[0m
+  The device has several reasons to interrupt you.
+[96mDMA[0m
+  The device would like to move data without involving the CPU in every
+  byte.
+[96mIOMMU[0m
+  The device's freedom to access memory has been administratively
+  restricted.
+[96mInterrupt coalescing[0m
+  Please collect your interruptions into a single email.
+[96mPolling[0m
+  Has anything happened? Has anything happened?
+[96mNAPI[0m
+  We have decided that interrupts and polling should cooperate.
+
+The processor is attempting to execute a program.
+
+The timer, network card, storage controller, keyboard, and various other
+devices would all like to discuss unrelated matters.
+
+This is modern computing.
+
+[1;93mXI. Init Systems: The Protestant Reformation[0m
+
+[96mInit system[0m
+  Description
+[96mSysVinit[0m
+  Here is a directory of shell scripts. Execute them in the prescribed
+  order.
+[96msystemd[0m
+  What if the init system coordinated most of userspace?
+[96mOpenRC[0m
+  We would prefer the init system to remain primarily an init system.
+[96mrunit[0m
+  Start the process. Keep it running. Why are we still discussing this?
+[96ms6[0m
+  Process supervision has become an engineering discipline.
+[96mdinit[0m
+  Dependency-aware service management without the surrounding empire.
+[96mUpstart[0m
+  An event-driven interpretation of initialization, now largely historical.
+[96mlaunchd[0m
+  Apple has developed its own interpretation of service management.
+
+[1;93mThe systemd debate[0m
+
+Position A: An integrated service manager provides consistent interfaces,
+dependency resolution, socket activation, logging, and resource management.
+
+Position B: Why does PID 1 have an ecosystem?
+
+Both positions have generated substantial quantities of mailing-list
+traffic.
+
+Meanwhile, the service you actually wanted to start has failed because you
+forgot to reload the unit configuration.
+
+[1;93mThe systemd extended universe[0m
+
+[96mComponent[0m
+  Description
+[96msystemd[0m
+  The service manager.
+[96msystemctl[0m
+  Petition the service manager.
+[96mjournald[0m
+  The service manager has acquired a diary.
+[96mjournalctl[0m
+  Read the diary.
+[96mlogind[0m
+  Your login session has acquired an administrator.
+[96mnetworkd[0m
+  The network has joined the ecosystem.
+[96mresolved[0m
+  DNS has joined the ecosystem.
+[96mtimedated[0m
+  Time has joined the ecosystem.
+[96mhomed[0m
+  Your home directory has joined the ecosystem.
+[96mboot[0m
+  The ecosystem has arrived before the kernel.
+
+At some point, a sufficiently integrated init system begins to resemble an
+operating system's operating system.
+
+[1;93mXII. Display Servers: The Windowing Schism[0m
+
+[96mTechnology[0m
+  Description
+[96mX11[0m
+  We have designed a network-transparent windowing system. It is 1987.
+[96mXorg[0m
+  X11 has survived long enough to acquire historical obligations.
+[96mWayland[0m
+  We have reconsidered several decades of architectural decisions.
+[96mXWayland[0m
+  We have reconsidered them, but your application hasn't.
+[96mMir[0m
+  Ubuntu once had additional ambitions.
+[96mDRM[0m
+  The kernel would like to manage graphics hardware. Not that DRM.
+[96mKMS[0m
+  Display modes have become a kernel responsibility.
+[96mGBM[0m
+  Graphics buffers require standardized accommodation.
+[96mEGL[0m
+  Your graphics API would like to communicate with the surrounding platform.
+[96mPipeWire[0m
+  Screen sharing and multimedia routing have entered a common
+  infrastructure.
+[96mxdg-desktop-portal[0m
+  Your sandboxed application has submitted a request to interact with the
+  outside world.
+
+[1;93mX11[0m
+
+An application can communicate with a display server, potentially over a
+network.
+
+The application and the display server have distinct responsibilities.
+
+Historically, applications connected to the same display server have enjoyed
+considerable visibility into one another's activities.
+
+The architecture is remarkably flexible.
+
+So is its interpretation of trust.
+
+[1;93mWayland[0m
+
+The compositor has assumed a more central role.
+
+Applications submit buffers.
+
+The compositor decides how they appear on the screen.
+
+Screen capture, global shortcuts, and input handling require different
+arrangements.
+
+A desktop user discovers that a utility they have used since 2009 no longer
+works.
+
+A new protocol extension is proposed.
+
+The mailing lists awaken.
+
+[1;93mXIII. Desktop Environments: Interior Decorating as Ideology[0m
+
+[96mDesktop environment or WM[0m
+  Description
+[96mGNOME[0m
+  We have decided what a desktop should look like.
+[96mKDE Plasma[0m
+  You may decide what every individual pixel should look like.
+[96mXfce[0m
+  Your desktop should not be the most demanding application on your
+  computer.
+[96mLXQt[0m
+  Your desktop has been assigned a modest resource budget.
+[96mCinnamon[0m
+  We would like the desktop to remain recognizably desktop-shaped.
+[96mMATE[0m
+  GNOME 2 has refused to cease existing.
+[96mi3[0m
+  Your windows have been assigned rectangular territories.
+[96mSway[0m
+  i3, but the underlying theological position has changed.
+[96mHyprland[0m
+  Your windows have been assigned rectangular territories with elaborate
+  animations.
+[96mdwm[0m
+  Your configuration is C source code.
+[96mawesome[0m
+  Your configuration is Lua.
+[96mQtile[0m
+  Your configuration is Python.
+[96mXMonad[0m
+  Your configuration is a functional programming exercise.
+[96mbspwm[0m
+  Your windows are a binary tree. Competitive programmers rejoice.
+[96mOpenbox[0m
+  Windows. Manage them.
+[96mFVWM[0m
+  Your desktop remembers an earlier civilization.
+[96mWindows Explorer[0m
+  Your file manager is also part of your desktop infrastructure.
+[96mAqua[0m
+  Your desktop has been professionally art-directed.
+
+The tiling window manager community has successfully converted opening a web
+browser into a tree-partitioning problem.
+
+This is not a criticism.
+
+[1;93mXIV. Audio: The Sound of Abstraction[0m
+
+[96mTechnology[0m
+  Description
+[96mOSS[0m
+  The original Unix sound-system experience.
+[96mALSA[0m
+  Your sound card has been exposed through a Linux audio interface.
+[96mPulseAudio[0m
+  We would like several applications to use the sound card simultaneously
+  without negotiating directly.
+[96mJACK[0m
+  Your audio applications have become a low-latency directed graph.
+[96mPipeWire[0m
+  What if audio, video, and their routing graphs shared an infrastructure?
+[96mWirePlumber[0m
+  The graph has acquired a policy manager.
+[96mCore Audio[0m
+  Apple has provided a sophisticated multimedia infrastructure.
+[96mWASAPI[0m
+  Windows has provided a modern audio interface.
+[96mASIO[0m
+  Musicians would like Windows to stop introducing unnecessary latency.
+[96mDirectSound[0m
+  Your audio remembers an earlier Windows gaming ecosystem.
+
+[1;93mThe Linux audio stack[0m
+
+[96m  text[0m
+  Application -> Audio API -> PipeWire -> ALSA
+              -> Kernel driver -> Hardware
+
+The user hears nothing.
+
+Every component reports that it is functioning correctly.
+
+The default sink is an HDMI monitor that does not contain speakers.
+
+[1;93mXV. Executable Formats and ABIs: The Passport Office[0m
+
+[96mFormat or mechanism[0m
+  Description
+[96mELF[0m
+  Here are the segments, sections, symbols, and several opportunities for
+  confusion.
+[96mPE[0m
+  Windows would like your executable to carry the appropriate paperwork.
+[96mMach-O[0m
+  Apple has selected a different binary container.
+[96mFat binary[0m
+  Your executable contains several architectural identities.
+[96ma.out[0m
+  Executables before we developed more elaborate expectations.
+[96mCOFF[0m
+  Executables have acquired standardized administrative structure.
+[96mABI[0m
+  We have agreed on how compiled programs interact. Do not change your mind.
+[96mCalling convention[0m
+  Here is where the arguments go. Please remember who preserves the
+  registers.
+[96mSymbol table[0m
+  Here are the names of things.
+[96mRelocation[0m
+  Some addresses were provisional.
+[96mPLT[0m
+  The function lives elsewhere. Please consult the intermediary.
+[96mGOT[0m
+  Here is where elsewhere currently is.
+[96mDynamic linker[0m
+  Your executable has dependencies it would like to meet at runtime.
+[96mStatic linking[0m
+  Your executable has brought its dependencies with it.
+[96mPIE[0m
+  Your executable would prefer not to live at a predictable address.
+[96mASLR[0m
+  Your address space has been rearranged for security reasons.
+[96mNX[0m
+  These bytes are data. They are not instructions.
+[96mStack canary[0m
+  The stack has been issued a tamper-evident seal.
+[96mRELRO[0m
+  Certain relocation-related structures have been placed under additional
+  protection.
+[96mCFI[0m
+  Your indirect control transfers must remain within an approved
+  interpretation of the program.
+
+The executable is not simply a collection of machine instructions.
+
+It is a formally structured document explaining to the operating system how
+those instructions would like to exist.
+
+The operating system reserves the right to reject the application.
+
+[96m  text[0m
+  Exec format error
+
+Your passport is invalid.
+
+[1;93mXVI. Compatibility Layers: Theological Translation[0m
+
+[96mTechnology[0m
+  Description
+[96mWine[0m
+  Windows applications, without Windows. Please stop calling it an emulator.
+[96mProton[0m
+  Wine has been granted a gaming department.
+[96mDXVK[0m
+  Direct3D has learned to speak Vulkan.
+[96mVKD3D-Proton[0m
+  Direct3D 12 has learned to speak Vulkan, with considerable effort.
+[96mRosetta 2[0m
+  Your processor speaks ARM. Your application has not received the memo.
+[96mFEX[0m
+  Your x86 application has arrived in an ARM environment.
+[96mBox64[0m
+  Your application has brought the wrong instruction set. We can discuss
+  this.
+[96mWSL 1[0m
+  Linux system calls have been introduced to Windows infrastructure.
+[96mWSL 2[0m
+  Windows has installed a Linux kernel in a lightweight virtual machine.
+[96mCygwin[0m
+  Windows has acquired a POSIX accent.
+[96mMSYS2[0m
+  Windows has acquired a Unix-like development environment and a package
+  manager.
+[96mDarling[0m
+  Wine, but the applications are from a different denomination.
+
+A compatibility layer is an engineering effort to convince an application
+that it is running somewhere it isn't.
+
+The application may never know the difference.
+
+The user will know the difference when the application opens a file dialog.
+
+[1;93mXVII. Virtualization: Computers All the Way Down[0m
+
+[96mTechnology[0m
+  Description
+[96mType 1 hypervisor[0m
+  The hardware has been assigned a landlord.
+[96mType 2 hypervisor[0m
+  The landlord is renting from another landlord.
+[96mKVM[0m
+  The Linux kernel has acquired virtualization responsibilities.
+[96mQEMU[0m
+  Your computer is another computer's software project.
+[96mXen[0m
+  Several operating systems have agreed to coexist under supervision.
+[96mHyper-V[0m
+  Windows has entered the property management business.
+[96mVMware[0m
+  Your virtual infrastructure has a licensing department.
+[96mVirtualBox[0m
+  Your laptop contains another laptop.
+[96mVirtio[0m
+  The virtual hardware would prefer not to impersonate obsolete physical
+  hardware.
+[96mPCI passthrough[0m
+  This virtual machine has been granted exclusive use of a physical
+  possession.
+[96mNested virtualization[0m
+  The tenant has become a landlord.
+[96mLive migration[0m
+  Your computer has moved to another computer without stopping being your
+  computer.
+[96mSnapshot[0m
+  Your entire computer has become a historical artifact.
+
+A virtual machine is a computer running inside another computer.
+
+A nested virtual machine is a computer running inside a computer running
+inside another computer.
+
+Eventually, someone will attempt to run Docker inside WSL inside a Windows
+virtual machine hosted by Linux.
+
+The physical processor would like to know what the original task was.
+
+[1;93mXVIII. Containers: Shared-Kernel Apartment Complexes[0m
+
+[96mTechnology[0m
+  Description
+[96mchroot[0m
+  Your process has been given a different interpretation of /.
+[96mPID namespace[0m
+  Your process believes it is the first process in existence.
+[96mMount namespace[0m
+  Your process has its own filesystem geography.
+[96mNetwork namespace[0m
+  Your process has its own networking infrastructure.
+[96mUser namespace[0m
+  Your process's identity is context-dependent.
+[96mcgroups[0m
+  Your process has been issued a resource allowance.
+[96mseccomp[0m
+  Your process has been given a restricted system-call vocabulary.
+[96mLinux capabilities[0m
+  Root privileges have been divided into smaller administrative permissions.
+[96mDocker[0m
+  Your application has brought its own apartment.
+[96mPodman[0m
+  Docker-like apartment management without requiring a central daemon.
+[96mLXC[0m
+  Your apartment resembles an entire operating system.
+[96mKubernetes[0m
+  The apartment complex has become a municipality.
+[96mHelm[0m
+  The municipality has developed standardized construction plans.
+[96mOCI[0m
+  We have standardized the apartments and their management interfaces.
+
+Containers are not virtual machines.
+
+They generally share the host kernel while isolating aspects of userspace.
+
+This distinction is very important.
+
+It will nevertheless be explained incorrectly in several corporate
+presentations.
+
+[1;93mXIX. Security Models: Original Sin[0m
+
+[96mTechnology[0m
+  Description
+[96mUnix DAC[0m
+  You own the file. You decide who can access it, within applicable
+  constraints.
+[96mMAC[0m
+  An additional authority has opinions about your decisions.
+[96mSELinux[0m
+  The operation has violated a formally defined security policy.
+[96mAppArmor[0m
+  Your application has violated its behavioral profile.
+[96mLandlock[0m
+  Your process would like to restrict its own future behavior.
+[96mpledge[0m
+  Your program has promised not to do certain things.
+[96munveil[0m
+  Your program has been granted a limited view of the filesystem.
+[96mUAC[0m
+  Windows would like you to confirm that you meant to do that.
+[96mSIP[0m
+  macOS has decided that even root should not be permitted to modify certain
+  things.
+[96mGatekeeper[0m
+  Apple would like additional information about this application.
+[96mSecure Boot[0m
+  Your boot chain must present acceptable credentials.
+[96mMeasured Boot[0m
+  Your boot chain's components have been recorded for subsequent
+  verification.
+[96mTPM[0m
+  Cryptographic trust has acquired dedicated hardware.
+[96mSandbox[0m
+  Your application has been placed in a supervised play area.
+
+OpenBSD's security philosophy is particularly refreshing.
+
+Instead of providing every conceivable feature and subsequently attempting
+to secure them, it frequently begins by asking whether the feature needs to
+exist.
+
+This is a difficult question for software companies.
+
+[1;93mXX. Booting: The Creation Myth[0m
+
+[96mStage[0m
+  Description
+[96mPower-on[0m
+  Let there be voltage.
+[96mCPU reset[0m
+  The processor has been assigned an initial location from which to
+  contemplate existence.
+[96mPOST[0m
+  Do the essential components appear to exist?
+[96mBIOS[0m
+  Firmware from the ancient scriptures.
+[96mUEFI[0m
+  Firmware has developed a filesystem, executable formats, networking
+  capabilities, and considerable ambition.
+[96mBoot manager[0m
+  Which operating system would you like to believe in today?
+[96mGRUB[0m
+  Your bootloader has its own command line and configuration language.
+[96msystemd-boot[0m
+  We would like the boot menu to be less of an undertaking.
+[96mrEFInd[0m
+  Your bootloader has acquired graphic design.
+[96minitramfs[0m
+  A temporary userspace has arrived to locate the permanent userspace.
+[96mKernel initialization[0m
+  The hardware is being introduced to the operating system.
+[96mPID 1[0m
+  The first ordinary userspace process has arrived.
+[96mDisplay manager[0m
+  Please identify yourself.
+[96mDesktop[0m
+  Civilization has been established.
+
+[1;93mAn Arch Linux boot sequence[0m
+
+The firmware successfully loads the bootloader.
+
+The bootloader successfully loads the kernel.
+
+The kernel successfully loads the initramfs.
+
+The initramfs successfully locates the root filesystem.
+
+The root filesystem successfully provides userspace.
+
+The service manager successfully starts the display manager.
+
+The display manager successfully launches the compositor.
+
+The compositor displays a black screen.
+
+We have successfully established approximately seven layers of
+infrastructure beneath the problem.
+
+[1;93mXXI. Signals: Passive-Aggressive Interprocess Communication[0m
+
+[96mSignal[0m
+  Translation
+[96mSIGINT[0m
+  The user would like you to stop.
+[96mSIGTERM[0m
+  Please conclude your affairs.
+[96mSIGKILL[0m
+  The discussion has concluded.
+[96mSIGSTOP[0m
+  Stop executing. This is not negotiable.
+[96mSIGCONT[0m
+  You may resume your affairs.
+[96mSIGSEGV[0m
+  Your interpretation of memory is unacceptable.
+[96mSIGBUS[0m
+  Your memory access has encountered a more specific architectural
+  objection.
+[96mSIGILL[0m
+  That is not an instruction you may execute.
+[96mSIGFPE[0m
+  Your arithmetic has encountered an exceptional circumstance.
+[96mSIGABRT[0m
+  The program has formally rejected its own current state.
+[96mSIGPIPE[0m
+  The other end of the pipe has lost interest in receiving data.
+[96mSIGHUP[0m
+  Your terminal has left. Alternatively, please reconsider your
+  configuration.
+[96mSIGCHLD[0m
+  Your child has experienced a change in status.
+[96mSIGUSR1[0m
+  Something has happened. Consult the application documentation.
+[96mSIGUSR2[0m
+  Something else has happened. Consult the application documentation again.
+
+SIGTERM is a request.
+
+SIGKILL is a kernel decision.
+
+Neither guarantees that a task stuck in certain forms of uninterruptible
+kernel sleep will immediately disappear.
+
+Even administrative authority has to wait for I/O.
+
+[1;93mXXII. Shells: The Language of Prayer[0m
+
+[96mShell[0m
+  Description
+[96msh[0m
+  The ancient scriptures.
+[96mBash[0m
+  The ancient scriptures, with extensive annotations.
+[96mZsh[0m
+  Bash-like interaction with additional customization ambitions.
+[96mFish[0m
+  What if the shell was pleasant to use without six configuration files?
+[96mDash[0m
+  We would like the scripts to start quickly.
+[96mKsh[0m
+  Enterprise Unix remembers.
+[96mTcsh[0m
+  What if shell syntax resembled C just enough to cause problems?
+[96mNushell[0m
+  Your command output has become structured data.
+[96mPowerShell[0m
+  Your command output has become an object graph.
+[96mCMD[0m
+  Windows remembers DOS.
+[96mBusyBox ash[0m
+  Your shell and approximately one hundred utilities share accommodation.
+
+[1;93mThe Unix pipeline[0m
+
+One program produces bytes.
+
+Another program consumes bytes.
+
+The programs need not know anything about each other's internal
+implementation.
+
+This is a remarkably elegant compositional abstraction.
+
+It is also why a systems administrator can construct a seven-stage pipeline
+to extract a number from a text file that could have been represented as
+structured data in the first place.
+
+[1;93mXXIII. Package Managers: Ecclesiastical Administration[0m
+
+[96mPackage manager[0m
+  Description
+[96mAPT[0m
+  Your dependencies have been reviewed by a committee.
+[96mdpkg[0m
+  Here is the package. Dependencies are a separate administrative matter.
+[96mpacman[0m
+  We have updated everything. Please read the announcements.
+[96mAUR[0m
+  Someone on the internet has provided a recipe.
+[96myay[0m
+  The recipe collection has acquired a convenient interface.
+[96mparu[0m
+  The recipe collection has acquired a Rust implementation of a convenient
+  interface.
+[96mDNF[0m
+  RPM dependency resolution has developed modern administrative
+  capabilities.
+[96mRPM[0m
+  Your package has arrived with metadata and institutional expectations.
+[96mPortage[0m
+  Your software has arrived as an assignment for your compiler.
+[96mXBPS[0m
+  Package management without several layers of ceremony.
+[96mAPK[0m
+  Package management on a modest resource budget.
+[96mNix[0m
+  Your dependencies have become an immutable graph.
+[96mGuix[0m
+  Your dependencies have become an immutable graph described using Scheme.
+[96mFlatpak[0m
+  Your application has brought a runtime and a sandbox.
+[96mSnap[0m
+  Your application has brought a compressed filesystem and an ecosystem.
+[96mAppImage[0m
+  Your application has brought its luggage.
+[96mHomebrew[0m
+  macOS has acquired a community-maintained software repository.
+[96mwinget[0m
+  Windows has remembered that command-line package management is useful.
+[96mChocolatey[0m
+  Windows software installation, with confectionery branding.
+
+Package managers solve the problem of manually installing software.
+
+They introduce the problem of understanding why a package that depends on
+another package cannot be installed because a third package requires a
+different version of the second package.
+
+USACO would classify this as a graph problem.
+
+The package manager would classify it as Tuesday.
+
+[1;93mXXIV. Operating System Updates: Divine Intervention[0m
+
+[96mOperating system[0m
+  Update philosophy
+[96mWindows[0m
+  We have scheduled an update. Your schedule has been considered.
+[96mmacOS[0m
+  Please allocate sufficient storage, time, and emotional resources.
+[96mDebian Stable[0m
+  We have selected carefully considered changes.
+[96mFedora[0m
+  The future is now, within a supported release cycle.
+[96mArch[0m
+  The future is now. All of it.
+[96mGentoo[0m
+  The future will arrive after compilation.
+[96mNixOS[0m
+  The future is a new generation. The past remains selectable.
+[96mAndroid[0m
+  The update exists. Please consult your device manufacturer.
+[96miOS[0m
+  The update exists. Your device may or may not be invited.
+[96mFreeBSD[0m
+  The base system and third-party packages have distinct administrative
+  arrangements.
+
+[1;93mThe rolling-release paradox[0m
+
+An Arch user installs the latest kernel, compiler, graphics stack,
+libraries, desktop environment, and applications.
+
+Everything works.
+
+The user becomes concerned.
+
+Surely something should have happened.
+
+[1;93mXXV. The Fundamental Laws of Operating Systems[0m
+
+First law: The operating system exists to abstract the hardware. Debugging
+the operating system requires understanding the hardware.
+
+Second law: Everything is a file until it becomes an ioctl.
+
+Third law: Root is not necessarily the highest authority.
+
+Fourth law: A process can have terminated without ceasing to exist
+administratively.
+
+Fifth law: A page fault is not necessarily a fault.
+
+Sixth law: Free memory is not necessarily wasted memory, but useful memory
+is not necessarily reported as free.
+
+Seventh law: The fastest context switch is the one you didn't need.
+
+Eighth law: An application is portable until it encounters a platform.
+
+Ninth law: The kernel ABI is sacred. The internal kernel API is subject to
+theological revision.
+
+Tenth law: Containers are not virtual machines, regardless of the diagram in
+the sales presentation.
+
+Eleventh law: Every sufficiently ambitious desktop environment eventually
+develops its own ecosystem.
+
+Twelfth law: Every sufficiently ambitious init system eventually develops
+its own mailing-list controversy.
+
+Thirteenth law: The Unix philosophy is simple. Its accumulated
+implementations are not.
+
+Fourteenth law: Reproducible configuration does not imply correct
+configuration.
+
+Fifteenth law: Given enough abstraction, every computer can contain another
+computer.
+
+Sixteenth law: The operating system that gives you the most freedom also
+gives you the most opportunities to exercise that freedom incorrectly.
+
+Seventeenth law: The number of hours spent customizing a development
+environment is not necessarily correlated with the number of lines of code
+subsequently written.
+
+Eighteenth law: Every operating system is terrible in a sufficiently
+specific context.
+
+
+
+Humanity has developed operating systems capable of scheduling thousands of
+concurrent processes, virtualizing physical hardware, isolating mutually
+untrusted applications, managing terabytes of memory, and providing
+sophisticated abstractions over nearly every component of a modern computer.
+
+And yet, somewhere, a Linux user is reading a forum thread from 2014.
+
+The thread describes their exact problem.
+
+The final post reads:
+
+  Never mind, fixed it.
+
+No solution is provided.
+
+Kernel. Sacred.

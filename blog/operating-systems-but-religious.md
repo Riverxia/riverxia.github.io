@@ -1,5 +1,5 @@
 # Operating Systems, but Religious
-2026-12-02  [operating systems, linux, humor]
+2026-12-05  [operating systems, linux, humor]
 
 *An unnecessarily disrespectful examination of computational belief systems.*
 

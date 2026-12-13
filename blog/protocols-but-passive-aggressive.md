@@ -1,5 +1,5 @@
 # Protocols, but Passive-Aggressive
-2026-11-30  [networking, protocols, humor]
+2026-12-03  [networking, protocols, humor]
 
 *An unnecessarily disrespectful compendium of computers attempting to communicate.*
 

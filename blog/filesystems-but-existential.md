@@ -1,5 +1,5 @@
 # Filesystems, but Existential
-2026-12-01  [linux, filesystems, storage, humor]
+2026-12-04  [linux, filesystems, storage, humor]
 
 *An unnecessarily disrespectful investigation into the persistence of information.*
 

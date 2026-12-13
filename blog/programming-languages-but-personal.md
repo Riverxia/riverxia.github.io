@@ -1,5 +1,5 @@
 # Programming Languages, but Personal
-2026-12-03  [programming languages, compilers, humor]
+2026-12-06  [programming languages, compilers, humor]
 
 *An unnecessarily disrespectful examination of humanity's methods of instructing silicon.*
 

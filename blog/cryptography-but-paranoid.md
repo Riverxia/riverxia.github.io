@@ -1,5 +1,5 @@
 # Cryptography, but Paranoid
-2026-12-07  [cryptography, security, humor]
+2026-12-10  [cryptography, security, humor]
 
 *An unnecessarily disrespectful investigation into the mathematics of mutual distrust.*
 

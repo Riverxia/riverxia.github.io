@@ -1,0 +1,3653 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Competitive Programming, but Masochistic - riverxia</title>
+<meta name="description" content="An unnecessarily disrespectful investigation into the voluntary pursuit of algorithmic suffering.">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon.png">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="katex/katex.min.css">
+</head><body>
+<div class="top"><div class="logo"><a href="/">riverxia<span>.sh</span></a></div>
+<div class="marq"><span>welcome to riverxia.sh &#9733; CTF player &#9733; competitive programmer &#9733; osu! enjoyer &#9733; rust haver &#9733; thanks for visiting &#9733; welcome to riverxia.sh &#9733; CTF player &#9733; competitive programmer &#9733; osu! enjoyer &#9733; rust haver &#9733; thanks for visiting</span></div></div>
+<div class="frame">
+<aside>
+<div class="box"><h3>~ menu ~</h3><ul class="menu"><li><a class="" href="/">home</a></li><li><a class="on" href="/blog/">blog</a></li><li><a class="" href="/projects/">projects</a></li><li><a class="" href="/uses/">uses</a></li><li><a class="" href="/dots/">dots</a></li><li><a class="" href="/guestbook/">guestbook</a></li></ul></div>
+<div class="box"><h3>email me</h3><p class="mailme"><a href="mailto:river&#64;riverxia.sh">river&#64;riverxia.sh</a></p></div>
+<div class="box"><h3>elsewhere</h3><div class="btns"><a class="b88" style="background:#000;color:#fff" href="https://github.com/TogiFerretFerret">GitHub</a><a class="b88" style="background:#900;color:#fff" href="https://ctftime.org/user/249194">CTFtime</a><a class="b88" style="background:#e4a;color:#fff" href="https://osu.ppy.sh/users/34415790">osu!</a><a class="b88" style="background:#900;color:#fc9" href="https://archiveofourown.org/users/Riverxia">AO3</a></div></div>
+<div class="box mybtn"><h3>link to me</h3><p><picture><source media="(prefers-reduced-motion: reduce)" srcset="/riverxia.png"><img src="/riverxia.gif" width="88" height="31" alt="riverxia.sh"></picture></p>
+<details><summary class="dim">copy the html</summary><textarea readonly rows="5" onfocus="this.select()">&lt;a href=&quot;https://riverxia.sh/&quot;&gt;&lt;img src=&quot;https://riverxia.sh/riverxia.gif&quot; width=&quot;88&quot; height=&quot;31&quot; alt=&quot;riverxia.sh&quot;&gt;&lt;/a&gt;</textarea></details></div>
+<div class="box"><h3>stats</h3><p class="cnt">you are visitor<br><b id="hits">???????</b></p></div>
+</aside>
+<main>
+<p><a href='/blog/'>&lt;&lt; back to blog</a></p><h1>Competitive Programming, but Masochistic</h1><p class='dim'>2026-12-11 &middot; 51 min read <a class='tag' href='/blog/?tag=competitive programming'>competitive programming</a> <a class='tag' href='/blog/?tag=algorithms'>algorithms</a> <a class='tag' href='/blog/?tag=humor'>humor</a></p><nav class="box" aria-label="Series"><p><a href="series-computing-but-disrespectful.html">Computing, but Disrespectful</a> <span class="dim">(11 of 12)</span></p><ul><li>Previous: <a href="cryptography-but-paranoid.html">Cryptography, but Paranoid</a></li><li>Next: <a href="ctfs-but-suspicious.html">CTFs, but Suspicious</a></li></ul></nav><article class='box'><p><em>An unnecessarily disrespectful investigation into the voluntary pursuit of algorithmic suffering.</em></p>
+<p>Competitive programming is a sport in which participants solve computational problems under time constraints.</p>
+<p>Unlike conventional sports, the primary equipment consists of a keyboard, a compiler, and an increasingly complicated relationship with integers.</p>
+<p>The participant is given:</p>
+<ul>
+<li>A problem statement.</li>
+<li>Input and output specifications.</li>
+<li>Computational constraints.</li>
+<li>Several examples that deliberately fail to represent the full extent of the problem.</li>
+<li>A limited amount of time.</li>
+</ul>
+<p>The participant must produce a program that satisfies an undisclosed collection of tests.</p>
+<p>The program may be mathematically correct.</p>
+<p>The implementation may be logically correct.</p>
+<p>The computational complexity may be appropriate.</p>
+<p>The judge may nevertheless return Wrong Answer.</p>
+<p>The judge is under no obligation to elaborate.</p>
+<p>This is considered entertainment.</p>
+<h2>I. The Major Competitive Institutions</h2>
+<table>
+<thead>
+<tr>
+<th>Platform</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Codeforces</td>
+<td>Competitive mathematics with a publicly visible self-esteem metric.</td>
+</tr>
+<tr>
+<td>AtCoder</td>
+<td>Elegant mathematical problems accompanied by extremely polite rejection.</td>
+</tr>
+<tr>
+<td>USACO</td>
+<td>Agricultural logistics have exceeded the computational capabilities of conventional farming.</td>
+</tr>
+<tr>
+<td>ICPC</td>
+<td>Three programmers, one computer, and a resource-allocation problem.</td>
+</tr>
+<tr>
+<td>IOI</td>
+<td>International diplomacy conducted through dynamic programming.</td>
+</tr>
+<tr>
+<td>CSES</td>
+<td>A systematic collection of things you should probably know by now.</td>
+</tr>
+<tr>
+<td>Kattis</td>
+<td>The judge has developed a personality and it is a cat.</td>
+</tr>
+<tr>
+<td>DMOJ</td>
+<td>Canadian computational suffering with international participation.</td>
+</tr>
+<tr>
+<td>SPOJ</td>
+<td>An archaeological repository of algorithmic obligations.</td>
+</tr>
+<tr>
+<td>CodeChef</td>
+<td>Competitive programming with culinary branding and no food.</td>
+</tr>
+<tr>
+<td>Topcoder</td>
+<td>Competitive programming has historical infrastructure.</td>
+</tr>
+<tr>
+<td>LeetCode</td>
+<td>Competitive programming has acquired employment-related consequences.</td>
+</tr>
+<tr>
+<td>Project Euler</td>
+<td>Mathematics has been provided with a programming language.</td>
+</tr>
+<tr>
+<td>HackerRank</td>
+<td>Your employment prospects have been converted into test cases.</td>
+</tr>
+<tr>
+<td>HackerEarth</td>
+<td>The planet has acquired a coding assessment.</td>
+</tr>
+<tr>
+<td>Yosupo Library Checker</td>
+<td>Your data structure has been summoned for independent verification.</td>
+</tr>
+<tr>
+<td>Luogu</td>
+<td>An entire algorithmic ecosystem with its own educational infrastructure.</td>
+</tr>
+<tr>
+<td>Universal Cup</td>
+<td>ICPC teams have decided that the regular contest season was insufficient.</td>
+</tr>
+</tbody>
+</table>
+<p>LeetCode asks whether you can solve a problem.</p>
+<p>Codeforces asks whether you can solve a problem before several thousand other people.</p>
+<p>Library Checker asks whether your implementation of a theoretically sophisticated data structure actually works.</p>
+<p>These are different emotional experiences.</p>
+<h2>II. The Codeforces Social Hierarchy</h2>
+<table>
+<thead>
+<tr>
+<th>Rank</th>
+<th style="text-align: right;">Rating</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Newbie</td>
+<td style="text-align: right;">Below 1200</td>
+<td>The compiler has become an acquaintance.</td>
+</tr>
+<tr>
+<td>Pupil</td>
+<td style="text-align: right;">1200–1399</td>
+<td>The participant has discovered sorting.</td>
+</tr>
+<tr>
+<td>Specialist</td>
+<td style="text-align: right;">1400–1599</td>
+<td>The participant has discovered that sorting is not always sufficient.</td>
+</tr>
+<tr>
+<td>Expert</td>
+<td style="text-align: right;">1600–1899</td>
+<td>The participant can identify several standard algorithmic patterns.</td>
+</tr>
+<tr>
+<td>Candidate Master</td>
+<td style="text-align: right;">1900–2099</td>
+<td>The participant has acquired a purple username and additional expectations.</td>
+</tr>
+<tr>
+<td>Master</td>
+<td style="text-align: right;">2100–2299</td>
+<td>The participant has become orange and mathematically concerning.</td>
+</tr>
+<tr>
+<td>International Master</td>
+<td style="text-align: right;">2300–2399</td>
+<td>The mathematical concerns have become internationally recognized.</td>
+</tr>
+<tr>
+<td>Grandmaster</td>
+<td style="text-align: right;">2400–2599</td>
+<td>The participant solves problems that other participants read recreationally.</td>
+</tr>
+<tr>
+<td>International Grandmaster</td>
+<td style="text-align: right;">2600–2999</td>
+<td>The participant's submissions constitute educational material.</td>
+</tr>
+<tr>
+<td>Legendary Grandmaster</td>
+<td style="text-align: right;">3000+</td>
+<td>The participant has become part of the platform's natural environment.</td>
+</tr>
+</tbody>
+</table>
+<p>The username changes color.</p>
+<p>The individual remains the same person.</p>
+<p>The individual nevertheless checks the rating predictor every forty seconds.</p>
+<h3>The rating graph</h3>
+<p>A typical rating graph contains:</p>
+<ul>
+<li>A period of rapid improvement.</li>
+<li>A plateau.</li>
+<li>An unexpectedly successful contest.</li>
+<li>Several contests that invalidate the preceding optimism.</li>
+<li>Another plateau.</li>
+<li>A breakthrough.</li>
+<li>An incident involving Div. 2 B.</li>
+</ul>
+<p>Rating measures contest performance relative to other participants.</p>
+<p>It is not a comprehensive measurement of mathematical ability, software engineering competence, or intelligence.</p>
+<p>The participant understands this distinction.</p>
+<p>The participant would still like their purple username back.</p>
+<h2>III. Codeforces Contest Divisions</h2>
+<table>
+<thead>
+<tr>
+<th>Division</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Div. 4</td>
+<td>Can you interpret the statement and implement the answer?</td>
+</tr>
+<tr>
+<td>Div. 3</td>
+<td>Can you identify the observation before the implementation becomes unnecessarily complicated?</td>
+</tr>
+<tr>
+<td>Div. 2</td>
+<td>Can you identify increasingly concealed mathematical structure?</td>
+</tr>
+<tr>
+<td>Div. 1</td>
+<td>The mathematical structure has been classified.</td>
+</tr>
+<tr>
+<td>Div. 1 + Div. 2</td>
+<td>Everybody has been invited to experience the same administrative event.</td>
+</tr>
+<tr>
+<td>Educational Round</td>
+<td>The participant will receive an education, voluntarily or otherwise.</td>
+</tr>
+<tr>
+<td>Global Round</td>
+<td>The entire planet has been summoned.</td>
+</tr>
+<tr>
+<td>Good Bye Round</td>
+<td>The calendar year will conclude with additional rating volatility.</td>
+</tr>
+<tr>
+<td>Hello Round</td>
+<td>The calendar year will begin with additional rating volatility.</td>
+</tr>
+<tr>
+<td>April Fools Round</td>
+<td>The statement is no longer a reliable source of information.</td>
+</tr>
+</tbody>
+</table>
+<h3>The typical Div. 2 experience</h3>
+<p><strong>A:</strong> Implement the observation.</p>
+<p><strong>B:</strong> Discover the observation.</p>
+<p><strong>C:</strong> Discover the observation that makes the obvious observation useful.</p>
+<p><strong>D:</strong> Discover a mathematical property that the author has declined to mention.</p>
+<p><strong>E:</strong> Construct an algorithm around several interacting mathematical properties.</p>
+<p><strong>F:</strong> The editorial contains references.</p>
+<p><strong>G:</strong> The editorial contains references to other editorials.</p>
+<p>Problem letters do not constitute formal complexity classifications.</p>
+<p>This becomes particularly apparent when C has fewer solves than D.</p>
+<p>The participant has spent forty minutes respecting alphabetical order.</p>
+<p>Alphabetical order has not reciprocated.</p>
+<h2>IV. USACO: The Cows Have Acquired Computational Requirements</h2>
+<p>The United States of America Computing Olympiad presents algorithmic problems through various agricultural scenarios.</p>
+<p>The agricultural scenarios have gradually become mathematically ambitious.</p>
+<table>
+<thead>
+<tr>
+<th>Division</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Bronze</td>
+<td>Can you program the farm?</td>
+</tr>
+<tr>
+<td>Silver</td>
+<td>Can you program the farm without examining every possible arrangement?</td>
+</tr>
+<tr>
+<td>Gold</td>
+<td>The farm has acquired graphs, dynamic programming, and substantial combinatorial structure.</td>
+</tr>
+<tr>
+<td>Platinum</td>
+<td>The farm has acquired advanced data structures and a research department.</td>
+</tr>
+<tr>
+<td>Training camp</td>
+<td>The agricultural premise has become largely ceremonial.</td>
+</tr>
+</tbody>
+</table>
+<h3>The major agricultural entities</h3>
+<table>
+<thead>
+<tr>
+<th>Entity</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Farmer John</td>
+<td>The chief executive of an extraordinarily computationally inefficient agricultural enterprise.</td>
+</tr>
+<tr>
+<td>Bessie</td>
+<td>A cow with substantial responsibilities in discrete mathematics.</td>
+</tr>
+<tr>
+<td>Elsie</td>
+<td>A cow frequently involved in adversarial arrangements.</td>
+</tr>
+<tr>
+<td>N cows</td>
+<td>An array.</td>
+</tr>
+<tr>
+<td>N barns</td>
+<td>A graph.</td>
+</tr>
+<tr>
+<td>A fence</td>
+<td>An interval, a geometric boundary, or a disguised connectivity constraint.</td>
+</tr>
+<tr>
+<td>A field</td>
+<td>A two-dimensional coordinate system.</td>
+</tr>
+<tr>
+<td>A pasture</td>
+<td>A vertex with agricultural branding.</td>
+</tr>
+<tr>
+<td>Milk production</td>
+<td>An objective function.</td>
+</tr>
+<tr>
+<td>Cow friendships</td>
+<td>An undirected graph.</td>
+</tr>
+<tr>
+<td>Cow preferences</td>
+<td>A matching problem waiting to happen.</td>
+</tr>
+<tr>
+<td>Cow movements</td>
+<td>A state transition system.</td>
+</tr>
+<tr>
+<td>Cow schedules</td>
+<td>An optimization problem.</td>
+</tr>
+<tr>
+<td>Cow ancestry</td>
+<td>A tree.</td>
+</tr>
+<tr>
+<td>Cow hierarchy</td>
+<td>A rooted tree.</td>
+</tr>
+<tr>
+<td>Cow bureaucracy</td>
+<td>Heavy-light decomposition.</td>
+</tr>
+</tbody>
+</table>
+<p>Farmer John owns N cows.</p>
+<p>Each cow has a distinct integer personality value.</p>
+<p>Farmer John would like to maximize an expression involving the bitwise XOR of personality values across a collection of disjoint intervals.</p>
+<p>Farmer John has not explained why.</p>
+<p>The participant is expected to provide an O(N log N) solution.</p>
+<p>The Department of Agriculture has declined to comment.</p>
+<h3>The Platinum problem</h3>
+<p>The statement describes a simple sequence of operations.</p>
+<p>There are 200,000 cows.</p>
+<p>There are 200,000 queries.</p>
+<p>Each query modifies a historical version of the farm.</p>
+<p>The participant must determine the minimum cost of an arrangement subject to a condition involving paths through a tree.</p>
+<p>The intended solution uses an offline transformation, a persistent segment tree, and a mathematical observation about monotonicity.</p>
+<p>Farmer John could have purchased fewer cows.</p>
+<p>Farmer John has instead purchased a computational problem.</p>
+<h2>V. AtCoder: Mathematical Suffering with Excellent Typography</h2>
+<table>
+<thead>
+<tr>
+<th>Contest</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ABC</td>
+<td>A carefully graduated sequence from basic implementation to unexpectedly serious mathematics.</td>
+</tr>
+<tr>
+<td>ARC</td>
+<td>The observations have become more important than the implementation.</td>
+</tr>
+<tr>
+<td>AGC</td>
+<td>The problem statement is short because the mathematical difficulty is not located in the statement.</td>
+</tr>
+<tr>
+<td>AHC</td>
+<td>Optimality has become negotiable. Performance is now a score.</td>
+</tr>
+</tbody>
+</table>
+<h3>AtCoder Beginner Contest</h3>
+<p>Problem A asks for a straightforward arithmetic result.</p>
+<p>Problem B asks for straightforward simulation.</p>
+<p>Problem C asks for a standard observation.</p>
+<p>Problem D asks for an algorithm.</p>
+<p>Problem E asks for a less obvious algorithm.</p>
+<p>Problem F asks whether you have encountered a particular mathematical technique.</p>
+<p>Problem G asks whether you have encountered the technique's more ambitious cousin.</p>
+<p>The contest is called Beginner.</p>
+<p>The designation applies to the contest series, not necessarily every individual problem.</p>
+<h3>AtCoder Grand Contest</h3>
+<p>The statement contains four sentences.</p>
+<p>The solution contains a theorem.</p>
+<p>The implementation contains twenty lines.</p>
+<p>The participant has spent two hours discovering why those twenty lines are sufficient.</p>
+<p>The editorial begins:</p>
+<blockquote>
+<p>First, we make the following observation.</p>
+</blockquote>
+<p>The observation is the entire problem.</p>
+<h2>VI. ICPC: Distributed Computing with One Terminal</h2>
+<p>An ICPC team consists of three participants sharing one computer.</p>
+<p>This introduces a second competitive problem alongside the supplied algorithmic problems.</p>
+<p>Resource scheduling.</p>
+<table>
+<thead>
+<tr>
+<th>Team role</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Mathematics specialist</td>
+<td>Can derive a theorem on paper while the computer is occupied.</td>
+</tr>
+<tr>
+<td>Implementation specialist</td>
+<td>Can convert a theorem into C++ before its author finishes explaining it.</td>
+</tr>
+<tr>
+<td>Data structure specialist</td>
+<td>Has brought a notebook containing several thousand lines of administrative infrastructure.</td>
+</tr>
+<tr>
+<td>Geometry specialist</td>
+<td>Has opinions about epsilon.</td>
+</tr>
+<tr>
+<td>Team captain</td>
+<td>Determines which disagreement receives immediate attention.</td>
+</tr>
+<tr>
+<td>Keyboard occupant</td>
+<td>Currently possesses the team's principal computational resource.</td>
+</tr>
+<tr>
+<td>Person reading problem statements</td>
+<td>Performs speculative execution on the problem set.</td>
+</tr>
+<tr>
+<td>Person debugging printed code</td>
+<td>Has transferred computational work into physical space.</td>
+</tr>
+</tbody>
+</table>
+<p>These roles frequently overlap.</p>
+<p>The computer does not.</p>
+<h3>The balloon system</h3>
+<p>A team solves a problem.</p>
+<p>A balloon appears.</p>
+<p>The balloon represents an accepted submission.</p>
+<p>The team looks across the room.</p>
+<p>Another team has more balloons.</p>
+<p>The distributed leaderboard has acquired a physical visualization.</p>
+<h3>The scoreboard freeze</h3>
+<p>The scoreboard stops displaying certain late-contest submissions.</p>
+<p>The teams continue solving problems.</p>
+<p>The public loses complete knowledge of the standings.</p>
+<p>The contest has introduced partial observability.</p>
+<p>The awards ceremony resolves the uncertainty.</p>
+<p>The scoreboard has become a suspense mechanism.</p>
+<h2>VII. The International Olympiad in Informatics</h2>
+<p>The IOI emphasizes individual algorithmic problem solving, frequently through tasks with subtasks and partial scoring.</p>
+<table>
+<thead>
+<tr>
+<th>Concept</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Full solution</td>
+<td>Every relevant computational requirement has been satisfied.</td>
+</tr>
+<tr>
+<td>Partial solution</td>
+<td>Some of the computational requirements have been satisfied.</td>
+</tr>
+<tr>
+<td>Subtask</td>
+<td>The original problem has been granted a more cooperative mathematical environment.</td>
+</tr>
+<tr>
+<td>Interactive task</td>
+<td>The participant must communicate with a program that knows something they do not.</td>
+</tr>
+<tr>
+<td>Output-only task</td>
+<td>The participant has been granted computational freedom and an optimization objective.</td>
+</tr>
+<tr>
+<td>Grader</td>
+<td>The supplied interface has acquired authority over your implementation.</td>
+</tr>
+<tr>
+<td>Sample grader</td>
+<td>A locally available approximation of the administrative institution.</td>
+</tr>
+<tr>
+<td>Medal cutoff</td>
+<td>A numerical boundary with substantial emotional significance.</td>
+</tr>
+</tbody>
+</table>
+<h3>The partial scoring experience</h3>
+<p>The participant implements a quadratic solution.</p>
+<p>Twenty points.</p>
+<p>The participant observes that the input is sorted in one subtask.</p>
+<p>Another fifteen points.</p>
+<p>The participant identifies a tree-specific simplification.</p>
+<p>Another twenty points.</p>
+<p>The participant derives the full algorithm.</p>
+<p>The full algorithm fails a boundary case.</p>
+<p>The quadratic solution remains the most administratively successful submission.</p>
+<p>Partial scoring has rewarded engineering pragmatism.</p>
+<h2>VIII. Problem Statements: Literature with Hidden Computational Requirements</h2>
+<p>A competitive programming statement is not merely a description.</p>
+<p>It is an encoded specification of a mathematical problem.</p>
+<table>
+<thead>
+<tr>
+<th>Statement phrase</th>
+<th>Translation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>You are given an array</td>
+<td>The proceedings have begun.</td>
+</tr>
+<tr>
+<td>Initially</td>
+<td>The state will not remain this way.</td>
+</tr>
+<tr>
+<td>In one operation</td>
+<td>A transition system has been established.</td>
+</tr>
+<tr>
+<td>You may perform the operation any number of times</td>
+<td>Investigate invariants and reachability.</td>
+</tr>
+<tr>
+<td>Exactly k times</td>
+<td>The operation count has become a constraint.</td>
+</tr>
+<tr>
+<td>At most k times</td>
+<td>There may be a monotonic optimization structure.</td>
+</tr>
+<tr>
+<td>Find the minimum possible</td>
+<td>Optimization has entered the building.</td>
+</tr>
+<tr>
+<td>Find the number of ways</td>
+<td>Combinatorics has entered the building.</td>
+</tr>
+<tr>
+<td>Determine whether it is possible</td>
+<td>The problem may have a surprisingly small characterization.</td>
+</tr>
+<tr>
+<td>Output any valid answer</td>
+<td>Construction, not necessarily optimization.</td>
+</tr>
+<tr>
+<td>It can be shown that an answer always exists</td>
+<td>The author possesses a theorem.</td>
+</tr>
+<tr>
+<td>If there are multiple answers, print any</td>
+<td>The checker has additional responsibilities.</td>
+</tr>
+<tr>
+<td>Print the answer modulo 998244353</td>
+<td>The exact integer has exceeded administrative expectations.</td>
+</tr>
+<tr>
+<td>The graph is connected</td>
+<td>At least one concern has been removed.</td>
+</tr>
+<tr>
+<td>The graph is a tree</td>
+<td>Many concerns have been removed. Several specialized ones have appeared.</td>
+</tr>
+<tr>
+<td>The graph is a DAG</td>
+<td>Cyclic dependencies have been prohibited.</td>
+</tr>
+<tr>
+<td>The permutation contains each integer exactly once</td>
+<td>The input has acquired exploitable structure.</td>
+</tr>
+<tr>
+<td>The sum of n over all test cases does not exceed</td>
+<td>The author has provided an aggregate computational budget.</td>
+</tr>
+</tbody>
+</table>
+<h3>The narrative wrapper</h3>
+<p>Alice and Bob are playing a game.</p>
+<p>There are N stones.</p>
+<p>Alice removes stones according to a rule.</p>
+<p>Bob removes stones according to another rule.</p>
+<p>Both play optimally.</p>
+<p>Alice and Bob have no recreational interests outside adversarial game theory.</p>
+<p>The participant must determine the winner.</p>
+<p>The stones are a state space.</p>
+<p>The game is a recurrence.</p>
+<p>The friendship is irrelevant.</p>
+<h2>IX. Constraints: The Actual Problem Statement</h2>
+<p>Experienced competitive programmers frequently inspect the constraints before fully reading the narrative.</p>
+<p>The constraints indicate which families of computational approaches may be viable.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: right;">Approximate N</th>
+<th>Candidate complexity</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">10</td>
+<td>O(N!) may be plausible.</td>
+</tr>
+<tr>
+<td style="text-align: right;">20</td>
+<td>O(2^N), depending on work per state.</td>
+</tr>
+<tr>
+<td style="text-align: right;">40</td>
+<td>Meet-in-the-middle may be appropriate.</td>
+</tr>
+<tr>
+<td style="text-align: right;">100</td>
+<td>O(N³) may be reasonable.</td>
+</tr>
+<tr>
+<td style="text-align: right;">500</td>
+<td>O(N³) has become a constant-factor discussion.</td>
+</tr>
+<tr>
+<td style="text-align: right;">2,000</td>
+<td>O(N²) is often plausible.</td>
+</tr>
+<tr>
+<td style="text-align: right;">100,000</td>
+<td>O(N log N) is frequently expected.</td>
+</tr>
+<tr>
+<td style="text-align: right;">200,000</td>
+<td>O(N log N) or similar near-linear work.</td>
+</tr>
+<tr>
+<td style="text-align: right;">1,000,000</td>
+<td>Linear or carefully implemented near-linear work.</td>
+</tr>
+<tr>
+<td style="text-align: right;">10,000,000</td>
+<td>Linear work has acquired memory-bandwidth concerns.</td>
+</tr>
+<tr>
+<td style="text-align: right;">10^9</td>
+<td>Iterating through the entire numerical domain is generally inappropriate.</td>
+</tr>
+<tr>
+<td style="text-align: right;">10^18</td>
+<td>The problem is about mathematics, logarithmic structure, or a much smaller implicit state space.</td>
+</tr>
+</tbody>
+</table>
+<p>These are heuristics.</p>
+<p>They depend on the time limit, hardware, language, operation costs, memory behavior, and aggregate input size.</p>
+<p>O(N²) integer addition and O(N²) balanced-tree operations are not equivalent workloads.</p>
+<p>The asymptotic notation has concealed several important administrative details.</p>
+<h3>The suspicious constraint</h3>
+<p><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>≤</mo><mn>18</mn></mrow><annotation encoding="application/x-tex">N \le 18</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8193em;vertical-align:-0.136em;"></span><span class="mord mathnormal" style="margin-right:0.109em;">N</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≤</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">18</span></span></span></span>.</p>
+<p>The participant immediately suspects bitmask DP.</p>
+<p><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>≤</mo><mn>40</mn></mrow><annotation encoding="application/x-tex">N \le 40</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8193em;vertical-align:-0.136em;"></span><span class="mord mathnormal" style="margin-right:0.109em;">N</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≤</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">40</span></span></span></span>.</p>
+<p>The participant immediately suspects meet-in-the-middle.</p>
+<p><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>≤</mo><mn>2</mn><mo>×</mo><msup><mn>10</mn><mn>5</mn></msup></mrow><annotation encoding="application/x-tex">N \le 2 \times 10^5</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8193em;vertical-align:-0.136em;"></span><span class="mord mathnormal" style="margin-right:0.109em;">N</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≤</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">2</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8141em;"></span><span class="mord">1</span><span class="mord"><span class="mord">0</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">5</span></span></span></span></span></span></span></span></span></span></span>.</p>
+<p>The participant suspects a segment tree.</p>
+<p>The participant has not yet read the problem.</p>
+<p>The constraints have already provided a preliminary diagnosis.</p>
+<h2>X. Complexity Analysis: The Mathematics of Administrative Deadlines</h2>
+<table>
+<thead>
+<tr>
+<th>Complexity</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>O(1)</td>
+<td>The input size has been denied influence over the operation count.</td>
+</tr>
+<tr>
+<td>O(log N)</td>
+<td>Repeatedly reduce the remaining administrative territory.</td>
+</tr>
+<tr>
+<td>O(√N)</td>
+<td>The algorithm has negotiated a geometric compromise.</td>
+</tr>
+<tr>
+<td>O(N)</td>
+<td>Everybody receives approximately one appointment.</td>
+</tr>
+<tr>
+<td>O(N log N)</td>
+<td>Everybody receives several hierarchically organized appointments.</td>
+</tr>
+<tr>
+<td>O(N log² N)</td>
+<td>The appointments have acquired nested organizational structure.</td>
+</tr>
+<tr>
+<td>O(N√N)</td>
+<td>The algorithm has made a block-based compromise.</td>
+</tr>
+<tr>
+<td>O(N²)</td>
+<td>Every participant would like to meet every other participant.</td>
+</tr>
+<tr>
+<td>O(N³)</td>
+<td>Every meeting requires a third participant.</td>
+</tr>
+<tr>
+<td>O(2^N)</td>
+<td>Every possible subset has received representation.</td>
+</tr>
+<tr>
+<td>O(N!)</td>
+<td>Every possible seating arrangement has been investigated.</td>
+</tr>
+<tr>
+<td>O(α(N))</td>
+<td>The inverse Ackermann function has become practically constant while retaining theoretical dignity.</td>
+</tr>
+<tr>
+<td>Amortized O(1)</td>
+<td>Some operations are expensive. The accounting department has averaged the consequences.</td>
+</tr>
+<tr>
+<td>Expected O(N)</td>
+<td>The algorithm has negotiated with probability theory.</td>
+</tr>
+<tr>
+<td>Pseudopolynomial</td>
+<td>The numerical value has been mistaken for the size of its representation, with mathematically legitimate consequences.</td>
+</tr>
+</tbody>
+</table>
+<h3>The operation-count estimate</h3>
+<p>A common competitive programming heuristic estimates how many simple operations might fit within a time limit.</p>
+<p>This is not a universal machine specification.</p>
+<p>A hundred million contiguous integer operations may behave very differently from a hundred million hash-table accesses.</p>
+<p>Cache misses are not arithmetic operations.</p>
+<p>Memory allocation is not free.</p>
+<p>Modulo division is not addition.</p>
+<p>The processor has read the asymptotic analysis.</p>
+<p>The processor would like to discuss the constants.</p>
+<h2>XI. The Algorithm Recognition Department</h2>
+<table>
+<thead>
+<tr>
+<th>Problem characteristic</th>
+<th>Immediate suspicion</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sorted sequence</td>
+<td>Binary search or two pointers.</td>
+</tr>
+<tr>
+<td>Contiguous subarray</td>
+<td>Prefix sums, sliding window, or a related structure.</td>
+</tr>
+<tr>
+<td>Range queries</td>
+<td>Prefix sums, sparse table, Fenwick tree, segment tree, or offline processing.</td>
+</tr>
+<tr>
+<td>Point updates</td>
+<td>Fenwick tree or segment tree.</td>
+</tr>
+<tr>
+<td>Range updates</td>
+<td>Lazy propagation, difference arrays, or a more specialized structure.</td>
+</tr>
+<tr>
+<td>Dynamic connectivity</td>
+<td>DSU, rollback DSU, or something considerably less pleasant.</td>
+</tr>
+<tr>
+<td>Tree paths</td>
+<td>LCA, HLD, centroid decomposition, or a tree-specific observation.</td>
+</tr>
+<tr>
+<td>Shortest path</td>
+<td>BFS, Dijkstra, Bellman–Ford, or a transformation.</td>
+</tr>
+<tr>
+<td>Dependencies</td>
+<td>Topological sorting or DAG DP.</td>
+</tr>
+<tr>
+<td>Small N</td>
+<td>Exponential algorithms have received temporary authorization.</td>
+</tr>
+<tr>
+<td>Count arrangements</td>
+<td>Combinatorics or dynamic programming.</td>
+</tr>
+<tr>
+<td>Optimal adversarial play</td>
+<td>Game theory.</td>
+</tr>
+<tr>
+<td>Monotonic feasibility</td>
+<td>Binary search on the answer.</td>
+</tr>
+<tr>
+<td>Minimum of linear functions</td>
+<td>Convex hull trick or Li Chao tree.</td>
+</tr>
+<tr>
+<td>Historical versions</td>
+<td>Persistence.</td>
+</tr>
+<tr>
+<td>Offline queries</td>
+<td>Sorting, sweeps, divide-and-conquer, or Mo's algorithm.</td>
+</tr>
+<tr>
+<td>Large polynomial products</td>
+<td>FFT or NTT.</td>
+</tr>
+<tr>
+<td>Repeated string comparisons</td>
+<td>Hashing, suffix structures, or other string algorithms.</td>
+</tr>
+</tbody>
+</table>
+<p>The participant identifies a plausible algorithm.</p>
+<p>The participant implements the algorithm.</p>
+<p>The participant discovers that the problem required a different algorithm.</p>
+<p>Recognition is useful.</p>
+<p>Recognition is not proof.</p>
+<h2>XII. Greedy Algorithms: Confidence with a Proof Obligation</h2>
+<p>A greedy algorithm makes locally motivated decisions according to a rule.</p>
+<p>The difficulty is establishing that those decisions preserve global optimality.</p>
+<table>
+<thead>
+<tr>
+<th>Technique</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Exchange argument</td>
+<td>Replace part of an optimal solution without making it worse.</td>
+</tr>
+<tr>
+<td>Staying-ahead argument</td>
+<td>Demonstrate that the greedy construction remains at least as good under an appropriate measure.</td>
+</tr>
+<tr>
+<td>Cut property</td>
+<td>A locally selected edge has received global authorization.</td>
+</tr>
+<tr>
+<td>Matroid</td>
+<td>Greedy selection has acquired abstract algebraic employment.</td>
+</tr>
+<tr>
+<td>Sorting-based greedy</td>
+<td>The participants have been placed into an order that makes decisions easier.</td>
+</tr>
+<tr>
+<td>Priority-queue greedy</td>
+<td>The current most attractive candidate has received immediate attention.</td>
+</tr>
+</tbody>
+</table>
+<h3>The interval scheduling problem</h3>
+<p>Sort intervals by finishing time.</p>
+<p>Select each compatible interval as early as possible.</p>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #D0D0D0">sort(a.begin(),</span><span style="color: #666"> </span><span style="color: #D0D0D0">a.end(),</span><span style="color: #666"> </span><span style="color: #D0D0D0">[](</span><span style="color: #6EBF26; font-weight: bold">auto</span><span style="color: #666"> </span><span style="color: #D0D0D0">x,</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">auto</span><span style="color: #666"> </span><span style="color: #D0D0D0">y)</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">return</span><span style="color: #666"> </span><span style="color: #D0D0D0">x.second</span><span style="color: #666"> </span><span style="color: #D0D0D0">&lt;</span><span style="color: #666"> </span><span style="color: #D0D0D0">y.second;</span>
+<span style="color: #D0D0D0">});</span>
+
+<span style="color: #6EBF26; font-weight: bold">long</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">long</span><span style="color: #666"> </span><span style="color: #D0D0D0">last</span><span style="color: #666"> </span><span style="color: #D0D0D0">=</span><span style="color: #666"> </span><span style="color: #D0D0D0">LLONG_MIN;</span>
+<span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">ans</span><span style="color: #666"> </span><span style="color: #D0D0D0">=</span><span style="color: #666"> </span><span style="color: #51B2FD">0</span><span style="color: #D0D0D0">;</span>
+
+<span style="color: #6EBF26; font-weight: bold">for</span><span style="color: #666"> </span><span style="color: #D0D0D0">(</span><span style="color: #6EBF26; font-weight: bold">auto</span><span style="color: #666"> </span><span style="color: #D0D0D0">[l,</span><span style="color: #666"> </span><span style="color: #D0D0D0">r]</span><span style="color: #666"> </span><span style="color: #D0D0D0">:</span><span style="color: #666"> </span><span style="color: #D0D0D0">a)</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">if</span><span style="color: #666"> </span><span style="color: #D0D0D0">(l</span><span style="color: #666"> </span><span style="color: #D0D0D0">&gt;=</span><span style="color: #666"> </span><span style="color: #D0D0D0">last)</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">        </span><span style="color: #D0D0D0">++ans;</span>
+<span style="color: #666">        </span><span style="color: #D0D0D0">last</span><span style="color: #666"> </span><span style="color: #D0D0D0">=</span><span style="color: #666"> </span><span style="color: #D0D0D0">r;</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">}</span>
+<span style="color: #D0D0D0">}</span>
+</code></pre></div>
+
+<p>This assumes the usual unweighted interval scheduling problem, with touching endpoints permitted.</p>
+<p>Selecting the shortest interval is not generally equivalent.</p>
+<p>Selecting the earliest starting interval is not generally equivalent.</p>
+<p>Selecting the interval that looks emotionally promising is not a mathematical argument.</p>
+<h3>The greedy proof process</h3>
+<ol>
+<li>Invent a greedy rule.</li>
+<li>Attempt to prove it.</li>
+<li>Discover a counterexample.</li>
+<li>Invent a slightly different rule.</li>
+<li>Discover that the first rule worked after sorting by a different quantity.</li>
+<li>Produce a proof.</li>
+</ol>
+<p>The final editorial contains only step six.</p>
+<h2>XIII. Dynamic Programming: Recursion with Administrative Memory</h2>
+<p>Dynamic programming decomposes a problem into states with reusable relationships.</p>
+<p>The central difficulty is frequently choosing the state representation.</p>
+<table>
+<thead>
+<tr>
+<th>DP family</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Linear DP</td>
+<td>The past has been summarized into an appropriate state.</td>
+</tr>
+<tr>
+<td>Grid DP</td>
+<td>Two-dimensional geography has acquired a recurrence.</td>
+</tr>
+<tr>
+<td>Knapsack DP</td>
+<td>The budget has become an array index.</td>
+</tr>
+<tr>
+<td>Tree DP</td>
+<td>The organizational hierarchy has acquired recursive aggregation.</td>
+</tr>
+<tr>
+<td>Bitmask DP</td>
+<td>A subset has been compressed into an integer.</td>
+</tr>
+<tr>
+<td>Digit DP</td>
+<td>Decimal notation has become a state machine.</td>
+</tr>
+<tr>
+<td>Interval DP</td>
+<td>Every contiguous portion of the input has acquired responsibilities.</td>
+</tr>
+<tr>
+<td>Profile DP</td>
+<td>The frontier of a geometric construction has become a bitmask.</td>
+</tr>
+<tr>
+<td>Rerooting DP</td>
+<td>Every vertex would like to be management.</td>
+</tr>
+<tr>
+<td>SOS DP</td>
+<td>Every subset would like information from its subordinates.</td>
+</tr>
+<tr>
+<td>Probability DP</td>
+<td>The recurrence has acquired uncertainty.</td>
+</tr>
+<tr>
+<td>Expectation DP</td>
+<td>The answer is a weighted account of possible futures.</td>
+</tr>
+<tr>
+<td>Divide-and-conquer optimization</td>
+<td>Optimal transition indices have agreed to behave monotonically.</td>
+</tr>
+<tr>
+<td>Knuth optimization</td>
+<td>The interval recurrence has satisfied additional mathematical prerequisites.</td>
+</tr>
+<tr>
+<td>Convex hull optimization</td>
+<td>A recurrence has secretly been performing geometric queries.</td>
+</tr>
+</tbody>
+</table>
+<h3>The state-design problem</h3>
+<p>The participant writes:</p>
+<p><code>dp[i][j][k][mask][last][flag]</code></p>
+<p>The memory limit is 256 MB.</p>
+<p>The participant has accurately represented the problem.</p>
+<p>The participant has not accurately represented the available computer.</p>
+<h3>The rolling array</h3>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #D0D0D0">vector&lt;</span><span style="color: #6EBF26; font-weight: bold">long</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">long</span><span style="color: #D0D0D0">&gt;</span><span style="color: #666"> </span><span style="color: #D0D0D0">dp(W</span><span style="color: #666"> </span><span style="color: #D0D0D0">+</span><span style="color: #666"> </span><span style="color: #51B2FD">1</span><span style="color: #D0D0D0">);</span>
+
+<span style="color: #6EBF26; font-weight: bold">for</span><span style="color: #666"> </span><span style="color: #D0D0D0">(</span><span style="color: #6EBF26; font-weight: bold">auto</span><span style="color: #666"> </span><span style="color: #D0D0D0">[w,</span><span style="color: #666"> </span><span style="color: #D0D0D0">v]</span><span style="color: #666"> </span><span style="color: #D0D0D0">:</span><span style="color: #666"> </span><span style="color: #D0D0D0">items)</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">for</span><span style="color: #666"> </span><span style="color: #D0D0D0">(</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">j</span><span style="color: #666"> </span><span style="color: #D0D0D0">=</span><span style="color: #666"> </span><span style="color: #D0D0D0">W;</span><span style="color: #666"> </span><span style="color: #D0D0D0">j</span><span style="color: #666"> </span><span style="color: #D0D0D0">&gt;=</span><span style="color: #666"> </span><span style="color: #D0D0D0">w;</span><span style="color: #666"> </span><span style="color: #D0D0D0">--j)</span>
+<span style="color: #666">        </span><span style="color: #D0D0D0">dp[j]</span><span style="color: #666"> </span><span style="color: #D0D0D0">=</span><span style="color: #666"> </span><span style="color: #D0D0D0">max(dp[j],</span><span style="color: #666"> </span><span style="color: #D0D0D0">dp[j-w]</span><span style="color: #666"> </span><span style="color: #D0D0D0">+</span><span style="color: #666"> </span><span style="color: #D0D0D0">v);</span>
+</code></pre></div>
+
+<p>This is the standard one-dimensional 0/1 knapsack transition for maximizing value within capacity.</p>
+<p>The direction of iteration is consequential.</p>
+<p>Descending iteration prevents the current item from being reused within its own update.</p>
+<p>Ascending iteration may instead produce unbounded-knapsack behavior.</p>
+<p>The difference between two algorithmic problems is the direction of a loop.</p>
+<p>The compiler has no opinion.</p>
+<p>The judge has a very specific opinion.</p>
+<h2>XIV. Graph Theory: Everything Is a Vertex If You Try Hard Enough</h2>
+<table>
+<thead>
+<tr>
+<th>Algorithm</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>DFS</td>
+<td>Investigate one direction until the consequences become unavoidable.</td>
+</tr>
+<tr>
+<td>BFS</td>
+<td>Investigate everybody at the current distance before proceeding.</td>
+</tr>
+<tr>
+<td>Dijkstra</td>
+<td>Greedy shortest paths with nonnegative edge-weight requirements.</td>
+</tr>
+<tr>
+<td>Bellman–Ford</td>
+<td>Shortest paths have acquired negative emotional content.</td>
+</tr>
+<tr>
+<td>Floyd–Warshall</td>
+<td>Three nested loops have received mathematical authorization.</td>
+</tr>
+<tr>
+<td>Kruskal</td>
+<td>Edges have been sorted and submitted to the connectivity department.</td>
+</tr>
+<tr>
+<td>Prim</td>
+<td>A growing tree recruits its cheapest available connection.</td>
+</tr>
+<tr>
+<td>Borůvka</td>
+<td>Every component has been instructed to seek a merger.</td>
+</tr>
+<tr>
+<td>Kosaraju</td>
+<td>Directed connectivity requires two investigations and a reversal.</td>
+</tr>
+<tr>
+<td>Tarjan SCC</td>
+<td>Directed connectivity has been consolidated into one DFS-based investigation.</td>
+</tr>
+<tr>
+<td>Topological sort</td>
+<td>Dependencies have been arranged into an acceptable schedule.</td>
+</tr>
+<tr>
+<td>Eulerian path</td>
+<td>Every edge would like exactly one appointment.</td>
+</tr>
+<tr>
+<td>Hamiltonian path</td>
+<td>Every vertex would like exactly one appointment. The computational consequences are substantial.</td>
+</tr>
+<tr>
+<td>Dinic</td>
+<td>Network flow has acquired layered administrative infrastructure.</td>
+</tr>
+<tr>
+<td>Min-cost max-flow</td>
+<td>Flow has acquired financial consequences.</td>
+</tr>
+<tr>
+<td>Hopcroft–Karp</td>
+<td>Bipartite matching has received batched augmenting-path responsibilities.</td>
+</tr>
+<tr>
+<td>2-SAT</td>
+<td>Boolean implications have been transferred to the graph department.</td>
+</tr>
+</tbody>
+</table>
+<h3>The hidden graph</h3>
+<p>The statement contains no graph.</p>
+<p>It describes a set of integers and an operation that transforms one integer into another.</p>
+<p>Each integer is a state.</p>
+<p>Each operation is a transition.</p>
+<p>The problem is a graph.</p>
+<p>The graph was not hidden particularly well.</p>
+<p>The participant was distracted by the narrative.</p>
+<h3>Dijkstra's standard administrative procedure</h3>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #6EBF26; font-weight: bold">using</span><span style="color: #666"> </span><span style="color: #D0D0D0">P</span><span style="color: #666"> </span><span style="color: #D0D0D0">=</span><span style="color: #666"> </span><span style="color: #D0D0D0">pair&lt;</span><span style="color: #6EBF26; font-weight: bold">long</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">long</span><span style="color: #D0D0D0">,</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #D0D0D0">&gt;;</span>
+
+<span style="color: #D0D0D0">vector&lt;</span><span style="color: #6EBF26; font-weight: bold">long</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">long</span><span style="color: #D0D0D0">&gt;</span><span style="color: #666"> </span><span style="color: #D0D0D0">d(n,</span><span style="color: #666"> </span><span style="color: #D0D0D0">INF);</span>
+<span style="color: #D0D0D0">priority_queue&lt;P,</span><span style="color: #666"> </span><span style="color: #D0D0D0">vector&lt;P&gt;,</span><span style="color: #666"> </span><span style="color: #D0D0D0">greater&lt;P&gt;&gt;</span><span style="color: #666"> </span><span style="color: #D0D0D0">pq;</span>
+
+<span style="color: #D0D0D0">d[s]</span><span style="color: #666"> </span><span style="color: #D0D0D0">=</span><span style="color: #666"> </span><span style="color: #51B2FD">0</span><span style="color: #D0D0D0">;</span>
+<span style="color: #D0D0D0">pq.push({</span><span style="color: #51B2FD">0</span><span style="color: #D0D0D0">,</span><span style="color: #666"> </span><span style="color: #D0D0D0">s});</span>
+
+<span style="color: #6EBF26; font-weight: bold">while</span><span style="color: #666"> </span><span style="color: #D0D0D0">(!pq.empty())</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">auto</span><span style="color: #666"> </span><span style="color: #D0D0D0">[du,</span><span style="color: #666"> </span><span style="color: #D0D0D0">u]</span><span style="color: #666"> </span><span style="color: #D0D0D0">=</span><span style="color: #666"> </span><span style="color: #D0D0D0">pq.top();</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">pq.pop();</span>
+
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">if</span><span style="color: #666"> </span><span style="color: #D0D0D0">(du</span><span style="color: #666"> </span><span style="color: #D0D0D0">!=</span><span style="color: #666"> </span><span style="color: #D0D0D0">d[u])</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">continue</span><span style="color: #D0D0D0">;</span>
+
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">for</span><span style="color: #666"> </span><span style="color: #D0D0D0">(</span><span style="color: #6EBF26; font-weight: bold">auto</span><span style="color: #666"> </span><span style="color: #D0D0D0">[v,</span><span style="color: #666"> </span><span style="color: #D0D0D0">w]</span><span style="color: #666"> </span><span style="color: #D0D0D0">:</span><span style="color: #666"> </span><span style="color: #D0D0D0">adj[u])</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">        </span><span style="color: #6EBF26; font-weight: bold">if</span><span style="color: #666"> </span><span style="color: #D0D0D0">(du</span><span style="color: #666"> </span><span style="color: #D0D0D0">+</span><span style="color: #666"> </span><span style="color: #D0D0D0">w</span><span style="color: #666"> </span><span style="color: #D0D0D0">&lt;</span><span style="color: #666"> </span><span style="color: #D0D0D0">d[v])</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">            </span><span style="color: #D0D0D0">d[v]</span><span style="color: #666"> </span><span style="color: #D0D0D0">=</span><span style="color: #666"> </span><span style="color: #D0D0D0">du</span><span style="color: #666"> </span><span style="color: #D0D0D0">+</span><span style="color: #666"> </span><span style="color: #D0D0D0">w;</span>
+<span style="color: #666">            </span><span style="color: #D0D0D0">pq.push({d[v],</span><span style="color: #666"> </span><span style="color: #D0D0D0">v});</span>
+<span style="color: #666">        </span><span style="color: #D0D0D0">}</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">}</span>
+<span style="color: #D0D0D0">}</span>
+</code></pre></div>
+
+<p>Assumes nonnegative edge weights and a sufficiently large representable distance sentinel.</p>
+<p>The stale-entry check is not decorative.</p>
+<p>The priority queue contains historical information.</p>
+<p>The distance array contains current information.</p>
+<p>The algorithm must distinguish the two.</p>
+<p>The data structure has become a small historical archive.</p>
+<h2>XV. Tree Algorithms: Corporate Restructuring</h2>
+<table>
+<thead>
+<tr>
+<th>Technique</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Euler tour</td>
+<td>The hierarchy has been converted into a chronological record.</td>
+</tr>
+<tr>
+<td>Binary lifting</td>
+<td>An employee can contact management exponentially faster.</td>
+</tr>
+<tr>
+<td>LCA</td>
+<td>Two employees would like to identify their lowest shared supervisor.</td>
+</tr>
+<tr>
+<td>Subtree sizes</td>
+<td>Every manager has counted their entire department.</td>
+</tr>
+<tr>
+<td>Heavy-light decomposition</td>
+<td>The organization has been divided into preferred reporting chains.</td>
+</tr>
+<tr>
+<td>Centroid decomposition</td>
+<td>Middle management has been introduced recursively.</td>
+</tr>
+<tr>
+<td>DSU on tree</td>
+<td>Smaller departments have been merged into larger ones for accounting efficiency.</td>
+</tr>
+<tr>
+<td>Virtual tree</td>
+<td>Only the employees relevant to this particular meeting have been invited.</td>
+</tr>
+<tr>
+<td>Rerooting</td>
+<td>Every employee would like to know what the organization looks like under their leadership.</td>
+</tr>
+<tr>
+<td>Link-cut tree</td>
+<td>The organizational chart changes during business hours.</td>
+</tr>
+<tr>
+<td>Top tree</td>
+<td>Dynamic tree aggregation has acquired a sophisticated clustering architecture.</td>
+</tr>
+</tbody>
+</table>
+<h3>Binary lifting</h3>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #6EBF26; font-weight: bold">for</span><span style="color: #666"> </span><span style="color: #D0D0D0">(</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">j</span><span style="color: #666"> </span><span style="color: #D0D0D0">=</span><span style="color: #666"> </span><span style="color: #51B2FD">1</span><span style="color: #D0D0D0">;</span><span style="color: #666"> </span><span style="color: #D0D0D0">j</span><span style="color: #666"> </span><span style="color: #D0D0D0">&lt;</span><span style="color: #666"> </span><span style="color: #D0D0D0">LOG;</span><span style="color: #666"> </span><span style="color: #D0D0D0">++j)</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">for</span><span style="color: #666"> </span><span style="color: #D0D0D0">(</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">u</span><span style="color: #666"> </span><span style="color: #D0D0D0">=</span><span style="color: #666"> </span><span style="color: #51B2FD">0</span><span style="color: #D0D0D0">;</span><span style="color: #666"> </span><span style="color: #D0D0D0">u</span><span style="color: #666"> </span><span style="color: #D0D0D0">&lt;</span><span style="color: #666"> </span><span style="color: #D0D0D0">n;</span><span style="color: #666"> </span><span style="color: #D0D0D0">++u)</span>
+<span style="color: #666">        </span><span style="color: #D0D0D0">up[j][u]</span><span style="color: #666"> </span><span style="color: #D0D0D0">=</span><span style="color: #666"> </span><span style="color: #D0D0D0">up[j</span><span style="color: #51B2FD">-1</span><span style="color: #D0D0D0">][up[j</span><span style="color: #51B2FD">-1</span><span style="color: #D0D0D0">][u]];</span>
+</code></pre></div>
+
+<p>Assuming valid ancestor indices, including a suitable root convention, each entry represents a power-of-two ancestor.</p>
+<p>A jump of arbitrary length can be decomposed into binary components.</p>
+<p>The tree hierarchy has become an exponentiation problem.</p>
+<h3>The Platinum tree problem</h3>
+<p>A query asks for the sum of a function over a path.</p>
+<p>The path intersects several heavy chains.</p>
+<p>Each chain corresponds to an interval.</p>
+<p>The interval is maintained by a segment tree.</p>
+<p>The segment tree stores a custom monoid.</p>
+<p>The monoid contains matrices.</p>
+<p>The matrices represent dynamic programming transitions.</p>
+<p>The participant has built five layers of abstraction to answer a question about cows.</p>
+<h2>XVI. Mathematics: The Intended Solution Is Six Lines</h2>
+<table>
+<thead>
+<tr>
+<th>Topic</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GCD</td>
+<td>Two integers have been investigated for shared affiliations.</td>
+</tr>
+<tr>
+<td>LCM</td>
+<td>Two periodic obligations have been scheduled simultaneously.</td>
+</tr>
+<tr>
+<td>Modular inverse</td>
+<td>Division has acquired number-theoretic prerequisites.</td>
+</tr>
+<tr>
+<td>Combinatorics</td>
+<td>Counting without explicitly counting everything.</td>
+</tr>
+<tr>
+<td>Inclusion-exclusion</td>
+<td>Count everybody, then repair the administrative overcounting.</td>
+</tr>
+<tr>
+<td>Möbius inversion</td>
+<td>Inclusion-exclusion has received an abstract mathematical promotion.</td>
+</tr>
+<tr>
+<td>Burnside's lemma</td>
+<td>Symmetric arrangements have been investigated for duplicate identities.</td>
+</tr>
+<tr>
+<td>Pólya enumeration</td>
+<td>Symmetry counting has acquired generating functions.</td>
+</tr>
+<tr>
+<td>Catalan numbers</td>
+<td>The same sequence has appeared in another apparently unrelated problem.</td>
+</tr>
+<tr>
+<td>Stirling numbers</td>
+<td>Partitions and permutations have acquired specialized counting infrastructure.</td>
+</tr>
+<tr>
+<td>Generating functions</td>
+<td>A sequence has become a polynomial.</td>
+</tr>
+<tr>
+<td>Matrix exponentiation</td>
+<td>A recurrence has become linear algebra.</td>
+</tr>
+<tr>
+<td>Gaussian elimination</td>
+<td>Linear equations have been subjected to organizational restructuring.</td>
+</tr>
+<tr>
+<td>XOR basis</td>
+<td>Linear algebra has moved into GF(2).</td>
+</tr>
+<tr>
+<td>Sprague–Grundy theorem</td>
+<td>An impartial game has become an integer.</td>
+</tr>
+<tr>
+<td>FFT</td>
+<td>Polynomial multiplication has acquired complex numbers.</td>
+</tr>
+<tr>
+<td>NTT</td>
+<td>Polynomial multiplication has acquired modular arithmetic instead.</td>
+</tr>
+</tbody>
+</table>
+<h3>The modulo problem</h3>
+<p>C++ remainder semantics do not automatically produce a nonnegative mathematical residue.</p>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #6EBF26; font-weight: bold">long</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">long</span><span style="color: #666"> </span><span style="color: #71ADFF">norm</span><span style="color: #D0D0D0">(</span><span style="color: #6EBF26; font-weight: bold">long</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">long</span><span style="color: #666"> </span><span style="color: #D0D0D0">x,</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">long</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">long</span><span style="color: #666"> </span><span style="color: #D0D0D0">mod)</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">x</span><span style="color: #666"> </span><span style="color: #D0D0D0">%=</span><span style="color: #666"> </span><span style="color: #D0D0D0">mod;</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">if</span><span style="color: #666"> </span><span style="color: #D0D0D0">(x</span><span style="color: #666"> </span><span style="color: #D0D0D0">&lt;</span><span style="color: #666"> </span><span style="color: #51B2FD">0</span><span style="color: #D0D0D0">)</span><span style="color: #666"> </span><span style="color: #D0D0D0">x</span><span style="color: #666"> </span><span style="color: #D0D0D0">+=</span><span style="color: #666"> </span><span style="color: #D0D0D0">mod;</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">return</span><span style="color: #666"> </span><span style="color: #D0D0D0">x;</span>
+<span style="color: #D0D0D0">}</span>
+</code></pre></div>
+
+<p>Assumes a positive modulus.</p>
+<p>The mathematical expression was correct.</p>
+<p>The programming language implemented a different convention.</p>
+<p>The participant has received Wrong Answer on test 17.</p>
+<h3>The combinatorics problem</h3>
+<p>The intended answer is:</p>
+<div class="math-display"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mo fence="true">(</mo><mfrac linethickness="0px"><mi>n</mi><mi>k</mi></mfrac><mo fence="true">)</mo></mrow><annotation encoding="application/x-tex">\binom{n}{k}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:2.4em;vertical-align:-0.95em;"></span><span class="mord"><span class="mopen delimcenter" style="top:0em;"><span class="delimsizing size3">(</span></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.1076em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0315em;">k</span></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord mathnormal">n</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose delimcenter" style="top:0em;"><span class="delimsizing size3">)</span></span></span></span></span></span></span></div>
+<p>The modulus is prime.</p>
+<p>The participant precomputes factorials and inverse factorials under appropriate constraints.</p>
+<p>The implementation is twelve lines.</p>
+<p>The preceding derivation occupies three pages.</p>
+<p>The algorithmic difficulty was never the computation of the binomial coefficient.</p>
+<p>It was discovering what was being counted.</p>
+<h2>XVII. Binary Search: The Boundary Is the Problem</h2>
+<p>Binary search operates over a monotonic predicate or an appropriately ordered search space.</p>
+<p>The central difficulty is frequently not the search.</p>
+<p>It is defining the predicate.</p>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #6EBF26; font-weight: bold">long</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">long</span><span style="color: #666"> </span><span style="color: #D0D0D0">lo</span><span style="color: #666"> </span><span style="color: #D0D0D0">=</span><span style="color: #666"> </span><span style="color: #51B2FD">0</span><span style="color: #D0D0D0">,</span><span style="color: #666"> </span><span style="color: #D0D0D0">hi</span><span style="color: #666"> </span><span style="color: #D0D0D0">=</span><span style="color: #666"> </span><span style="color: #D0D0D0">LIMIT;</span>
+
+<span style="color: #6EBF26; font-weight: bold">while</span><span style="color: #666"> </span><span style="color: #D0D0D0">(lo</span><span style="color: #666"> </span><span style="color: #D0D0D0">&lt;</span><span style="color: #666"> </span><span style="color: #D0D0D0">hi)</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">long</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">long</span><span style="color: #666"> </span><span style="color: #D0D0D0">mid</span><span style="color: #666"> </span><span style="color: #D0D0D0">=</span><span style="color: #666"> </span><span style="color: #D0D0D0">lo</span><span style="color: #666"> </span><span style="color: #D0D0D0">+</span><span style="color: #666"> </span><span style="color: #D0D0D0">(hi-lo)/</span><span style="color: #51B2FD">2</span><span style="color: #D0D0D0">;</span>
+
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">if</span><span style="color: #666"> </span><span style="color: #D0D0D0">(ok(mid))</span>
+<span style="color: #666">        </span><span style="color: #D0D0D0">hi</span><span style="color: #666"> </span><span style="color: #D0D0D0">=</span><span style="color: #666"> </span><span style="color: #D0D0D0">mid;</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">else</span>
+<span style="color: #666">        </span><span style="color: #D0D0D0">lo</span><span style="color: #666"> </span><span style="color: #D0D0D0">=</span><span style="color: #666"> </span><span style="color: #D0D0D0">mid+</span><span style="color: #51B2FD">1</span><span style="color: #D0D0D0">;</span>
+<span style="color: #D0D0D0">}</span>
+</code></pre></div>
+
+<p>For a false-then-true monotonic predicate, with a feasible answer in the search interval, this finds the first true position.</p>
+<p>The participant has implemented binary search several hundred times.</p>
+<p>The participant still spends thirty seconds determining whether the update should be <code>mid</code> or <code>mid+1</code>.</p>
+<h3>The major binary search incidents</h3>
+<table>
+<thead>
+<tr>
+<th>Incident</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Infinite loop</td>
+<td>The search interval has declined to shrink.</td>
+</tr>
+<tr>
+<td>Off-by-one</td>
+<td>The answer is located immediately outside the selected jurisdiction.</td>
+</tr>
+<tr>
+<td>Invalid upper bound</td>
+<td>The answer was never invited to the search.</td>
+</tr>
+<tr>
+<td>Nonmonotonic predicate</td>
+<td>The entire mathematical premise has collapsed.</td>
+</tr>
+<tr>
+<td>Overflowing midpoint</td>
+<td>Two valid endpoints have produced an invalid intermediate value.</td>
+</tr>
+<tr>
+<td>Floating-point termination</td>
+<td>The numerical representation has declined further subdivision.</td>
+</tr>
+</tbody>
+</table>
+<p>Binary search is one of the simplest algorithms in computer science.</p>
+<p>Binary search is one of the most repeatedly debugged algorithms in competitive programming.</p>
+<p>These statements are compatible.</p>
+<h2>XVIII. Offline Algorithms: Time Is a Suggestion</h2>
+<p>An offline algorithm processes queries with advance knowledge of the complete query collection.</p>
+<p>The original chronological order may not be the most computationally convenient order.</p>
+<table>
+<thead>
+<tr>
+<th>Technique</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sweep line</td>
+<td>Events have been sorted into a geographically meaningful schedule.</td>
+</tr>
+<tr>
+<td>Mo's algorithm</td>
+<td>Queries have been reorganized to minimize changes in the maintained state.</td>
+</tr>
+<tr>
+<td>Parallel binary search</td>
+<td>Several independent searches have negotiated shared administrative work.</td>
+</tr>
+<tr>
+<td>Rollback DSU</td>
+<td>Connectivity decisions have acquired reversible historical records.</td>
+</tr>
+<tr>
+<td>Segment tree over time</td>
+<td>Time itself has become a segment tree.</td>
+</tr>
+<tr>
+<td>CDQ divide-and-conquer</td>
+<td>Chronological dependencies have been divided into recursively manageable jurisdictions.</td>
+</tr>
+<tr>
+<td>Offline coordinate compression</td>
+<td>Numerical territory has been replaced by its relative ordering.</td>
+</tr>
+<tr>
+<td>Reverse processing</td>
+<td>The consequences are easier to understand backward.</td>
+</tr>
+</tbody>
+</table>
+<h3>Coordinate compression</h3>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #6EBF26; font-weight: bold">auto</span><span style="color: #666"> </span><span style="color: #D0D0D0">vals</span><span style="color: #666"> </span><span style="color: #D0D0D0">=</span><span style="color: #666"> </span><span style="color: #D0D0D0">a;</span>
+<span style="color: #D0D0D0">sort(vals.begin(),</span><span style="color: #666"> </span><span style="color: #D0D0D0">vals.end());</span>
+
+<span style="color: #D0D0D0">vals.erase(</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">unique(vals.begin(),</span><span style="color: #666"> </span><span style="color: #D0D0D0">vals.end()),</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">vals.end()</span>
+<span style="color: #D0D0D0">);</span>
+
+<span style="color: #6EBF26; font-weight: bold">for</span><span style="color: #666"> </span><span style="color: #D0D0D0">(</span><span style="color: #6EBF26; font-weight: bold">auto</span><span style="color: #D0D0D0">&amp;</span><span style="color: #666"> </span><span style="color: #D0D0D0">x</span><span style="color: #666"> </span><span style="color: #D0D0D0">:</span><span style="color: #666"> </span><span style="color: #D0D0D0">a)</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">x</span><span style="color: #666"> </span><span style="color: #D0D0D0">=</span><span style="color: #666"> </span><span style="color: #D0D0D0">lower_bound(vals.begin(),</span><span style="color: #666"> </span><span style="color: #D0D0D0">vals.end(),</span><span style="color: #666"> </span><span style="color: #D0D0D0">x)</span>
+<span style="color: #666">        </span><span style="color: #D0D0D0">-</span><span style="color: #666"> </span><span style="color: #D0D0D0">vals.begin();</span>
+</code></pre></div>
+
+<p>Values as large as 10^18 have been replaced by small indices.</p>
+<p>Relative ordering and equality have been preserved.</p>
+<p>Numerical distances have not.</p>
+<p>The participant has compressed the coordinates.</p>
+<p>The participant subsequently subtracts two compressed indices to obtain a physical distance.</p>
+<p>The coordinate compression has been accused of a crime it did not commit.</p>
+<h2>XIX. Computational Geometry: Floating Point Has Entered the Courtroom</h2>
+<table>
+<thead>
+<tr>
+<th>Concept</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Point</td>
+<td>Two numbers with geometric responsibilities.</td>
+</tr>
+<tr>
+<td>Vector</td>
+<td>A displacement with algebraic ambitions.</td>
+</tr>
+<tr>
+<td>Dot product</td>
+<td>Two directions have been evaluated for alignment.</td>
+</tr>
+<tr>
+<td>Cross product</td>
+<td>Orientation has acquired an arithmetic representation.</td>
+</tr>
+<tr>
+<td>Convex hull</td>
+<td>The points have been surrounded by the smallest convex administrative boundary.</td>
+</tr>
+<tr>
+<td>Rotating calipers</td>
+<td>Geometry has acquired a monotonic traversal mechanism.</td>
+</tr>
+<tr>
+<td>Line intersection</td>
+<td>Two equations have negotiated a shared location.</td>
+</tr>
+<tr>
+<td>Segment intersection</td>
+<td>The shared location must belong to both participants' actual territories.</td>
+</tr>
+<tr>
+<td>Polygon area</td>
+<td>A geometric region has been subjected to arithmetic accounting.</td>
+</tr>
+<tr>
+<td>Closest pair</td>
+<td>Two points would like to minimize their separation.</td>
+</tr>
+<tr>
+<td>Minkowski sum</td>
+<td>Geometric objects have acquired addition.</td>
+</tr>
+<tr>
+<td>Voronoi diagram</td>
+<td>Territory has been allocated according to proximity.</td>
+</tr>
+<tr>
+<td>Delaunay triangulation</td>
+<td>The point set has acquired a sophisticated neighborhood structure.</td>
+</tr>
+<tr>
+<td>Epsilon</td>
+<td>Numerical uncertainty has been granted a tolerance.</td>
+</tr>
+</tbody>
+</table>
+<h3>Orientation</h3>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #6EBF26; font-weight: bold">struct</span><span style="color: #666"> </span><span style="color: #71ADFF; text-decoration: underline">Pt</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">long</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">long</span><span style="color: #666"> </span><span style="color: #D0D0D0">x,</span><span style="color: #666"> </span><span style="color: #D0D0D0">y;</span>
+<span style="color: #D0D0D0">};</span>
+
+<span style="color: #6EBF26; font-weight: bold">__int128</span><span style="color: #666"> </span><span style="color: #71ADFF">cross</span><span style="color: #D0D0D0">(Pt</span><span style="color: #666"> </span><span style="color: #D0D0D0">a,</span><span style="color: #666"> </span><span style="color: #D0D0D0">Pt</span><span style="color: #666"> </span><span style="color: #D0D0D0">b,</span><span style="color: #666"> </span><span style="color: #D0D0D0">Pt</span><span style="color: #666"> </span><span style="color: #D0D0D0">c)</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">return</span><span style="color: #666"> </span><span style="color: #D0D0D0">((</span><span style="color: #6EBF26; font-weight: bold">__int128</span><span style="color: #D0D0D0">)b.x-a.x)</span><span style="color: #666"> </span><span style="color: #D0D0D0">*</span>
+<span style="color: #666">           </span><span style="color: #D0D0D0">((</span><span style="color: #6EBF26; font-weight: bold">__int128</span><span style="color: #D0D0D0">)c.y-a.y)</span>
+<span style="color: #666">         </span><span style="color: #D0D0D0">-</span><span style="color: #666"> </span><span style="color: #D0D0D0">((</span><span style="color: #6EBF26; font-weight: bold">__int128</span><span style="color: #D0D0D0">)b.y-a.y)</span><span style="color: #666"> </span><span style="color: #D0D0D0">*</span>
+<span style="color: #666">           </span><span style="color: #D0D0D0">((</span><span style="color: #6EBF26; font-weight: bold">__int128</span><span style="color: #D0D0D0">)c.x-a.x);</span>
+<span style="color: #D0D0D0">}</span>
+</code></pre></div>
+
+<p>For coordinates within suitable bounds, the sign determines the orientation of the three points.</p>
+<p>Positive.</p>
+<p>Negative.</p>
+<p>Zero.</p>
+<p>Three mathematically distinct cases.</p>
+<p>The participant has implemented only two.</p>
+<p>The hidden test contains collinear points.</p>
+<h3>Floating-point precision</h3>
+<p>The statement permits an absolute or relative error of <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>10</mn><mrow><mo>−</mo><mn>6</mn></mrow></msup></mrow><annotation encoding="application/x-tex">10^{-6}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8141em;"></span><span class="mord">1</span><span class="mord"><span class="mord">0</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">−</span><span class="mord mtight">6</span></span></span></span></span></span></span></span></span></span></span></span>.</p>
+<p>The participant uses <code>double</code>.</p>
+<p>The participant uses <code>long double</code>.</p>
+<p>The participant changes the epsilon.</p>
+<p>The participant changes the epsilon again.</p>
+<p>The actual problem is a degenerate geometric case.</p>
+<p>Additional decimal places have not resolved the mathematical omission.</p>
+<h2>XX. String Algorithms: Text Has Become a Data Structure</h2>
+<table>
+<thead>
+<tr>
+<th>Algorithm</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>KMP</td>
+<td>Pattern matching has acquired historical knowledge of failed comparisons.</td>
+</tr>
+<tr>
+<td>Z-function</td>
+<td>Every suffix has been asked about its relationship with the prefix.</td>
+</tr>
+<tr>
+<td>Rolling hash</td>
+<td>Substrings have acquired probabilistic fingerprints.</td>
+</tr>
+<tr>
+<td>Trie</td>
+<td>Shared prefixes have been consolidated into organizational infrastructure.</td>
+</tr>
+<tr>
+<td>Aho–Corasick</td>
+<td>Several patterns have formed a cooperative search institution.</td>
+</tr>
+<tr>
+<td>Suffix array</td>
+<td>Every suffix has been placed into lexicographical order.</td>
+</tr>
+<tr>
+<td>LCP array</td>
+<td>Neighboring suffixes have documented their similarities.</td>
+</tr>
+<tr>
+<td>Suffix automaton</td>
+<td>All substrings have been represented through a compact state machine.</td>
+</tr>
+<tr>
+<td>Suffix tree</td>
+<td>The suffixes have acquired compressed hierarchical accommodation.</td>
+</tr>
+<tr>
+<td>Manacher</td>
+<td>Palindromes have been investigated without repeatedly rediscovering their centers.</td>
+</tr>
+<tr>
+<td>Eertree</td>
+<td>Palindromes have acquired their own dedicated organizational structure.</td>
+</tr>
+<tr>
+<td>Duval's algorithm</td>
+<td>A string has been decomposed into Lyndon words.</td>
+</tr>
+<tr>
+<td>Booth's algorithm</td>
+<td>Circular arrangements have acquired a canonical starting position.</td>
+</tr>
+</tbody>
+</table>
+<h3>The hashing disclaimer</h3>
+<p>Rolling hashes are useful competitive programming tools.</p>
+<p>They can provide efficient substring comparisons with a suitably managed collision probability.</p>
+<p>They are not mathematical proof that two arbitrary strings are equal.</p>
+<p>The <a href="cryptography-but-paranoid.html">cryptography installment</a> has returned to remind everyone that hash collisions exist.</p>
+<p>The participant would prefer that they not exist during the contest.</p>
+<h2>XXI. The C++ Template: Personal Infrastructure</h2>
+<p>A competitive programmer's template begins as a few convenient aliases.</p>
+<p>Over several years, it acquires substantial institutional complexity.</p>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #FF3A3A; font-weight: bold">#include</span><span style="color: #666"> </span><span style="color: #ABABAB; font-style: italic">&lt;bits/stdc++.h&gt;</span>
+<span style="color: #6EBF26; font-weight: bold">using</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">namespace</span><span style="color: #666"> </span><span style="color: #71ADFF; text-decoration: underline">std</span><span style="color: #D0D0D0">;</span>
+
+<span style="color: #6EBF26; font-weight: bold">using</span><span style="color: #666"> </span><span style="color: #D0D0D0">ll</span><span style="color: #666"> </span><span style="color: #D0D0D0">=</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">long</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">long</span><span style="color: #D0D0D0">;</span>
+<span style="color: #6EBF26; font-weight: bold">using</span><span style="color: #666"> </span><span style="color: #D0D0D0">ull</span><span style="color: #666"> </span><span style="color: #D0D0D0">=</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">unsigned</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">long</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">long</span><span style="color: #D0D0D0">;</span>
+<span style="color: #6EBF26; font-weight: bold">using</span><span style="color: #666"> </span><span style="color: #D0D0D0">i128</span><span style="color: #666"> </span><span style="color: #D0D0D0">=</span><span style="color: #666"> </span><span style="color: #D0D0D0">__int128_t;</span>
+<span style="color: #6EBF26; font-weight: bold">using</span><span style="color: #666"> </span><span style="color: #D0D0D0">pii</span><span style="color: #666"> </span><span style="color: #D0D0D0">=</span><span style="color: #666"> </span><span style="color: #D0D0D0">pair&lt;</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #D0D0D0">,</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #D0D0D0">&gt;;</span>
+<span style="color: #6EBF26; font-weight: bold">using</span><span style="color: #666"> </span><span style="color: #D0D0D0">pll</span><span style="color: #666"> </span><span style="color: #D0D0D0">=</span><span style="color: #666"> </span><span style="color: #D0D0D0">pair&lt;ll,ll&gt;;</span>
+
+<span style="color: #FF3A3A; font-weight: bold">#define all(x) begin(x), end(x)</span>
+<span style="color: #FF3A3A; font-weight: bold">#define sz(x) int((x).size())</span>
+
+<span style="color: #6EBF26; font-weight: bold">constexpr</span><span style="color: #666"> </span><span style="color: #D0D0D0">ll</span><span style="color: #666"> </span><span style="color: #D0D0D0">INF</span><span style="color: #666"> </span><span style="color: #D0D0D0">=</span><span style="color: #666"> </span><span style="color: #51B2FD">4'000'000'000'000'000'000L</span><span style="color: #D0D0D0">L;</span>
+<span style="color: #6EBF26; font-weight: bold">constexpr</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">MOD</span><span style="color: #666"> </span><span style="color: #D0D0D0">=</span><span style="color: #666"> </span><span style="color: #51B2FD">998244353</span><span style="color: #D0D0D0">;</span>
+
+<span style="color: #6EBF26; font-weight: bold">void</span><span style="color: #666"> </span><span style="color: #71ADFF">solve</span><span style="color: #D0D0D0">()</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">    </span><span style="color: #ABABAB; font-style: italic">// The actual problem.</span>
+<span style="color: #D0D0D0">}</span>
+
+<span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #71ADFF">main</span><span style="color: #D0D0D0">()</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">ios::sync_with_stdio(</span><span style="color: #2FBCCD">false</span><span style="color: #D0D0D0">);</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">cin.tie(</span><span style="color: #2FBCCD">nullptr</span><span style="color: #D0D0D0">);</span>
+
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">t</span><span style="color: #666"> </span><span style="color: #D0D0D0">=</span><span style="color: #666"> </span><span style="color: #51B2FD">1</span><span style="color: #D0D0D0">;</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">cin</span><span style="color: #666"> </span><span style="color: #D0D0D0">&gt;&gt;</span><span style="color: #666"> </span><span style="color: #D0D0D0">t;</span>
+
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">while</span><span style="color: #666"> </span><span style="color: #D0D0D0">(t--)</span><span style="color: #666"> </span><span style="color: #D0D0D0">solve();</span>
+<span style="color: #D0D0D0">}</span>
+</code></pre></div>
+
+<p>This template assumes that the input begins with a test-case count.</p>
+<p>The next problem does not.</p>
+<p>The participant forgets to remove <code>cin &gt;&gt; t</code>.</p>
+<p>The entire algorithm is correct.</p>
+<p>The first integer has been misappropriated.</p>
+<h3>Template evolution</h3>
+<table>
+<thead>
+<tr>
+<th>Component</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>using ll = long long</code></td>
+<td>The participant has become tired of typing.</td>
+</tr>
+<tr>
+<td><code>#define int long long</code></td>
+<td>The type system has been subjected to emergency legislation.</td>
+</tr>
+<tr>
+<td><code>__int128</code></td>
+<td>The emergency legislation was insufficient.</td>
+</tr>
+<tr>
+<td><code>all(x)</code></td>
+<td>Two iterator expressions have been consolidated.</td>
+</tr>
+<tr>
+<td><code>chmin</code></td>
+<td>Conditional assignment has received an official procedure.</td>
+</tr>
+<tr>
+<td><code>chmax</code></td>
+<td>The complementary procedure has been established.</td>
+</tr>
+<tr>
+<td>Custom hash</td>
+<td>The hash table has acquired defensive randomization.</td>
+</tr>
+<tr>
+<td>Debug printer</td>
+<td>Arbitrary nested containers have become observable.</td>
+</tr>
+<tr>
+<td>RNG</td>
+<td>Randomized algorithms have acquired a source of statistical uncertainty.</td>
+</tr>
+<tr>
+<td>Modular integer class</td>
+<td>Modular arithmetic has received its own type system.</td>
+</tr>
+<tr>
+<td>DSU</td>
+<td>Connectivity infrastructure is permanently available.</td>
+</tr>
+<tr>
+<td>Fenwick tree</td>
+<td>Prefix aggregation infrastructure is permanently available.</td>
+</tr>
+<tr>
+<td>Segment tree</td>
+<td>General interval infrastructure is permanently available.</td>
+</tr>
+<tr>
+<td>Lazy segment tree</td>
+<td>The interval infrastructure has acquired deferred obligations.</td>
+</tr>
+<tr>
+<td>Geometry library</td>
+<td>Numerical conventions have been centralized.</td>
+</tr>
+<tr>
+<td>Fast I/O</td>
+<td>The operating system has been asked to reduce administrative overhead.</td>
+</tr>
+</tbody>
+</table>
+<p>Eventually, the template contains 800 lines.</p>
+<p>The actual solution contains eleven.</p>
+<p>The compiler has received the entire organization.</p>
+<h2>XXII. The Standard Template Library: Outsourced Algorithmic Labor</h2>
+<table>
+<thead>
+<tr>
+<th>Facility</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>vector</code></td>
+<td>An array that has negotiated dynamic accommodation.</td>
+</tr>
+<tr>
+<td><code>array</code></td>
+<td>An array that has declined dynamic accommodation.</td>
+</tr>
+<tr>
+<td><code>deque</code></td>
+<td>Both ends have acquired insertion responsibilities.</td>
+</tr>
+<tr>
+<td><code>queue</code></td>
+<td>Participants are processed in arrival order.</td>
+</tr>
+<tr>
+<td><code>stack</code></td>
+<td>The most recent participant receives immediate attention.</td>
+</tr>
+<tr>
+<td><code>priority_queue</code></td>
+<td>The most important participant receives immediate attention.</td>
+</tr>
+<tr>
+<td><code>set</code></td>
+<td>Ordered uniqueness has acquired logarithmic administration.</td>
+</tr>
+<tr>
+<td><code>multiset</code></td>
+<td>Ordered uniqueness has been reconsidered.</td>
+</tr>
+<tr>
+<td><code>map</code></td>
+<td>Keys and values have been placed into an ordered relationship.</td>
+</tr>
+<tr>
+<td><code>unordered_map</code></td>
+<td>Ordering has been exchanged for average-case performance.</td>
+</tr>
+<tr>
+<td><code>bitset</code></td>
+<td>Boolean operations have been consolidated into machine-word infrastructure.</td>
+</tr>
+<tr>
+<td><code>sort</code></td>
+<td>The population has been reorganized.</td>
+</tr>
+<tr>
+<td><code>stable_sort</code></td>
+<td>Equal participants retain their previous relative hierarchy.</td>
+</tr>
+<tr>
+<td><code>lower_bound</code></td>
+<td>Locate the first participant who is not smaller than the requested value.</td>
+</tr>
+<tr>
+<td><code>upper_bound</code></td>
+<td>Locate the first participant who is strictly larger.</td>
+</tr>
+<tr>
+<td><code>nth_element</code></td>
+<td>One participant has been assigned its correct rank without fully organizing everybody else.</td>
+</tr>
+<tr>
+<td><code>accumulate</code></td>
+<td>A sequence has been reduced through repeated accumulation.</td>
+</tr>
+<tr>
+<td><code>iota</code></td>
+<td>Consecutive numerical identities have been distributed.</td>
+</tr>
+<tr>
+<td><code>unique</code></td>
+<td>Adjacent duplicates have been consolidated, but the container has not physically shrunk.</td>
+</tr>
+<tr>
+<td><code>erase</code></td>
+<td>The container has finally removed the unwanted participants.</td>
+</tr>
+</tbody>
+</table>
+<h3>The multiset incident</h3>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #D0D0D0">ms.erase(x);</span>
+</code></pre></div>
+
+<p>Removes all elements equivalent to x.</p>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #6EBF26; font-weight: bold">auto</span><span style="color: #666"> </span><span style="color: #D0D0D0">it</span><span style="color: #666"> </span><span style="color: #D0D0D0">=</span><span style="color: #666"> </span><span style="color: #D0D0D0">ms.find(x);</span>
+<span style="color: #6EBF26; font-weight: bold">if</span><span style="color: #666"> </span><span style="color: #D0D0D0">(it</span><span style="color: #666"> </span><span style="color: #D0D0D0">!=</span><span style="color: #666"> </span><span style="color: #D0D0D0">ms.end())</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">ms.erase(it);</span>
+</code></pre></div>
+
+<p>Removes one matching element.</p>
+<p>The programmer intended one.</p>
+<p>The standard library performed exactly what was requested.</p>
+<p>The hidden test contained duplicates.</p>
+<h3>The accumulate incident</h3>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #6EBF26; font-weight: bold">long</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">long</span><span style="color: #666"> </span><span style="color: #D0D0D0">s</span><span style="color: #666"> </span><span style="color: #D0D0D0">=</span><span style="color: #666"> </span><span style="color: #D0D0D0">accumulate(a.begin(),</span><span style="color: #666"> </span><span style="color: #D0D0D0">a.end(),</span><span style="color: #666"> </span><span style="color: #51B2FD">0</span><span style="color: #D0D0D0">);</span>
+</code></pre></div>
+
+<p>The initial value is an <code>int</code>.</p>
+<p>The accumulation type follows that initial value.</p>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #6EBF26; font-weight: bold">long</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">long</span><span style="color: #666"> </span><span style="color: #D0D0D0">s</span><span style="color: #666"> </span><span style="color: #D0D0D0">=</span><span style="color: #666"> </span><span style="color: #D0D0D0">accumulate(a.begin(),</span><span style="color: #666"> </span><span style="color: #D0D0D0">a.end(),</span><span style="color: #666"> </span><span style="color: #51B2FD">0L</span><span style="color: #D0D0D0">L);</span>
+</code></pre></div>
+
+<p>The institution has corrected its arithmetic jurisdiction.</p>
+<p>The difference is two letters.</p>
+<p>The rating consequences may be considerably larger.</p>
+<h2>XXIII. GNU Extensions: Portability Has Been Temporarily Suspended</h2>
+<table>
+<thead>
+<tr>
+<th>Facility</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>bits/stdc++.h</code></td>
+<td>Include nearly the entire available standard-library institution.</td>
+</tr>
+<tr>
+<td><code>__int128</code></td>
+<td>Ordinary integer accommodation was insufficient.</td>
+</tr>
+<tr>
+<td><code>__builtin_popcount</code></td>
+<td>Count set bits with compiler assistance.</td>
+</tr>
+<tr>
+<td><code>__builtin_clz</code></td>
+<td>Investigate leading zeros, subject to input requirements.</td>
+</tr>
+<tr>
+<td><code>__builtin_ctz</code></td>
+<td>Investigate trailing zeros, subject to input requirements.</td>
+</tr>
+<tr>
+<td>PBDS</td>
+<td>The standard library's ordered containers have acquired rank-related ambitions.</td>
+</tr>
+<tr>
+<td><code>gp_hash_table</code></td>
+<td>Hash-table implementation preferences have escaped the standard library.</td>
+</tr>
+<tr>
+<td><code>#pragma GCC optimize</code></td>
+<td>The participant has requested additional compiler involvement.</td>
+</tr>
+<tr>
+<td><code>#pragma GCC target</code></td>
+<td>The participant has made assumptions about the judge's processor.</td>
+</tr>
+</tbody>
+</table>
+<p>These facilities are useful where supported.</p>
+<p>They are not universally portable C++.</p>
+<p>The participant compiles locally with GCC.</p>
+<p>The judge uses a different compiler configuration.</p>
+<p>The implementation has acquired international compatibility concerns.</p>
+<h3>The ordered set</h3>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #FF3A3A; font-weight: bold">#include</span><span style="color: #666"> </span><span style="color: #ABABAB; font-style: italic">&lt;ext/pb_ds/assoc_container.hpp&gt;</span>
+<span style="color: #FF3A3A; font-weight: bold">#include</span><span style="color: #666"> </span><span style="color: #ABABAB; font-style: italic">&lt;ext/pb_ds/tree_policy.hpp&gt;</span>
+
+<span style="color: #6EBF26; font-weight: bold">using</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">namespace</span><span style="color: #666"> </span><span style="color: #71ADFF; text-decoration: underline">__gnu_pbds</span><span style="color: #D0D0D0">;</span>
+
+<span style="color: #6EBF26; font-weight: bold">using</span><span style="color: #666"> </span><span style="color: #D0D0D0">ordered_set</span><span style="color: #666"> </span><span style="color: #D0D0D0">=</span><span style="color: #666"> </span><span style="color: #D0D0D0">tree&lt;</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #D0D0D0">,</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">null_type,</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">less&lt;</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #D0D0D0">&gt;,</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">rb_tree_tag,</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">tree_order_statistics_node_update</span>
+<span style="color: #D0D0D0">&gt;;</span>
+</code></pre></div>
+
+<p>The structure provides order statistics over distinct keys.</p>
+<p><code>order_of_key(x)</code> counts keys strictly smaller than x.</p>
+<p><code>find_by_order(k)</code> retrieves the zero-indexed element of rank k, or the end iterator if the rank is invalid.</p>
+<p>The ordinary <code>set</code> has received an administrative promotion.</p>
+<p>Duplicate handling still requires an appropriate representation.</p>
+<p>Replacing <code>less&lt;int&gt;</code> with <code>less_equal&lt;int&gt;</code> does not create a properly ordered multiset.</p>
+<p>The comparator must satisfy its ordering requirements.</p>
+<p>The template found on the internet has omitted this discussion.</p>
+<h2>XXIV. Optimization: The Algorithm Has Requested Hardware Assistance</h2>
+<table>
+<thead>
+<tr>
+<th>Technique</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Fast I/O</td>
+<td>Reduce communication overhead with the input infrastructure.</td>
+</tr>
+<tr>
+<td>Contiguous storage</td>
+<td>The cache would prefer that related information live together.</td>
+</tr>
+<tr>
+<td>Coordinate compression</td>
+<td>Reduce the administrative territory.</td>
+</tr>
+<tr>
+<td>Preallocation</td>
+<td>Memory allocation has been scheduled in advance.</td>
+</tr>
+<tr>
+<td>Rolling arrays</td>
+<td>Historical states have been removed from active accommodation.</td>
+</tr>
+<tr>
+<td>Bitset optimization</td>
+<td>Several Boolean operations have been consolidated into machine-word operations.</td>
+</tr>
+<tr>
+<td>Loop unrolling</td>
+<td>The compiler or programmer has reduced loop-control overhead.</td>
+</tr>
+<tr>
+<td>SIMD</td>
+<td>Multiple data elements have received simultaneous computational attention.</td>
+</tr>
+<tr>
+<td>Custom allocator</td>
+<td>The memory-management department has been replaced with a specialized institution.</td>
+</tr>
+<tr>
+<td>Memory pool</td>
+<td>Objects have been granted accommodation in a shared preallocated region.</td>
+</tr>
+<tr>
+<td>Small-to-large merging</td>
+<td>Smaller organizations join larger organizations to reduce repeated relocation.</td>
+</tr>
+<tr>
+<td>Cache-friendly layout</td>
+<td>The algorithm has acknowledged the physical architecture of the machine.</td>
+</tr>
+</tbody>
+</table>
+<h3>The optimization hierarchy</h3>
+<p>First, improve the algorithm.</p>
+<p>Then, improve the data representation.</p>
+<p>Then, improve the implementation.</p>
+<p>Then, measure.</p>
+<p>The participant has instead added:</p>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #FF3A3A; font-weight: bold">#pragma GCC optimize("O3")</span>
+</code></pre></div>
+
+<p>The algorithm remains quadratic.</p>
+<p>The compiler has not discovered a new mathematical theorem.</p>
+<h3>The cache problem</h3>
+<p>Two implementations have identical asymptotic complexity.</p>
+<p>One traverses contiguous memory.</p>
+<p>The other follows several layers of pointers.</p>
+<p>One passes.</p>
+<p>The other receives TLE.</p>
+<p>Big-O notation has not lied.</p>
+<p>Big-O notation was not asked to model the complete machine.</p>
+<h2>XXV. Integer Overflow: Mathematics Meets a Fixed-Width Institution</h2>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>int</code></td>
+<td>Usually sufficient until suddenly not.</td>
+</tr>
+<tr>
+<td><code>long long</code></td>
+<td>Usually sufficient for contest arithmetic until multiplication becomes ambitious.</td>
+</tr>
+<tr>
+<td><code>unsigned long long</code></td>
+<td>Modular arithmetic modulo a power of two has acquired language-level support.</td>
+</tr>
+<tr>
+<td><code>__int128</code></td>
+<td>The arithmetic department has requested additional territory.</td>
+</tr>
+<tr>
+<td>Arbitrary precision</td>
+<td>The territory can grow, subject to memory and computational costs.</td>
+</tr>
+<tr>
+<td><code>double</code></td>
+<td>Numerical magnitude has been exchanged for finite precision.</td>
+</tr>
+<tr>
+<td><code>long double</code></td>
+<td>Additional precision may be available, depending on the platform.</td>
+</tr>
+</tbody>
+</table>
+<h3>The multiplication incident</h3>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">a</span><span style="color: #666"> </span><span style="color: #D0D0D0">=</span><span style="color: #666"> </span><span style="color: #51B2FD">1000000000</span><span style="color: #D0D0D0">;</span>
+<span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">b</span><span style="color: #666"> </span><span style="color: #D0D0D0">=</span><span style="color: #666"> </span><span style="color: #51B2FD">1000000000</span><span style="color: #D0D0D0">;</span>
+
+<span style="color: #6EBF26; font-weight: bold">long</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">long</span><span style="color: #666"> </span><span style="color: #D0D0D0">c</span><span style="color: #666"> </span><span style="color: #D0D0D0">=</span><span style="color: #666"> </span><span style="color: #D0D0D0">a</span><span style="color: #666"> </span><span style="color: #D0D0D0">*</span><span style="color: #666"> </span><span style="color: #D0D0D0">b;</span>
+</code></pre></div>
+
+<p>The multiplication occurs using the operand types.</p>
+<p>Assigning the result to a larger type does not retroactively enlarge the multiplication.</p>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #6EBF26; font-weight: bold">long</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">long</span><span style="color: #666"> </span><span style="color: #D0D0D0">c</span><span style="color: #666"> </span><span style="color: #D0D0D0">=</span><span style="color: #666"> </span><span style="color: #51B2FD">1L</span><span style="color: #D0D0D0">L</span><span style="color: #666"> </span><span style="color: #D0D0D0">*</span><span style="color: #666"> </span><span style="color: #D0D0D0">a</span><span style="color: #666"> </span><span style="color: #D0D0D0">*</span><span style="color: #666"> </span><span style="color: #D0D0D0">b;</span>
+</code></pre></div>
+
+<p>The arithmetic now takes place in the intended larger type.</p>
+<p>The destination variable was not the problem.</p>
+<p>The expression had already exceeded its jurisdiction.</p>
+<h3>The infinity incident</h3>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #6EBF26; font-weight: bold">const</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">long</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">long</span><span style="color: #666"> </span><span style="color: #D0D0D0">INF</span><span style="color: #666"> </span><span style="color: #D0D0D0">=</span><span style="color: #666"> </span><span style="color: #D0D0D0">LLONG_MAX;</span>
+</code></pre></div>
+
+<p>The participant subsequently computes:</p>
+<p><code>INF + weight</code></p>
+<p>The sentinel has been treated as an ordinary finite distance.</p>
+<p>Signed overflow in C++ has undefined behavior.</p>
+<p>The mathematical concept of infinity has not been implemented merely by selecting the largest integer.</p>
+<h2>XXVI. Undefined Behavior: The Language Has Declined Responsibility</h2>
+<table>
+<thead>
+<tr>
+<th>Incident</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Out-of-bounds access</td>
+<td>The array has been asked about territory it does not own.</td>
+</tr>
+<tr>
+<td>Signed overflow</td>
+<td>Arithmetic has exceeded the language's defined signed range.</td>
+</tr>
+<tr>
+<td>Invalid iterator</td>
+<td>A historical container position has been mistaken for a current one.</td>
+</tr>
+<tr>
+<td>Use after free</td>
+<td>An object has been consulted after its accommodation was relinquished.</td>
+</tr>
+<tr>
+<td>Uninitialized scalar read</td>
+<td>The variable has been asked for information that was never properly established.</td>
+</tr>
+<tr>
+<td>Invalid shift</td>
+<td>The bitwise operation has exceeded its defined jurisdiction.</td>
+</tr>
+<tr>
+<td>Null dereference</td>
+<td>The absence of an object has been treated as an object.</td>
+</tr>
+<tr>
+<td>Invalid comparator</td>
+<td>Sorting has been given contradictory organizational instructions.</td>
+</tr>
+<tr>
+<td>Excessive recursion</td>
+<td>The call stack has exhausted its accommodation.</td>
+</tr>
+</tbody>
+</table>
+<h3>The comparator incident</h3>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #D0D0D0">sort(a.begin(),</span><span style="color: #666"> </span><span style="color: #D0D0D0">a.end(),</span><span style="color: #666"> </span><span style="color: #D0D0D0">[](</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">x,</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">y)</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">return</span><span style="color: #666"> </span><span style="color: #D0D0D0">x</span><span style="color: #666"> </span><span style="color: #D0D0D0">&lt;=</span><span style="color: #666"> </span><span style="color: #D0D0D0">y;</span>
+<span style="color: #D0D0D0">});</span>
+</code></pre></div>
+
+<p>The comparator claims that an element precedes itself.</p>
+<p>The required strict ordering properties have been violated.</p>
+<p>The sort algorithm has received contradictory instructions.</p>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #D0D0D0">sort(a.begin(),</span><span style="color: #666"> </span><span style="color: #D0D0D0">a.end(),</span><span style="color: #666"> </span><span style="color: #D0D0D0">[](</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">x,</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">y)</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">return</span><span style="color: #666"> </span><span style="color: #D0D0D0">x</span><span style="color: #666"> </span><span style="color: #D0D0D0">&lt;</span><span style="color: #666"> </span><span style="color: #D0D0D0">y;</span>
+<span style="color: #D0D0D0">});</span>
+</code></pre></div>
+
+<p>The institution has restored mathematical consistency.</p>
+<h3>Local versus judge</h3>
+<p>The program works locally.</p>
+<p>The program fails on the judge.</p>
+<p>The participant changes optimization flags.</p>
+<p>The program now fails locally.</p>
+<p>The participant adds a debug print.</p>
+<p>The program works again.</p>
+<p>The <a href="compilers-but-judgmental.html">compiler installment</a> has been summoned for questioning.</p>
+<h2>XXVII. Stress Testing: Manufacture Evidence Against Yourself</h2>
+<p>A stress test compares an optimized solution against a trusted reference implementation on generated inputs.</p>
+<p>The reference implementation may be computationally inefficient.</p>
+<p>Its purpose is correctness on sufficiently small instances.</p>
+<p>The optimized implementation has been placed under independent investigation.</p>
+<h3>A minimal stress-testing loop</h3>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #6EBF26; font-weight: bold">for</span><span style="color: #666"> </span><span style="color: #D0D0D0">(</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">tc</span><span style="color: #666"> </span><span style="color: #D0D0D0">=</span><span style="color: #666"> </span><span style="color: #51B2FD">1</span><span style="color: #D0D0D0">;</span><span style="color: #666"> </span><span style="color: #D0D0D0">;</span><span style="color: #666"> </span><span style="color: #D0D0D0">++tc)</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">auto</span><span style="color: #666"> </span><span style="color: #D0D0D0">input</span><span style="color: #666"> </span><span style="color: #D0D0D0">=</span><span style="color: #666"> </span><span style="color: #D0D0D0">gen();</span>
+
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">auto</span><span style="color: #666"> </span><span style="color: #D0D0D0">expected</span><span style="color: #666"> </span><span style="color: #D0D0D0">=</span><span style="color: #666"> </span><span style="color: #D0D0D0">brute(input);</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">auto</span><span style="color: #666"> </span><span style="color: #D0D0D0">actual</span><span style="color: #666"> </span><span style="color: #D0D0D0">=</span><span style="color: #666"> </span><span style="color: #D0D0D0">fast(input);</span>
+
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">if</span><span style="color: #666"> </span><span style="color: #D0D0D0">(expected</span><span style="color: #666"> </span><span style="color: #D0D0D0">!=</span><span style="color: #666"> </span><span style="color: #D0D0D0">actual)</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">        </span><span style="color: #D0D0D0">cerr</span><span style="color: #666"> </span><span style="color: #D0D0D0">&lt;&lt;</span><span style="color: #666"> </span><span style="color: #ED9D13">"Mismatch at "</span><span style="color: #666"> </span><span style="color: #D0D0D0">&lt;&lt;</span><span style="color: #666"> </span><span style="color: #D0D0D0">tc</span><span style="color: #666"> </span><span style="color: #D0D0D0">&lt;&lt;</span><span style="color: #666"> </span><span style="color: #ED9D13">'\n'</span><span style="color: #D0D0D0">;</span>
+<span style="color: #666">        </span><span style="color: #D0D0D0">dump(input);</span>
+<span style="color: #666">        </span><span style="color: #6EBF26; font-weight: bold">break</span><span style="color: #D0D0D0">;</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">}</span>
+<span style="color: #D0D0D0">}</span>
+</code></pre></div>
+
+<p>This assumes that the outputs can be compared directly.</p>
+<p>For problems with multiple valid answers, a suitable validator may be necessary instead.</p>
+<h3>The major testing departments</h3>
+<table>
+<thead>
+<tr>
+<th>Component</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Generator</td>
+<td>Manufacture plausible circumstances.</td>
+</tr>
+<tr>
+<td>Brute force</td>
+<td>Solve the circumstances through computationally expensive honesty.</td>
+</tr>
+<tr>
+<td>Optimized solution</td>
+<td>Solve the circumstances through mathematical sophistication.</td>
+</tr>
+<tr>
+<td>Comparator</td>
+<td>Determine whether the institutions agree.</td>
+</tr>
+<tr>
+<td>Validator</td>
+<td>Determine whether the generated input is actually legal.</td>
+</tr>
+<tr>
+<td>Checker</td>
+<td>Determine whether the produced answer satisfies the specification.</td>
+</tr>
+<tr>
+<td>Seed</td>
+<td>Preserve the historical circumstances of the disagreement.</td>
+</tr>
+<tr>
+<td>Minimizer</td>
+<td>Reduce the disagreement to a smaller and more comprehensible example.</td>
+</tr>
+</tbody>
+</table>
+<p>The optimized solution fails on a seven-element array.</p>
+<p>The participant has implemented a sophisticated data structure for 200,000 elements.</p>
+<p>The data structure cannot correctly process seven.</p>
+<p>This is useful information.</p>
+<h3>The brute-force problem</h3>
+<p>The optimized solution and the brute-force solution disagree.</p>
+<p>The participant investigates the optimized solution for twenty minutes.</p>
+<p>The brute-force solution is wrong.</p>
+<p>Independent verification has itself acquired verification requirements.</p>
+<h2>XXVIII. Test Case Design: The Author Knows What You Forgot</h2>
+<table>
+<thead>
+<tr>
+<th>Test category</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Minimum input</td>
+<td>Determine whether the solution handles the smallest legal instance.</td>
+</tr>
+<tr>
+<td>Maximum input</td>
+<td>Determine whether the solution respects computational limits.</td>
+</tr>
+<tr>
+<td>All equal</td>
+<td>Investigate duplicate handling.</td>
+</tr>
+<tr>
+<td>Strictly increasing</td>
+<td>Investigate directional assumptions.</td>
+</tr>
+<tr>
+<td>Strictly decreasing</td>
+<td>Investigate complementary directional assumptions.</td>
+</tr>
+<tr>
+<td>Alternating values</td>
+<td>Investigate local-pattern assumptions.</td>
+</tr>
+<tr>
+<td>Extreme values</td>
+<td>Investigate arithmetic limits.</td>
+</tr>
+<tr>
+<td>Empty legal structure</td>
+<td>Investigate initialization and identity elements.</td>
+</tr>
+<tr>
+<td>Single-element structure</td>
+<td>Investigate base cases.</td>
+</tr>
+<tr>
+<td>Path-shaped tree</td>
+<td>Investigate recursion depth and worst-case tree structure.</td>
+</tr>
+<tr>
+<td>Star-shaped tree</td>
+<td>Investigate high-degree vertices.</td>
+</tr>
+<tr>
+<td>Balanced tree</td>
+<td>Investigate hierarchical assumptions.</td>
+</tr>
+<tr>
+<td>Disconnected graph</td>
+<td>Investigate component handling, where permitted.</td>
+</tr>
+<tr>
+<td>Repeated updates</td>
+<td>Investigate state maintenance.</td>
+</tr>
+<tr>
+<td>Multiple test cases</td>
+<td>Investigate whether global state has been properly reset.</td>
+</tr>
+<tr>
+<td>Random small input</td>
+<td>Investigate correctness through differential testing.</td>
+</tr>
+<tr>
+<td>Adversarial structured input</td>
+<td>Investigate assumptions that ordinary random inputs rarely challenge.</td>
+</tr>
+</tbody>
+</table>
+<h3>The multiple-test-case incident</h3>
+<p>The first test case passes.</p>
+<p>The second test case fails.</p>
+<p>The participant has correctly implemented the algorithm.</p>
+<p>The global vector contains historical information from a previous civilization.</p>
+<p>The reset procedure was incomplete.</p>
+<h3>The maximum-depth incident</h3>
+<p>The recursive DFS works on every randomly generated tree.</p>
+<p>The judge supplies a path containing 200,000 vertices.</p>
+<p>The mathematical recursion is valid.</p>
+<p>The physical call stack has declined the required accommodation.</p>
+<h2>XXIX. Interactive Problems: Networking, but Algorithmic</h2>
+<p>An interactive problem requires communication between the participant's program and an interactor.</p>
+<p>The interactor possesses information that the participant must discover or use through a specified query interface.</p>
+<table>
+<thead>
+<tr>
+<th>Concept</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Query</td>
+<td>Request an authorized piece of information.</td>
+</tr>
+<tr>
+<td>Response</td>
+<td>The interactor has answered the question.</td>
+</tr>
+<tr>
+<td>Query limit</td>
+<td>Information acquisition has been placed under a budget.</td>
+</tr>
+<tr>
+<td>Final answer</td>
+<td>The participant has concluded the investigation.</td>
+</tr>
+<tr>
+<td>Flush</td>
+<td>The outgoing message must actually leave the program.</td>
+</tr>
+<tr>
+<td>Interactor</td>
+<td>A program with privileged knowledge and strict communication requirements.</td>
+</tr>
+<tr>
+<td>Local interactor</td>
+<td>A development approximation of the privileged institution.</td>
+</tr>
+<tr>
+<td>Adaptive interactor</td>
+<td>The institution may respond according to the permitted evolving interaction model.</td>
+</tr>
+</tbody>
+</table>
+<h3>The flush incident</h3>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #D0D0D0">cout</span><span style="color: #666"> </span><span style="color: #D0D0D0">&lt;&lt;</span><span style="color: #666"> </span><span style="color: #ED9D13">"? "</span><span style="color: #666"> </span><span style="color: #D0D0D0">&lt;&lt;</span><span style="color: #666"> </span><span style="color: #D0D0D0">x</span><span style="color: #666"> </span><span style="color: #D0D0D0">&lt;&lt;</span><span style="color: #666"> </span><span style="color: #D0D0D0">endl;</span>
+<span style="color: #D0D0D0">cin</span><span style="color: #666"> </span><span style="color: #D0D0D0">&gt;&gt;</span><span style="color: #666"> </span><span style="color: #D0D0D0">response;</span>
+</code></pre></div>
+
+<p>The query has been emitted and flushed.</p>
+<p>Alternatively, an explicit flush can be used when required.</p>
+<p>The participant replaces <code>endl</code> with <code>'\n'</code> because <code>endl</code> is slower.</p>
+<p>The stream remains buffered.</p>
+<p>The interactor waits for the query.</p>
+<p>The participant waits for the response.</p>
+<p>The <a href="protocols-but-passive-aggressive.html">protocols installment</a> has discovered a deadlock.</p>
+<h3>The information-theoretic problem</h3>
+<p>The participant must identify an unknown value using a limited number of queries.</p>
+<p>Each response supplies information.</p>
+<p>The query strategy must reduce uncertainty efficiently.</p>
+<p>The <a href="cryptography-but-paranoid.html">cryptography installment</a> has acquired a recreational application.</p>
+<h2>XXX. Constructive Algorithms: The Answer Exists. Find One.</h2>
+<p>A constructive problem asks the participant to produce an object satisfying specified conditions.</p>
+<p>The object may not be unique.</p>
+<p>The participant does not necessarily need to find an optimal object.</p>
+<table>
+<thead>
+<tr>
+<th>Technique</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Invariant</td>
+<td>A property that survives the construction's operations.</td>
+</tr>
+<tr>
+<td>Induction</td>
+<td>Construct the larger object using the smaller object's established existence.</td>
+</tr>
+<tr>
+<td>Pairing</td>
+<td>Participants have been placed into mathematically convenient partnerships.</td>
+</tr>
+<tr>
+<td>Parity</td>
+<td>Oddness and evenness have acquired structural responsibilities.</td>
+</tr>
+<tr>
+<td>Permutation construction</td>
+<td>Every integer has been assigned an appropriate position.</td>
+</tr>
+<tr>
+<td>Graph construction</td>
+<td>Edges have been distributed to satisfy a collection of obligations.</td>
+</tr>
+<tr>
+<td>Reverse construction</td>
+<td>Build the object in the direction that makes the constraints easier.</td>
+</tr>
+<tr>
+<td>Extremal construction</td>
+<td>Arrange the participants at mathematically convenient boundaries.</td>
+</tr>
+</tbody>
+</table>
+<h3>The constructive experience</h3>
+<p>The participant attempts to optimize an objective.</p>
+<p>The statement requests any valid arrangement.</p>
+<p>The participant has solved a more difficult problem than necessary.</p>
+<p>The participant has not solved it successfully.</p>
+<p>The editorial constructs the answer by reversing a subarray.</p>
+<p>The word "any" was present throughout the proceedings.</p>
+<h2>XXXI. Game Theory: Alice and Bob Require Different Hobbies</h2>
+<table>
+<thead>
+<tr>
+<th>Concept</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Winning state</td>
+<td>At least one move transfers the problem to a losing state.</td>
+</tr>
+<tr>
+<td>Losing state</td>
+<td>Every legal move transfers the problem to a winning state, under the usual finite normal-play assumptions.</td>
+</tr>
+<tr>
+<td>Nim</td>
+<td>Several piles have acquired an XOR-based collective identity.</td>
+</tr>
+<tr>
+<td>Grundy number</td>
+<td>An impartial game position has been assigned an equivalent nimber.</td>
+</tr>
+<tr>
+<td>Mex</td>
+<td>The smallest excluded nonnegative integer has acquired game-theoretic authority.</td>
+</tr>
+<tr>
+<td>Minimax</td>
+<td>Every participant assumes the other participant is maximally inconvenient.</td>
+</tr>
+<tr>
+<td>Alpha-beta pruning</td>
+<td>Some branches have been declared incapable of affecting the final decision.</td>
+</tr>
+<tr>
+<td>Retrograde analysis</td>
+<td>The end of the game has been investigated before the beginning.</td>
+</tr>
+</tbody>
+</table>
+<h3>The parity game</h3>
+<p>Alice moves first.</p>
+<p>Bob moves second.</p>
+<p>Both play optimally.</p>
+<p>The answer depends entirely on whether N is odd.</p>
+<p>The participant has implemented recursive minimax.</p>
+<p>The problem has been solved by the least significant bit.</p>
+<h3>The Grundy-number experience</h3>
+<p>The game appears to involve a complicated collection of independent positions.</p>
+<p>Each position has a Grundy number.</p>
+<p>The combined normal-play impartial game is evaluated through XOR.</p>
+<p>The entire strategic institution has become an integer.</p>
+<p>Alice and Bob have been replaced by linear algebra's less formal cousin.</p>
+<h2>XXXII. Heuristic Contests: Accepted Is No Longer Sufficient</h2>
+<p>In a conventional contest, a submission is typically evaluated against correctness requirements.</p>
+<p>In a heuristic contest, valid solutions may receive different scores according to their quality.</p>
+<p>The participant must negotiate between solution quality and computational budget.</p>
+<table>
+<thead>
+<tr>
+<th>Technique</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hill climbing</td>
+<td>Make improvements until the surrounding neighborhood declines further progress.</td>
+</tr>
+<tr>
+<td>Simulated annealing</td>
+<td>Occasionally accept deterioration to escape an inconvenient local optimum.</td>
+</tr>
+<tr>
+<td>Beam search</td>
+<td>Retain a limited population of promising partial futures.</td>
+</tr>
+<tr>
+<td>Genetic algorithm</td>
+<td>Candidate solutions have acquired reproductive infrastructure.</td>
+</tr>
+<tr>
+<td>Random restart</td>
+<td>The current civilization has been abandoned in favor of another attempt.</td>
+</tr>
+<tr>
+<td>Local search</td>
+<td>Modify the current arrangement through nearby alternatives.</td>
+</tr>
+<tr>
+<td>Large neighborhood search</td>
+<td>A substantial portion of the arrangement has been reopened for negotiation.</td>
+</tr>
+<tr>
+<td>Incremental evaluation</td>
+<td>Recalculate only the consequences of the proposed modification.</td>
+</tr>
+<tr>
+<td>Parameter tuning</td>
+<td>The algorithm has acquired its own optimization problem.</td>
+</tr>
+</tbody>
+</table>
+<h3>The score</h3>
+<p>The solution is valid.</p>
+<p>The score is 83,417.</p>
+<p>Another participant has a score of 96,205.</p>
+<p>The participant changes a constant from 0.97 to 0.985.</p>
+<p>The score improves.</p>
+<p>The participant does not fully understand why.</p>
+<p>The algorithm has become an experimental science.</p>
+<h3>The annealing schedule</h3>
+<p>Temperature begins relatively high.</p>
+<p>Temperature decreases.</p>
+<p>The probability of accepting a worse move generally decreases accordingly.</p>
+<p>The optimizer has gradually become less tolerant of inconvenience.</p>
+<p>The programmer has also gradually become less tolerant of inconvenience.</p>
+<h2>XXXIII. The Judge: An Institution Without Explanatory Obligations</h2>
+<table>
+<thead>
+<tr>
+<th>Verdict</th>
+<th>Translation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Accepted</td>
+<td>Your submission satisfied the current evaluation requirements.</td>
+</tr>
+<tr>
+<td>Wrong Answer</td>
+<td>No.</td>
+</tr>
+<tr>
+<td>Time Limit Exceeded</td>
+<td>Your computational ambitions exceeded the available time.</td>
+</tr>
+<tr>
+<td>Memory Limit Exceeded</td>
+<td>Your data structures exceeded their allocated territory.</td>
+</tr>
+<tr>
+<td>Runtime Error</td>
+<td>The program encountered an operational incident.</td>
+</tr>
+<tr>
+<td>Compilation Error</td>
+<td>The proceedings did not begin.</td>
+</tr>
+<tr>
+<td>Presentation Error</td>
+<td>The output was administratively unacceptable under the applicable checker.</td>
+</tr>
+<tr>
+<td>Output Limit Exceeded</td>
+<td>The program has become excessively communicative.</td>
+</tr>
+<tr>
+<td>Idleness Limit Exceeded</td>
+<td>The program has declined meaningful participation.</td>
+</tr>
+<tr>
+<td>Judgement Failed</td>
+<td>The institution has encountered its own operational incident.</td>
+</tr>
+<tr>
+<td>Partial Score</td>
+<td>Some jurisdictions have approved the submission.</td>
+</tr>
+<tr>
+<td>Skipped</td>
+<td>The submission has not received an ordinary complete evaluation.</td>
+</tr>
+<tr>
+<td>In Queue</td>
+<td>Your uncertainty has been placed into a data structure.</td>
+</tr>
+<tr>
+<td>Running</td>
+<td>Your uncertainty is being processed.</td>
+</tr>
+</tbody>
+</table>
+<h3>Wrong Answer on test 2</h3>
+<p>The sample passes.</p>
+<p>The first hidden test passes.</p>
+<p>The second hidden test does not.</p>
+<p>The participant knows that the program is incorrect.</p>
+<p>The participant does not know why.</p>
+<p>The judge has supplied an integer identifying the disagreement.</p>
+<p>The integer is not a counterexample.</p>
+<h3>Wrong Answer on test 47</h3>
+<p>The program has passed forty-six tests.</p>
+<p>The participant has become increasingly optimistic.</p>
+<p>The forty-seventh test has invalidated the optimism.</p>
+<p>Passing many tests is not proof of correctness.</p>
+<p>The judge has provided a practical demonstration.</p>
+<h3>Time Limit Exceeded on the final test</h3>
+<p>The algorithm appears to be almost sufficient.</p>
+<p>The participant removes a logarithmic factor.</p>
+<p>The participant replaces a map with a vector.</p>
+<p>The participant optimizes input processing.</p>
+<p>The participant removes unnecessary allocations.</p>
+<p>The program passes.</p>
+<p>The final test has performed an unpaid code review.</p>
+<h2>XXXIV. Pretests, System Tests, and Hacking</h2>
+<p>Some contest formats initially evaluate submissions using a smaller test collection before performing a more complete evaluation.</p>
+<p>Other participants may also be able to submit valid counterexamples through the contest's authorized hacking mechanism.</p>
+<table>
+<thead>
+<tr>
+<th>Concept</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Pretests</td>
+<td>Preliminary administrative approval.</td>
+</tr>
+<tr>
+<td>System tests</td>
+<td>The complete institution has arrived.</td>
+</tr>
+<tr>
+<td>Successful hack</td>
+<td>Another participant has supplied a valid counterexample.</td>
+</tr>
+<tr>
+<td>Unsuccessful hack</td>
+<td>The proposed counterexample has failed to establish the intended disagreement.</td>
+</tr>
+<tr>
+<td>Open hacking</td>
+<td>The contest has entered an authorized collective testing phase.</td>
+</tr>
+<tr>
+<td>Final verdict</td>
+<td>Preliminary optimism has been subjected to complete evaluation.</td>
+</tr>
+</tbody>
+</table>
+<h3>Pretests passed</h3>
+<p>The participant receives a favorable preliminary result.</p>
+<p>The participant moves on.</p>
+<p>The contest ends.</p>
+<p>The system tests begin.</p>
+<p>The participant's solution fails.</p>
+<p>The distinction between preliminary and final approval has acquired rating consequences.</p>
+<h3>The adversarial test case</h3>
+<p>A participant examines an eligible contest submission.</p>
+<p>They notice that the algorithm assumes all values are distinct.</p>
+<p>The statement permits duplicates.</p>
+<p>A legal input demonstrates the discrepancy.</p>
+<p>The contest has rewarded specification reading.</p>
+<p>The original participant has received a concise lesson in input-domain analysis.</p>
+<h2>XXXV. Editorials: The Problem Was Apparently Trivial</h2>
+<p>An editorial explains an intended solution after the contest.</p>
+<p>The explanation is generally organized around a successful line of reasoning.</p>
+<p>It does not necessarily document every unsuccessful approach considered by the author or participants.</p>
+<table>
+<thead>
+<tr>
+<th>Editorial phrase</th>
+<th>Translation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Clearly</td>
+<td>A mathematical step has been delegated to the reader.</td>
+</tr>
+<tr>
+<td>Obviously</td>
+<td>The author has spent more time with this problem than you have.</td>
+</tr>
+<tr>
+<td>It is easy to see</td>
+<td>The observation is easy to see after seeing it.</td>
+</tr>
+<tr>
+<td>We can prove</td>
+<td>The proof is located somewhere nearby, hopefully.</td>
+</tr>
+<tr>
+<td>The following lemma</td>
+<td>The actual difficulty has acquired a formal title.</td>
+</tr>
+<tr>
+<td>Consider the optimal solution</td>
+<td>We will now investigate an object whose structure is not yet known.</td>
+</tr>
+<tr>
+<td>Without loss of generality</td>
+<td>A symmetry or transformation has been granted mathematical authorization.</td>
+</tr>
+<tr>
+<td>By a standard argument</td>
+<td>Prior educational obligations have been invoked.</td>
+</tr>
+<tr>
+<td>Apply a segment tree</td>
+<td>The data structure has been introduced without specifying the node state.</td>
+</tr>
+<tr>
+<td>The implementation is straightforward</td>
+<td>The implementation is not the author's present responsibility.</td>
+</tr>
+<tr>
+<td>Details are left to the reader</td>
+<td>The institution has transferred the remaining work.</td>
+</tr>
+</tbody>
+</table>
+<h3>The observation</h3>
+<p>During the contest, the participant considered:</p>
+<ul>
+<li>Dynamic programming.</li>
+<li>Greedy algorithms.</li>
+<li>Graph transformations.</li>
+<li>A segment tree.</li>
+<li>A persistent segment tree.</li>
+<li>A mathematical expression involving GCD.</li>
+</ul>
+<p>The editorial begins:</p>
+<blockquote>
+<p>Observe that the answer is always either zero or one.</p>
+</blockquote>
+<p>The participant has constructed an entire computational institution to distinguish two integers.</p>
+<h3>The proof reconstruction</h3>
+<p>The editorial is elegant.</p>
+<p>The derivation is linear.</p>
+<p>Every observation follows naturally from the preceding observation.</p>
+<p>The participant's actual thought process involved fourteen abandoned approaches and a drawing of a graph that turned out not to be relevant.</p>
+<p>The editorial describes the successful path.</p>
+<p>The search process has been omitted.</p>
+<h2>XXXVI. Upsolving: Education After the Administrative Consequences</h2>
+<p>Upsolving is the process of solving contest problems after the contest has ended.</p>
+<p>The rating consequences have already been determined.</p>
+<p>The educational opportunity remains available.</p>
+<table>
+<thead>
+<tr>
+<th>Stage</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Independent retry</td>
+<td>Revisit the problem without the original time pressure.</td>
+</tr>
+<tr>
+<td>Small hint</td>
+<td>Acquire one additional observation.</td>
+</tr>
+<tr>
+<td>Editorial reading</td>
+<td>Investigate the intended mathematical structure.</td>
+</tr>
+<tr>
+<td>Proof reconstruction</td>
+<td>Establish why the solution actually works.</td>
+</tr>
+<tr>
+<td>Implementation</td>
+<td>Convert the mathematical structure into executable behavior.</td>
+</tr>
+<tr>
+<td>Debugging</td>
+<td>Resolve disagreements between the mathematics and the program.</td>
+</tr>
+<tr>
+<td>Accepted</td>
+<td>The original computational requirement has finally been satisfied.</td>
+</tr>
+<tr>
+<td>Review</td>
+<td>Identify what made the problem difficult in the first place.</td>
+</tr>
+</tbody>
+</table>
+<h3>The important distinction</h3>
+<p>Reading an editorial can make a solution understandable.</p>
+<p>Reconstructing the solution independently makes the reasoning more reusable.</p>
+<p>Implementing the solution tests whether the understanding extends to the operational details.</p>
+<p>The participant has read the editorial.</p>
+<p>The participant has understood the editorial.</p>
+<p>The participant closes the editorial.</p>
+<p>The participant cannot reproduce the recurrence.</p>
+<p>Understanding and retrieval are related but distinct capabilities.</p>
+<h2>XXXVII. Training: The Algorithmic Curriculum Has No Natural Endpoint</h2>
+<table>
+<thead>
+<tr>
+<th>Training method</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Topic practice</td>
+<td>Investigate a particular algorithmic family repeatedly.</td>
+</tr>
+<tr>
+<td>Mixed practice</td>
+<td>Identify the algorithm without being told which department is responsible.</td>
+</tr>
+<tr>
+<td>Virtual contest</td>
+<td>Recreate a previous contest under its approximate time constraints.</td>
+</tr>
+<tr>
+<td>Upsolving</td>
+<td>Resolve unfinished educational obligations.</td>
+</tr>
+<tr>
+<td>Implementation practice</td>
+<td>Convert theoretical knowledge into reliable executable infrastructure.</td>
+</tr>
+<tr>
+<td>Proof practice</td>
+<td>Reduce dependence on optimistic algorithm selection.</td>
+</tr>
+<tr>
+<td>Stress testing</td>
+<td>Improve the ability to identify implementation discrepancies.</td>
+</tr>
+<tr>
+<td>Error log</td>
+<td>Historical mistakes have acquired searchable documentation.</td>
+</tr>
+<tr>
+<td>Library maintenance</td>
+<td>Reusable implementations have acquired long-term engineering responsibilities.</td>
+</tr>
+<tr>
+<td>Rest</td>
+<td>The participant has acknowledged that the biological execution environment has resource limits.</td>
+</tr>
+</tbody>
+</table>
+<h3>Topic tags</h3>
+<p>The participant opens a problem tagged <code>dp</code>.</p>
+<p>The participant solves it using dynamic programming.</p>
+<p>The participant opens an untagged problem.</p>
+<p>The participant does not recognize that it requires dynamic programming.</p>
+<p>Knowing an algorithm and recognizing when to apply it are separate skills.</p>
+<p>The topic tag has performed part of the reasoning.</p>
+<h3>Difficulty selection</h3>
+<p>Problems that are too easy provide limited new information.</p>
+<p>Problems that are far beyond the participant's current prerequisites may provide limited independent progress.</p>
+<p>Problems at an appropriate challenge level allow existing knowledge to interact with new observations.</p>
+<p>The participant does not need to spend six consecutive hours on every difficult problem to establish that it is difficult.</p>
+<p>The training process is supposed to produce learning, not merely elapsed time.</p>
+<h2>XXXVIII. The Competitive Programming Notebook</h2>
+<p>An experienced contestant may maintain a library of reusable algorithms and mathematical results.</p>
+<table>
+<thead>
+<tr>
+<th>Notebook section</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Number theory</td>
+<td>Integers have acquired reusable administrative procedures.</td>
+</tr>
+<tr>
+<td>Graph algorithms</td>
+<td>Connectivity has acquired reusable administrative procedures.</td>
+</tr>
+<tr>
+<td>Data structures</td>
+<td>Information has acquired reusable administrative procedures.</td>
+</tr>
+<tr>
+<td>Geometry</td>
+<td>Coordinates have acquired reusable administrative procedures.</td>
+</tr>
+<tr>
+<td>Strings</td>
+<td>Text has acquired reusable administrative procedures.</td>
+</tr>
+<tr>
+<td>Polynomial algorithms</td>
+<td>Coefficients have acquired reusable administrative procedures.</td>
+</tr>
+<tr>
+<td>Optimization</td>
+<td>Recurrences have acquired reusable administrative procedures.</td>
+</tr>
+<tr>
+<td>Miscellaneous</td>
+<td>The author has declined to establish another category.</td>
+</tr>
+</tbody>
+</table>
+<h3>The library problem</h3>
+<p>A segment tree implementation has been tested extensively.</p>
+<p>The participant copies it into a new solution.</p>
+<p>The original implementation uses half-open intervals.</p>
+<p>The new solution uses closed intervals.</p>
+<p>The segment tree is correct.</p>
+<p>The integration is not.</p>
+<p>A reliable library reduces implementation work.</p>
+<p>It does not eliminate interface obligations.</p>
+<h3>The genuinely useful documentation</h3>
+<p>For every reusable structure, document:</p>
+<ul>
+<li>Indexing conventions.</li>
+<li>Interval conventions.</li>
+<li>Identity elements.</li>
+<li>Algebraic requirements.</li>
+<li>Complexity.</li>
+<li>Memory usage.</li>
+<li>Input restrictions.</li>
+<li>Known limitations.</li>
+</ul>
+<p>The participant has documented the name of the structure.</p>
+<p>The remaining information is stored in a previous version of their brain.</p>
+<p>The brain is not a version-controlled repository.</p>
+<h2>XXXIX. Build Systems: The Contestant Has Become an Engineer</h2>
+<p>Most competitive programming submissions consist of one source file.</p>
+<p>The contestant's local environment may nevertheless acquire considerably more infrastructure.</p>
+<table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GCC</td>
+<td>Compile the submission according to familiar competitive programming conventions.</td>
+</tr>
+<tr>
+<td>Clang</td>
+<td>Compile the submission and occasionally provide a more informative diagnosis.</td>
+</tr>
+<tr>
+<td>Make</td>
+<td>A source file has acquired a dependency graph.</td>
+</tr>
+<tr>
+<td>CMake</td>
+<td>The dependency graph has acquired a generation procedure.</td>
+</tr>
+<tr>
+<td>Ninja</td>
+<td>The generated dependency graph would like to execute efficiently.</td>
+</tr>
+<tr>
+<td>Bazel</td>
+<td>The contestant has established reproducible organizational infrastructure for a single translation unit.</td>
+</tr>
+<tr>
+<td>Buck2</td>
+<td>The contestant's competitive programming repository has acquired enterprise-scale build ambitions.</td>
+</tr>
+<tr>
+<td>ccache</td>
+<td>Previously completed compilation work would prefer not to be repeated.</td>
+</tr>
+<tr>
+<td>GDB</td>
+<td>The executable has been summoned for questioning.</td>
+</tr>
+<tr>
+<td>LLDB</td>
+<td>The executable has been summoned through LLVM infrastructure.</td>
+</tr>
+<tr>
+<td>AddressSanitizer</td>
+<td>Memory-access incidents have acquired detailed documentation.</td>
+</tr>
+<tr>
+<td>UndefinedBehaviorSanitizer</td>
+<td>The program's disagreements with the language specification have become observable.</td>
+</tr>
+<tr>
+<td><code>perf</code></td>
+<td>The processor has submitted a performance report.</td>
+</tr>
+<tr>
+<td>Competitive Companion</td>
+<td>Problem metadata has been transferred automatically into the development environment.</td>
+</tr>
+<tr>
+<td>Online judge tools</td>
+<td>Submission and testing workflows have acquired command-line infrastructure.</td>
+</tr>
+</tbody>
+</table>
+<h3>The Bazel competitive programming repository</h3>
+<p>The participant has:</p>
+<ul>
+<li>Hermetic toolchain configuration.</li>
+<li>Reusable algorithm libraries.</li>
+<li>Explicit build targets.</li>
+<li>Sanitized debug configurations.</li>
+<li>Optimized release configurations.</li>
+<li>Automated stress-testing targets.</li>
+<li>Cached compilation artifacts.</li>
+<li>Reproducible execution environments.</li>
+</ul>
+<p>The current problem asks whether an integer is divisible by three.</p>
+<p>The infrastructure is not strictly necessary.</p>
+<p>The infrastructure is magnificent.</p>
+<h3>A useful local debug build</h3>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code>g++<span style="color: #666"> </span>-std<span style="color: #D0D0D0">=</span>c++20<span style="color: #666"> </span>-O1<span style="color: #666"> </span>-g<span style="color: #666"> </span><span style="color: #ED9D13">\</span>
+<span style="color: #666">    </span>-Wall<span style="color: #666"> </span>-Wextra<span style="color: #666"> </span>-Wshadow<span style="color: #666"> </span><span style="color: #ED9D13">\</span>
+<span style="color: #666">    </span>-fsanitize<span style="color: #D0D0D0">=</span>address,undefined<span style="color: #666"> </span><span style="color: #ED9D13">\</span>
+<span style="color: #666">    </span>-fno-omit-frame-pointer<span style="color: #666"> </span><span style="color: #ED9D13">\</span>
+<span style="color: #666">    </span>main.cpp<span style="color: #666"> </span>-o<span style="color: #666"> </span>main
+</code></pre></div>
+
+<p>Sanitizers can identify many implementation errors during local testing.</p>
+<p>They do not establish mathematical correctness.</p>
+<p>They also introduce runtime and memory overhead.</p>
+<p>The debug build and the submission build have different responsibilities.</p>
+<p>The contestant has discovered software engineering.</p>
+<h2>XL. Linux: The Competitive Programmer's Natural Habitat</h2>
+<table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>g++</code></td>
+<td>Convert mathematical intentions into executable consequences.</td>
+</tr>
+<tr>
+<td><code>time</code></td>
+<td>Determine how long the consequences require.</td>
+</tr>
+<tr>
+<td><code>diff</code></td>
+<td>Investigate disagreements between output files.</td>
+</tr>
+<tr>
+<td><code>cmp</code></td>
+<td>Investigate disagreements at the byte level.</td>
+</tr>
+<tr>
+<td><code>timeout</code></td>
+<td>Establish an external deadline for local execution.</td>
+</tr>
+<tr>
+<td><code>ulimit</code></td>
+<td>The shell has acquired resource-governance responsibilities.</td>
+</tr>
+<tr>
+<td><code>gdb</code></td>
+<td>Inspect the consequences of an implementation incident.</td>
+</tr>
+<tr>
+<td><code>valgrind</code></td>
+<td>Memory behavior has been placed under detailed investigation.</td>
+</tr>
+<tr>
+<td><code>perf stat</code></td>
+<td>The processor has been asked for quantitative evidence.</td>
+</tr>
+<tr>
+<td><code>taskset</code></td>
+<td>The process has been assigned particular computational territory.</td>
+</tr>
+<tr>
+<td><code>tee</code></td>
+<td>Output has been granted multiple destinations.</td>
+</tr>
+<tr>
+<td><code>mktemp</code></td>
+<td>Temporary test artifacts have acquired appropriate accommodation.</td>
+</tr>
+<tr>
+<td><code>git</code></td>
+<td>Historical versions of the implementation have been preserved.</td>
+</tr>
+</tbody>
+</table>
+<h3>The local test</h3>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code>./main<span style="color: #666"> </span>&lt;<span style="color: #666"> </span>input.txt<span style="color: #666"> </span>&gt;<span style="color: #666"> </span>actual.txt
+diff<span style="color: #666"> </span>-u<span style="color: #666"> </span>expected.txt<span style="color: #666"> </span>actual.txt
+</code></pre></div>
+
+<p>The program has produced an output.</p>
+<p>The expected output has been supplied.</p>
+<p>The comparison reveals a discrepancy.</p>
+<p>The debugging process can now proceed using evidence.</p>
+<h3>The Arch Linux contestant</h3>
+<p>The contestant uses a customized window manager.</p>
+<p>The editor is configured through several hundred lines of configuration.</p>
+<p>The terminal uses a carefully selected font.</p>
+<p>The shell provides specialized aliases for compiling, testing, and submitting solutions.</p>
+<p>The repository contains an advanced build system.</p>
+<p>The contestant spends forty minutes configuring a status bar.</p>
+<p>The contest begins.</p>
+<p>The contestant forgets to initialize the answer variable.</p>
+<p>The operating system was not the limiting factor.</p>
+<h2>XLI. Programming Languages in Competitive Programming</h2>
+<table>
+<thead>
+<tr>
+<th>Language</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>C++</td>
+<td>The traditional compromise between performance, expressiveness, and historical complexity.</td>
+</tr>
+<tr>
+<td>Python</td>
+<td>Implement the observation immediately, then negotiate with the time limit.</td>
+</tr>
+<tr>
+<td>PyPy</td>
+<td>Python has acquired a different execution strategy.</td>
+</tr>
+<tr>
+<td>Java</td>
+<td>The program has acquired substantial object-oriented infrastructure and a capable runtime.</td>
+</tr>
+<tr>
+<td>Kotlin</td>
+<td>Java's ecosystem has acquired more concise syntax and additional performance considerations.</td>
+</tr>
+<tr>
+<td>Rust</td>
+<td>The implementation must satisfy the borrow checker before satisfying the judge.</td>
+</tr>
+<tr>
+<td>Go</td>
+<td>Concurrency infrastructure has arrived at a predominantly single-threaded competition.</td>
+</tr>
+<tr>
+<td>C</td>
+<td>The contestant has accepted direct responsibility for nearly everything.</td>
+</tr>
+<tr>
+<td>C#</td>
+<td>A sophisticated runtime has entered the contest.</td>
+</tr>
+<tr>
+<td>Haskell</td>
+<td>The problem has been expressed through mathematical abstractions and evaluation-strategy considerations.</td>
+</tr>
+<tr>
+<td>OCaml</td>
+<td>Functional programming has acquired efficient compiled implementation options.</td>
+</tr>
+<tr>
+<td>JavaScript</td>
+<td>The numerical representation requires immediate consideration.</td>
+</tr>
+<tr>
+<td>Julia</td>
+<td>Numerical programming has entered a contest with startup-time constraints.</td>
+</tr>
+<tr>
+<td>Assembly</td>
+<td>The contestant has mistaken the compiler's responsibilities for a recreational challenge.</td>
+</tr>
+</tbody>
+</table>
+<h3>Python versus C++</h3>
+<p>The Python solution contains eight lines.</p>
+<p>The C++ solution contains thirty.</p>
+<p>Both implement the same algorithm.</p>
+<p>Their performance depends on the workload and implementation.</p>
+<p>The Python contestant submits first.</p>
+<p>The C++ contestant may have more room within the execution budget.</p>
+<p>Neither language automatically provides the missing mathematical observation.</p>
+<h3>The Rust contestant</h3>
+<p>The segment tree owns its storage.</p>
+<p>The query method borrows the segment tree.</p>
+<p>The update method mutably borrows the segment tree.</p>
+<p>The recursive implementation attempts several overlapping mutable borrows.</p>
+<p>The borrow checker has identified an ownership disagreement.</p>
+<p>The contestant restructures the implementation.</p>
+<p>The code compiles.</p>
+<p>The code receives Wrong Answer.</p>
+<p>Memory safety has fulfilled its responsibilities.</p>
+<p>Algorithmic correctness remains a separate department.</p>
+<h2>XLII. The Leaderboard: Distributed Emotional Telemetry</h2>
+<table>
+<thead>
+<tr>
+<th>Statistic</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Rank</td>
+<td>Relative performance within the current competition.</td>
+</tr>
+<tr>
+<td>Score</td>
+<td>The contest's numerical evaluation of completed work.</td>
+</tr>
+<tr>
+<td>Penalty</td>
+<td>Time and unsuccessful submissions have acquired administrative consequences.</td>
+</tr>
+<tr>
+<td>Solve count</td>
+<td>The number of participants who have satisfied a particular problem's requirements.</td>
+</tr>
+<tr>
+<td>First solve</td>
+<td>Somebody has completed the problem before most participants have finished reading it.</td>
+</tr>
+<tr>
+<td>Rating delta</td>
+<td>The contest has produced a change in the participant's public numerical classification.</td>
+</tr>
+<tr>
+<td>Rating predictor</td>
+<td>The participant's uncertainty has acquired an unofficial numerical estimate.</td>
+</tr>
+<tr>
+<td>Friends standings</td>
+<td>The comparison population has been made personally relevant.</td>
+</tr>
+<tr>
+<td>Performance rating</td>
+<td>The contest result has been translated into an estimated rating-level performance.</td>
+</tr>
+</tbody>
+</table>
+<h3>The solve-count problem</h3>
+<p>Problem D has 1,200 solves.</p>
+<p>Problem C has 800 solves.</p>
+<p>The participant continues attempting C because C appears before D.</p>
+<p>The leaderboard has provided evidence.</p>
+<p>The participant has respected alphabetical order instead.</p>
+<h3>The rating predictor</h3>
+<p>The predictor estimates +117.</p>
+<p>The participant refreshes.</p>
+<p>+104.</p>
+<p>The participant refreshes.</p>
+<p>+109.</p>
+<p>The participant has not submitted anything during this period.</p>
+<p>Other participants are still competing.</p>
+<p>The rating predictor is observing a changing system.</p>
+<p>The participant has turned it into a real-time spectator sport.</p>
+<h2>XLIII. Contest Strategy: Scheduling Your Own Computation</h2>
+<p>A contest has a finite duration.</p>
+<p>The participant has multiple potential problems.</p>
+<p>Each problem has an uncertain completion time and a possible score.</p>
+<p>Contest strategy is itself an online optimization problem.</p>
+<table>
+<thead>
+<tr>
+<th>Decision</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Read another problem</td>
+<td>Investigate an alternative allocation of remaining time.</td>
+</tr>
+<tr>
+<td>Continue the current approach</td>
+<td>Preserve existing intellectual investment.</td>
+</tr>
+<tr>
+<td>Abandon the current approach</td>
+<td>Acknowledge that the investment may not produce the intended result.</td>
+</tr>
+<tr>
+<td>Submit a partial solution</td>
+<td>Obtain available credit where the format permits it.</td>
+</tr>
+<tr>
+<td>Stress test</td>
+<td>Exchange some remaining time for increased correctness confidence.</td>
+</tr>
+<tr>
+<td>Re-read the statement</td>
+<td>Verify that the current institution is solving the correct problem.</td>
+</tr>
+<tr>
+<td>Review arithmetic</td>
+<td>Investigate numerical-domain discrepancies.</td>
+</tr>
+<tr>
+<td>Review constraints</td>
+<td>Verify that the algorithm belongs within the computational budget.</td>
+</tr>
+</tbody>
+</table>
+<h3>Sunk-cost fallacy</h3>
+<p>The participant has spent forty minutes developing an approach.</p>
+<p>The approach appears increasingly unlikely to work.</p>
+<p>The participant continues because forty minutes have already been spent.</p>
+<p>The forty minutes are not recoverable.</p>
+<p>The remaining contest time is still available.</p>
+<p>The optimization problem concerns future expected benefit, not historical expenditure.</p>
+<p>The contestant knows dynamic programming.</p>
+<p>The contestant has failed to discard an unproductive state.</p>
+<h3>The last five minutes</h3>
+<p>A nearly complete solution remains.</p>
+<p>Another problem is unread.</p>
+<p>A previous submission has an uncertain verdict.</p>
+<p>The participant must allocate the remaining time.</p>
+<p>There is no universally correct decision.</p>
+<p>The appropriate choice depends on the contest format, available partial credit, confidence, and remaining work.</p>
+<p>The strategy department has discovered uncertainty.</p>
+<h2>XLIV. The Psychological Architecture of a Contest</h2>
+<table>
+<thead>
+<tr>
+<th>Stage</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Registration</td>
+<td>Optimism.</td>
+</tr>
+<tr>
+<td>Five minutes before start</td>
+<td>Anticipation.</td>
+</tr>
+<tr>
+<td>Problem A accepted</td>
+<td>Administrative reassurance.</td>
+</tr>
+<tr>
+<td>Problem B rejected</td>
+<td>Unexpected administrative disagreement.</td>
+</tr>
+<tr>
+<td>Problem B accepted</td>
+<td>Restored confidence.</td>
+</tr>
+<tr>
+<td>Problem C observation</td>
+<td>The mathematics department has become cooperative.</td>
+</tr>
+<tr>
+<td>Problem D investigation</td>
+<td>The mathematics department has become less cooperative.</td>
+</tr>
+<tr>
+<td>First TLE</td>
+<td>The hardware department has expressed concerns.</td>
+</tr>
+<tr>
+<td>Final submission</td>
+<td>The remaining uncertainty has been transferred to the judge.</td>
+</tr>
+<tr>
+<td>Contest end</td>
+<td>Computational authority has been relinquished.</td>
+</tr>
+<tr>
+<td>System testing</td>
+<td>Historical decisions have been subjected to further review.</td>
+</tr>
+<tr>
+<td>Rating update</td>
+<td>The institution has issued its numerical assessment.</td>
+</tr>
+<tr>
+<td>Editorial</td>
+<td>The institution has finally explained itself.</td>
+</tr>
+</tbody>
+</table>
+<p>A bad contest does not erase previously acquired knowledge.</p>
+<p>A good contest does not establish mastery of every algorithmic topic.</p>
+<p>Competitive programming performance varies with problem selection, preparation, execution, time management, and ordinary human variability.</p>
+<p>The rating is a statistic.</p>
+<p>It is not a personal identity.</p>
+<p>The username color is nevertheless a very effective user-interface design.</p>
+<h2>XLV. Competitive Programming Versus Software Engineering</h2>
+<table>
+<thead>
+<tr>
+<th>Competitive programming</th>
+<th>Software engineering</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Input is guaranteed to satisfy the constraints.</td>
+<td>Input may have been supplied by somebody who has not read the constraints.</td>
+</tr>
+<tr>
+<td>The program usually runs once.</td>
+<td>The program may operate continuously for years.</td>
+</tr>
+<tr>
+<td>A single source file is often sufficient.</td>
+<td>The repository has organizational history.</td>
+</tr>
+<tr>
+<td>Short identifiers are common.</td>
+<td>Future maintainers would like contextual information.</td>
+</tr>
+<tr>
+<td>Global arrays are convenient.</td>
+<td>Shared mutable state has acquired architectural consequences.</td>
+</tr>
+<tr>
+<td>The judge provides a verdict.</td>
+<td>Users provide bug reports.</td>
+</tr>
+<tr>
+<td>Performance limits are explicitly stated.</td>
+<td>Performance requirements may emerge after deployment.</td>
+</tr>
+<tr>
+<td>Correctness is evaluated on supplied tests.</td>
+<td>Correctness includes operational, security, and maintenance concerns.</td>
+</tr>
+<tr>
+<td>The specification is relatively fixed.</td>
+<td>The specification may change during implementation.</td>
+</tr>
+<tr>
+<td>The problem ends after acceptance.</td>
+<td>Acceptance is frequently the beginning of maintenance.</td>
+</tr>
+</tbody>
+</table>
+<p>Competitive programming develops useful skills in algorithmic reasoning, mathematical modeling, implementation, and debugging.</p>
+<p>Software engineering additionally requires skills involving maintainability, interfaces, collaboration, deployment, security, and long-term operation.</p>
+<p>Neither discipline completely subsumes the other.</p>
+<p>The contestant has implemented a segment tree in nine minutes.</p>
+<p>The contestant has not necessarily designed a reliable distributed service.</p>
+<p>The software engineer has designed a reliable distributed service.</p>
+<p>The software engineer may not immediately recognize a divide-and-conquer DP optimization.</p>
+<p>Different computational institutions have different responsibilities.</p>
+<h2>XLVI. The Olympiad-to-Research Pipeline</h2>
+<p>Advanced competitive programming frequently introduces ideas that also appear in mathematical research and systems engineering.</p>
+<table>
+<thead>
+<tr>
+<th>Contest technique</th>
+<th>Broader relationship</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>FFT and NTT</td>
+<td>Signal processing, polynomial arithmetic, cryptography.</td>
+</tr>
+<tr>
+<td>Network flow</td>
+<td>Operations research, scheduling, resource allocation.</td>
+</tr>
+<tr>
+<td>Matching</td>
+<td>Assignment problems and combinatorial optimization.</td>
+</tr>
+<tr>
+<td>Convex hull optimization</td>
+<td>Computational geometry and optimization.</td>
+</tr>
+<tr>
+<td>Persistent data structures</td>
+<td>Versioned information systems and functional programming.</td>
+</tr>
+<tr>
+<td>Randomized algorithms</td>
+<td>Probabilistic analysis and efficient computation.</td>
+</tr>
+<tr>
+<td>Dynamic programming</td>
+<td>Control theory, planning, inference, optimization.</td>
+</tr>
+<tr>
+<td>Matrix exponentiation</td>
+<td>Linear dynamical systems and recurrence evaluation.</td>
+</tr>
+<tr>
+<td>Linear programming</td>
+<td>Optimization and mathematical modeling.</td>
+</tr>
+<tr>
+<td>Graph algorithms</td>
+<td>Networking, dependency management, distributed systems.</td>
+</tr>
+<tr>
+<td>Complexity theory</td>
+<td>Formal limits of computational efficiency.</td>
+</tr>
+<tr>
+<td>Differential testing</td>
+<td>Compiler testing and software verification.</td>
+</tr>
+</tbody>
+</table>
+<p>The contest provides a simplified computational environment.</p>
+<p>The underlying mathematics is frequently useful beyond that environment.</p>
+<p>The cows have accidentally provided an introduction to operations research.</p>
+<p>Farmer John has become an interdisciplinary educator.</p>
+<h2>XLVII. The Fundamental Laws of Competitive Programming</h2>
+<p><strong>First law:</strong> Read the constraints.</p>
+<p><strong>Second law:</strong> Read the statement.</p>
+<p><strong>Third law:</strong> Read the part of the statement you assumed was unimportant.</p>
+<p><strong>Fourth law:</strong> The sample tests are examples, not a correctness proof.</p>
+<p><strong>Fifth law:</strong> A correct algorithm and a correct implementation are separate achievements.</p>
+<p><strong>Sixth law:</strong> A fast implementation of an incorrect algorithm remains incorrect.</p>
+<p><strong>Seventh law:</strong> An optimized quadratic algorithm remains quadratic.</p>
+<p><strong>Eighth law:</strong> A greedy algorithm requires a reason to be greedy.</p>
+<p><strong>Ninth law:</strong> Dynamic programming requires a sufficient state, not necessarily a large one.</p>
+<p><strong>Tenth law:</strong> Every recurrence has base cases.</p>
+<p><strong>Eleventh law:</strong> Every array has boundaries.</p>
+<p><strong>Twelfth law:</strong> Every integer type has boundaries.</p>
+<p><strong>Thirteenth law:</strong> Assigning an overflowing expression to a larger type does not repair the expression.</p>
+<p><strong>Fourteenth law:</strong> Infinity is not the largest representable integer.</p>
+<p><strong>Fifteenth law:</strong> Modular arithmetic and C++ remainder semantics are not identical conventions.</p>
+<p><strong>Sixteenth law:</strong> Binary search requires an appropriate monotonic structure.</p>
+<p><strong>Seventeenth law:</strong> The binary search interval must actually shrink.</p>
+<p><strong>Eighteenth law:</strong> A tree containing N vertices may have depth N−1.</p>
+<p><strong>Nineteenth law:</strong> The recursion limit is a physical resource constraint, not a mathematical theorem.</p>
+<p><strong>Twentieth law:</strong> Coordinate compression preserves ordering, not distance.</p>
+<p><strong>Twenty-first law:</strong> A hash collision remains possible even when inconvenient.</p>
+<p><strong>Twenty-second law:</strong> A comparator must satisfy its ordering requirements.</p>
+<p><strong>Twenty-third law:</strong> A multiset can contain multiple equivalent elements.</p>
+<p><strong>Twenty-fourth law:</strong> Global variables remember previous test cases.</p>
+<p><strong>Twenty-fifth law:</strong> The standard library performs the requested operation, not the intended operation.</p>
+<p><strong>Twenty-sixth law:</strong> The compiler is not responsible for discovering the intended algorithm.</p>
+<p><strong>Twenty-seventh law:</strong> Undefined behavior is not a performance optimization.</p>
+<p><strong>Twenty-eighth law:</strong> The fastest debugging technique is frequently a small counterexample.</p>
+<p><strong>Twenty-ninth law:</strong> The brute-force solution must also be correct.</p>
+<p><strong>Thirtieth law:</strong> Random testing and adversarial testing investigate different parts of the input domain.</p>
+<p><strong>Thirty-first law:</strong> A successful stress test increases confidence but does not constitute a universal proof.</p>
+<p><strong>Thirty-second law:</strong> A library implementation is only as useful as your understanding of its interface.</p>
+<p><strong>Thirty-third law:</strong> Half-open and closed intervals are different administrative jurisdictions.</p>
+<p><strong>Thirty-fourth law:</strong> Zero is a valid number unless explicitly excluded.</p>
+<p><strong>Thirty-fifth law:</strong> Negative values exist unless explicitly excluded.</p>
+<p><strong>Thirty-sixth law:</strong> Duplicate values exist unless explicitly excluded.</p>
+<p><strong>Thirty-seventh law:</strong> The word "distinct" is consequential.</p>
+<p><strong>Thirty-eighth law:</strong> The word "exactly" is consequential.</p>
+<p><strong>Thirty-ninth law:</strong> The word "any" may eliminate an entire optimization problem.</p>
+<p><strong>Fortieth law:</strong> The editorial's first observation may contain most of the intellectual difficulty.</p>
+<p><strong>Forty-first law:</strong> Understanding a solution after reading it is not equivalent to discovering it independently.</p>
+<p><strong>Forty-second law:</strong> Upsolving converts an unsuccessful contest problem into educational material.</p>
+<p><strong>Forty-third law:</strong> Problem letters are not formal prerequisites.</p>
+<p><strong>Forty-fourth law:</strong> The solve count is evidence, not an obligation.</p>
+<p><strong>Forty-fifth law:</strong> Time already spent on an approach does not make that approach more promising.</p>
+<p><strong>Forty-sixth law:</strong> The rating predictor is not the final rating calculation.</p>
+<p><strong>Forty-seventh law:</strong> A rating measures something useful, but it does not measure everything.</p>
+<p><strong>Forty-eighth law:</strong> A difficult problem remains difficult regardless of how short its editorial implementation is.</p>
+<p><strong>Forty-ninth law:</strong> There is always another algorithm.</p>
+<p><strong>Fiftieth law:</strong> Somewhere, somebody has solved your extremely complicated problem using a parity observation.</p>
+<hr />
+<p>Humanity has developed an extraordinary collection of computational techniques.</p>
+<p>We can maintain connectivity under changing conditions.</p>
+<p>We can query historical versions of data structures.</p>
+<p>We can optimize recurrences using geometric properties.</p>
+<p>We can multiply enormous polynomials in near-linear time.</p>
+<p>We can compute maximum flows through complicated networks.</p>
+<p>We can answer path queries on dynamically changing trees.</p>
+<p>We can count combinatorial objects without explicitly constructing them.</p>
+<p>We can transform seemingly unrelated problems into equivalent mathematical representations.</p>
+<p>We have developed sophisticated compilers.</p>
+<p>We have high-performance standard libraries.</p>
+<p>We have randomized testing infrastructure.</p>
+<p>We have sanitizers, profilers, debuggers, reproducible build systems, and decades of published algorithmic research.</p>
+<p>And somewhere, a USACO Platinum contestant is participating in a Codeforces round.</p>
+<p>Their editor is configured.</p>
+<p>Their terminal is customized.</p>
+<p>Their C++ template contains several advanced data structures.</p>
+<p>Their library has been verified against Library Checker.</p>
+<p>Their build system is hermetic.</p>
+<p>Their stress-testing infrastructure is operational.</p>
+<p>They have implemented persistent segment trees.</p>
+<p>They understand heavy-light decomposition.</p>
+<p>They have studied number-theoretic transforms.</p>
+<p>They have solved problems involving convex hull optimization, offline dynamic connectivity, and sophisticated tree DP.</p>
+<p>They open Problem A.</p>
+<p>The statement asks whether a positive integer is even.</p>
+<p>They submit.</p>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code>Wrong Answer on test 2.
+</code></pre></div>
+
+<p>They inspect the code.</p>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #6EBF26; font-weight: bold">if</span><span style="color: #666"> </span><span style="color: #D0D0D0">(n</span><span style="color: #666"> </span><span style="color: #D0D0D0">&amp;</span><span style="color: #666"> </span><span style="color: #51B2FD">1</span><span style="color: #666"> </span><span style="color: #D0D0D0">==</span><span style="color: #666"> </span><span style="color: #51B2FD">0</span><span style="color: #D0D0D0">)</span>
+</code></pre></div>
+
+<p>Operator precedence.</p>
+<p>The entirety of modern computer science has been summoned.</p>
+<p>The parentheses were not.</p>
+<p><em>Algorithm. Correct.</em></p>
+<p><em>Complexity. Optimal.</em></p>
+<p><em>Implementation. Questionable.</em></p>
+<p><em>Rating. Pending.</em></p></article><section class='box' id='comments' data-post='competitive-programming-but-masochistic'><noscript>comments need javascript.</noscript></section>
+<footer><hr>this page is best viewed in anything, at any resolution.<br>hand-made, no trackers. js only for the visitor counter and blog comments. &copy; 2026 riverxia &middot; <a href="https://github.com/TogiFerretFerret/Profile-Website">source</a></footer>
+</main>
+</div>
+<script>(function(){var P="riverxia-dev-portfolio",K="AIzaSyC1dC4f5h8_WeOQnvrblH3VJ8pdeU4Iey4",
+D="projects/"+P+"/databases/(default)/documents",U="https://firestore.googleapis.com/v1/",el=document.getElementById("hits");
+function show(n){el.textContent=String(n).padStart(7,"0")}
+function seen(){try{return sessionStorage.getItem("hit")}catch(x){return 1}}
+function mark(){try{sessionStorage.setItem("hit","1")}catch(x){}}
+if(seen()){fetch(U+D+"/counters/visits?key="+K).then(function(r){return r.json()}).then(function(d){show(d.fields.count.integerValue)}).catch(function(){})}
+else{fetch(U+D+":commit?key="+K,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({writes:[{transform:{document:D+"/counters/visits",fieldTransforms:[{fieldPath:"count",increment:{integerValue:"1"}}]}}]})})
+.then(function(r){return r.json()}).then(function(d){show(d.writeResults[0].transformResults[0].integerValue);mark()}).catch(function(){})}})();</script>
+<script type="module" src="comments.js"></script>
+</body></html>

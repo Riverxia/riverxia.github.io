@@ -1,0 +1,2537 @@
+[1;93mCompilers, but Judgmental[0m
+2026-12-07 [compilers, build systems, humor]
+
+An unnecessarily disrespectful examination of programs that criticize other
+programs.
+
+A compiler translates a program from one representation into another.
+
+This apparently straightforward undertaking has resulted in formal language
+theory, sophisticated graph algorithms, entire research institutions,
+several competing intermediate representations, and an enormous quantity of
+software written to determine whether another piece of software is
+acceptable.
+
+The programmer writes instructions for the computer.
+
+The compiler reads those instructions.
+
+The compiler has concerns.
+
+[1;93mI. The Major Judicial Institutions[0m
+
+[96mCompiler[0m
+  Description
+[96mGCC[0m
+  We have been compiling things since 1987. Your objection has probably been
+  discussed on a mailing list.
+[96mClang[0m
+  Here is your mistake, precisely highlighted, with a suggested correction.
+[96mMSVC[0m
+  Your C++ program has entered the Windows administrative ecosystem.
+[96mICC[0m
+  Your numerical computation has been introduced to Intel's performance
+  ambitions.
+[96mICX[0m
+  Intel's performance ambitions have migrated to LLVM.
+[96mAOCC[0m
+  AMD would also like your numerical computation to finish.
+[96mNVCC[0m
+  Your C++ program has acquired a graphics card and a second compilation
+  trajectory.
+[96mNVIDIA HPC Compilers[0m
+  Your scientific computation has been assigned considerably more hardware.
+[96mrustc[0m
+  Your program has failed to establish its legal right to exist.
+[96mGCC Rust[0m
+  Rust has been invited into another compiler infrastructure.
+[96mGHC[0m
+  Your mathematical expression has been subjected to several increasingly
+  abstract transformations.
+[96mGo compiler[0m
+  Your program will compile quickly, provided you remove that unused
+  variable.
+[96mjavac[0m
+  Your organizational hierarchy has been translated into bytecode.
+[96mKotlin compiler[0m
+  Java's complaints have acquired their own compilation pipeline.
+[96mRoslyn[0m
+  Your compiler is also an extensible platform for investigating your code.
+[96mSwift compiler[0m
+  Your type inference problem has become an endurance event.
+[96mZig compiler[0m
+  Your compiler has been assigned both translation and substantial
+  computational responsibilities.
+[96mTinyCC[0m
+  We would like to finish compiling before you notice that compilation
+  occurred.
+[96mPCC[0m
+  Your compiler has historical significance.
+[96mCompCert[0m
+  We have developed a machine-checked argument that the compiler preserves
+  the relevant semantics.
+[96mEmscripten[0m
+  Your native application would like to live inside a browser.
+[96mSDCC[0m
+  Your target processor has approximately the computational resources of a
+  household appliance.
+[96mKeil[0m
+  Your microcontroller has entered a commercial development ecosystem.
+[96mIAR[0m
+  Embedded compilation with institutional procurement arrangements.
+[96mFree Pascal[0m
+  Pascal has declined to become a historical footnote.
+[96mGFortran[0m
+  Your atmospheric simulation is being compiled.
+[96mFlang[0m
+  Your atmospheric simulation is being compiled through LLVM.
+[96mLFortran[0m
+  Your atmospheric simulation would like an interactive development
+  experience.
+
+A compiler is itself a program.
+
+It can contain bugs.
+
+This is a deeply uncomfortable fact for everyone who relies on compilers to
+identify bugs in programs.
+
+[1;93mII. Compiler Infrastructure: Compilers for Compilers[0m
+
+[96mInfrastructure[0m
+  Description
+[96mLLVM[0m
+  Your language has acquired an intermediate representation and an extensive
+  collection of optimization passes.
+[96mGCC infrastructure[0m
+  Your language has entered a mature compiler civilization with substantial
+  historical continuity.
+[96mMLIR[0m
+  One intermediate representation was insufficient. We have developed
+  infrastructure for many of them.
+[96mCranelift[0m
+  We would like machine code without spending all afternoon producing it.
+[96mQBE[0m
+  Compiler backends do not necessarily require an entire institution.
+[96mlibgccjit[0m
+  GCC has been invited into your running program.
+[96mLLVM ORC JIT[0m
+  Your runtime would like sophisticated compilation services on demand.
+[96mBinaryen[0m
+  Your WebAssembly has been subjected to additional reconsideration.
+[96mSPIR-V[0m
+  Your shader has acquired a portable intermediate vocabulary.
+[96mTVM[0m
+  Your tensor computation has become a compiler optimization problem.
+[96mXLA[0m
+  Your numerical operations have been consolidated into an aggressively
+  optimized computational arrangement.
+[96mTriton[0m
+  GPU kernels have acquired a higher-level language and performance
+  ambitions.
+[96mIREE[0m
+  Your machine-learning computation would like to execute across
+  heterogeneous hardware.
+
+LLVM is particularly fascinating.
+
+It provides reusable infrastructure for representing, analyzing,
+transforming, and generating code.
+
+A language designer no longer necessarily needs to implement an entire
+optimizing backend.
+
+They can instead spend their time explaining their language's semantics to
+LLVM.
+
+This is progress.
+
+[1;93mIII. The Compilation Pipeline: Seven Layers of Judgment[0m
+
+[96mStage[0m
+  Description
+[96mPreprocessing[0m
+  Your source code has been modified before the compiler formally meets it.
+[96mLexical analysis[0m
+  Your characters have been organized into meaningful pieces.
+[96mParsing[0m
+  Your pieces must satisfy a grammar.
+[96mSemantic analysis[0m
+  Grammatically correct. Conceptually questionable.
+[96mIR generation[0m
+  Your program has been translated into a representation the compiler
+  prefers.
+[96mOptimization[0m
+  Your implementation has been subjected to reconsideration.
+[96mCode generation[0m
+  Your abstract computational intentions have been assigned physical
+  instructions.
+[96mAssembly[0m
+  The instructions have acquired binary representations.
+[96mLinking[0m
+  All the promises made during compilation are now being investigated.
+[96mLoading[0m
+  Your executable has been granted accommodation in an address space.
+
+The programmer considers compilation a single operation.
+
+The compiler toolchain considers this interpretation insufficiently
+granular.
+
+The build engineer would like to cache each operation separately.
+
+[1;93mIV. Lexical Analysis: Your Characters Have Been Classified[0m
+
+[96mConcept[0m
+  Description
+[96mLexer[0m
+  Your text has been chopped into administratively meaningful pieces.
+[96mToken[0m
+  A piece of text with an assigned grammatical identity.
+[96mKeyword[0m
+  This word has been reserved for official use.
+[96mIdentifier[0m
+  You may name this thing, subject to the applicable restrictions.
+[96mLiteral[0m
+  The value has been provided directly.
+[96mRegular expression[0m
+  A compact description of a potentially extensive set of strings.
+[96mDFA[0m
+  We have exactly one applicable transition for each input symbol.
+[96mNFA[0m
+  Several possible interpretations may remain active.
+[96mMaximal munch[0m
+  Consume the longest valid token. We will discuss your intentions
+  afterward.
+[96mLexer state[0m
+  The meaning of subsequent characters depends on historical circumstances.
+[96mUnicode normalization[0m
+  Your visually identical identifiers may require administrative
+  reconciliation.
+
+[1;93mLexer generators[0m
+
+[96mTool[0m
+  Description
+[96mLex[0m
+  Your token definitions have become a program.
+[96mFlex[0m
+  Lex, but we would like the generated program to be fast.
+[96mre2c[0m
+  Your regular expressions have acquired highly specialized machine-level
+  ambitions.
+[96mLogos[0m
+  Rust would like your token definitions to be declarative.
+[96mRagel[0m
+  Your state machine has acquired code-generation responsibilities.
+
+The lexer generally does not care what your program means.
+
+It is merely determining whether your text can be divided into acceptable
+lexical units.
+
+Your program has not yet reached the stage at which it can be conceptually
+incorrect.
+
+It is currently being evaluated as a collection of characters.
+
+[1;93mV. Parsing: Your Grammar Is Under Investigation[0m
+
+[96mConcept[0m
+  Description
+[96mGrammar[0m
+  A formal description of acceptable grammatical arrangements.
+[96mContext-free grammar[0m
+  Each production may be applied without consulting its surrounding
+  grammatical context.
+[96mParse tree[0m
+  Your complete grammatical ancestry.
+[96mAST[0m
+  Your grammatical ancestry with unnecessary paperwork removed.
+[96mRecursive descent[0m
+  Each grammatical production has acquired a function.
+[96mLL parsing[0m
+  We are constructing a leftmost derivation while reading from the left.
+[96mLR parsing[0m
+  We are reconstructing a rightmost derivation in reverse while reading from
+  the left.
+[96mLALR[0m
+  LR parsing has been placed on a more economical state budget.
+[96mGLR[0m
+  Several grammatical interpretations may remain under consideration.
+[96mPratt parsing[0m
+  Operators have acquired binding powers and administrative
+  responsibilities.
+[96mPEG[0m
+  Alternatives are evaluated according to an explicit order of preference.
+[96mPackrat parsing[0m
+  We have remembered previous parsing decisions to avoid reconsidering them.
+[96mEarley parsing[0m
+  Your context-free grammar has acquired a dynamic programming algorithm.
+[96mCYK[0m
+  Your grammar has been normalized. Your substring intervals are now a DP
+  problem.
+[96mShift-reduce conflict[0m
+  We cannot decide whether to consume more input or conclude the current
+  grammatical arrangement.
+[96mReduce-reduce conflict[0m
+  Several grammatical arrangements would like to claim responsibility.
+[96mLeft recursion[0m
+  Your grammatical production has become recursively interested in itself.
+[96mError recovery[0m
+  Your program is incorrect, but we would like to discover how much more
+  incorrect it is.
+
+[1;93mParser generators[0m
+
+[96mTool[0m
+  Description
+[96mYacc[0m
+  Your grammar has become an LALR parser.
+[96mBison[0m
+  Yacc has acquired additional capabilities and a GNU identity.
+[96mANTLR[0m
+  Your grammar has become a substantial language-processing infrastructure.
+[96mTree-sitter[0m
+  Your editor would like a syntax tree even while your program is actively
+  incorrect.
+[96mMenhir[0m
+  OCaml has acquired sophisticated LR parser generation.
+[96mLark[0m
+  Python would like to investigate formal grammars.
+[96mPLY[0m
+  Python has recreated the traditional Lex and Yacc experience.
+[96mLALRPOP[0m
+  Rust would like your grammar to compile into more Rust.
+[96mpest[0m
+  Rust has developed an interest in parsing expression grammars.
+[96mnom[0m
+  Parsing has become function composition with error-handling
+  responsibilities.
+
+[1;93mThe dangling else[0m
+
+A conditional statement contains another conditional statement.
+
+An else appears.
+
+[96m  c[0m
+  if (a)
+      if (b)
+          do_this();
+  else
+      do_that();
+
+Which conditional statement owns the else?
+
+Humanity has developed formal grammatical conventions to resolve this
+dispute.
+
+The programmer could also have used braces.
+
+[1;93mVI. Semantic Analysis: Correctly Written Nonsense[0m
+
+[96mConcept[0m
+  Description
+[96mSymbol table[0m
+  We have established a registry of things that allegedly exist.
+[96mName resolution[0m
+  Which thing with this name are you referring to?
+[96mLexical scope[0m
+  Your name is meaningful within a particular territory.
+[96mShadowing[0m
+  Another thing has acquired the same name and greater local relevance.
+[96mType checking[0m
+  Your proposed operation must satisfy the applicable type rules.
+[96mType inference[0m
+  We will attempt to determine the rules you intended to satisfy.
+[96mUnification[0m
+  These type expressions must be made consistent.
+[96mOverload resolution[0m
+  Several functions have applied for the position.
+[96mGeneric instantiation[0m
+  The abstract implementation has acquired concrete responsibilities.
+[96mLifetime analysis[0m
+  How long will this arrangement remain valid?
+[96mBorrow checking[0m
+  Your access privileges are under investigation.
+[96mDefinite assignment[0m
+  Has this variable actually received a value?
+[96mExhaustiveness checking[0m
+  Have you considered every possible case?
+[96mConstant evaluation[0m
+  Your program has requested that the compiler perform some of its work.
+[96mSemantic lowering[0m
+  Your sophisticated language feature has been translated into less
+  sophisticated operations.
+
+The parser has established that your program is grammatically acceptable.
+
+Semantic analysis establishes whether your grammatically acceptable program
+is meaningful under the language's rules.
+
+This distinction is also applicable to a substantial quantity of enterprise
+documentation.
+
+[1;93mVII. Intermediate Representations: The Program Has Lost Its Personality[0m
+
+[96mRepresentation[0m
+  Description
+[96mAST[0m
+  Your program has become a tree.
+[96mHIR[0m
+  Your program remains recognizable, but some of the syntactic decoration
+  has been removed.
+[96mMIR[0m
+  Your program has acquired more explicit computational structure.
+[96mThree-address code[0m
+  Every operation has been placed on a small operand budget.
+[96mQuadruples[0m
+  Your operation has become four administrative fields.
+[96mBytecode[0m
+  Your program has been translated for an abstract machine.
+[96mLLVM IR[0m
+  Your program has become a philosophical intermediate representation.
+[96mGIMPLE[0m
+  GCC has simplified your program into a more administratively manageable
+  form.
+[96mRTL[0m
+  GCC has begun discussing the target machine in considerably greater
+  detail.
+[96mSelectionDAG[0m
+  Your operations have become a graph of instruction-selection
+  opportunities.
+[96mMachine IR[0m
+  The physical processor has entered the conversation.
+[96mMLIR dialect[0m
+  Your domain-specific abstractions have been granted their own vocabulary.
+[96mCPS[0m
+  The remainder of your computation has become an explicit responsibility.
+[96mA-normal form[0m
+  Intermediate computations have been assigned names to make evaluation more
+  explicit.
+
+A compiler's intermediate representation is designed to make certain
+analyses and transformations easier.
+
+Unfortunately, the representation that is ideal for one transformation is
+not necessarily ideal for another.
+
+This has resulted in compilers containing several intermediate
+representations.
+
+The intermediate representations occasionally require their own intermediate
+representations.
+
+[1;93mVIII. Static Single Assignment: Identity Cannot Be Modified[0m
+
+SSA form requires each SSA variable to have exactly one definition.
+
+Instead of modifying a variable, the compiler introduces a new version.
+
+This makes numerous data-flow relationships explicit.
+
+[96mConcept[0m
+  Description
+[96mSSA value[0m
+  You have one definition. Please maintain your identity.
+[96mBasic block[0m
+  A straight-line sequence of instructions with a common control-flow
+  arrangement.
+[96mControl-flow graph[0m
+  Your program's possible execution paths have become graph edges.
+[96mPhi node[0m
+  Several possible historical identities have converged. Select the
+  appropriate one.
+[96mDominator[0m
+  You cannot reach that location without passing through me.
+[96mImmediate dominator[0m
+  I am your nearest unavoidable administrative superior.
+[96mDominance frontier[0m
+  My authority ends somewhere around here.
+[96mPostdominator[0m
+  All relevant terminating paths from you must eventually pass through me.
+[96mDef-use chain[0m
+  Here is where the value was established and everyone who subsequently used
+  it.
+[96mMemory SSA[0m
+  Memory operations have acquired their own approximate historical records.
+
+[1;93mThe SSA transformation[0m
+
+The programmer writes:
+
+[96m  text[0m
+  x = x + 1
+
+The compiler would prefer:
+
+[96m  text[0m
+  x2 = x1 + 1
+
+The programmer considers this an assignment.
+
+The compiler considers it the creation of a new identity.
+
+The filesystem article would like to discuss this further.
+
+[1;93mDominator trees[0m
+
+Compiler engineers use dominator trees to reason about unavoidable points in
+a control-flow graph.
+
+This involves graph algorithms, depth-first search, and sophisticated
+data-flow relationships.
+
+Competitive programmers have accidentally acquired a relevant skill set.
+
+Unfortunately, the graph is generated by C++ templates.
+
+[1;93mIX. Data-Flow Analysis: Where Did This Value Come From?[0m
+
+[96mAnalysis[0m
+  Description
+[96mReaching definitions[0m
+  Which previous assignments might be responsible for this value?
+[96mLive-variable analysis[0m
+  Will anyone care about this value again?
+[96mAvailable expressions[0m
+  Have we already calculated this?
+[96mVery busy expressions[0m
+  Will we inevitably calculate this later?
+[96mAlias analysis[0m
+  Are these two references secretly referring to the same thing?
+[96mPoints-to analysis[0m
+  What could this pointer possibly be pointing at?
+[96mEscape analysis[0m
+  Is this object leaving its current jurisdiction?
+[96mRange analysis[0m
+  How large or small could this value reasonably become?
+[96mNullness analysis[0m
+  Does this reference actually refer to something?
+[96mTaint analysis[0m
+  Where did this information originate, and where might it travel?
+[96mCall graph analysis[0m
+  Which functions might call which other functions?
+[96mAbstract interpretation[0m
+  Execute an approximation of the program in a mathematically convenient
+  universe.
+[96mFixed-point iteration[0m
+  Continue propagating information until everyone stops changing their
+  minds.
+[96mWidening[0m
+  We would like the abstract interpretation to finish eventually.
+[96mNarrowing[0m
+  The previous approximation was somewhat enthusiastic. Let's refine it.
+
+Data-flow analysis often involves propagating information through a graph
+until a fixed point is reached.
+
+A competitive programmer recognizes this as an iterative graph problem.
+
+A compiler engineer recognizes it as a recurring reason to develop a new
+analysis framework.
+
+[1;93mX. Optimization Passes: Your Contribution Was Unnecessary[0m
+
+[96mOptimization[0m
+  Description
+[96mConstant folding[0m
+  We have performed your arithmetic in advance.
+[96mConstant propagation[0m
+  This variable's identity has become sufficiently predictable.
+[96mSparse conditional constant propagation[0m
+  We have combined arithmetic foresight with selective control-flow
+  investigation.
+[96mDead code elimination[0m
+  Your contribution was unnecessary.
+[96mDead store elimination[0m
+  Nobody read the value you wrote.
+[96mCommon subexpression elimination[0m
+  You calculated this already.
+[96mGlobal value numbering[0m
+  Different expressions have been identified as computationally equivalent.
+[96mCopy propagation[0m
+  This intermediary was administratively unnecessary.
+[96mFunction inlining[0m
+  Your function has been invited directly into its caller.
+[96mTail-call optimization[0m
+  The previous call frame has no remaining responsibilities.
+[96mDevirtualization[0m
+  We have established which implementation you were actually going to call.
+[96mStrength reduction[0m
+  Your expensive operation has been replaced by a cheaper administrative
+  equivalent.
+[96mLoop-invariant code motion[0m
+  This calculation has no business being inside the loop.
+[96mLoop unrolling[0m
+  We have exchanged repetition for repetition.
+[96mLoop fusion[0m
+  These loops have compatible schedules.
+[96mLoop fission[0m
+  These loops would be more productive apart.
+[96mLoop interchange[0m
+  Your nested loops have reconsidered their hierarchy.
+[96mLoop tiling[0m
+  Your iteration space has been divided into cache-friendly neighborhoods.
+[96mLoop unswitching[0m
+  Your conditional has been promoted outside the loop.
+[96mVectorization[0m
+  Several scalar operations have been persuaded to cooperate.
+[96mScalar replacement[0m
+  Your aggregate object has been administratively disassembled.
+[96mInstruction combining[0m
+  Several instructions have been consolidated into a more efficient
+  arrangement.
+[96mPeephole optimization[0m
+  We have examined a small neighborhood and identified something
+  embarrassing.
+[96mPartial redundancy elimination[0m
+  This calculation was unnecessary on some execution paths. We have improved
+  the arrangement.
+[96mBranch folding[0m
+  Your control flow has fewer meaningful choices than you thought.
+[96mJump threading[0m
+  We already know where this branch is going.
+[96mReassociation[0m
+  Your expression has been reorganized under the applicable algebraic rules.
+[96mFunction specialization[0m
+  This particular caller deserves a more tailored implementation.
+[96mInterprocedural optimization[0m
+  Your functions are no longer permitted to keep secrets from one another.
+
+[1;93mThe optimizer's central proposition[0m
+
+The programmer has described a computation.
+
+The compiler is not necessarily required to execute that computation in the
+exact manner described.
+
+It is required to preserve the observable behavior specified by the
+applicable language semantics.
+
+This distinction is the foundation of modern optimizing compilation.
+
+It is also the foundation of several extremely long arguments on Stack
+Overflow.
+
+[1;93mXI. Optimization Levels: Degrees of Intervention[0m
+
+[96mFlag[0m
+  Description
+[96m-O0[0m
+  We will largely refrain from optional reconsideration.
+[96m-Og[0m
+  We would like reasonable optimization without making debugging
+  unnecessarily philosophical.
+[96m-O1[0m
+  We have identified some straightforward improvements.
+[96m-O2[0m
+  We have developed substantial opinions about your implementation.
+[96m-O3[0m
+  We have developed additional ambitions.
+[96m-Os[0m
+  Your executable has been placed on a size budget.
+[96m-Oz[0m
+  The size budget has become more aggressive.
+[96m-Ofast[0m
+  Certain semantic commitments have become negotiable, where supported.
+[96m-march=native[0m
+  Your executable has developed a personal relationship with this processor.
+[96m-mtune=native[0m
+  Your instruction scheduling has developed a personal relationship with
+  this processor.
+[96m-flto[0m
+  Separate compilation units have been summoned to a joint meeting.
+[96m-fprofile-use[0m
+  We have observed your historical behavior and will optimize accordingly.
+[96m-g[0m
+  The executable has acquired a biography.
+[96m-s[0m
+  The biography has been substantially removed.
+
+-O3 does not mean universally faster than -O2.
+
+An optimization can increase code size, worsen instruction-cache behavior,
+alter register pressure, or make a particular workload less efficient.
+
+Optimization is a multi-objective problem involving imperfect information.
+
+The internet will nevertheless rank the flags numerically.
+
+[1;93mXII. Undefined Behavior: The Compiler Was Not Obligated to Believe You[0m
+
+The C and C++ standards define the behavior of valid programs through an
+abstract machine.
+
+When a program invokes undefined behavior, the standard imposes no
+requirements on that execution.
+
+Optimizers can use the assumption that executions governed by the language's
+guarantees do not encounter undefined behavior.
+
+[96mSituation[0m
+  Compiler's administrative interpretation
+[96mSigned integer overflow[0m
+  The relevant arithmetic was supposed to remain representable.
+[96mOut-of-bounds access[0m
+  Your pointer has exceeded its authorized territory.
+[96mInvalid object lifetime[0m
+  The object you are referring to is not necessarily alive.
+[96mCertain unsequenced modifications[0m
+  Your side effects have failed to establish an acceptable ordering.
+[96mData race[0m
+  Your threads have violated the applicable memory model.
+[96mInvalid aliasing[0m
+  Your access does not satisfy the relevant type and aliasing rules.
+[96mNull pointer dereference[0m
+  Your pointer has failed to identify a valid object.
+
+[1;93mThe optimization paradox[0m
+
+The programmer compiles at -O0.
+
+The program works.
+
+The programmer compiles at -O2.
+
+The program fails.
+
+The programmer concludes that optimization is broken.
+
+The compiler would like to discuss whether the original program had defined
+behavior.
+
+The debugger would like everyone to stop making assumptions.
+
+[1;93mLLVM's additional vocabulary[0m
+
+[96mIR concept[0m
+  Description
+[96mundef[0m
+  This value may take an arbitrary permitted value under the relevant IR
+  semantics.
+[96mpoison[0m
+  An invalid computational condition has been represented as a value that
+  may propagate.
+[96mfreeze[0m
+  We would like a stable, non-poison value selected from the permitted
+  possibilities.
+[96mnsw[0m
+  Signed overflow is not part of the agreed arrangement.
+[96mnuw[0m
+  Unsigned wrapping is not part of the agreed arrangement.
+[96minbounds[0m
+  This address calculation has accepted additional constraints.
+[96munreachable[0m
+  Execution is not supposed to arrive here.
+
+LLVM IR is not simply portable assembly.
+
+It has its own semantics.
+
+Treating it as portable assembly is an excellent way to discover that those
+semantics exist.
+
+[1;93mXIII. Register Allocation: Graph Coloring with Financial Consequences[0m
+
+Modern processors provide a limited number of registers.
+
+A program may contain an enormous number of temporary values.
+
+The compiler must determine which values can share registers and which
+values require additional storage.
+
+[96mConcept[0m
+  Description
+[96mVirtual register[0m
+  The compiler has imagined another register.
+[96mPhysical register[0m
+  The processor would like to clarify the actual inventory.
+[96mLive range[0m
+  The period during which a value remains relevant.
+[96mInterference graph[0m
+  These values cannot occupy the same register simultaneously.
+[96mGraph coloring[0m
+  Assign registers without violating the interference relationships.
+[96mLinear scan[0m
+  We would like register allocation to finish quickly.
+[96mRegister pressure[0m
+  There are more relevant values than comfortable accommodations.
+[96mSpill[0m
+  Your value has been relocated to memory.
+[96mReload[0m
+  Your value has returned from memory.
+[96mCoalescing[0m
+  These moves may be unnecessary if the values share an allocation.
+[96mRematerialization[0m
+  We can reconstruct the value instead of retrieving it.
+[96mCaller-saved register[0m
+  The caller is responsible for preserving relevant contents.
+[96mCallee-saved register[0m
+  The called function has accepted preservation responsibilities.
+
+Optimal register allocation is related to difficult combinatorial
+optimization problems.
+
+The compiler therefore uses heuristics.
+
+The competitive programmer would like to know the constraints.
+
+The processor has sixteen general-purpose architectural registers, several
+restrictions, and an ABI.
+
+Good luck.
+
+[1;93mXIV. Instruction Selection: Please Choose from the Available Silicon[0m
+
+[96mMechanism[0m
+  Description
+[96mInstruction selection[0m
+  Translate abstract operations into the processor's available vocabulary.
+[96mPattern matching[0m
+  Several IR operations resemble a useful machine instruction.
+[96mDAG covering[0m
+  Cover the computation graph using suitable instruction patterns.
+[96mLegalization[0m
+  Your operation is not directly supported by this processor.
+[96mInstruction scheduling[0m
+  Arrange instructions to accommodate dependencies and hardware resources.
+[96mLatency[0m
+  How long until this instruction's result becomes available?
+[96mThroughput[0m
+  How frequently can we begin another operation of this kind?
+[96mMicro-op[0m
+  The processor has internally reconsidered your architectural instruction.
+[96mSIMD lowering[0m
+  Your vector operation must be translated into the available vector
+  instructions.
+[96mPredication[0m
+  Execute the relevant operation subject to a condition.
+[96mBranchless transformation[0m
+  We have reconsidered whether this control-flow decision needs a branch.
+[96mFused multiply-add[0m
+  Multiplication and addition have entered a joint arrangement.
+[96mCost model[0m
+  We have estimated how expensive these decisions will be.
+[96mTarget lowering[0m
+  Your portable computational intentions have encountered local hardware
+  regulations.
+
+An instruction that is optimal on one microarchitecture may be suboptimal on
+another.
+
+An instruction that is optimal in isolation may be suboptimal in context.
+
+The compiler has developed cost models.
+
+The processor has developed several generations of undocumented
+complexities.
+
+They are attempting to cooperate.
+
+[1;93mXV. Linkers: All Promises Are Now Being Investigated[0m
+
+[96mLinker[0m
+  Description
+[96mGNU ld[0m
+  Your object files have entered a historically established administrative
+  process.
+[96mgold[0m
+  We would like ELF linking to finish more quickly.
+[96mLLD[0m
+  LLVM has developed a linker with substantial performance ambitions.
+[96mmold[0m
+  Linking should not constitute a meaningful fraction of your afternoon.
+[96mld64[0m
+  Your Mach-O binaries have entered Apple's linking infrastructure.
+[96mMSVC LINK[0m
+  Your Windows binaries have arrived with appropriate object files and
+  libraries.
+[96mwasm-ld[0m
+  Your WebAssembly modules have unresolved relationships.
+[96mwild[0m
+  The linker has acquired a Rust implementation and considerable performance
+  ambitions.
+
+[1;93mLinking concepts[0m
+
+[96mConcept[0m
+  Description
+[96mObject file[0m
+  A partially completed executable with outstanding obligations.
+[96mSymbol[0m
+  A named computational entity that may require resolution.
+[96mUndefined symbol[0m
+  Someone promised this thing would exist.
+[96mStrong symbol[0m
+  I am the authoritative definition.
+[96mWeak symbol[0m
+  I am available if nobody more authoritative arrives.
+[96mRelocation[0m
+  The address was provisional.
+[96mStatic library[0m
+  A collection of object files waiting to be recruited.
+[96mShared library[0m
+  Your executable has dependencies that will participate at runtime.
+[96mSymbol visibility[0m
+  Not everyone needs to know that this thing exists.
+[96mName mangling[0m
+  Your function's type information has become part of its administrative
+  identity.
+[96mDemangling[0m
+  We would like the administrative identity to become human-readable again.
+[96mCOMDAT[0m
+  Several compilation units have independently generated equivalent
+  material.
+[96mIdentical code folding[0m
+  These functions appear sufficiently identical to share an implementation
+  under the applicable rules.
+[96mSection garbage collection[0m
+  These sections have no remaining relevant references.
+[96mLinker script[0m
+  The executable's physical and virtual layout has acquired a constitution.
+
+[1;93mThe C++ header file[0m
+
+The header declares a function.
+
+The compiler accepts the declaration.
+
+The source file calls the function.
+
+The compiler produces an object file.
+
+The linker attempts to locate the function's definition.
+
+The definition does not exist.
+
+[96m  text[0m
+  undefined reference
+
+The compiler was not lying.
+
+It was operating under a contractual arrangement that someone else failed to
+fulfill.
+
+[1;93mXVI. Link-Time Optimization: The Departments Have Started Communicating[0m
+
+Traditional separate compilation limits how much information a compiler can
+use across translation-unit boundaries.
+
+Link-time optimization retains additional program representations so that
+optimization can occur with broader visibility.
+
+[96mMechanism[0m
+  Description
+[96mFull LTO[0m
+  All relevant compilation units have been invited into a single
+  comprehensive discussion.
+[96mThinLTO[0m
+  We have distributed summaries so that the comprehensive discussion can be
+  more scalable.
+[96mWhole-program analysis[0m
+  We would like to know what the entire program is doing.
+[96mCross-module inlining[0m
+  Your function has been invited into another translation unit.
+[96mInternalization[0m
+  This symbol does not actually need public visibility.
+[96mSummary index[0m
+  We have prepared concise administrative biographies of the modules.
+[96mLTO cache[0m
+  We remember the conclusions of certain previous discussions.
+
+LTO provides the compiler with opportunities that are unavailable during
+ordinary separate compilation.
+
+It can also complicate incremental builds, debugging, toolchain
+compatibility, and the division of computational work.
+
+The compiler has acquired global knowledge.
+
+The build engineer has acquired additional responsibilities.
+
+[1;93mXVII. JIT Compilation: We Will Decide While You're Running[0m
+
+[96mMechanism[0m
+  Description
+[96mInterpreter[0m
+  Execute the program through another program.
+[96mBytecode interpreter[0m
+  Execute a compact representation through another program.
+[96mBaseline JIT[0m
+  Generate machine code quickly. We can improve it later.
+[96mOptimizing JIT[0m
+  We have observed enough behavior to justify more elaborate compilation.
+[96mTiered compilation[0m
+  Your code may be promoted through several performance classifications.
+[96mHot function[0m
+  This function has become statistically important.
+[96mInline cache[0m
+  We remember what kind of object usually arrives here.
+[96mHidden class[0m
+  Your dynamic object has acquired an inferred structural identity.
+[96mSpeculative optimization[0m
+  We believe this assumption will remain valid.
+[96mGuard[0m
+  Verify that the assumption remains valid.
+[96mDeoptimization[0m
+  The assumption has been violated. Restore a less ambitious execution
+  state.
+[96mOn-stack replacement[0m
+  Replace the implementation of code that is already executing.
+[96mTracing JIT[0m
+  We have observed a frequently executed path and would like to specialize
+  it.
+[96mAOT compilation[0m
+  We would prefer to make these decisions before execution.
+
+[1;93mV8[0m
+
+JavaScript's semantics permit considerable runtime flexibility.
+
+V8 responds by observing runtime behavior, developing specialized
+implementations, and maintaining mechanisms for abandoning those
+implementations when their assumptions cease to hold.
+
+Your function has received integers on its previous thousand calls.
+
+It has now received a string.
+
+The optimization department would like a word.
+
+[1;93mJVM warm-up[0m
+
+The first execution may be slow.
+
+Subsequent executions may be faster.
+
+Later executions may be faster still.
+
+A benchmark that does not account for warm-up may measure a substantially
+different workload than intended.
+
+The benchmark author has published a graph.
+
+The comments section has begun.
+
+[1;93mXVIII. Profile-Guided Optimization: Surveillance, but Productive[0m
+
+[96mTechnique[0m
+  Description
+[96mInstrumentation[0m
+  We have inserted additional code to observe your program.
+[96mPGO[0m
+  We will optimize your program according to its previously observed
+  behavior.
+[96mSampling PGO[0m
+  We would prefer to observe your program without instrumenting everything.
+[96mAutoFDO[0m
+  Hardware performance information has acquired compiler responsibilities.
+[96mBOLT[0m
+  Your already-linked binary has been subjected to post-link optimization.
+[96mBranch probability[0m
+  We have developed statistical expectations about your decisions.
+[96mHot/cold splitting[0m
+  Frequently executed code and rarely executed code have been assigned
+  different accommodations.
+[96mFunction layout optimization[0m
+  Frequently related functions should probably live near one another.
+[96mBasic-block layout[0m
+  Your instruction cache would appreciate a more considerate arrangement.
+
+The optimizer traditionally reasons about what a program might do.
+
+Profile-guided optimization gives it information about what the program
+actually did under a training workload.
+
+The quality of the result depends partly on whether the training workload
+resembles the real workload.
+
+The programmer has profiled the application's startup screen.
+
+The production workload has other plans.
+
+[1;93mXIX. GPU Compilers: The Processor Has Become a Crowd[0m
+
+[96mTechnology[0m
+  Description
+[96mCUDA[0m
+  Your computational workload has been distributed across NVIDIA hardware.
+[96mHIP[0m
+  Your computational workload would like greater portability across GPU
+  ecosystems.
+[96mOpenCL[0m
+  Heterogeneous computing has acquired a standardized vocabulary.
+[96mSYCL[0m
+  Heterogeneous computing would like modern C++ abstractions.
+[96mPTX[0m
+  Your GPU program has acquired a virtual instruction set.
+[96mSASS[0m
+  The NVIDIA GPU has received its actual machine instructions.
+[96mptxas[0m
+  Your virtual GPU instructions have encountered the physical GPU
+  architecture.
+[96mSPIR-V[0m
+  Your shader has acquired a portable intermediate representation.
+[96mGLSL[0m
+  Your graphics pipeline has acquired a C-like programming language.
+[96mHLSL[0m
+  Your graphics pipeline has acquired Microsoft's interpretation of a C-like
+  programming language.
+[96mWGSL[0m
+  The browser would like a standardized shader language.
+[96mDXC[0m
+  Your HLSL has entered an LLVM-derived compilation pipeline.
+[96mSlang[0m
+  Your shaders would like more sophisticated abstractions and portability.
+[96mMesa NIR[0m
+  Your graphics driver has acquired an intermediate representation of its
+  own.
+[96mACO[0m
+  AMD shader compilation has developed an alternative backend with
+  performance ambitions.
+[96mTriton[0m
+  Your matrix multiplication has become a specialized compilation problem.
+
+[1;93mGPU optimization concepts[0m
+
+[96mConcept[0m
+  Description
+[96mSIMT[0m
+  Several threads execute under a coordinated instruction arrangement.
+[96mWarp divergence[0m
+  The threads have developed incompatible opinions about control flow.
+[96mMemory coalescing[0m
+  Neighboring threads have agreed to access memory considerately.
+[96mOccupancy[0m
+  How many active computational groups can we accommodate?
+[96mShared memory[0m
+  The threads have acquired a local communal workspace.
+[96mBank conflict[0m
+  Several participants would like the same administrative resource
+  simultaneously.
+[96mRegister spilling[0m
+  Your GPU thread has exceeded its personal storage allowance.
+[96mTensor cores[0m
+  Matrix arithmetic has acquired dedicated silicon.
+[96mKernel fusion[0m
+  Several computational stages have agreed to avoid unnecessary trips
+  through memory.
+
+The GPU programmer has implemented an algorithm with excellent asymptotic
+complexity.
+
+The GPU would like to discuss memory access patterns.
+
+The GPU is correct.
+
+[1;93mXX. Cross-Compilation: Your Program Is Going Abroad[0m
+
+[96mConcept[0m
+  Description
+[96mBuild platform[0m
+  Where the compiler itself is being built.
+[96mHost platform[0m
+  Where the resulting compiler or tool will execute.
+[96mTarget platform[0m
+  Where the generated code is intended to execute.
+[96mTarget triple[0m
+  Your program's architectural and platform identity has been compressed
+  into a string.
+[96mSysroot[0m
+  Your target platform's libraries and headers have been given local
+  accommodation.
+[96mToolchain[0m
+  The tools required to produce acceptable artifacts for a particular
+  environment.
+[96mCross-linker[0m
+  Your object files are from another architectural jurisdiction.
+[96mCanadian cross[0m
+  The compiler is built on one platform, runs on another, and targets a
+  third.
+[96mQEMU user mode[0m
+  We would like to execute this foreign binary without booting an entire
+  foreign operating system.
+[96mBare-metal target[0m
+  Your program has arrived without an operating system.
+[96mLinker script[0m
+  Your firmware must occupy the correct physical territory.
+
+[1;93mThe cross-compilation experience[0m
+
+You have an x86-64 Linux workstation.
+
+You would like to produce an AArch64 executable.
+
+The compiler supports AArch64.
+
+The linker supports AArch64.
+
+The target's C library is missing.
+
+You obtain the target's C library.
+
+The headers belong to a different version.
+
+You resolve the headers.
+
+The dynamic loader path is incorrect.
+
+The executable is technically an AArch64 executable.
+
+This is not yet the same as being a useful AArch64 executable.
+
+Zig: Have you considered bringing more of the toolchain with you?
+
+[1;93mXXI. Compiler Bootstrapping: Who Compiled the Compiler?[0m
+
+A compiler is a program.
+
+If the compiler is written in the language it compiles, another
+implementation must initially be available to translate it.
+
+This introduces a fascinating historical dependency.
+
+[96mConcept[0m
+  Description
+[96mSelf-hosting[0m
+  The compiler can compile its own implementation.
+[96mBootstrap compiler[0m
+  The previous generation has been recruited to establish the next
+  generation.
+[96mStage 0[0m
+  The initial trusted or otherwise available computational ancestor.
+[96mStage 1[0m
+  The first newly built compiler.
+[96mStage 2[0m
+  The compiler has compiled itself using the previous stage.
+[96mStage 3[0m
+  We would like additional evidence of consistency.
+[96mBootstrap seed[0m
+  The small initial artifact from which the toolchain's civilization begins.
+[96mReproducible build[0m
+  Independent builds should produce equivalent artifacts under the defined
+  conditions.
+[96mDiverse double-compiling[0m
+  We would like additional evidence concerning the relationship between
+  source and compiler binaries.
+
+[1;93mThe compiler bootstrap paradox[0m
+
+To compile the compiler, you need a compiler.
+
+To obtain that compiler, you may need another compiler.
+
+Eventually, the chain reaches an initial implementation, an existing binary,
+or some sufficiently primitive computational environment.
+
+Every modern software civilization has an ancestry.
+
+Somewhere in that ancestry, someone wrote machine code by hand.
+
+[1;93mXXII. Compiler Diagnostics: Institutional Disappointment[0m
+
+[96mDiagnostic[0m
+  Translation
+[96mExpected expression[0m
+  We were expecting something meaningful here.
+[96mExpected semicolon[0m
+  Your previous statement has unresolved affairs.
+[96mUndeclared identifier[0m
+  Who?
+[96mConflicting declaration[0m
+  You have provided inconsistent administrative information.
+[96mInvalid conversion[0m
+  These types have incompatible expectations.
+[96mAmbiguous overload[0m
+  Several applicants are equally suitable.
+[96mNo matching function[0m
+  None of the applicants satisfy your requirements.
+[96mTemplate instantiation depth exceeded[0m
+  Your compile-time ambitions have exceeded our tolerance.
+[96mRecursive type[0m
+  Your type has become interested in its own existence.
+[96mLifetime may not live long enough[0m
+  Your reference has made commitments beyond its authorized duration.
+[96mCannot move out of borrowed content[0m
+  These possessions are not yours to relocate.
+[96mUnused variable[0m
+  Why did you introduce this thing?
+[96mUnreachable statement[0m
+  Why did you introduce this statement?
+[96mControl reaches end of non-void function[0m
+  You promised a result.
+[96mInternal compiler error[0m
+  We have encountered a problem on our side of the arrangement.
+[96mCompiler killed[0m
+  The operating system has expressed concerns about our resource
+  consumption.
+
+[1;93mDiagnostic philosophies[0m
+
+GCC: Here is your error.
+
+Clang: Here is your error, its precise location, and a possible correction.
+
+Rustc: Here is your error, an explanation, an illustration, a documentation
+reference, and a proposed restructuring of your affairs.
+
+GHC: Here is the type you expected, the type you obtained, and the
+mathematical consequences of their disagreement.
+
+C++ template instantiation: Here is your error, its ancestry, its extended
+family, and the complete historical record of how we arrived here.
+
+[1;93mXXIII. Build Systems: The Compiler Has Acquired Management[0m
+
+A compiler translates source code.
+
+A build system determines which source code should be translated, using
+which tools, with which inputs, in which order, under which environment, and
+whether the result has already been produced.
+
+The distinction is important.
+
+Compilers solve language-processing problems.
+
+Build systems solve dependency, scheduling, caching, and reproducibility
+problems.
+
+The programmer wanted an executable.
+
+[96mBuild system[0m
+  Description
+[96mMake[0m
+  Your build is a dependency graph with historically significant whitespace.
+[96mGNU Make[0m
+  Your dependency graph has acquired a surprisingly powerful macro language.
+[96mNinja[0m
+  Give me the graph. Stop discussing the graph.
+[96mCMake[0m
+  Your build system generates another build system.
+[96mMeson[0m
+  Your build configuration should be readable by human beings.
+[96mAutotools[0m
+  We must determine which features of historical Unix civilization exist on
+  this machine.
+[96mBazel[0m
+  Your build has become distributed computational infrastructure.
+[96mBuck[0m
+  Your build has become a large-scale dependency graph with institutional
+  backing.
+[96mBuck2[0m
+  We have reconsidered the architecture of the large-scale dependency graph.
+[96mPants[0m
+  Your monorepo would like fine-grained dependency management and caching.
+[96mPlease[0m
+  Your build system has been given an unusually polite name.
+[96mBuild2[0m
+  C++ build and package management would like an integrated ecosystem.
+[96mxmake[0m
+  Your build configuration has acquired Lua.
+[96mSCons[0m
+  Your build system is Python.
+[96mWaf[0m
+  Your build system is also Python, under different administrative
+  arrangements.
+[96mTup[0m
+  Your build graph would like accurate information about filesystem
+  dependencies.
+[96mShake[0m
+  Your build system has acquired functional programming and dynamic
+  dependencies.
+[96mredo[0m
+  Your build rules have been reorganized around dependency discovery.
+[96mMSBuild[0m
+  XML has acquired responsibility for building your software.
+[96mGradle[0m
+  Your build configuration is sufficiently programmable to become a software
+  project.
+[96mMaven[0m
+  Your build has become an XML document with lifecycle obligations.
+[96mCargo[0m
+  Your Rust project has brought a competent integrated toolchain.
+[96mSwiftPM[0m
+  Your Swift package has brought a Swift program describing itself.
+[96mZig Build[0m
+  Your build system is written in the language you are building.
+[96mNix[0m
+  Your software build has become an explicitly described derivation.
+[96mGuix[0m
+  Your software build has become an explicitly described derivation, but
+  Scheme.
+
+Build systems exist because compiling everything from scratch every time is
+wasteful.
+
+Some build systems have become sophisticated enough that building the build
+system is itself a meaningful undertaking.
+
+[1;93mXXIV. Make: The Ancient Dependency Scriptures[0m
+
+[96mConcept[0m
+  Description
+[96mTarget[0m
+  Something we would like to exist.
+[96mPrerequisite[0m
+  Something that must exist or be updated first.
+[96mRecipe[0m
+  Instructions for bringing the target into existence.
+[96mTimestamp[0m
+  We will infer historical relevance from filesystem metadata.
+[96m.PHONY[0m
+  This target is an administrative concept rather than an ordinary output
+  file.
+[96mPattern rule[0m
+  Several targets share a common method of creation.
+[96mImplicit rule[0m
+  We already know how to make certain things.
+[96m$@[0m
+  The thing we are making.
+[96m$<[0m
+  The first prerequisite.
+[96m$^[0m
+  The distinct prerequisites.
+[96m$?[0m
+  The prerequisites newer than the target.
+[96m=[0m
+  Evaluate this variable's expansion when required.
+[96m:=[0m
+  Evaluate this variable's expansion now.
+[96m?=[0m
+  Establish this variable only if nobody has established it already.
+[96m+=[0m
+  Your variable has acquired additional contents.
+[96mRecursive Make[0m
+  Your build graph has been divided into departments that may not
+  communicate adequately.
+[96mJobserver[0m
+  The departments must coordinate their parallel computational ambitions.
+
+[1;93mThe tab[0m
+
+Make recipes traditionally begin with a tab character.
+
+Spaces are not tabs.
+
+Your editor has converted the tab into spaces.
+
+[96m  text[0m
+  missing separator
+
+The build system has rejected your whitespace on constitutional grounds.
+
+Python is observing from a distance.
+
+[1;93mMake's fundamental assumption[0m
+
+If a prerequisite is newer than its target, the target may require
+rebuilding.
+
+This is a remarkably useful approximation.
+
+It becomes less satisfactory when compilation flags, environment variables,
+compiler versions, undeclared inputs, generated files, or other relevant
+circumstances change without the appropriate dependency relationships being
+represented.
+
+Make has not necessarily failed.
+
+You have provided an incomplete account of reality.
+
+[1;93mXXV. CMake and Ninja: Management and Labor[0m
+
+CMake is primarily a build-system generator.
+
+Ninja is a build executor designed around relatively simple build
+descriptions and fast incremental execution.
+
+Their relationship is particularly entertaining.
+
+[96mCMake concept[0m
+  Description
+[96mCMakeLists.txt[0m
+  Your project has acquired an administrative constitution.
+[96madd_executable[0m
+  We would like an executable to exist.
+[96madd_library[0m
+  We would like reusable compiled material to exist.
+[96mtarget_link_libraries[0m
+  These targets have established a dependency relationship.
+[96mPRIVATE[0m
+  This arrangement concerns only the current target.
+[96mPUBLIC[0m
+  This arrangement concerns the current target and its consumers.
+[96mINTERFACE[0m
+  This arrangement concerns the consumers.
+[96mGenerator expression[0m
+  Certain configuration decisions have been deferred to a later stage.
+[96mToolchain file[0m
+  Your build has acquired platform-specific regulations.
+[96mfind_package[0m
+  We would like to discover whether another civilization exists on this
+  machine.
+[96mImported target[0m
+  Another civilization has provided a formal representation of itself.
+[96mCMake cache[0m
+  We remember your previous configuration decisions.
+[96mFetchContent[0m
+  The dependency has been invited into the build configuration.
+[96mExternalProject[0m
+  The dependency has retained greater administrative independence.
+
+[1;93mNinja[0m
+
+[96mConcept[0m
+  Description
+[96mRule[0m
+  Here is how to perform an operation.
+[96mBuild edge[0m
+  Here is where the operation applies.
+[96mDepfile[0m
+  The compiler has disclosed additional dependency information.
+[96mDyndep[0m
+  Certain graph relationships will be discovered during the build.
+[96mPool[0m
+  These actions must share a limited resource allowance.
+[96mrestat[0m
+  Check whether the output actually changed before propagating unnecessary
+  work.
+[96mBuild log[0m
+  We remember which commands produced previous outputs.
+
+CMake would like to discuss the project.
+
+Ninja would like the discussion to conclude.
+
+The programmer changes a compiler flag.
+
+CMake regenerates the graph.
+
+Ninja executes the affected actions.
+
+The arrangement is surprisingly effective.
+
+The configuration language remains a separate matter.
+
+[1;93mXXVI. Bazel: Your Build Is Now a Distributed Systems Problem[0m
+
+Bazel treats software builds as structured computations over explicitly
+declared inputs, outputs, tools, configurations, and dependencies.
+
+Its architecture is designed to support large codebases, reproducibility,
+incremental builds, caching, and distributed execution.
+
+This is a fundamentally different level of ambition from running a
+collection of compiler commands.
+
+[96mBazel concept[0m
+  Description
+[96mBUILD file[0m
+  This directory has declared its computational responsibilities.
+[96mBUILD.bazel[0m
+  The same declaration, with more explicit branding.
+[96mTarget[0m
+  A named entity in the build's administrative universe.
+[96mLabel[0m
+  A target has acquired a fully qualified address.
+[96mPackage[0m
+  A directory has become a jurisdiction.
+[96mRepository[0m
+  Several packages have established a larger administrative identity.
+[96mRule[0m
+  A reusable procedure for transforming declared inputs into build
+  artifacts.
+[96mMacro[0m
+  We would prefer not to repeat target declarations.
+[96mStarlark[0m
+  Python-like syntax with deliberately restricted computational ambitions.
+[96mProvider[0m
+  A target has supplied structured information to its dependents.
+[96mAspect[0m
+  We would like to traverse the dependency graph with additional
+  responsibilities.
+[96mConfiguration[0m
+  The same target may have different computational identities under
+  different settings.
+[96mTransition[0m
+  A dependency must be evaluated under a different configuration.
+[96mPlatform[0m
+  The relevant hardware and software environment has been formally
+  described.
+[96mToolchain resolution[0m
+  Select the appropriate tools for the declared platform relationships.
+[96mExecution platform[0m
+  Where this action will actually execute.
+[96mTarget platform[0m
+  Where the resulting artifact is intended to operate.
+[96mAction[0m
+  A concrete unit of build work with declared inputs and outputs.
+[96mAction graph[0m
+  The actual work required to produce the requested artifacts.
+[96mSandbox[0m
+  Your build action has been placed under controlled environmental
+  conditions.
+[96mHermeticity[0m
+  Undeclared environmental influences are not invited.
+[96mRemote cache[0m
+  Someone else may have already performed this computation.
+[96mRemote execution[0m
+  Someone else may perform this computation now.
+[96mBzlmod[0m
+  External dependency management has acquired a module system.
+[96mMODULE.bazel[0m
+  Your repository has declared its external module relationships.
+[96mRepository rule[0m
+  External material must be obtained or generated under specified
+  arrangements.
+[96mRunfiles[0m
+  Your executable has runtime dependencies that require organized
+  accommodation.
+
+[1;93mThe three Bazel graphs[0m
+
+Target graph: What depends on what, before full configuration-specific
+analysis?
+
+Configured target graph: What depends on what after applying the relevant
+build configurations?
+
+Action graph: What concrete operations must execute to produce the requested
+artifacts?
+
+You asked to build a binary.
+
+Bazel has constructed three different interpretations of your request.
+
+All three are useful.
+
+[1;93mBazel query languages[0m
+
+[96mCommand[0m
+  Description
+[96mbazel query[0m
+  Explain the declared target relationships.
+[96mbazel cquery[0m
+  Explain the configured target relationships.
+[96mbazel aquery[0m
+  Explain the actual actions generated by those relationships.
+
+A normal build system tells you that something was rebuilt.
+
+Bazel can tell you which configured dependency relationship caused a
+particular action to exist.
+
+Whether you wanted this level of insight before breakfast is a separate
+matter.
+
+[1;93mSkyframe[0m
+
+Skyframe is Bazel's incremental evaluation framework.
+
+It represents computations and their dependencies, retains relevant results,
+and invalidates affected computations when their dependencies change.
+
+This is an excellent architectural idea.
+
+It also means that the build system has an internal computational graph
+beneath the build graphs that the user ordinarily discusses.
+
+The graphs have graphs.
+
+[1;93mThe hermetic build[0m
+
+An action should produce its outputs from its declared inputs, tools, and
+relevant execution configuration.
+
+It should not depend on a random executable installed on the developer's
+laptop, an undocumented environment variable, or a file that happens to
+exist in someone's home directory.
+
+This enables reliable caching and remote execution when the action's
+behavior actually satisfies the necessary assumptions.
+
+Traditional build: It works on my machine.
+
+Bazel: Your machine is not an acceptable dependency declaration.
+
+[1;93mXXVII. Buck2: The Graph Has Been Reconsidered[0m
+
+Buck2 is a large-scale build system developed at Meta, with a Rust
+implementation, Starlark-based build definitions, incremental computation,
+and support for remote caching and execution.
+
+It shares many high-level ambitions with Bazel while making distinct
+architectural choices.
+
+[96mBuck2 concept[0m
+  Description
+[96mBuck2 daemon[0m
+  Your build infrastructure would like to remain operational between
+  requests.
+[96mBUCK file[0m
+  This package has declared its targets.
+[96mCell[0m
+  A repository-like portion of the build universe has acquired an explicit
+  identity.
+[96m.buckconfig[0m
+  The build infrastructure has additional administrative settings.
+[96mStarlark[0m
+  The build descriptions have acquired a controlled programming language.
+[96mRule implementation[0m
+  A target's declared attributes must be translated into providers and
+  actions.
+[96mProvider[0m
+  Structured information has been issued to downstream targets.
+[96mDefaultInfo[0m
+  The target has supplied its ordinary output arrangements.
+[96mArtifact[0m
+  A build input or output with an established computational identity.
+[96mDeclared artifact[0m
+  An output has been promised before its contents exist.
+[96mBound artifact[0m
+  The promised output has been assigned a producing action.
+[96mAnalysis[0m
+  Determine the configured target's providers and required actions.
+[96mExecution[0m
+  Actually perform the actions.
+[96mAnonymous target[0m
+  A rule has requested additional analysis without requiring an ordinary
+  named build target.
+[96mBXL[0m
+  Build-system introspection and automation have acquired a programmable
+  interface.
+[96mDICE[0m
+  Incremental computation has acquired a dedicated dependency-tracking
+  engine.
+[96mRemote execution[0m
+  The action has been assigned to infrastructure elsewhere.
+[96mMaterialization[0m
+  The artifact's contents have finally been brought into the required local
+  filesystem arrangement.
+[96mDeferred materialization[0m
+  The artifact exists computationally. Its physical presence can wait.
+
+[1;93mDICE[0m
+
+Buck2's incremental computation engine tracks dependencies between
+computations and supports reusing results when the relevant dependencies
+remain valid.
+
+Instead of treating every build invocation as an entirely new administrative
+undertaking, the build system retains and updates a computational model.
+
+You changed one source file.
+
+Buck2 would like to determine exactly which previous conclusions are no
+longer valid.
+
+This is not merely incremental compilation.
+
+This is incremental knowledge.
+
+[1;93mBXL[0m
+
+Most build systems provide a fixed collection of commands for inspecting or
+interacting with the build graph.
+
+Buck2 additionally provides BXL, a Starlark-based scripting interface for
+programmable interaction with build-system information and operations.
+
+Your build graph is no longer merely something you query.
+
+It has become a computational environment in which you can write additional
+tooling.
+
+The build system has acquired an API for building tools about the build
+system.
+
+Excellent.
+
+[1;93mThe artifact that exists without being present[0m
+
+An action may have produced an artifact whose contents are available through
+remote storage.
+
+The build system may know its identity and relevant metadata without
+immediately materializing those contents locally.
+
+The artifact exists.
+
+The artifact may not yet occupy the expected local filesystem path.
+
+Its contents can be materialized when required.
+
+The filesystem installment has requested a crossover episode.
+
+[1;93mBazel versus Buck2[0m
+
+[96mConcern[0m
+  Bazel
+  Buck2
+[96mImplementation[0m
+  A mature build infrastructure primarily implemented in Java.
+  A rearchitected build infrastructure primarily implemented in Rust.
+[96mIncremental evaluation[0m
+  Skyframe.
+  DICE.
+[96mBuild language[0m
+  Starlark.
+  Starlark.
+[96mExternal organization[0m
+  Repositories and modules.
+  Cells and associated configuration arrangements.
+[96mGraph inspection[0m
+  Query, configured query, and action query facilities.
+  Query facilities and programmable BXL tooling.
+[96mDistributed builds[0m
+  Remote caching and execution.
+  Remote caching and execution.
+[96mShared philosophy[0m
+  Declare the relevant computation.
+  Declare the relevant computation.
+
+Both systems are attempts to make large-scale software builds behave like
+disciplined computational infrastructure rather than a sequence of hopeful
+shell commands.
+
+Their differences are considerably more interesting than a benchmark showing
+which one built a particular repository faster.
+
+Naturally, someone will publish that benchmark.
+
+[1;93mXXVIII. Hermeticity: Your Laptop Is Not an Input[0m
+
+A hermetic build action is intended to depend only on the inputs and
+environmental properties explicitly supplied to it.
+
+The objective is to prevent hidden dependencies from changing the result.
+
+[96mHidden dependency[0m
+  Description
+[96mSystem compiler[0m
+  The developer happened to have a particular version installed.
+[96mGlobal header[0m
+  Someone's operating system supplied additional material.
+[96mEnvironment variable[0m
+  The build inherited a private opinion.
+[96mCurrent working directory[0m
+  The build developed a geographical dependency.
+[96mAbsolute path[0m
+  The developer's home directory has become part of the artifact.
+[96mCurrent time[0m
+  The build has acquired a historical identity.
+[96mRandom seed[0m
+  The build has introduced uncertainty.
+[96mNetwork request[0m
+  The outside world has been invited into the computation.
+[96mLocale[0m
+  Text processing has acquired regional preferences.
+[96mFilesystem iteration order[0m
+  The directory entries arrived in an order nobody promised.
+[96mCPU feature detection[0m
+  The build machine's hardware has influenced the output.
+[96mUndeclared generated file[0m
+  A previous build has left behind useful archaeological evidence.
+
+[1;93mHermeticity versus reproducibility[0m
+
+Hermeticity concerns controlling dependencies and environmental influences.
+
+Reproducibility concerns obtaining equivalent, often bit-for-bit identical,
+outputs under defined conditions.
+
+Determinism concerns whether the same relevant inputs produce the same
+result.
+
+These properties are related.
+
+They are not interchangeable.
+
+A sandboxed action can still produce nondeterministic output.
+
+A non-hermetic build can coincidentally produce reproducible output.
+
+The terminology matters.
+
+The marketing presentation will use all three words interchangeably.
+
+[1;93mXXIX. Remote Caching: Someone Already Did Your Homework[0m
+
+A build action has inputs, a command, relevant configuration, and expected
+outputs.
+
+If its identity can be determined reliably, and its result is reusable, the
+build system can avoid executing it again.
+
+[96mConcept[0m
+  Description
+[96mContent digest[0m
+  Your bytes have acquired a mathematical identity.
+[96mContent-addressable storage[0m
+  Objects are retrieved according to their contents rather than arbitrary
+  names.
+[96mAction digest[0m
+  This computational arrangement has acquired an identity.
+[96mAction cache[0m
+  We remember the results of previously identified computations.
+[96mCache hit[0m
+  Someone already performed this work.
+[96mCache miss[0m
+  Someone must perform this work.
+[96mMerkle tree[0m
+  Your directory structure has acquired recursively derived identities.
+[96mDeduplication[0m
+  Identical content does not require multiple independent copies.
+[96mCache eviction[0m
+  Your historical computation has exceeded its accommodation privileges.
+[96mCache poisoning[0m
+  An allegedly reusable result is not the trustworthy result it claims to
+  be.
+[96mCache namespace[0m
+  These computations belong to a particular administrative population.
+[96mMaterialization[0m
+  Retrieve the artifact's contents when they are actually required.
+
+[1;93mCAS versus action cache[0m
+
+The content-addressable store remembers bytes.
+
+The action cache remembers which outputs were associated with a particular
+computation.
+
+These are different responsibilities.
+
+The action cache may tell you that an action produced a particular artifact.
+
+The CAS provides the artifact's contents.
+
+One remembers what happened.
+
+The other remembers the evidence.
+
+[1;93mThe ideal cache hit[0m
+
+The programmer modifies a comment.
+
+The affected source file changes.
+
+Compilation may need to execute again.
+
+The resulting object file is identical.
+
+Downstream actions may be able to reuse their previous results, depending on
+the build system and how their inputs are represented.
+
+The build infrastructure has successfully determined that the programmer's
+contribution had no computational significance.
+
+[1;93mXXX. Remote Execution: Your Compiler Has Gone to Work Elsewhere[0m
+
+[96mConcept[0m
+  Description
+[96mREAPI[0m
+  Distributed build execution has acquired a standardized protocol.
+[96mWorker[0m
+  Another computer has accepted your computational assignment.
+[96mScheduler[0m
+  Your assignments have entered a distributed queue.
+[96mExecution platform properties[0m
+  The worker must satisfy the action's environmental requirements.
+[96mInput root[0m
+  Here is the filesystem material required for this computation.
+[96mAction result[0m
+  Here are the outputs and relevant execution records.
+[96mExecution timeout[0m
+  The computation has exceeded its allocated patience.
+[96mPersistent worker[0m
+  We would prefer not to repeatedly initialize the same tool.
+[96mDynamic execution[0m
+  Local and remote execution may compete under an applicable scheduling
+  strategy.
+[96mRemote cache lookup[0m
+  Before doing the work, establish whether the work has already been done.
+[96mNetwork overhead[0m
+  The remote computation was fast. Moving the inputs and outputs was a
+  separate undertaking.
+[96mCritical path[0m
+  This sequence of dependent actions determines the build's unavoidable
+  sequential duration.
+
+[1;93mThe remote execution experience[0m
+
+Your laptop has eight CPU cores.
+
+Your build infrastructure has access to hundreds of remote execution slots.
+
+You request a build.
+
+The dependency graph contains a long sequential chain of generated-code
+actions.
+
+Most workers remain idle.
+
+The build is constrained by its critical path.
+
+You have acquired an enormous quantity of computational capacity.
+
+You have not acquired additional parallelism.
+
+Amdahl's law has entered the conversation. If $p$ is the parallelizable
+fraction of the work and $N$ is the number of workers:
+
+  S(N) = \frac{1}{(1-p) + p/N}
+
+[1;93mXXXI. Build Graphs: Competitive Programming with Actual Consequences[0m
+
+A build can be modeled, at an appropriate level of abstraction, as a graph
+of computational dependencies.
+
+This introduces a familiar collection of algorithmic problems.
+
+[96mAlgorithmic concept[0m
+  Build-system interpretation
+[96mDAG[0m
+  The ordinary action dependency graph should not contain cycles.
+[96mTopological ordering[0m
+  Execute work after its prerequisites are satisfied.
+[96mKahn's algorithm[0m
+  Maintain the set of currently eligible actions.
+[96mDFS[0m
+  Investigate dependency relationships recursively.
+[96mReverse dependencies[0m
+  Who will care if this thing changes?
+[96mReachability[0m
+  Which computations are relevant to the requested outputs?
+[96mCycle detection[0m
+  Your build has developed a circular administrative obligation.
+[96mCritical path[0m
+  The longest relevant dependency chain is limiting our ambitions.
+[96mIncremental invalidation[0m
+  Determine which previous conclusions may no longer be valid.
+[96mMemoization[0m
+  We have evaluated this computation already.
+[96mDynamic programming[0m
+  Reuse the solutions to overlapping computational subproblems.
+[96mHashing[0m
+  Establish compact identities for computational inputs.
+[96mWork stealing[0m
+  Idle workers would like assignments from busier workers.
+[96mResource-constrained scheduling[0m
+  CPU time is not the only scarce resource.
+[96mGraph partitioning[0m
+  We would like related computations to remain administratively close.
+
+[1;93mThe competitive programming interpretation[0m
+
+Given a dependency graph with weighted vertices, a finite number of workers,
+memory constraints, cached results, platform restrictions, dynamic
+dependencies, and nonuniform communication costs, minimize total execution
+time.
+
+Constraints:
+
+The graph may contain millions of nodes.
+
+The graph changes continuously.
+
+The input representation is several million lines of source code.
+
+Some dependencies are discovered during evaluation.
+
+The worker speeds are not necessarily identical.
+
+The cost estimates are imperfect.
+
+The users would like the result immediately.
+
+There is no test-case generator.
+
+There is no editorial.
+
+The judge is the entire engineering organization.
+
+[1;93mXXXII. Incremental Compilation: Please Do Less Work[0m
+
+[96mMechanism[0m
+  Description
+[96mIncremental compilation[0m
+  Only reconsider the relevant portions of the program.
+[96mDependency tracking[0m
+  Remember which computations relied on which information.
+[96mFingerprinting[0m
+  Establish compact identities for relevant computational state.
+[96mChange pruning[0m
+  An input changed, but the relevant output did not. Stop propagating the
+  disturbance.
+[96mQuery-based compilation[0m
+  Compiler operations have become memoizable computational requests.
+[96mRed-green evaluation[0m
+  Determine whether a previously computed result remains valid.
+[96mPrecompiled header[0m
+  We would prefer not to repeatedly parse the same enormous collection of
+  declarations.
+[96mC++ modules[0m
+  Header-based compilation has acquired an alternative organizational model.
+[96mUnity build[0m
+  Several source files have been combined to reduce repeated compilation
+  work.
+[96mCompiler daemon[0m
+  The compiler would like to remain initialized.
+[96mIncremental linking[0m
+  We would prefer not to reconstruct every aspect of the executable.
+[96mccache[0m
+  This compilation looks suspiciously familiar.
+[96msccache[0m
+  This compilation looks suspiciously familiar, possibly to another machine.
+[96mdistcc[0m
+  Someone else's CPU can perform certain compilation work.
+[96mIcecream[0m
+  Distributed compilation has acquired additional coordination
+  infrastructure.
+
+[1;93mThe C++ header problem[0m
+
+One source file includes a header.
+
+That header includes another header.
+
+The second header includes several more headers.
+
+Every translation unit repeats some portion of this process.
+
+The project contains thousands of translation units.
+
+The compiler has parsed the same declarations an extraordinary number of
+times.
+
+C++ has spent decades developing methods of making this arrangement less
+expensive.
+
+The competitive programmer has included bits/stdc++.h in a twelve-line
+solution.
+
+[1;93mXXXIII. Dependency Management: The Graph Has Versions[0m
+
+[96mMechanism[0m
+  Description
+[96mSemantic versioning[0m
+  Version numbers have been assigned contractual expectations.
+[96mLockfile[0m
+  We have recorded the dependency decisions. Please stop reconsidering them.
+[96mTransitive dependency[0m
+  Your dependency has dependencies.
+[96mDiamond dependency[0m
+  Two branches of your dependency graph would like the same underlying
+  component.
+[96mVersion conflict[0m
+  The branches disagree about which component version should exist.
+[96mSAT solver[0m
+  Dependency resolution has become a Boolean satisfiability problem.
+[96mPubGrub[0m
+  Dependency incompatibilities have acquired a conflict-driven explanation
+  mechanism.
+[96mMinimal version selection[0m
+  We have selected a specific version-resolution philosophy.
+[96mVendoring[0m
+  Your dependencies have been brought into local custody.
+[96mRegistry[0m
+  External packages have acquired a distribution institution.
+[96mSource pinning[0m
+  We would like to refer to precisely this historical revision.
+[96mIntegrity hash[0m
+  We would like evidence that the retrieved bytes match the expected bytes.
+[96mABI compatibility[0m
+  Your compiled dependencies must agree on more than their source-level
+  interfaces.
+
+Dependency resolution is a graph problem with constraints.
+
+Some dependency systems permit multiple versions of a package to coexist.
+
+Others require stronger forms of agreement.
+
+A successful resolution does not necessarily establish that the resulting
+software behaves correctly.
+
+The graph is satisfiable.
+
+The application may still be terrible.
+
+[1;93mXXXIV. Nix and Guix: The Build Has Become a Mathematical Object[0m
+
+[96mConcept[0m
+  Description
+[96mDerivation[0m
+  A formal description of a build computation.
+[96mNix store[0m
+  Build artifacts have been granted uniquely identified, largely immutable
+  accommodation.
+[96mStore path[0m
+  Your artifact has acquired an identity derived from its relevant
+  construction or content arrangement.
+[96mClosure[0m
+  Your artifact has brought all its referenced runtime dependencies.
+[96mSubstituter[0m
+  Someone else may have already produced this store object.
+[96mBinary cache[0m
+  We remember the outputs of previous builds.
+[96mFixed-output derivation[0m
+  The expected output content has been specified in advance.
+[96mFlake[0m
+  Your Nix project has acquired a standardized input and output structure.
+[96mFlake lock[0m
+  Your external input revisions have been recorded.
+[96mOverlay[0m
+  We would like to modify the package set's interpretation of itself.
+[96mGarbage collection[0m
+  Unreferenced store objects may be retired.
+[96mGC root[0m
+  This object and its referenced dependencies remain administratively
+  relevant.
+[96mGuix graft[0m
+  Certain dependency relationships may be adjusted without rebuilding
+  everything from scratch.
+
+Traditional package management asks which version of a library is installed.
+
+Nix-style package management can accommodate multiple builds with different
+dependency identities in separate store paths.
+
+The question becomes which particular dependency closure the program refers
+to.
+
+This is a sophisticated solution.
+
+It has also introduced the experience of discovering that your system
+contains fourteen versions of something you thought you installed once.
+
+[1;93mXXXV. Build Performance: The Benchmark Is Also a Build[0m
+
+[96mMetric[0m
+  Description
+[96mClean build[0m
+  Assume we remember nothing.
+[96mIncremental build[0m
+  Assume we remember the relevant previous work.
+[96mNull build[0m
+  Nothing changed. How long does it take to establish that nothing changed?
+[96mAnalysis time[0m
+  How long did we spend deciding what to do?
+[96mExecution time[0m
+  How long did we spend actually doing it?
+[96mCache hit rate[0m
+  How often did we successfully avoid doing it?
+[96mCritical-path duration[0m
+  How much sequential work could not be parallelized away?
+[96mCPU utilization[0m
+  How much of the available computational capacity was occupied?
+[96mPeak RSS[0m
+  How much memory did the process require at its most ambitious moment?
+[96mI/O throughput[0m
+  How quickly could the build move its physical data?
+[96mRemote queue time[0m
+  How long did the computation wait for another computer?
+[96mMaterialization time[0m
+  How long did it take to bring the resulting bytes into the required
+  location?
+[96mDeveloper feedback latency[0m
+  How long until the programmer knows whether their one-line change was
+  acceptable?
+
+[1;93mBenchmark methodology[0m
+
+A clean build, an incremental build, and a null build measure substantially
+different properties.
+
+A cold remote cache and a warm remote cache are different circumstances.
+
+A warm daemon and a newly initialized daemon are different circumstances.
+
+A repository with abundant independent actions and a repository dominated by
+a long critical path are different circumstances.
+
+The benchmark author has selected one circumstance.
+
+The internet has declared a winner.
+
+[1;93mXXXVI. Debugging Optimized Code: Your Variable Has Achieved Enlightenment[0m
+
+[96mDebugging concept[0m
+  Description
+[96mDWARF[0m
+  Your executable has acquired extensive historical documentation.
+[96mPDB[0m
+  Windows debugging information has been granted its own database.
+[96mSource map[0m
+  The generated program remembers aspects of its original identity.
+[96mBreakpoint[0m
+  Please suspend execution here, if this location still exists meaningfully.
+[96mWatchpoint[0m
+  Please notify me when this memory is accessed or modified as requested.
+[96mInlined frame[0m
+  The function was never called in the ordinary machine-level sense, but we
+  can reconstruct its conceptual presence.
+[96mOptimized-out variable[0m
+  Your variable was computationally unnecessary or no longer has a
+  recoverable location.
+[96mFrame pointer omission[0m
+  The stack frame has declined to maintain certain traditional paperwork.
+[96mUnwind information[0m
+  We have provided alternative documentation for reconstructing call frames.
+[96mSplit DWARF[0m
+  The biography has been moved into separate files.
+[96mDebug symbol server[0m
+  Your executable's biography lives elsewhere.
+
+[1;93mThe optimized debugging experience[0m
+
+You place a breakpoint on line 47.
+
+The debugger stops at line 51.
+
+You step forward.
+
+The debugger returns to line 43.
+
+You inspect a variable.
+
+[96m  text[0m
+  <optimized out>
+
+You inspect the assembly.
+
+The compiler has merged two functions, removed a branch, unrolled a loop,
+and allocated the remaining values according to a register assignment that
+no longer resembles your source-level variable declarations.
+
+The program is executing correctly.
+
+Your mental model has failed to compile.
+
+[1;93mXXXVII. Sanitizers: Runtime Investigations[0m
+
+[96mTool[0m
+  Description
+[96mAddressSanitizer[0m
+  Your memory access has violated the applicable territorial arrangements.
+[96mUndefinedBehaviorSanitizer[0m
+  Your execution has encountered a detectable category of semantic
+  misconduct.
+[96mMemorySanitizer[0m
+  Your computation has become dependent on insufficiently initialized
+  information.
+[96mThreadSanitizer[0m
+  Your threads have developed incompatible interpretations of
+  synchronization.
+[96mLeakSanitizer[0m
+  Some allocations have unresolved retirement arrangements.
+[96mValgrind Memcheck[0m
+  We are conducting a comprehensive investigation into your memory behavior.
+  Please allocate additional time.
+[96mStatic analyzer[0m
+  We would like to investigate possible failures without executing the
+  ordinary program.
+[96mFuzzer[0m
+  We have generated inputs that the programmer did not emotionally prepare
+  for.
+[96mCoverage instrumentation[0m
+  We would like to know which parts of the program have actually been
+  exercised.
+
+Sanitizers introduce additional instrumentation to detect certain classes of
+runtime errors.
+
+They are enormously useful.
+
+They do not prove the absence of bugs.
+
+A clean sanitizer run means that the executed workload did not trigger a
+reported violation under the applicable instrumentation.
+
+The distinction is important.
+
+The release announcement will describe the software as thoroughly tested.
+
+[1;93mXXXVIII. Compiler Correctness: Who Judges the Judge?[0m
+
+[96mTechnique[0m
+  Description
+[96mDifferential testing[0m
+  Several compilers have been asked the same question.
+[96mRandom program generation[0m
+  The compiler has received a program no human would ordinarily write.
+[96mCsmith[0m
+  Random C programs have been generated with efforts to avoid relevant
+  undefined behavior.
+[96mYARPGen[0m
+  Compiler optimizers have been presented with elaborate generated
+  computations.
+[96mEMI testing[0m
+  Equivalent behavior under selected inputs has become a testing strategy.
+[96mTranslation validation[0m
+  Verify that a particular transformation preserves the required semantics.
+[96mAlive2[0m
+  LLVM transformations have been subjected to formal investigation.
+[96mSuperoptimization[0m
+  Search for a more efficient equivalent implementation.
+[96mCompCert[0m
+  A substantial portion of compiler correctness has been established through
+  machine-checked proofs.
+[96mSMT solver[0m
+  Your semantic disagreement has become a logical satisfiability problem.
+[96mMiscompilation[0m
+  The compiler has produced code that does not preserve the required
+  behavior.
+[96mRegression test[0m
+  We have documented this historical embarrassment so it does not recur.
+
+The programmer suspects a compiler bug.
+
+In many cases, the programmer eventually discovers undefined behavior or
+another incorrect assumption in their own program.
+
+Occasionally, the programmer is correct.
+
+This is particularly satisfying because the institution responsible for
+judging the programmer has itself been found guilty.
+
+The compiler's bug tracker has acquired another test case.
+
+[1;93mXXXIX. The Fundamental Laws of Compilation and Build Engineering[0m
+
+First law: A compiler translates the program you wrote, according to the
+applicable semantics, not the program you intended to write.
+
+Second law: Syntactic correctness does not imply semantic correctness.
+
+Third law: Semantic correctness does not imply algorithmic correctness.
+
+Fourth law: Algorithmic correctness does not imply acceptable performance.
+
+Fifth law: A compiler optimization is not necessarily an improvement for
+every workload.
+
+Sixth law: Every sufficiently ambitious intermediate representation
+eventually develops additional intermediate representations.
+
+Seventh law: Every sufficiently powerful type system eventually becomes a
+compiler-performance problem.
+
+Eighth law: The fastest instruction is the instruction the compiler proved
+unnecessary.
+
+Ninth law: The fastest compilation is the compilation the build system
+proved unnecessary.
+
+Tenth law: The fastest remote execution is a cache hit.
+
+Eleventh law: Parallel execution cannot eliminate a genuinely sequential
+dependency chain.
+
+Twelfth law: A dependency graph is only as trustworthy as its representation
+of the actual dependencies.
+
+Thirteenth law: An undeclared input is a future debugging session.
+
+Fourteenth law: A cache hit is useful only if the cached result is valid for
+the computation being requested.
+
+Fifteenth law: Hermeticity, determinism, and reproducibility are related
+engineering objectives, not synonyms.
+
+Sixteenth law: Every sufficiently ambitious build system eventually becomes
+an incremental computation engine.
+
+Seventeenth law: Every sufficiently ambitious incremental computation engine
+eventually develops graph-inspection tooling.
+
+Eighteenth law: Every sufficiently ambitious graph-inspection tool
+eventually becomes programmable.
+
+Nineteenth law: Your build system's performance cannot be summarized by a
+single clean-build benchmark.
+
+Twentieth law: The compiler's cost model is an approximation. The processor
+is the final authority.
+
+Twenty-first law: Undefined behavior is not a portable method of expressing
+unconventional intentions.
+
+Twenty-second law: The linker is where declarations meet accountability.
+
+Twenty-third law: Debug information describes a relationship between source
+and executable behavior. It cannot guarantee that every source-level
+abstraction survives optimization.
+
+Twenty-fourth law: The build configuration is software. Treating it as
+something other than software does not exempt it from software engineering
+problems.
+
+Twenty-fifth law: The existence of remote execution does not guarantee that
+executing remotely is worthwhile.
+
+Twenty-sixth law: The number of available workers is irrelevant to an action
+that cannot begin until its predecessor finishes.
+
+Twenty-seventh law: The dependency that was not declared is frequently the
+dependency that matters.
+
+Twenty-eighth law: A successful build establishes that a particular build
+succeeded.
+
+Twenty-ninth law: Sometimes it actually is a compiler bug.
+
+Thirtieth law: The build system exists to build the application. The
+application does not exist to justify the build system.
+
+
+
+Humanity has developed compilers capable of transforming sophisticated
+mathematical abstractions into specialized machine instructions, proving
+properties of programs, allocating scarce hardware resources, and optimizing
+computational workloads across heterogeneous architectures.
+
+We have developed build systems capable of maintaining enormous dependency
+graphs, incrementally evaluating computational relationships, distributing
+work across thousands of processors, and identifying reusable artifacts
+through cryptographic content digests.
+
+We have formal grammars, intermediate representations, data-flow analysis,
+graph algorithms, abstract interpretation, distributed schedulers, hermetic
+toolchains, and content-addressable storage.
+
+And yet, somewhere, an engineer is staring at a terminal.
+
+They have configured Bazel.
+
+They have configured remote execution.
+
+They have configured the remote cache.
+
+They have established hermetic toolchains.
+
+They have inspected the configured target graph.
+
+They have investigated the action graph.
+
+They have examined the execution logs.
+
+They have verified the dependency declarations.
+
+They have determined that the build infrastructure is functioning exactly as
+intended.
+
+The compiler reports:
+
+[96m  text[0m
+  error: expected ';'
+
+The build took 0.17 seconds.
+
+Silicon. Judged.
+
+Graph. Evaluated.
+
+Semicolon. Missing.

@@ -1,0 +1,2888 @@
+[1;93mCryptography, but Paranoid[0m
+2026-12-10 [cryptography, security, humor]
+
+An unnecessarily disrespectful investigation into the mathematics of mutual
+distrust.
+
+Cryptography is the science of protecting information in the presence of
+adversaries.
+
+Alice wants to communicate with Bob.
+
+Eve wants to listen.
+
+Mallory wants to interfere.
+
+Trent is allegedly trustworthy.
+
+Oscar has been introduced because the previous four individuals were
+insufficient to describe the threat model.
+
+Nobody knows why Alice and Bob continue communicating over this particular
+channel.
+
+The mathematics department has received funding.
+
+[1;93mI. The Major Cryptographic Institutions[0m
+
+[96mPrimitive[0m
+  Description
+[96mSymmetric encryption[0m
+  We both know something that everyone else must not know.
+[96mAsymmetric encryption[0m
+  You may send me secrets without knowing my secrets.
+[96mHash function[0m
+  Your information has acquired a practically irreversible fingerprint.
+[96mMAC[0m
+  Your fingerprint has acquired authorization requirements.
+[96mDigital signature[0m
+  I can prove that I approved this particular collection of bytes.
+[96mKey exchange[0m
+  We establish a secret while discussing the matter publicly.
+[96mKDF[0m
+  One secret has acquired several specialized descendants.
+[96mPassword hashing[0m
+  Guessing has been placed under computational budget constraints.
+[96mAEAD[0m
+  Your message is private, and unauthorized modifications are detectable.
+[96mCommitment scheme[0m
+  I have made a decision. You may verify it later.
+[96mZero-knowledge proof[0m
+  I know something. You will become convinced without learning what it is.
+[96mSecret sharing[0m
+  Nobody has been trusted with the entire secret.
+[96mHomomorphic encryption[0m
+  Perform arithmetic on information you are not authorized to understand.
+[96mMultiparty computation[0m
+  Several mutually suspicious individuals would like to calculate something
+  together.
+[96mOblivious transfer[0m
+  I will give you something without knowing which thing you received.
+[96mPost-quantum cryptography[0m
+  The mathematics department has been informed about a potential future
+  computer.
+
+Cryptography is not a single solution.
+
+It is a collection of extremely specialized solutions to extremely specific
+manifestations of distrust.
+
+[1;93mII. Classical Cryptography: Security Through Historical Optimism[0m
+
+[96mCipher[0m
+  Description
+[96mCaesar[0m
+  Your security parameter is approximately the alphabet.
+[96mROT13[0m
+  Encryption for individuals who would prefer not to manage keys.
+[96mAtbash[0m
+  The alphabet has been instructed to face the opposite direction.
+[96mAffine cipher[0m
+  Caesar has discovered multiplication.
+[96mSubstitution cipher[0m
+  Every letter has received an alternate identity.
+[96mVigenère[0m
+  Caesar has acquired a scheduling system.
+[96mBeaufort[0m
+  Vigenère has developed subtraction-related opinions.
+[96mPlayfair[0m
+  Letters have been placed into administrative partnerships.
+[96mHill cipher[0m
+  Linear algebra has been granted security responsibilities.
+[96mRail fence[0m
+  Your message has been arranged into decorative railway infrastructure.
+[96mColumnar transposition[0m
+  The letters are unchanged. Their seating arrangement is confidential.
+[96mEnigma[0m
+  Substitution has acquired mechanical infrastructure.
+[96mOne-time pad[0m
+  Mathematically excellent. Logistically inconvenient.
+
+[1;93mCaesar cipher[0m
+
+The encryption function:
+
+  E(x) = (x+k)\bmod 26
+
+The decryption function:
+
+  D(x) = (x-k)\bmod 26
+
+The security parameter is k.
+
+There are 26 possibilities.
+
+One of them is doing nothing.
+
+The cryptographic infrastructure has a rather limited computational horizon.
+
+[1;93mThe one-time pad[0m
+
+For a uniformly random, independent, secret key of the same length as the
+message:
+
+  C = M \oplus K
+
+  M = C \oplus K
+
+Under the required assumptions, the ciphertext reveals no information about
+the plaintext.
+
+Perfect secrecy.
+
+Not computational secrecy.
+
+Not secrecy until a sufficiently ambitious computer arrives.
+
+Perfect secrecy.
+
+Unfortunately, the key must be as long as the message, securely distributed,
+and never reused.
+
+The mathematics department has solved the problem.
+
+The logistics department has resigned.
+
+[1;93mIII. Number Theory: Integers Have Acquired Security Clearance[0m
+
+Modern cryptography relies heavily on mathematical structures whose
+operations exhibit useful computational asymmetries.
+
+Some operations are easy.
+
+Related inverse problems are believed to be difficult.
+
+Entire industries have been constructed around this distinction.
+
+[96mConcept[0m
+  Description
+[96mPrime number[0m
+  An integer that has declined further organizational decomposition.
+[96mComposite number[0m
+  An integer with undisclosed corporate subsidiaries.
+[96mGCD[0m
+  The largest shared mathematical affiliation.
+[96mModular arithmetic[0m
+  Integers have been placed inside a circular jurisdiction.
+[96mModular inverse[0m
+  Your multiplication has been administratively reversed.
+[96mEuler's totient[0m
+  Count the integers with no nontrivial shared factors.
+[96mFermat's little theorem[0m
+  Prime numbers have predictable administrative behavior.
+[96mEuler's theorem[0m
+  Fermat's observation has acquired broader jurisdiction.
+[96mChinese remainder theorem[0m
+  Several local numerical statements establish a global statement.
+[96mQuadratic residue[0m
+  An integer has admitted to being somebody's square.
+[96mLegendre symbol[0m
+  A compact statement concerning quadratic affiliation.
+[96mJacobi symbol[0m
+  The Legendre symbol has acquired composite organizational
+  responsibilities.
+[96mPrimitive root[0m
+  One element can generate the entire relevant multiplicative group.
+[96mDiscrete logarithm[0m
+  Exponentiation has declined to provide convenient reverse directions.
+
+[1;93mModular exponentiation[0m
+
+[96m  cpp[0m
+  ll modpow(ll a,ll e,ll m) {
+      ll r=1%m;
+  
+      while (e) {
+          if (e&1)
+              r=(__int128)r*a%m;
+  
+          a=(__int128)a*a%m;
+          e>>=1;
+      }
+  
+      return r;
+  }
+
+Assumes nonnegative a and e and positive m.
+
+Exponentiation by squaring takes O(log e) modular multiplications.
+
+The exponent may be enormous.
+
+The number of required operations is comparatively modest.
+
+The discrete logarithm problem asks for the exponent given the result and
+the appropriate group elements.
+
+The mathematical convenience has become directionally asymmetric.
+
+This is educational arithmetic code, not a constant-time cryptographic
+implementation.
+
+[1;93mExtended Euclidean algorithm[0m
+
+[96m  cpp[0m
+  ll egcd(ll a,ll b,ll& x,ll& y) {
+      if (!b) {
+          x=1;
+          y=0;
+          return a;
+      }
+  
+      ll u,v;
+      ll g=egcd(b,a%b,u,v);
+  
+      x=v;
+      y=u-(a/b)*v;
+  
+      return g;
+  }
+
+For positive inputs and representable intermediate arithmetic, this computes
+coefficients satisfying:
+
+  ax+by=\gcd(a,b)
+
+When the GCD is one, x provides a modular inverse of a modulo b.
+
+Division has been reconstructed through integer negotiation.
+
+[1;93mIV. Abstract Algebra: Distrust Has Been Formalized[0m
+
+[96mStructure[0m
+  Description
+[96mSemigroup[0m
+  Operations associate. Management can divide the work.
+[96mMonoid[0m
+  The organization has acquired a neutral participant.
+[96mGroup[0m
+  Every operation has an appropriate reversal.
+[96mAbelian group[0m
+  The participants have agreed that order does not matter.
+[96mRing[0m
+  Addition and multiplication have established a joint administration.
+[96mField[0m
+  Nonzero elements have acquired multiplicative inverses.
+[96mFinite field[0m
+  The entire mathematical population is finite.
+[96mExtension field[0m
+  The field has expanded its territory using polynomials.
+[96mCyclic group[0m
+  One individual can generate the entire population.
+[96mSubgroup[0m
+  A smaller organization obeys the same internal rules.
+[96mGroup order[0m
+  Official population.
+[96mElement order[0m
+  How long until repeated application returns to the beginning?
+[96mHomomorphism[0m
+  Two mathematical organizations preserve compatible operations.
+[96mIsomorphism[0m
+  The organizations are structurally equivalent despite different paperwork.
+
+[1;93mFinite fields[0m
+
+In GF(p), where p is prime, arithmetic is performed modulo p.
+
+Every nonzero element has a multiplicative inverse.
+
+In GF(2⁸), elements can be represented as binary polynomials reduced modulo
+an appropriate irreducible polynomial.
+
+There are 256 elements.
+
+This is not the same mathematical structure as integers modulo 256.
+
+The notation looked similar.
+
+The algebra did not consent to the equivalence.
+
+AES uses GF(2⁸).
+
+The byte has acquired a mathematical identity beyond its numerical value.
+
+[1;93mV. Security Definitions: What Exactly Are We Worried About?[0m
+
+Saying that an encryption algorithm is secure is insufficient.
+
+Secure against whom?
+
+With access to what?
+
+Under which computational assumptions?
+
+With what probability of success?
+
+The word "secure" has acquired several pages of prerequisites.
+
+[96mDefinition[0m
+  Description
+[96mInformation-theoretic security[0m
+  Unlimited computation does not resolve the uncertainty.
+[96mComputational security[0m
+  Resolution is believed to require infeasible computational resources.
+[96mSemantic security[0m
+  The ciphertext should not reveal useful additional information about the
+  message.
+[96mIND-CPA[0m
+  Chosen plaintexts should not make challenge ciphertexts distinguishable.
+[96mIND-CCA[0m
+  Even controlled access to decryption should not resolve the challenge.
+[96mEUF-CMA[0m
+  Obtaining signatures on chosen messages should not enable a new valid
+  forgery.
+[96mSUF-CMA[0m
+  Even producing a different valid signature for an already signed message
+  is restricted.
+[96mForward secrecy[0m
+  Future long-term key compromise should not expose appropriately protected
+  past sessions.
+[96mPost-compromise security[0m
+  A protocol can recover security after certain compromise conditions cease.
+[96mNon-malleability[0m
+  Unauthorized transformations should not produce meaningfully related
+  protected messages.
+[96mAuthentication[0m
+  Establish the relevant identity or message origin.
+[96mIntegrity[0m
+  Establish that the relevant information has not been altered improperly.
+[96mConfidentiality[0m
+  Keep the information private.
+
+[1;93mThe security game[0m
+
+A cryptographic security definition frequently describes an experiment
+involving an adversary and a challenger.
+
+The adversary receives certain capabilities.
+
+The challenger establishes a particular condition.
+
+The adversary attempts to distinguish, predict, or construct something.
+
+Security is defined by bounding the adversary's advantage.
+
+The mathematics department has turned distrust into a competitive
+programming problem with probabilistic scoring.
+
+[1;93mNegligible probability[0m
+
+A negligible function decreases faster than the reciprocal of every positive
+polynomial in the security parameter.
+
+"Probably fine" is not a formal security definition.
+
+The mathematics department would like a bound.
+
+[1;93mVI. Symmetric Encryption: Shared Secrets, Shared Responsibilities[0m
+
+[96mAlgorithm[0m
+  Description
+[96mDES[0m
+  Fifty-six bits of historical optimism.
+[96mTriple DES[0m
+  DES has been asked to compensate for its age through repetition.
+[96mAES[0m
+  Your bytes have been subjected to several rounds of administrative
+  confusion.
+[96mBlowfish[0m
+  The key schedule has considerable startup responsibilities.
+[96mTwofish[0m
+  Blowfish's successor has entered the standards competition.
+[96mSerpent[0m
+  Security margins have been given substantial consideration.
+[96mCamellia[0m
+  AES has an internationally standardized colleague.
+[96mIDEA[0m
+  Several algebraic operations have been instructed to cooperate.
+[96mRC4[0m
+  A historically popular stream cipher with historically unfortunate
+  statistical behavior.
+[96mSalsa20[0m
+  Addition, rotation, XOR.
+[96mChaCha20[0m
+  Addition, rotation, XOR, but with revised organizational choreography.
+[96mXChaCha20[0m
+  ChaCha20 has acquired considerably more nonce accommodation.
+
+[1;93mBlock cipher versus stream cipher[0m
+
+A block cipher transforms fixed-size blocks under a key.
+
+A stream cipher generates a pseudorandom keystream that is combined with the
+message.
+
+A block cipher can be used in constructions that behave like stream
+encryption.
+
+The distinction is architectural, not merely a question of whether the input
+arrives continuously.
+
+[1;93mAES[0m
+
+AES operates on 128-bit blocks.
+
+The standardized key lengths are 128, 192, and 256 bits.
+
+The corresponding round counts are 10, 12, and 14.
+
+[96mOperation[0m
+  Description
+[96mSubBytes[0m
+  Each byte has been assigned a nonlinear alternate identity.
+[96mShiftRows[0m
+  The employees have changed seating arrangements.
+[96mMixColumns[0m
+  Entire departments have been subjected to finite-field mixing.
+[96mAddRoundKey[0m
+  The secret key has intervened in the proceedings.
+[96mKey expansion[0m
+  The original secret has generated round-specific paperwork.
+
+The final round omits MixColumns.
+
+The administrative procedure has a slightly different closing ceremony.
+
+AES is not simply a collection of arbitrary transformations.
+
+Its components are designed to provide nonlinear substitution and diffusion
+with carefully analyzed security properties.
+
+[1;93mChaCha20[0m
+
+ChaCha20 uses addition modulo 2³², bitwise rotation, and XOR.
+
+This family of operations is commonly abbreviated ARX.
+
+The algorithm does not require a large substitution table.
+
+It is particularly attractive for efficient software implementations.
+
+AES has acquired dedicated hardware instructions on many processors.
+
+ChaCha20 has acquired an enthusiastic software implementation community.
+
+The benchmark depends on the processor.
+
+[1;93mVII. Modes of Operation: The Block Cipher Was Not the Entire Solution[0m
+
+A block cipher transforms one fixed-size block.
+
+The programmer would like to encrypt a document.
+
+An additional construction is required.
+
+[96mMode[0m
+  Description
+[96mECB[0m
+  Every identical block has received an identical encrypted identity.
+[96mCBC[0m
+  Each block has acquired historical dependencies.
+[96mCFB[0m
+  A block cipher has been recruited into stream-like responsibilities.
+[96mOFB[0m
+  The cipher repeatedly generates material for a separate keystream.
+[96mCTR[0m
+  A counter has been granted pseudorandom transformation responsibilities.
+[96mGCM[0m
+  Counter-mode encryption has acquired authentication through finite-field
+  arithmetic.
+[96mCCM[0m
+  Counter mode and CBC-MAC have established a joint administration.
+[96mXTS[0m
+  Storage sectors have acquired position-dependent encryption.
+[96mSIV[0m
+  Nonce misuse resistance has received additional architectural
+  consideration.
+[96mOCB[0m
+  Encryption and authentication have negotiated an efficient combined
+  arrangement.
+
+[1;93mECB[0m
+
+Identical plaintext blocks encrypted under the same key produce identical
+ciphertext blocks.
+
+The individual blocks may be cryptographically transformed.
+
+The structural patterns remain visible.
+
+The penguin is still recognizable.
+
+The penguin has become the unofficial mascot of inappropriate mode
+selection.
+
+[1;93mCBC[0m
+
+Cipher block chaining incorporates the previous ciphertext block into the
+encryption of the next block.
+
+The first block uses an initialization vector.
+
+CBC alone does not provide message authentication.
+
+Its IV and padding requirements must be handled correctly.
+
+The block cipher is secure.
+
+The surrounding construction may still be inappropriate.
+
+[1;93mCTR[0m
+
+Counter mode transforms successive counter values into keystream blocks.
+
+Encryption and decryption combine that keystream with the corresponding
+message bytes.
+
+Counter inputs must not repeat under the same key.
+
+CTR is parallelizable and supports convenient random access.
+
+CTR alone does not authenticate the message.
+
+The programmer has achieved confidentiality.
+
+Integrity has not been included in the purchase.
+
+[1;93mGCM[0m
+
+Galois/Counter Mode combines counter-mode encryption with an authentication
+mechanism based on GHASH.
+
+It provides authenticated encryption when used correctly.
+
+Its nonce requirements are consequential.
+
+The authentication tag must be verified before unauthenticated plaintext is
+trusted.
+
+The programmer has selected a modern construction.
+
+The construction still expects the programmer to read its documentation.
+
+[1;93mVIII. Authenticated Encryption: Privacy Is Not Integrity[0m
+
+Encryption answers:
+
+"Can unauthorized individuals read this?"
+
+Authentication answers:
+
+"Can unauthorized individuals modify this without detection?"
+
+These are different questions.
+
+[96mConstruction[0m
+  Description
+[96mEncrypt-only[0m
+  Your message is confidential. Its integrity has not been established.
+[96mMAC-only[0m
+  Your message is authenticated. Everyone may still be able to read it.
+[96mEncrypt-then-MAC[0m
+  Encrypt the message, then authenticate the appropriate encrypted
+  representation.
+[96mMAC-then-encrypt[0m
+  Authentication has been placed inside the encryption arrangement.
+[96mEncrypt-and-MAC[0m
+  Both operations occur, but the composition requires careful analysis.
+[96mAEAD[0m
+  Confidentiality and authentication have been supplied through one defined
+  interface.
+[96mAssociated data[0m
+  Information that remains visible but must not be modified undetectably.
+[96mAuthentication tag[0m
+  Cryptographic evidence of the message's integrity and authenticity under
+  the key.
+
+[1;93mAEAD's interface[0m
+
+Conceptually:
+
+seal(key, nonce, plaintext, associated_data)
+
+returns a ciphertext and authentication tag.
+
+open(key, nonce, ciphertext, associated_data, tag)
+
+returns the authenticated plaintext or failure.
+
+The associated data is authenticated but not encrypted.
+
+The authentication tag is not an optional decorative checksum.
+
+Failure means failure.
+
+[1;93mModern choices[0m
+
+[96mConstruction[0m
+  Description
+[96mAES-GCM[0m
+  Excellent when the hardware and nonce management cooperate.
+[96mChaCha20-Poly1305[0m
+  ARX encryption has established a partnership with polynomial
+  authentication.
+[96mXChaCha20-Poly1305[0m
+  The nonce has acquired enough space to make random generation practical
+  under appropriate limits.
+[96mAES-GCM-SIV[0m
+  The architecture has acknowledged that nonce-management mistakes occur.
+
+The preferred construction depends on the protocol, library,
+interoperability requirements, and threat model.
+
+The preferred implementation is generally not the one written during lunch.
+
+[1;93mIX. Hash Functions: Irreversible Administrative Fingerprints[0m
+
+A cryptographic hash function maps arbitrary-length input to a fixed-length
+output.
+
+It is not encryption.
+
+There is no decryption key.
+
+Information has been compressed into a digest, not placed into reversible
+confidential accommodation.
+
+[96mAlgorithm[0m
+  Description
+[96mMD4[0m
+  Historical infrastructure.
+[96mMD5[0m
+  Your fingerprint has lost its collision-resistance credentials.
+[96mSHA-1[0m
+  The fingerprint has experienced a similar professional setback.
+[96mSHA-224[0m
+  SHA-2 with a shorter standardized digest.
+[96mSHA-256[0m
+  Your information has acquired a 256-bit fingerprint.
+[96mSHA-512[0m
+  The fingerprint has acquired additional accommodation.
+[96mSHA-3[0m
+  Hashing has become a sponge.
+[96mSHAKE128[0m
+  The sponge will produce as much output as requested.
+[96mSHAKE256[0m
+  The sponge has acquired a larger security target.
+[96mBLAKE2[0m
+  Cryptographic hashing with substantial performance ambitions.
+[96mBLAKE3[0m
+  Hashing has discovered parallel organizational infrastructure.
+[96mRIPEMD-160[0m
+  A historically important fingerprint with a comparatively small modern
+  output size.
+[96mWhirlpool[0m
+  Hashing has adopted block-cipher-inspired architecture.
+
+[1;93mThe three major resistance properties[0m
+
+[96mProperty[0m
+  Question
+[96mPreimage resistance[0m
+  Given a digest, can you find an input producing it?
+[96mSecond-preimage resistance[0m
+  Given an input, can you find another input producing the same digest?
+[96mCollision resistance[0m
+  Can you find any two distinct inputs producing the same digest?
+
+These are related but distinct properties.
+
+A collision does not automatically provide a practical preimage.
+
+A hash function can lose collision resistance without every conceivable
+application failing identically.
+
+The security assessment requires more than announcing that the algorithm has
+been broken.
+
+[1;93mThe birthday bound[0m
+
+For an ideal n-bit hash, generic collision search requires approximately
+$2^{n/2}$ evaluations for a substantial probability of success.
+
+Generic preimage search requires approximately $2^n$ evaluations.
+
+A 256-bit digest therefore provides approximately 128 bits of generic
+collision resistance.
+
+The birthday paradox has acquired security-budget responsibilities.
+
+[1;93mThe hash function's internal architecture[0m
+
+[96mConstruction[0m
+  Description
+[96mMerkle–Damgård[0m
+  Process blocks through a chained compression function.
+[96mDavies–Meyer[0m
+  A block cipher has been recruited into compression responsibilities.
+[96mSponge[0m
+  Absorb information, permute internal state, squeeze output.
+[96mTree hashing[0m
+  Independent portions of the message have received parallel processing
+  responsibilities.
+[96mXOF[0m
+  The output length has become negotiable.
+[96mDomain separation[0m
+  Different applications have been given distinguishable mathematical
+  jurisdictions.
+
+SHA-3's sponge construction has a rate and a capacity.
+
+The rate governs how much information is processed per permutation
+invocation.
+
+The capacity contributes to its security bounds.
+
+Performance and security have negotiated the allocation of internal state.
+
+[1;93mX. Checksums: Cryptography's Misidentified Relatives[0m
+
+[96mFunction[0m
+  Description
+[96mParity[0m
+  One bit has been assigned responsibility for noticing certain errors.
+[96mCRC32[0m
+  Accidental transmission errors have been given a polynomial investigation.
+[96mAdler-32[0m
+  Arithmetic has been recruited into lightweight error detection.
+[96mxxHash[0m
+  Your data has been identified rapidly, without cryptographic ambitions.
+[96mMurmurHash[0m
+  Hash-table distribution has received practical consideration.
+[96mSplitMix64[0m
+  Integer mixing with no claim to cryptographic security.
+[96mSipHash[0m
+  Hash-table-oriented keyed hashing with defensive security objectives.
+[96mSHA-256[0m
+  An actual cryptographic hash function has arrived.
+
+A checksum is not a digital signature.
+
+A hash table hash is not necessarily a cryptographic hash.
+
+A cryptographic hash is not necessarily a MAC.
+
+A MAC is not a public-key signature.
+
+The programmer has encountered four different things called "hashing."
+
+The documentation has become essential.
+
+[1;93mXI. MACs: The Fingerprint Has Acquired Authorization[0m
+
+A message authentication code uses a secret key to authenticate a message.
+
+Anyone possessing the appropriate key can generate and verify the
+authentication code.
+
+[96mConstruction[0m
+  Description
+[96mHMAC[0m
+  Hashing has been surrounded by carefully designed keyed structure.
+[96mCMAC[0m
+  A block cipher has acquired authentication responsibilities.
+[96mPoly1305[0m
+  Polynomial arithmetic has been recruited into message authentication.
+[96mGMAC[0m
+  GCM's authentication mechanism has arrived without message encryption.
+[96mKMAC[0m
+  Keccak has acquired keyed authentication responsibilities.
+[96mCBC-MAC[0m
+  Block chaining has acquired authentication duties under specific
+  message-domain requirements.
+
+[1;93mHMAC[0m
+
+Conceptually:
+
+  \mathrm{HMAC}(K,M)=H\bigl((K'\oplus\mathrm{opad})\mathbin{\|}H((K'\oplus\mathrm{ipad})\mathbin{\|}M)\bigr)
+
+The normalized key is combined with distinct inner and outer padding
+constants.
+
+The message is processed through the inner hash.
+
+The result is processed through the outer hash.
+
+This is not equivalent to merely concatenating a secret key with a message
+and hashing the result.
+
+The standardized construction exists for reasons.
+
+The programmer would benefit from respecting those reasons.
+
+[1;93mMAC versus signature[0m
+
+A MAC establishes authenticity among parties possessing the shared secret.
+
+A digital signature can be verified using public information without
+granting signing authority.
+
+Bob can verify Alice's MAC.
+
+Bob may also be able to generate Alice's MAC.
+
+The legal department has identified a distinction.
+
+[1;93mXII. RSA: Multiplication Has Become a Security Assumption[0m
+
+RSA uses modular exponentiation over a modulus constructed from large
+primes.
+
+Its historical appeal is substantial.
+
+Its mathematical presentation is comparatively compact.
+
+Its secure implementation is considerably less compact.
+
+[1;93mThe textbook construction[0m
+
+Choose distinct primes p and q.
+
+Compute:
+
+n = pq
+
+φ(n) = (p−1)(q−1)
+
+Choose a public exponent e coprime to φ(n).
+
+Compute a private exponent d satisfying:
+
+  ed\equiv 1\pmod{\varphi(n)}
+
+The basic mathematical transformations are:
+
+  c=m^e\bmod n
+
+  m=c^d\bmod n
+
+This describes textbook RSA arithmetic, not a secure standalone encryption
+scheme.
+
+[1;93mThe security distinction[0m
+
+Factoring the modulus is sufficient to recover the conventional private-key
+information.
+
+The general RSA inversion problem is not known to be equivalent to factoring
+in all relevant settings.
+
+The mathematical assumption is more nuanced than:
+
+"Multiplication is easy, division is hard."
+
+Ordinary division is doing perfectly well.
+
+[96mComponent[0m
+  Description
+[96mp and q[0m
+  Two integers with confidential organizational identities.
+[96mn[0m
+  Their publicly announced corporate merger.
+[96me[0m
+  The public exponent. Frequently 65537.
+[96md[0m
+  The confidential exponent.
+[96mφ(n)[0m
+  Administrative information derived from the factorization.
+[96mCRT[0m
+  Private operations have been divided into smaller mathematical
+  jurisdictions.
+[96mOAEP[0m
+  RSA encryption has acquired a standardized encoding construction.
+[96mPSS[0m
+  RSA signatures have acquired a probabilistic encoding construction.
+
+[1;93mThe padding problem[0m
+
+Raw RSA is a deterministic algebraic transformation.
+
+Secure encryption requires an appropriate construction around it.
+
+Secure signatures require an appropriate signature encoding.
+
+The mathematics is a primitive.
+
+The application requires a scheme.
+
+The programmer has mistaken a modular exponentiation function for a complete
+cryptographic system.
+
+The standards committee would like a word.
+
+[1;93mXIII. Diffie–Hellman: Public Negotiation of Private Information[0m
+
+Alice and Bob agree on suitable public group parameters.
+
+Alice chooses a private exponent a.
+
+Bob chooses a private exponent b.
+
+They exchange public values:
+
+A = g^a
+
+B = g^b
+
+Each computes the same group element:
+
+  B^a=A^b=g^{ab}
+
+The equality follows from the group structure.
+
+The security depends on the chosen group, appropriate hardness assumptions,
+and the surrounding protocol.
+
+[1;93mThe authentication problem[0m
+
+Basic Diffie–Hellman does not establish who supplied the public values.
+
+A shared secret can be established without establishing the other party's
+identity.
+
+The mathematical agreement has succeeded.
+
+The social agreement has not been verified.
+
+[1;93mThe assumption department[0m
+
+[96mAssumption[0m
+  Description
+[96mDLP[0m
+  Recover the exponent from the appropriate public group elements.
+[96mCDH[0m
+  Compute the shared group element from the public contributions.
+[96mDDH[0m
+  Distinguish the genuine shared group element from an appropriate random
+  alternative.
+[96mEphemeral DH[0m
+  Temporary private contributions have been introduced for session-specific
+  secrecy.
+[96mAuthenticated DH[0m
+  The public contributions have acquired identity verification.
+
+These assumptions are not interchangeable in every group.
+
+The group selection matters.
+
+The mathematics department has issued additional paperwork.
+
+[1;93mXIV. Elliptic Curves: Geometry That Does Not Look Particularly Elliptical[0m
+
+Elliptic-curve cryptography uses algebraic groups associated with elliptic
+curves.
+
+A familiar short Weierstrass form is:
+
+  y^2=x^3+ax+b
+
+Over an appropriate field, with a nonsingularity condition.
+
+The points, together with a distinguished identity element, form an abelian
+group under the relevant addition law.
+
+The curve is not an ellipse.
+
+The naming department has historical reasons.
+
+[96mConcept[0m
+  Description
+[96mPoint at infinity[0m
+  The group has acquired an identity element with unconventional
+  accommodation.
+[96mPoint addition[0m
+  Two geometric participants establish a third participant.
+[96mPoint doubling[0m
+  A participant has been added to itself.
+[96mScalar multiplication[0m
+  Repeated group addition has acquired efficient algorithms.
+[96mECDLP[0m
+  Scalar multiplication has declined to provide convenient reverse
+  directions.
+[96mGenerator[0m
+  The designated starting point for the relevant subgroup.
+[96mCofactor[0m
+  The full group and selected subgroup have different population sizes.
+[96mCurve order[0m
+  Official mathematical population.
+[96mProjective coordinates[0m
+  Expensive field inversions have been exchanged for additional coordinate
+  paperwork.
+[96mMontgomery ladder[0m
+  Scalar multiplication has acquired a regular computational schedule.
+
+[1;93mThe computational asymmetry[0m
+
+Given a suitable point P and a scalar k, computing:
+
+Q = kP
+
+is efficient.
+
+Recovering k from P and Q is believed to be computationally difficult for
+appropriately selected groups.
+
+The multiplication is not ordinary multiplication of coordinates.
+
+It is repeated application of the elliptic-curve group operation.
+
+The notation has concealed an entire mathematical institution.
+
+[1;93mMajor curves and systems[0m
+
+[96mName[0m
+  Description
+[96mP-256[0m
+  A widely standardized curve with substantial existing infrastructure.
+[96mP-384[0m
+  The security target has acquired additional coordinate space.
+[96mP-521[0m
+  The bit length has declined to be a conventional power of two.
+[96msecp256k1[0m
+  Cryptocurrency has adopted a curve with relatively simple parameters.
+[96mCurve25519[0m
+  Curve design has emphasized efficient and robust implementation.
+[96mX25519[0m
+  Curve25519 has been assigned key-agreement responsibilities.
+[96mEd25519[0m
+  Edwards-curve arithmetic has acquired signature responsibilities.
+[96mX448[0m
+  The Montgomery-curve family has acquired a larger security target.
+[96mEd448[0m
+  The Edwards-curve signature family has done likewise.
+[96mBLS12-381[0m
+  Pairing-friendly geometry has arrived with substantial mathematical
+  paperwork.
+
+[1;93mThe naming problem[0m
+
+Curve25519 is a curve.
+
+X25519 is a specified scalar-multiplication function used for key agreement.
+
+Ed25519 is a signature scheme using a related Edwards-curve representation.
+
+They are not three interchangeable names for one algorithm.
+
+The number 25519 has acquired a surprisingly large professional network.
+
+[1;93mXV. Digital Signatures: Mathematical Approval[0m
+
+[96mScheme[0m
+  Description
+[96mRSA-PSS[0m
+  Modular exponentiation has acquired standardized signature encoding.
+[96mDSA[0m
+  Discrete logarithms have been recruited into signature responsibilities.
+[96mECDSA[0m
+  DSA has relocated to elliptic-curve groups.
+[96mEdDSA[0m
+  Edwards curves have acquired a modern signature construction.
+[96mSchnorr[0m
+  A comparatively elegant discrete-logarithm signature architecture.
+[96mBLS[0m
+  Pairings have enabled compact signatures and useful aggregation
+  properties.
+[96mML-DSA[0m
+  Lattice mathematics has acquired standardized signature responsibilities.
+[96mSLH-DSA[0m
+  Hash-based signatures have accepted substantial size and performance
+  tradeoffs.
+
+[1;93mSigning is not encryption with the private key[0m
+
+This description is sometimes used as a historical simplification of RSA.
+
+It is not a correct general explanation of digital signatures.
+
+ECDSA does not encrypt a message with a private key.
+
+Ed25519 does not encrypt a message with a private key.
+
+A signature scheme has its own signing and verification algorithms.
+
+The conceptual model has outlived its educational usefulness.
+
+[1;93mSignature nonces[0m
+
+Some signature schemes require a per-signature secret scalar with strict
+generation requirements.
+
+Poor randomness or inappropriate reuse can invalidate the intended security
+guarantees.
+
+Deterministic signature constructions can reduce dependence on fresh signing
+randomness.
+
+They do not eliminate every implementation concern.
+
+The private key was securely generated.
+
+The signing process still has responsibilities.
+
+[1;93mSignature encoding[0m
+
+[96mFormat[0m
+  Description
+[96mDER[0m
+  ASN.1 has supplied a structured binary representation.
+[96mRaw r and s[0m
+  Two mathematical values have been concatenated according to an agreed
+  format.
+[96mCompact signature[0m
+  The representation has acquired size-related priorities.
+[96mRecoverable signature[0m
+  Additional information supports public-key recovery in applicable schemes.
+
+The signature is mathematically valid.
+
+The verifier expects a different encoding.
+
+The signature is administratively invalid.
+
+[1;93mXVI. Randomness: The Universe Must Cooperate[0m
+
+Cryptography requires unpredictable values for numerous purposes.
+
+Ordinary pseudorandom number generators are frequently designed for
+simulation, statistical quality, or speed.
+
+Cryptographic generators have additional unpredictability requirements.
+
+[96mGenerator or concept[0m
+  Description
+[96mrand()[0m
+  The C standard library has provided historical entertainment.
+[96mMersenne Twister[0m
+  Excellent statistical ambitions. No cryptographic unpredictability
+  guarantee.
+[96mSplitMix64[0m
+  Efficient mixing. Not a cryptographic generator.
+[96mPCG[0m
+  General-purpose randomness with carefully considered statistical
+  properties.
+[96mCSPRNG[0m
+  Future outputs should remain computationally unpredictable under the
+  relevant assumptions.
+[96mTRNG[0m
+  Physical phenomena have been recruited into randomness generation.
+[96mEntropy[0m
+  Quantified uncertainty, not merely visual disorder.
+[96mDRBG[0m
+  Deterministic generation with cryptographic security objectives.
+[96mSeed[0m
+  The generator's initial confidential administrative condition.
+[96mReseeding[0m
+  Additional entropy has entered the institution.
+[96mgetrandom()[0m
+  Linux has been asked to supply cryptographically suitable randomness.
+[96mstd::random_device[0m
+  The C++ implementation has been asked about its randomness facilities.
+  Results depend on the implementation.
+
+[1;93mCompetitive programming versus cryptography[0m
+
+[96m  cpp[0m
+  mt19937_64 rng(
+      chrono::steady_clock::now()
+          .time_since_epoch().count());
+
+For randomized treap priorities, this may be entirely reasonable.
+
+For generating cryptographic private keys, it is not an appropriate
+construction.
+
+The clock is not a cryptographic entropy source.
+
+Mersenne Twister is not a CSPRNG.
+
+The programmer has reused their competitive programming template.
+
+The cryptography department has objected.
+
+[1;93mThe distinction[0m
+
+Statistical randomness asks whether outputs exhibit suitable statistical
+properties.
+
+Cryptographic unpredictability asks whether an adversary can feasibly
+predict information about outputs under the relevant model.
+
+A sequence may appear random.
+
+Its future values may still be predictable to someone with sufficient
+knowledge of its state.
+
+Looking random is not a security proof.
+
+[1;93mXVII. Nonces, IVs, and Salts: Three Different Administrative Identifiers[0m
+
+[96mValue[0m
+  Purpose
+[96mNonce[0m
+  A value satisfying the uniqueness or other requirements of its
+  construction.
+[96mIV[0m
+  An initialization value whose required properties depend on the encryption
+  mode.
+[96mSalt[0m
+  A value that distinguishes password-hashing or related derivation
+  instances.
+[96mPepper[0m
+  An additional secret used in certain password-storage designs.
+[96mCounter[0m
+  A numerical sequence used to distinguish successive operations.
+[96mChallenge[0m
+  A protocol value used to establish freshness or other verification
+  properties.
+[96mContext[0m
+  Information that distinguishes applications, sessions, or purposes.
+
+These values are not automatically interchangeable.
+
+A nonce does not universally need to be secret.
+
+A nonce does not universally need to be random.
+
+An IV's requirements depend on the construction.
+
+A password salt is normally stored alongside the resulting hash.
+
+A pepper is intended to remain secret.
+
+The programmer has declared all five variables as random_string.
+
+The type system has failed to express their semantic differences.
+
+[1;93mNonce management[0m
+
+Some schemes require uniqueness under a particular key.
+
+Some have additional unpredictability requirements.
+
+Some tolerate certain misuse conditions better than others.
+
+The correct approach depends on the scheme.
+
+The word "nonce" does not constitute an implementation specification.
+
+[1;93mXVIII. Key Derivation: One Secret, Several Departments[0m
+
+A key derivation function produces suitable key material from input secrets
+and relevant context.
+
+Different cryptographic applications frequently require distinct keys.
+
+[96mFunction[0m
+  Description
+[96mHKDF[0m
+  Extract uncertainty into suitable key material, then expand it into
+  specialized descendants.
+[96mPBKDF2[0m
+  Password processing has acquired configurable computational repetition.
+[96mbcrypt[0m
+  Password guessing has been subjected to an expensive key schedule.
+[96mscrypt[0m
+  Password guessing has acquired memory responsibilities.
+[96mArgon2[0m
+  Password guessing has been placed under memory, time, and parallelism
+  constraints.
+[96mSP 800-108 KDF[0m
+  Key derivation has acquired extensive standards paperwork.
+
+[1;93mHKDF[0m
+
+HKDF has two conceptual stages.
+
+Extract: Process the input keying material and salt into a pseudorandom key.
+
+Expand: Derive output key material using context information and the desired
+output length.
+
+The same input secret can produce separate keys for separate purposes
+through appropriate context labels.
+
+For example:
+
+  - Client-to-server encryption.
+  - Server-to-client encryption.
+  - Session authentication.
+  - Exported application key material.
+
+The original secret has acquired an organizational chart.
+
+[1;93mPasswords are not ordinary keys[0m
+
+Human-generated passwords generally contain much less unpredictability than
+uniformly generated cryptographic keys.
+
+A fast hash function does not make a weak password strong.
+
+Password hashing intentionally increases the cost of testing guesses.
+
+The programmer has selected SHA-256 because it is secure.
+
+SHA-256 is also very fast.
+
+In this particular application, speed is not the desired feature.
+
+[1;93mXIX. Password Storage: Authentication Without Remembering the Password[0m
+
+[96mMethod[0m
+  Description
+[96mPlaintext[0m
+  The database contains the answer to the authentication question.
+[96mReversible encryption[0m
+  The database contains recoverable answers and requires separate key
+  protection.
+[96mUnsalted fast hash[0m
+  Passwords have fingerprints, but identical passwords remain
+  administratively related.
+[96mSalted fast hash[0m
+  Identical passwords receive different representations, but guessing
+  remains inexpensive.
+[96mPBKDF2[0m
+  Guessing has acquired repeated computational work.
+[96mbcrypt[0m
+  Guessing has acquired a deliberately expensive initialization procedure.
+[96mscrypt[0m
+  Guessing has acquired substantial memory obligations.
+[96mArgon2id[0m
+  Guessing has acquired configurable resource obligations and a hybrid
+  memory-access design.
+
+[1;93mThe salt[0m
+
+A salt distinguishes password-hashing instances.
+
+Two users with the same password should ordinarily receive different stored
+representations.
+
+The salt does not need to be confidential.
+
+Its purpose is not to increase the password's inherent entropy.
+
+Its purpose is to prevent inappropriate sharing of computational work across
+independently salted instances.
+
+[1;93mArgon2's resource parameters[0m
+
+[96mParameter[0m
+  Description
+[96mMemory cost[0m
+  How much working accommodation does one computation require?
+[96mTime cost[0m
+  How much repeated processing is required?
+[96mParallelism[0m
+  How has the work been divided among computational lanes?
+[96mOutput length[0m
+  How much derived material is produced?
+
+Parameter selection must consider the deployment's hardware, authentication
+workload, and applicable guidance.
+
+The authentication server would like to make guessing expensive.
+
+The authentication server would also like to remain operational.
+
+The resource budget has become a negotiation.
+
+[1;93mXX. Cryptographic Protocols: Distrust Across a Network[0m
+
+The protocols installment established that networking involves computers
+attempting to communicate.
+
+Cryptographic protocols involve computers attempting to communicate while
+assuming that the communication infrastructure may be actively hostile.
+
+[96mProtocol[0m
+  Description
+[96mTLS[0m
+  Establish an authenticated, confidential communication channel under the
+  relevant configuration.
+[96mSSH[0m
+  Establish a protected channel and acquire responsibility for remote
+  administration.
+[96mIPsec[0m
+  Network-layer communication has acquired cryptographic policy
+  infrastructure.
+[96mWireGuard[0m
+  A VPN has been constructed around a comparatively focused cryptographic
+  design.
+[96mNoise[0m
+  Secure channel establishment has acquired composable handshake patterns.
+[96mSignal Protocol[0m
+  Messaging has acquired asynchronous key establishment and evolving session
+  keys.
+[96mKerberos[0m
+  Identity has acquired tickets, and tickets have acquired additional
+  tickets.
+[96mPAKE[0m
+  Establish authenticated key material using a shared password without
+  simply transmitting the password.
+[96mOPAQUE[0m
+  Password authentication has acquired an augmented oblivious construction.
+[96mWebAuthn[0m
+  Website authentication has acquired origin-bound public-key credentials.
+
+[1;93mTLS 1.3[0m
+
+TLS 1.3 combines several distinct responsibilities:
+
+  - Negotiation of protocol parameters.
+  - Key establishment.
+  - Authentication where applicable.
+  - Transcript integrity.
+  - Key derivation.
+  - Authenticated record protection.
+
+The protocol is not merely AES applied to HTTP.
+
+It is an organized collection of cryptographic constructions with carefully
+specified interactions.
+
+[1;93mForward secrecy[0m
+
+When a suitable ephemeral key exchange is used and temporary secrets are
+appropriately erased, compromise of a long-term authentication key should
+not automatically reveal previously established session keys.
+
+The past has been granted limited independence from the present.
+
+The filesystem installment has discovered a cryptographic interpretation of
+historical isolation.
+
+[1;93mRatcheting[0m
+
+A ratcheting protocol evolves key material as communication progresses.
+
+Different constructions can provide forward secrecy and, under appropriate
+conditions, recovery from certain compromises.
+
+The session has acquired a cryptographic concept of time.
+
+Previous keys are no longer necessarily available.
+
+Future keys may depend on fresh contributions.
+
+The secret has become a moving administrative target.
+
+[1;93mXXI. Public Key Infrastructure: Trust Has Been Outsourced[0m
+
+Public-key cryptography allows verification using public information.
+
+It does not automatically establish that the public information belongs to
+the intended party.
+
+The public key must acquire an identity.
+
+PKI addresses this through certificates, trust anchors, and validation
+procedures.
+
+[96mComponent[0m
+  Description
+[96mCertificate[0m
+  A signed statement associating a public key with specified information.
+[96mCertificate authority[0m
+  An organization trusted to make certain identity-related statements.
+[96mRoot CA[0m
+  A trust anchor whose authority is established externally.
+[96mIntermediate CA[0m
+  Trust has been delegated to another department.
+[96mCertificate chain[0m
+  Several signed statements have established a path to a trust anchor.
+[96mCSR[0m
+  A public key has applied for administrative recognition.
+[96mSAN[0m
+  The certificate has listed relevant identities.
+[96mExpiration[0m
+  Trust has been granted a scheduled administrative endpoint.
+[96mCRL[0m
+  A list of credentials whose approval has been withdrawn.
+[96mOCSP[0m
+  Ask about the current revocation status of a particular certificate.
+[96mCertificate Transparency[0m
+  Certificate issuance has acquired publicly auditable records.
+[96mACME[0m
+  Certificate issuance and renewal have been subjected to automation.
+
+[1;93mThe root certificate[0m
+
+A root certificate is commonly self-signed.
+
+Its self-signature does not independently establish that the root is
+trustworthy.
+
+Trust comes from its designation as a trust anchor.
+
+The signature establishes a mathematical relationship.
+
+The trust store establishes the administrative relationship.
+
+[1;93mCertificate validation[0m
+
+A valid signature is only one component of certificate validation.
+
+Identity matching, validity periods, chain constraints, key usage, and
+applicable policy also matter.
+
+The certificate is mathematically valid.
+
+It belongs to somebody else.
+
+The browser has declined the introduction.
+
+[1;93mXXII. Encoding: The Information Is Wearing Different Clothes[0m
+
+[96mEncoding[0m
+  Description
+[96mHexadecimal[0m
+  Each byte has acquired two printable characters.
+[96mBase32[0m
+  Binary information has been granted a relatively transcription-friendly
+  alphabet.
+[96mBase64[0m
+  Binary information has acquired approximately 33% additional printable
+  accommodation.
+[96mBase64url[0m
+  Base64 has negotiated compatibility with URLs.
+[96mBase58[0m
+  Several visually ambiguous characters have been dismissed.
+[96mASCII armor[0m
+  Binary cryptographic material has acquired a textual uniform.
+[96mPEM[0m
+  Base64 has acquired ceremonial header and footer lines.
+[96mDER[0m
+  ASN.1 has selected a canonical binary encoding arrangement.
+[96mBER[0m
+  ASN.1 has retained additional representational flexibility.
+[96mJWK[0m
+  Cryptographic keys have acquired JSON paperwork.
+[96mCBOR[0m
+  Structured information has acquired compact binary accommodation.
+
+[1;93mBase64[0m
+
+[96m  text[0m
+  SGVsbG8=
+
+decodes to:
+
+[96m  text[0m
+  Hello
+
+There is no secret key.
+
+There is no cryptographic security assumption.
+
+There is no meaningful computational barrier.
+
+The message has changed clothes.
+
+It has not entered witness protection.
+
+[1;93mJWT[0m
+
+A JSON Web Token is a token format.
+
+A signed JWT commonly contains encoded headers and claims that remain
+readable.
+
+A token can also use encryption through an appropriate construction.
+
+The presence of three dot-separated strings does not establish
+confidentiality.
+
+The programmer has placed confidential information into a signed token.
+
+The signature is functioning exactly as designed.
+
+The programmer misunderstood what was purchased.
+
+[1;93mXXIII. Side Channels: The Implementation Has Been Gossiping[0m
+
+A cryptographic algorithm is often analyzed through its mathematical inputs
+and outputs.
+
+A physical implementation has additional observable behavior.
+
+Execution time.
+
+Memory access patterns.
+
+Power consumption.
+
+Electromagnetic emissions.
+
+The mathematical model has acquired a physical body of evidence.
+
+[96mChannel[0m
+  Description
+[96mTiming[0m
+  Execution duration has disclosed additional information.
+[96mCache[0m
+  Memory-access behavior has acquired observable consequences.
+[96mBranch prediction[0m
+  The processor's expectations have become relevant to confidentiality.
+[96mPower analysis[0m
+  Electrical consumption has acquired statistical significance.
+[96mElectromagnetic analysis[0m
+  Computation has acquired unintended broadcast characteristics.
+[96mFault analysis[0m
+  Abnormal computation has revealed information beyond the intended
+  interface.
+[96mError messages[0m
+  Failure conditions have become excessively informative.
+[96mCompression side channels[0m
+  Output length has disclosed relationships between inputs.
+
+[1;93mConstant-time implementation[0m
+
+Constant-time cryptographic programming aims to prevent relevant execution
+behavior from depending on secret information.
+
+This commonly involves avoiding secret-dependent branches and
+secret-dependent memory accesses.
+
+It does not mean that every operation on every machine literally takes
+identical wall-clock time.
+
+The security property concerns observable dependencies under the applicable
+model.
+
+[1;93mThe compiler problem[0m
+
+The programmer writes code intended to avoid secret-dependent behavior.
+
+The compiler transforms the code.
+
+The processor executes the transformed instructions using complex
+microarchitectural machinery.
+
+The source-level intention does not automatically establish the final
+security property.
+
+The compiler installment has been summoned as a witness.
+
+[1;93mCountermeasures[0m
+
+[96mTechnique[0m
+  Description
+[96mConstant-time arithmetic[0m
+  Secret values should not determine relevant execution behavior.
+[96mBlinding[0m
+  Intermediate computations have acquired randomized protection.
+[96mMasking[0m
+  Sensitive values have been represented through multiple randomized
+  components.
+[96mHardware instructions[0m
+  Specialized processor facilities have assumed cryptographic
+  responsibilities.
+[96mFault detection[0m
+  Computation must demonstrate appropriate internal consistency.
+[96mUniform failure handling[0m
+  Different confidential failure conditions should not disclose unnecessary
+  distinctions.
+
+Side-channel resistance is an implementation property.
+
+A security proof for the abstract primitive does not automatically provide
+it.
+
+[1;93mXXIV. Zero-Knowledge Proofs: I Know Something. No, You May Not See It.[0m
+
+A zero-knowledge proof allows a prover to convince a verifier that a
+statement is true without revealing additional information beyond what the
+relevant security definition permits.
+
+Three central properties are:
+
+[96mProperty[0m
+  Description
+[96mCompleteness[0m
+  An honest prover with a valid witness should convince the honest verifier.
+[96mSoundness[0m
+  A dishonest prover should not feasibly establish a false statement.
+[96mZero knowledge[0m
+  The verifier should not learn additional information beyond the intended
+  statement.
+
+[1;93mThe vocabulary[0m
+
+[96mConcept[0m
+  Description
+[96mStatement[0m
+  The claim under investigation.
+[96mWitness[0m
+  Information establishing the claim.
+[96mProver[0m
+  The individual possessing the relevant evidence.
+[96mVerifier[0m
+  The individual requesting mathematical reassurance.
+[96mCommitment[0m
+  Evidence has been fixed without necessarily being revealed.
+[96mChallenge[0m
+  The verifier has issued a mathematical question.
+[96mResponse[0m
+  The prover has supplied the corresponding evidence.
+[96mSimulator[0m
+  The proof transcript can be reproduced under the relevant zero-knowledge
+  definition without the confidential witness.
+[96mExtractor[0m
+  A theoretical mechanism used in certain proofs of knowledge.
+
+[1;93mMajor proof systems[0m
+
+[96mSystem[0m
+  Description
+[96mSigma protocol[0m
+  Commitment, challenge, response. Distrust in three acts.
+[96mFiat–Shamir[0m
+  The interactive challenge has been replaced through a hash-based
+  transformation under appropriate assumptions.
+[96mzk-SNARK[0m
+  The proof has become succinct and noninteractive under its construction's
+  assumptions.
+[96mzk-STARK[0m
+  Transparent proof infrastructure has acquired scalability ambitions.
+[96mBulletproofs[0m
+  Short proofs without a conventional trusted setup, with particular
+  efficiency tradeoffs.
+[96mGroth16[0m
+  Extremely compact proofs have acquired setup requirements.
+[96mPLONK[0m
+  Arithmetic circuits have acquired flexible constraint-system
+  infrastructure.
+[96mHalo[0m
+  Recursive proof composition has acquired substantial engineering
+  attention.
+[96mFRI[0m
+  Polynomial proximity testing has acquired proof-system responsibilities.
+
+[1;93mArithmetic circuits[0m
+
+A computation can be represented as constraints over field elements.
+
+The prover establishes that the relevant constraints are satisfied.
+
+The verifier checks the resulting proof rather than necessarily repeating
+the entire computation.
+
+The program has become algebra.
+
+The algebra has become a proof.
+
+The proof has become a protocol.
+
+The original program would like to know why its compilation pipeline now
+requires a mathematics PhD.
+
+[1;93mXXV. Commitments and Secret Sharing: Trust Has Been Partitioned[0m
+
+[1;93mCommitment schemes[0m
+
+A commitment scheme allows a party to commit to a value and reveal it later.
+
+Two central properties are:
+
+Hiding: The commitment should not reveal the value prematurely.
+
+Binding: The committing party should not be able to change the committed
+value improperly.
+
+[96mScheme[0m
+  Description
+[96mHash-based commitment[0m
+  A value and suitable randomness have acquired a cryptographic fingerprint.
+[96mPedersen commitment[0m
+  Group arithmetic has negotiated hiding and binding properties.
+[96mPolynomial commitment[0m
+  An entire polynomial has acquired a compact commitment with
+  evaluation-verification capabilities.
+[96mMerkle commitment[0m
+  A collection of values has acquired a hierarchical fingerprint.
+
+[1;93mShamir secret sharing[0m
+
+A secret can be represented as the constant coefficient of a random
+polynomial over a suitable finite field.
+
+Participants receive evaluations of that polynomial at distinct nonzero
+points.
+
+A sufficient number of evaluations allows reconstruction through
+interpolation.
+
+Fewer than the threshold reveal no information about the secret under the
+standard construction's assumptions.
+
+The secret has been placed under collective administrative control.
+
+[1;93mThe terminology[0m
+
+[96mConcept[0m
+  Description
+[96mThreshold[0m
+  The minimum required number of cooperating participants.
+[96mShare[0m
+  A participant's portion of the mathematical arrangement.
+[96mReconstruction[0m
+  Sufficient participants have attended the meeting.
+[96mVerifiable secret sharing[0m
+  Participants would like evidence that the distributed shares are
+  consistent.
+[96mDistributed key generation[0m
+  The secret key has been established without necessarily granting one
+  participant possession of the entire key.
+[96mThreshold signature[0m
+  Signing authority has been distributed among multiple participants.
+
+Nobody has been trusted with everything.
+
+Several people must now coordinate.
+
+Security has acquired a scheduling problem.
+
+[1;93mXXVI. Merkle Trees: Data Structures Have Entered Cryptography[0m
+
+A Merkle tree organizes cryptographic hashes hierarchically.
+
+Leaves represent data or appropriately encoded data hashes.
+
+Internal nodes represent hashes of their children.
+
+The root commits to the organized collection.
+
+[96mComponent[0m
+  Description
+[96mLeaf[0m
+  An individual record has acquired a fingerprint.
+[96mInternal node[0m
+  Two subordinate fingerprints have acquired a joint fingerprint.
+[96mRoot[0m
+  The entire organization has acquired a single commitment.
+[96mInclusion proof[0m
+  Establish that a particular record belongs to the committed arrangement.
+[96mConsistency proof[0m
+  Establish an appropriate relationship between historical committed
+  arrangements.
+[96mSparse Merkle tree[0m
+  The possible address space has become considerably larger than the
+  occupied population.
+[96mMerkle DAG[0m
+  Shared content has been organized through hash-addressed relationships.
+
+For a balanced binary Merkle tree, an ordinary inclusion proof contains
+O(log n) sibling hashes.
+
+The verifier does not need every record.
+
+The verifier needs the record, the relevant authentication path, and an
+appropriately trusted root.
+
+[1;93mDomain separation[0m
+
+A construction may distinguish leaf hashing from internal-node hashing
+through separate prefixes or another unambiguous encoding.
+
+The same hash function has been assigned two responsibilities.
+
+Those responsibilities should not be confused.
+
+The data structures installment has acquired a cryptographic invariant.
+
+[1;93mXXVII. Homomorphic Encryption: Arithmetic Without Authorization[0m
+
+Ordinary encryption protects information from unauthorized interpretation.
+
+Homomorphic encryption permits certain computations over encrypted
+information.
+
+Conceptually:
+
+  \operatorname{Decrypt}(\operatorname{Evaluate}(f,\operatorname{Encrypt}(x)))=f(x)
+
+The evaluator can compute an encrypted result without necessarily learning
+the underlying inputs.
+
+[96mScheme or category[0m
+  Description
+[96mPartially homomorphic encryption[0m
+  One family of operations has received confidential computational
+  authorization.
+[96mSomewhat homomorphic encryption[0m
+  Several operations are permitted within a limited computational budget.
+[96mLeveled homomorphic encryption[0m
+  A predetermined circuit depth has been accommodated.
+[96mFully homomorphic encryption[0m
+  Arbitrary supported circuits can be evaluated through the appropriate
+  construction.
+[96mPaillier[0m
+  Additive homomorphism has acquired public-key encryption responsibilities.
+[96mBFV[0m
+  Exact modular arithmetic has acquired encrypted computational
+  infrastructure.
+[96mBGV[0m
+  Leveled encrypted arithmetic has acquired sophisticated noise management.
+[96mCKKS[0m
+  Approximate numerical computation has acquired encrypted representation.
+[96mTFHE[0m
+  Encrypted Boolean and related computations have acquired specialized
+  bootstrapping machinery.
+
+[1;93mNoise[0m
+
+Many lattice-based homomorphic constructions contain controlled mathematical
+noise.
+
+Operations can increase the noise.
+
+Excessive noise can interfere with correct decryption.
+
+[96mTechnique[0m
+  Description
+[96mRelinearization[0m
+  Multiplication has increased ciphertext complexity. Restore a more
+  manageable representation.
+[96mModulus switching[0m
+  The ciphertext has moved to a different numerical jurisdiction.
+[96mRescaling[0m
+  Approximate arithmetic has acquired scale-management responsibilities.
+[96mBootstrapping[0m
+  The ciphertext has undergone an encrypted refresh procedure.
+[96mMultiplicative depth[0m
+  How many dependent multiplication layers must the construction
+  accommodate?
+
+The programmer would like to add two numbers privately.
+
+The mathematics department has introduced a noise budget.
+
+The hardware department has requested additional memory.
+
+The cloud provider has submitted an invoice.
+
+[1;93mXXVIII. Secure Multiparty Computation: Group Projects with Formal Distrust[0m
+
+Secure multiparty computation allows participants to jointly compute a
+function of their private inputs while limiting what is revealed according
+to the protocol's security model.
+
+[96mConcept[0m
+  Description
+[96mSecret sharing[0m
+  The input has been divided into individually insufficient components.
+[96mGarbled circuit[0m
+  Boolean computation has acquired encrypted evaluation machinery.
+[96mOblivious transfer[0m
+  Information selection has acquired privacy requirements on both sides.
+[96mBeaver triple[0m
+  Multiplication has acquired preprocessed correlated randomness.
+[96mHonest-but-curious adversary[0m
+  Participants follow the protocol while investigating everything they are
+  permitted to observe.
+[96mMalicious adversary[0m
+  Participants may deviate from the protocol.
+[96mHonest majority[0m
+  The security model assumes sufficient participants behave honestly.
+[96mDishonest majority[0m
+  The protocol has accepted a more difficult organizational environment.
+[96mCommunication complexity[0m
+  The network has received substantial computational responsibilities.
+
+The participants would like to calculate a shared statistic.
+
+They do not want to reveal their individual contributions.
+
+The protocol can provide the intended privacy properties.
+
+The participants still need to consider what the final statistic itself
+reveals.
+
+Cryptography can protect the computation.
+
+It cannot make an inherently revealing output uninformative.
+
+[1;93mXXIX. Post-Quantum Cryptography: A Future Computer Has Caused Present Paperwork[0m
+
+A sufficiently capable fault-tolerant quantum computer could threaten widely
+deployed public-key systems based on factoring and discrete logarithms.
+
+Such a computer is not equivalent to the quantum devices currently available
+for ordinary experimentation.
+
+Nevertheless, migration planning is important because cryptographic
+infrastructure changes slowly.
+
+[96mAlgorithm or concept[0m
+  Description
+[96mShor's algorithm[0m
+  Factoring and discrete logarithms have received an unfortunate quantum
+  complexity assessment.
+[96mGrover's algorithm[0m
+  Generic search has acquired a quadratic quantum speedup under the relevant
+  model.
+[96mLattice cryptography[0m
+  High-dimensional geometry has acquired security responsibilities.
+[96mCode-based cryptography[0m
+  Error-correcting codes have acquired confidential organizational
+  properties.
+[96mHash-based signatures[0m
+  Hash functions have accepted public-key signature responsibilities.
+[96mMultivariate cryptography[0m
+  Polynomial systems have been recruited into security assumptions.
+[96mIsogeny-based cryptography[0m
+  Relationships between elliptic curves have acquired cryptographic
+  ambitions and substantial research uncertainty.
+[96mHybrid key establishment[0m
+  Classical and post-quantum mechanisms have been combined during the
+  migration period.
+[96mCrypto agility[0m
+  The infrastructure has acknowledged that algorithms may eventually require
+  replacement.
+
+[1;93mStandardized post-quantum algorithms[0m
+
+[96mStandard[0m
+  Algorithm
+  Description
+[96mFIPS 203[0m
+  ML-KEM
+  Module-lattice-based key encapsulation. Derived from Kyber.
+[96mFIPS 204[0m
+  ML-DSA
+  Module-lattice-based digital signatures. Derived from Dilithium.
+[96mFIPS 205[0m
+  SLH-DSA
+  Stateless hash-based digital signatures. Derived from SPHINCS+.
+
+These constructions solve different cryptographic problems.
+
+ML-KEM establishes shared key material.
+
+ML-DSA and SLH-DSA provide digital signatures.
+
+The acronym department has produced three similarly named standards.
+
+The programmer must still select the correct one.
+
+[1;93mKEMs[0m
+
+A key encapsulation mechanism provides operations conceptually resembling:
+
+KeyGen() → (pk, sk)
+
+Encaps(pk) → (ciphertext, shared_secret)
+
+Decaps(sk, ciphertext) → shared_secret
+
+The shared secret is subsequently used through an appropriate key-derivation
+and encryption arrangement.
+
+The public-key mechanism has not been asked to encrypt the entire 4 GB video
+file.
+
+Symmetric cryptography remains employed.
+
+[1;93mXXX. Lattice Cryptography: Geometry with Too Many Dimensions[0m
+
+A lattice consists of integer linear combinations of basis vectors.
+
+Different bases can describe the same lattice.
+
+Some bases are geometrically convenient.
+
+Others are considerably less convenient.
+
+High-dimensional lattice problems provide the foundations for several modern
+cryptographic constructions.
+
+[96mConcept[0m
+  Description
+[96mLattice basis[0m
+  A set of vectors has established a discrete mathematical territory.
+[96mDeterminant[0m
+  The fundamental region has acquired a volume measurement.
+[96mShortest vector problem[0m
+  Locate a shortest nonzero lattice vector.
+[96mClosest vector problem[0m
+  Find a lattice point closest to a specified target.
+[96mLWE[0m
+  Linear equations have acquired deliberately introduced uncertainty.
+[96mRing-LWE[0m
+  Learning with Errors has acquired polynomial-ring structure.
+[96mModule-LWE[0m
+  The construction has acquired module structure and associated efficiency
+  tradeoffs.
+[96mSIS[0m
+  Find a suitably short integer relation satisfying modular constraints.
+[96mLLL[0m
+  A lattice basis has been subjected to polynomial-time organizational
+  improvement.
+[96mBKZ[0m
+  Basis reduction has acquired block-wise computational ambitions.
+[96mNTT[0m
+  Polynomial multiplication has received fast transform infrastructure.
+
+[1;93mLearning with Errors[0m
+
+A simplified conceptual relation is:
+
+  b=As+e\pmod q
+
+A is public mathematical information.
+
+s is a secret.
+
+e is a suitably distributed error term.
+
+Without the error term, the system resembles ordinary modular linear
+algebra.
+
+With the error term, appropriately parameterized instances give rise to the
+relevant computational hardness assumptions.
+
+The linear algebra department has introduced uncertainty deliberately.
+
+[1;93mNumber-theoretic transform[0m
+
+The NTT is a finite-field relative of the discrete Fourier transform.
+
+It can accelerate polynomial multiplication in suitable algebraic settings.
+
+The competitive programming community already knows this machinery.
+
+The cryptography community has given it security-sensitive implementation
+requirements.
+
+The butterfly operation has acquired a threat model.
+
+[1;93mXXXI. Cryptanalysis: Mathematics Investigates Mathematics[0m
+
+Cryptanalysis studies the security of cryptographic systems.
+
+It examines whether the stated security objectives hold under the relevant
+assumptions and available adversarial capabilities.
+
+[96mTechnique[0m
+  Description
+[96mExhaustive search[0m
+  Investigate the entire relevant possibility space.
+[96mFrequency analysis[0m
+  Statistical structure has survived the transformation.
+[96mDifferential cryptanalysis[0m
+  Study how input differences propagate through a construction.
+[96mLinear cryptanalysis[0m
+  Investigate useful approximate linear relationships.
+[96mIntegral cryptanalysis[0m
+  Collections of related inputs have acquired aggregate statistical
+  significance.
+[96mAlgebraic cryptanalysis[0m
+  The construction has been represented as mathematical constraints.
+[96mMeet-in-the-middle[0m
+  A computational problem has been reorganized around intermediate values.
+[96mTime-memory tradeoff[0m
+  Computational work and storage have negotiated responsibilities.
+[96mGeneric group algorithms[0m
+  Investigate hardness without relying on special group representations.
+[96mIndex calculus[0m
+  Certain algebraic structures permit specialized discrete-logarithm
+  techniques.
+[96mLattice reduction[0m
+  A geometrically inconvenient basis has been reorganized.
+[96mStatistical distinguishers[0m
+  The output has failed to behave sufficiently like the intended
+  idealization.
+
+[1;93mWhat does "broken" mean?[0m
+
+[96mResult[0m
+  Meaning
+[96mTheoretical weakness[0m
+  A security property has been weakened under some model or assumptions.
+[96mReduced-round result[0m
+  A simplified version of the construction has been analyzed.
+[96mBetter-than-generic result[0m
+  The relevant task can be performed more efficiently than the generic
+  baseline.
+[96mPractical break[0m
+  The security objective can be violated with realistically available
+  resources under the stated conditions.
+[96mImplementation vulnerability[0m
+  A particular realization fails despite the underlying construction
+  potentially remaining secure.
+[96mProtocol vulnerability[0m
+  Secure primitives have been combined into an insecure overall arrangement.
+
+These are not equivalent announcements.
+
+A reduced-round result is not automatically a practical break of the full
+standardized algorithm.
+
+An implementation vulnerability is not automatically a mathematical failure
+of the primitive.
+
+The research paper has established a precise result.
+
+The headline has established a considerably broader result.
+
+[1;93mXXXII. Historical Cryptographic Failures: The Mathematics Was Not Always Responsible[0m
+
+[96mIncident or system[0m
+  General lesson
+[96mWEP[0m
+  Secure wireless networking requires sound protocol design, not merely an
+  encryption primitive.
+[96mMD5 collision failures[0m
+  Collision resistance can deteriorate as cryptanalytic techniques improve.
+[96mSHA-1 collision failures[0m
+  Long-deployed hash functions eventually require migration.
+[96mDebian OpenSSL randomness incident[0m
+  Small implementation changes can catastrophically reduce key-generation
+  uncertainty.
+[96mHistorical ECDSA nonce failures[0m
+  Signature generation requires more than a correctly generated private key.
+[96mHeartbleed[0m
+  Memory-safety failures can expose secrets without defeating the underlying
+  cryptography.
+[96mPOODLE[0m
+  Legacy protocol behavior and downgrade compatibility can undermine modern
+  security expectations.
+[96mROCA[0m
+  Structured key-generation methods can introduce unexpected mathematical
+  weaknesses.
+[96mDual_EC_DRBG controversy[0m
+  Parameter provenance and trust assumptions deserve scrutiny.
+[96mSIKE cryptanalysis[0m
+  Promising mathematical assumptions remain subject to further research.
+
+[1;93mThe recurring pattern[0m
+
+The encryption algorithm was strong.
+
+The signature algorithm was standardized.
+
+The key length was sufficient.
+
+The implementation mishandled memory.
+
+Or the random generator was defective.
+
+Or the protocol permitted obsolete behavior.
+
+Or the identity verification was incomplete.
+
+The cryptographic primitive has been acquitted.
+
+The system has not.
+
+[1;93mXXXIII. Cryptographic Libraries: Please Do Not Reinvent the Institution[0m
+
+[96mLibrary[0m
+  Description
+[96mOpenSSL[0m
+  Cryptographic infrastructure with an extensive historical and
+  compatibility surface.
+[96mLibreSSL[0m
+  OpenSSL's historical complexity has been subjected to an alternative
+  development direction.
+[96mBoringSSL[0m
+  A particular deployment ecosystem has selected its own cryptographic
+  infrastructure.
+[96mlibsodium[0m
+  The interface would prefer that you make fewer dangerous architectural
+  decisions.
+[96mBotan[0m
+  C++ has acquired substantial cryptographic facilities.
+[96mCrypto++[0m
+  C++ has acquired an extensive collection of cryptographic primitives and
+  constructions.
+[96mRustCrypto[0m
+  Cryptographic components have acquired Rust implementations and
+  type-system ambitions.
+[96mring[0m
+  A focused cryptographic API with particular implementation and platform
+  choices.
+[96mmbed TLS[0m
+  Embedded systems have acquired cryptographic infrastructure.
+[96mwolfSSL[0m
+  Resource-conscious deployments have acquired another TLS implementation
+  ecosystem.
+[96mliboqs[0m
+  Post-quantum experimentation and integration have acquired common library
+  infrastructure.
+[96mGMP[0m
+  Large integers have acquired efficient arithmetic. Not automatically
+  secure cryptographic behavior.
+
+[1;93mThe low-level API problem[0m
+
+A low-level cryptographic API may require the programmer to select:
+
+  - A primitive.
+  - A mode.
+  - A key size.
+  - A nonce strategy.
+  - An authentication mechanism.
+  - An encoding.
+  - A key derivation procedure.
+  - A verification procedure.
+  - A failure-handling policy.
+
+Each decision may have security consequences.
+
+A high-level API can constrain some of those decisions through a carefully
+designed interface.
+
+The programmer has requested flexibility.
+
+The security engineer has requested fewer opportunities for accidental
+protocol design.
+
+[1;93mBig integers[0m
+
+The C++ standard library does not provide a general arbitrary-precision
+integer type.
+
+Boost.Multiprecision, GMP, and other libraries can provide large-integer
+arithmetic.
+
+Large-integer support does not automatically provide constant-time behavior,
+secure memory handling, or suitable randomness.
+
+The arithmetic library has fulfilled its arithmetic responsibilities.
+
+The programmer has assigned it additional responsibilities without
+consulting its documentation.
+
+[1;93mXXXIV. Key Management: The Secret Has Acquired a Lifecycle[0m
+
+Generating a strong cryptographic key is one operation.
+
+Managing that key securely throughout its lifetime is a considerably larger
+undertaking.
+
+[96mConcept[0m
+  Description
+[96mKey generation[0m
+  Establish the secret using an appropriate process.
+[96mKey storage[0m
+  Give the secret suitable confidential accommodation.
+[96mKey distribution[0m
+  Deliver the secret or public information to the appropriate parties.
+[96mKey rotation[0m
+  Establish a replacement according to the applicable lifecycle policy.
+[96mKey revocation[0m
+  Withdraw authorization associated with a credential.
+[96mKey destruction[0m
+  Remove access to key material where the system permits reliable
+  destruction.
+[96mHSM[0m
+  Cryptographic keys have been placed inside specialized hardware
+  infrastructure.
+[96mTPM[0m
+  Platform security has acquired hardware-backed facilities.
+[96mSecure enclave[0m
+  Sensitive operations have been granted isolated execution infrastructure.
+[96mKMS[0m
+  Key management has become a centralized service.
+[96mEnvelope encryption[0m
+  A data-encryption key has been protected by another key.
+[96mKey wrapping[0m
+  Key material has acquired a dedicated protection construction.
+[96mKey escrow[0m
+  A recovery authority has been granted carefully considered access.
+
+[1;93mEnvelope encryption[0m
+
+Rather than encrypting every large object directly under a long-term master
+key, systems can use separate data-encryption keys.
+
+Those keys are protected under an appropriate key-encryption key.
+
+The architecture supports more manageable key hierarchies and lifecycle
+operations.
+
+The secret has acquired another secret responsible for protecting it.
+
+The organization has established middle management.
+
+[1;93mThe environment variable[0m
+
+The application reads a cryptographic secret from an environment variable.
+
+This may be an appropriate delivery mechanism in some deployment
+arrangements.
+
+It is not inherently a complete key-management system.
+
+Process access, diagnostics, logging, deployment configuration, and secret
+rotation still require consideration.
+
+The variable is named SECRET_KEY.
+
+The operating system has not inferred a special confidentiality policy from
+its name.
+
+[1;93mXXXV. Disk Encryption: The Filesystem Has Become Confidential[0m
+
+[96mTechnology[0m
+  Description
+[96mLUKS[0m
+  Linux storage encryption has acquired standardized container metadata and
+  key-management infrastructure.
+[96mdm-crypt[0m
+  The block-device layer has acquired encryption responsibilities.
+[96mBitLocker[0m
+  Windows storage encryption has acquired platform-integrated management.
+[96mFileVault[0m
+  macOS storage encryption has acquired system-integrated management.
+[96mfscrypt[0m
+  Filesystem-level encryption has acquired directory and file-related policy
+  infrastructure.
+[96mXTS-AES[0m
+  Storage encryption has acquired sector-dependent transformations.
+[96mTPM-backed unlocking[0m
+  Storage access has acquired platform-state-related authorization
+  mechanisms.
+[96mRecovery key[0m
+  The secret has acquired an alternative administrative access procedure.
+
+[1;93mThe unlocked-system distinction[0m
+
+Disk encryption protects stored information against relevant offline access
+scenarios.
+
+Once the system is unlocked, authorized software can access decrypted
+information.
+
+A compromised running system presents a different threat model.
+
+The SSD is encrypted.
+
+The operating system is currently using it.
+
+These statements are entirely compatible.
+
+[1;93mEncryption and backups[0m
+
+An encrypted backup protects confidentiality when appropriately configured.
+
+It also introduces a key-recovery requirement.
+
+The backup exists.
+
+The backup is intact.
+
+The decryption key has been lost.
+
+The backup is now a mathematically protected historical artifact.
+
+[1;93mXXXVI. Cryptocurrency: Distributed Distrust with Financial Consequences[0m
+
+[96mConcept[0m
+  Description
+[96mBlockchain[0m
+  Historical records have acquired hash-linked organizational structure.
+[96mProof of work[0m
+  Consensus participation has acquired computational resource requirements.
+[96mProof of stake[0m
+  Consensus participation has acquired economic commitments.
+[96mWallet[0m
+  Cryptographic key management with a financial user interface.
+[96mSeed phrase[0m
+  Key recovery information has acquired a human-transcribable
+  representation.
+[96mMerkle root[0m
+  A collection of transactions has acquired a compact commitment.
+[96mSmart contract[0m
+  Program execution has acquired distributed verification and persistent
+  consequences.
+[96mMultisignature[0m
+  Authorization requires multiple cryptographic approvals.
+[96mThreshold signature[0m
+  Multiple participants jointly establish signing authority.
+[96mZero-knowledge rollup[0m
+  Transaction processing has acquired succinct validity-verification
+  infrastructure.
+[96mConsensus[0m
+  Participants would like to agree on the relevant state despite distributed
+  uncertainty.
+
+A blockchain does not make every associated claim true.
+
+It can establish that certain information was accepted according to the
+system's rules.
+
+The information supplied to the system may still be inaccurate.
+
+The consensus mechanism has agreed on the data.
+
+The consensus mechanism has not independently investigated the universe.
+
+[1;93mThe wallet[0m
+
+A cryptocurrency wallet primarily manages the credentials and information
+required to interact with the relevant system.
+
+The assets are represented by the system's state.
+
+They are not ordinarily little encrypted coins stored inside the
+application.
+
+The user has installed a wallet.
+
+The terminology has concealed a distributed state-management problem.
+
+[1;93mXXXVII. Cryptographic Engineering: Security Has Acquired Dependencies[0m
+
+[96mFailure mode[0m
+  Description
+[96mWeak randomness[0m
+  The secret was insufficiently unpredictable.
+[96mNonce misuse[0m
+  An administrative identifier did not satisfy its required properties.
+[96mMissing authentication[0m
+  Confidentiality was purchased without integrity.
+[96mIncorrect verification[0m
+  Mathematical evidence was received but not properly evaluated.
+[96mKey reuse across purposes[0m
+  Several departments have been given the same confidential credentials.
+[96mMissing domain separation[0m
+  Different protocol contexts have become mathematically ambiguous.
+[96mSecret-dependent behavior[0m
+  The implementation has disclosed information through unintended
+  observations.
+[96mInteger overflow[0m
+  The mathematical field has been replaced by the machine's arithmetic
+  without authorization.
+[96mInvalid input handling[0m
+  The implementation has accepted an object outside the intended
+  mathematical domain.
+[96mUnsafe serialization[0m
+  Different messages have acquired indistinguishable or inconsistently
+  interpreted representations.
+[96mDowngrade[0m
+  The protocol has negotiated itself into an obsolete security arrangement.
+[96mReplay[0m
+  Historical valid information has been accepted in an inappropriate present
+  context.
+[96mLogging secrets[0m
+  Confidential information has been transferred to the observability
+  department.
+[96mHardcoded keys[0m
+  The secret has been included in the architectural plans.
+[96mMissing key rotation[0m
+  The temporary security arrangement has become permanent infrastructure.
+
+[1;93mTesting cryptographic software[0m
+
+[96mTest[0m
+  Description
+[96mKnown-answer test[0m
+  Verify that the implementation agrees with established reference results.
+[96mRound-trip test[0m
+  Verify that corresponding operations reverse one another where intended.
+[96mDifferential test[0m
+  Compare against an independent implementation.
+[96mNegative test[0m
+  Verify that invalid inputs and invalid authentication evidence are
+  rejected.
+[96mProperty-based test[0m
+  Investigate mathematical and behavioral invariants over many generated
+  inputs.
+[96mFuzzing[0m
+  Investigate the implementation's behavior under varied and unexpected
+  inputs.
+[96mTiming analysis[0m
+  Investigate whether secret-dependent behavior is observable.
+[96mInteroperability test[0m
+  Establish that independently implemented institutions interpret the same
+  paperwork consistently.
+
+A successful round-trip test does not establish cryptographic security.
+
+An encryption function and decryption function can agree perfectly while
+providing no confidentiality whatsoever.
+
+The test suite has established correctness of a particular relationship.
+
+The security proof has not been replaced.
+
+[1;93mXXXVIII. Security Levels: The Numbers Require Context[0m
+
+[96mPrimitive[0m
+  Relevant interpretation
+[96mAES-128[0m
+  Approximately 128-bit classical exhaustive-key-search security in the
+  idealized interpretation.
+[96mAES-256[0m
+  Approximately 256-bit classical exhaustive-key-search security in the
+  idealized interpretation.
+[96mSHA-256[0m
+  Approximately 128-bit generic collision resistance and 256-bit generic
+  preimage resistance.
+[96mRSA-2048[0m
+  Commonly associated with approximately 112-bit classical security
+  estimates.
+[96mRSA-3072[0m
+  Commonly associated with approximately 128-bit classical security
+  estimates.
+[96mP-256[0m
+  Commonly associated with approximately 128-bit classical security
+  estimates.
+[96mP-384[0m
+  Commonly associated with approximately 192-bit classical security
+  estimates.
+[96mP-521[0m
+  Commonly associated with approximately 256-bit classical security
+  estimates.
+
+These are conventional approximate security-strength comparisons, not
+guarantees against every conceivable attack.
+
+A 256-bit elliptic-curve key and a 256-bit RSA modulus do not provide
+comparable security.
+
+The number of bits is not a universal unit of cryptographic strength unless
+its interpretation is specified.
+
+[1;93mThe weakest component[0m
+
+A system uses:
+
+  - AES-256.
+  - A strong cryptographic hash.
+  - A modern authenticated encryption construction.
+  - A password with very little unpredictability.
+
+The system's security cannot be inferred from the largest number in its
+marketing material.
+
+The weakest relevant assumption has requested recognition.
+
+[1;93mXXXIX. The Cryptographic Decision Matrix[0m
+
+[96mRequirement[0m
+  Appropriate category
+[96mProtect application messages[0m
+  Authenticated encryption
+[96mVerify accidental corruption[0m
+  Appropriate checksum
+[96mVerify content against a trusted digest[0m
+  Cryptographic hash
+[96mAuthenticate messages using a shared secret[0m
+  MAC
+[96mProvide publicly verifiable authenticity[0m
+  Digital signature
+[96mEstablish shared session keys[0m
+  Authenticated key exchange or appropriate KEM-based protocol
+[96mStore password verifiers[0m
+  Dedicated password-hashing construction
+[96mDerive separate session keys[0m
+  Appropriate KDF
+[96mEstablish a commitment to data[0m
+  Commitment scheme
+[96mVerify membership in committed data[0m
+  Merkle proof or another suitable authenticated structure
+[96mDistribute authority over a secret[0m
+  Secret sharing or threshold cryptography
+[96mProve a statement without revealing its witness[0m
+  Zero-knowledge proof
+[96mCompute over encrypted inputs[0m
+  Homomorphic encryption
+[96mJointly compute over private inputs[0m
+  Secure multiparty computation
+[96mProtect data at rest[0m
+  Appropriate storage-encryption architecture
+[96mProtect transport[0m
+  Established secure-channel protocol
+[96mPrepare for quantum-related public-key risks[0m
+  Appropriate standardized post-quantum migration strategy
+
+The first question is not:
+
+"Which encryption algorithm should I use?"
+
+The first question is:
+
+"What security property does this system actually require?"
+
+The answer may not involve encryption.
+
+[1;93mXL. The Fundamental Laws of Cryptography[0m
+
+First law: Encoding is not encryption.
+
+Second law: Hashing is not encryption.
+
+Third law: Encryption is not authentication.
+
+Fourth law: Authentication is not authorization.
+
+Fifth law: A valid signature does not establish that the signed statement is
+true.
+
+Sixth law: A public key does not establish its owner's identity without an
+appropriate trust mechanism.
+
+Seventh law: A security parameter must be interpreted in the context of its
+construction.
+
+Eighth law: Statistical randomness is not cryptographic unpredictability.
+
+Ninth law: The clock is not a cryptographic entropy source.
+
+Tenth law: A secret key should not be derived from optimism.
+
+Eleventh law: A nonce is not necessarily secret, but its
+construction-specific requirements are not optional.
+
+Twelfth law: A salt does not make a weak password strong.
+
+Thirteenth law: A fast hash is not necessarily an appropriate password hash.
+
+Fourteenth law: A secure primitive is not automatically a secure scheme.
+
+Fifteenth law: A secure scheme is not automatically a secure protocol.
+
+Sixteenth law: A secure protocol is not automatically a secure
+implementation.
+
+Seventeenth law: A secure implementation is not automatically a secure
+deployment.
+
+Eighteenth law: The security proof applies to its stated assumptions.
+
+Nineteenth law: The threat model is part of the specification.
+
+Twentieth law: The error message is part of the observable interface.
+
+Twenty-first law: The compiler is part of the implementation.
+
+Twenty-second law: The processor is part of the threat model.
+
+Twenty-third law: The random number generator is part of the security
+architecture.
+
+Twenty-fourth law: The key-management system is part of the security
+architecture.
+
+Twenty-fifth law: The human operator is also part of the security
+architecture.
+
+Twenty-sixth law: Mathematical elegance does not imply implementation
+simplicity.
+
+Twenty-seventh law: A larger key does not compensate for an unrelated
+protocol defect.
+
+Twenty-eighth law: Historical popularity does not establish present
+suitability.
+
+Twenty-ninth law: Cryptographic agility is easier to design before an
+emergency migration.
+
+Thirtieth law: A theoretical result must be interpreted under its actual
+model.
+
+Thirty-first law: Constant-time behavior cannot be established merely by
+naming a function constant_time.
+
+Thirty-second law: A variable named secure_random has not thereby become
+secure.
+
+Thirty-third law: A passing test vector establishes agreement with that test
+vector.
+
+Thirty-fourth law: A backup of encrypted data requires a viable recovery
+arrangement.
+
+Thirty-fifth law: Cryptography cannot protect information that the
+application deliberately discloses.
+
+Thirty-sixth law: Cryptography cannot make an inherently revealing
+computation result private.
+
+Thirty-seventh law: The algorithm should remain secure even when its design
+is public, under the relevant assumptions.
+
+Thirty-eighth law: Secrecy of implementation is not a substitute for
+cryptographic security.
+
+Thirty-ninth law: The correct cryptographic library is frequently preferable
+to the correct-looking cryptographic implementation.
+
+Fortieth law: Do not invent your own cryptographic protocol merely because
+the individual mathematical operations appear straightforward.
+
+
+
+Humanity has developed cryptographic systems capable of establishing secrets
+across public communication channels.
+
+We can prove statements without revealing their witnesses.
+
+We can perform computations on encrypted information.
+
+We can distribute confidential authority among mutually suspicious
+participants.
+
+We can authenticate enormous collections of information using compact
+proofs.
+
+We have constructed security assumptions from prime numbers, elliptic
+curves, high-dimensional lattices, error-correcting codes, polynomial
+equations, and the computational behavior of hash functions.
+
+We have developed cryptographic systems designed to withstand computational
+machinery that does not yet exist at the necessary scale.
+
+We have security reductions.
+
+We have formal verification.
+
+We have internationally standardized algorithms.
+
+We have hardware security modules.
+
+We have dedicated cryptographic processor instructions.
+
+We have entire academic conferences devoted to determining whether
+particular mathematical constructions satisfy particular definitions of
+security.
+
+And yet, somewhere, a software engineer is staring at a terminal.
+
+The application uses AES-256.
+
+The keys are generated securely.
+
+The encryption is authenticated.
+
+The key derivation is standardized.
+
+The transport uses TLS 1.3.
+
+The certificates are validated.
+
+The implementation uses a reputable cryptographic library.
+
+The deployment uses a dedicated key-management service.
+
+The security audit has been completed.
+
+The application enters production.
+
+The engineer enables debug logging.
+
+The application prints the plaintext.
+
+Secret. Established.
+
+Identity. Verified.
+
+Trust. Minimized.
+
+Logging. Verbose.
