@@ -2,22 +2,21 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>curl riverxia.sh | bash — a terminal version of my site, a dotfiles installer, and a pastebin - riverxia</title>
-<meta name="description" content="how one cloudflare worker makes riverxia.sh answer curl and wget with a bash tui instead of html, why `wget riverxia.sh; bash riverxia.sh` can never work, the one-line installer behind dots.riverxia.sh, and a tiny pastebin on workers kv. plus the dumb thing i found in my fish config.">
+<meta name="description" content="how the old cloudflare deployment served a bash tui, a one-line dotfiles installer, and a tiny pastebin. includes the current github pages commands. plus the dumb thing i found in my fish config.">
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon.png">
 <link rel="stylesheet" href="/style.css">
 </head><body>
-<div class="top"><div class="logo"><a href="/">riverxia<span>.sh</span></a></div>
-<div class="marq"><span>welcome to riverxia.sh &#9733; CTF player &#9733; competitive programmer &#9733; osu! enjoyer &#9733; rust haver &#9733; thanks for visiting &#9733; welcome to riverxia.sh &#9733; CTF player &#9733; competitive programmer &#9733; osu! enjoyer &#9733; rust haver &#9733; thanks for visiting</span></div></div>
-<div class="frame">
-<aside>
-<div class="box"><h3>~ menu ~</h3><ul class="menu"><li><a class="" href="/">home</a></li><li><a class="on" href="/blog/">blog</a></li><li><a class="" href="/projects/">projects</a></li><li><a class="" href="/uses/">uses</a></li><li><a class="" href="/dots/">dots</a></li><li><a class="" href="/guestbook/">guestbook</a></li></ul></div>
-<div class="box"><h3>elsewhere</h3><div class="btns"><a class="b88" style="background:#000;color:#fff" href="https://github.com/TogiFerretFerret">GitHub</a><a class="b88" style="background:#900;color:#fff" href="https://ctftime.org/user/249194">CTFtime</a><a class="b88" style="background:#e4a;color:#fff" href="https://osu.ppy.sh/users/34415790">osu!</a><a class="b88" style="background:#900;color:#fc9" href="https://archiveofourown.org/users/Riverxia">AO3</a></div></div>
-<div class="box mybtn"><h3>link to me</h3><p><picture><source media="(prefers-reduced-motion: reduce)" srcset="/riverxia.png"><img src="/riverxia.gif" width="88" height="31" alt="riverxia.sh"></picture></p>
-<details><summary class="dim">copy the html</summary><textarea readonly rows="5" onfocus="this.select()">&lt;a href=&quot;https://riverxia.sh/&quot;&gt;&lt;img src=&quot;https://riverxia.sh/riverxia.gif&quot; width=&quot;88&quot; height=&quot;31&quot; alt=&quot;riverxia.sh&quot;&gt;&lt;/a&gt;</textarea></details></div>
-<div class="box"><h3>stats</h3><p class="cnt">you are visitor<br><b id="hits">???????</b></p></div>
-</aside>
+<div class="top"><div class="logo"><a href="/">river<span>xia</span></a></div>
+<div class="marq"><span>welcome to my site &#9733; CTF player &#9733; competitive programmer &#9733; osu! enjoyer &#9733; rust haver &#9733; thanks for visiting &#9733; welcome to my site &#9733; CTF player &#9733; competitive programmer &#9733; osu! enjoyer &#9733; rust haver &#9733; thanks for visiting</span></div></div>
+<div class="frame site-frame">
+<nav class="site-nav" aria-label="Main navigation">
+<div class="box"><h3>~ menu ~</h3><ul class="menu"><li><a href="/">home</a></li><li><a class="on" aria-current="page" href="/blog/">blog</a></li><li><a href="/projects/">projects</a></li><li><a href="/uses/">uses</a></li><li><a href="/dots/">dots</a></li><li><a href="/guestbook/">guestbook</a></li></ul></div>
+</nav>
 <main>
 <p><a href='/blog/'>&lt;&lt; back to blog</a></p><h1>curl riverxia.sh | bash — a terminal version of my site, a dotfiles installer, and a pastebin</h1><p class='dim'>2026-10-21 &middot; 7 min read <a class='tag' href='/blog/?tag=webdev'>webdev</a> <a class='tag' href='/blog/?tag=cloudflare'>cloudflare</a> <a class='tag' href='/blog/?tag=bash'>bash</a> <a class='tag' href='/blog/?tag=dotfiles'>dotfiles</a> <a class='tag' href='/blog/?tag=writeup'>writeup</a></p><article class='box'><h1>curl riverxia.sh | bash</h1>
+<blockquote>
+<p>The site now lives on GitHub Pages. The Cloudflare examples below describe the original deployment. Use the commands at the end for the current terminal site and dotfiles installer. The paste service was retired.</p>
+</blockquote>
 <p>i have too many subdomains and i regret nothing. </p>
 <p>this started as a joke: what if you could run my website? not open it, <em>run</em> it. <code>curl riverxia.sh | bash</code> and you get a tui version of the site in your terminal. then it got out of hand, and now there's a dotfiles installer and a pastebin too. this is how all of it works.</p>
 <h2>the trick</h2>
@@ -40,7 +39,7 @@
 <h2>the part where i was wrong</h2>
 <p>my original plan was <code>wget riverxia.sh; bash riverxia.sh</code>. cute, symmetrical, and <strong>impossible</strong>.</p>
 <p>wget names the downloaded file after the url you typed. the url is <code>riverxia.sh/</code>, there's no filename in it, so you get <code>index.html</code>. always. i tried the clever fix: redirect wget to <code>/riverxia.sh</code> so the <em>final</em> url ends in the right name. wget2 (the new one, what i have) still saves <code>index.html</code>, because it keeps the original name unless you pass <code>--trust-server-names</code>. same for <code>--content-disposition</code>. both off by default.</p>
-<p>so what works is:</p>
+<p>on the old deployment, this is what worked:</p>
 <div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code>curl<span style="color: #666"> </span>-s<span style="color: #666"> </span>riverxia.sh<span style="color: #666"> </span><span style="color: #D0D0D0">|</span><span style="color: #666"> </span>bash<span style="color: #666">                   </span><span style="color: #ABABAB; font-style: italic"># the normal way</span>
 wget<span style="color: #666"> </span>riverxia.sh<span style="color: #D0D0D0">;</span><span style="color: #666"> </span>bash<span style="color: #666"> </span>index.html<span style="color: #666">            </span><span style="color: #ABABAB; font-style: italic"># yes, really</span>
 wget<span style="color: #666"> </span>riverxia.sh/riverxia.sh<span style="color: #D0D0D0">;</span><span style="color: #666"> </span>bash<span style="color: #666"> </span>riverxia.sh
@@ -53,7 +52,7 @@ wget<span style="color: #666"> </span>riverxia.sh/riverxia.sh<span style="color:
 <ul>
 <li><strong>stdin is the script.</strong> when you pipe into bash, stdin is the pipe, so <code>read</code> would eat the rest of the script. every keypress read has to come from <code>/dev/tty</code> explicitly.</li>
 <li><strong>no tty, no tui.</strong> if stdout isn't a terminal or there's no <code>/dev/tty</code>, it falls back to dumping everything as plain text (<code>--plain</code> forces it).</li>
-<li><strong>posts are fetched lazily.</strong> the script embeds the post <em>list</em> but not the post bodies. pressing enter runs <code>curl blog.riverxia.sh/&lt;slug&gt;.md | less -R</code>, so i copy each post's markdown next to its html at build time.</li>
+<li><strong>posts are fetched lazily.</strong> the script embeds the post <em>list</em> but not the post bodies. pressing enter now fetches a preformatted <code>&lt;slug&gt;.txt</code> file from the blog and opens it in the pager.</li>
 <li><strong>old-bash manners.</strong> no associative arrays and no <code>mapfile</code>, so it mostly behaves on macos's ancient bash 3.2. (i haven't tested it there, and the arrow keys probably want bash 4 for <code>read -t 0.05</code>. <code>h</code>/<code>j</code>/<code>k</code>/<code>l</code> will work regardless.)</li>
 <li><strong>testing a tui without tmux.</strong> i don't have tmux installed, so i drove it with a python <code>pty</code>, sent it keypresses, and read the screen back. it works!</li>
 </ul>
@@ -77,10 +76,10 @@ wget<span style="color: #666"> </span>riverxia.sh/riverxia.sh<span style="color:
 <li>my fish config repo tracks <code>fish_variables</code>, the file fish uses to store <em>universal</em> variables, and i had exported some api keys with <code>set -Ux</code>. that file is just plain text inside a git repo, and i have a function that runs <code>git add .</code>, commits, and pushes. it was one command away from publishing my cloudflare key. </li>
 </ol>
 <p>(it never actually got committed, i checked the history.) the fix is to keep secrets in a file <em>outside</em> the repo, source it from <code>config.fish</code>, erase the universal variables, and put <code>fish_variables*</code> in <code>.gitignore</code> and untrack it. if you've ever typed <code>set -Ux SOMETHING_KEY ...</code>, go look at your own.</p>
-<h2>paste.riverxia.sh</h2>
+<h2>the old pastebin</h2>
 <p>a pastebin, because every project needs one and workers kv is <em>right there</em>.</p>
-<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #2FBCCD">echo</span><span style="color: #666"> </span>hello<span style="color: #666"> </span><span style="color: #D0D0D0">|</span><span style="color: #666"> </span>curl<span style="color: #666"> </span>--data-binary<span style="color: #666"> </span>@-<span style="color: #666"> </span>paste.riverxia.sh
-curl<span style="color: #666"> </span>-T<span style="color: #666"> </span>notes.txt<span style="color: #666"> </span><span style="color: #ED9D13">"paste.riverxia.sh?ttl=1d"</span>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #2FBCCD">echo</span><span style="color: #666"> </span>hello<span style="color: #666"> </span><span style="color: #D0D0D0">|</span><span style="color: #666"> </span>curl<span style="color: #666"> </span>--data-binary<span style="color: #666"> </span>@-<span style="color: #666"> </span><span style="color: #ED9D13">"</span><span style="color: #40FFFF">$PASTE_URL</span><span style="color: #ED9D13">"</span>
+curl<span style="color: #666"> </span>-T<span style="color: #666"> </span>notes.txt<span style="color: #666"> </span><span style="color: #ED9D13">"</span><span style="color: #40FFFF">$PASTE_URL</span><span style="color: #ED9D13">?ttl=1d"</span>
 </code></pre></div>
 
 <p>you get a url back. an 8-character random id maps to the text in kv. it's tiny on purpose:</p>
@@ -98,13 +97,18 @@ curl<span style="color: #666"> </span>-T<span style="color: #666"> </span>notes.
 <p>it also fixed a bug i didn't know i had: my 404 page existed but wasn't being served, because static assets need <code>not_found_handling: "404-page"</code> set explicitly. now it's a real 404 with a tiny ascii cat on it.</p>
 <h2>so</h2>
 <ul>
-<li>try it: <code>curl -s riverxia.sh | bash</code></li>
-<li>steal my dots (carefully): <code>curl -s dots.riverxia.sh | bash -s -- --dry-run</code></li>
-<li>paste something: <code>echo hi | curl --data-binary @- paste.riverxia.sh</code></li>
+<li>try it: <code>curl -fsSL https://togiferretferret.github.io/riverxia.sh | bash</code></li>
+<li>steal my dots (carefully): <code>curl -fsSL https://togiferretferret.github.io/dots/dots.sh | bash -s -- --dry-run</code></li>
 </ul>
-<p>and <a href="https://riverxia.sh/riverxia.sh">read the scripts</a> before you pipe them into your shell. you should do that for everyone, including me.</p></article><section class='box' id='comments' data-post='curl-riverxia-sh-bash'><noscript>comments need javascript.</noscript></section>
+<p>and <a href="https://togiferretferret.github.io/riverxia.sh">read the scripts</a> before you pipe them into your shell. you should do that for everyone, including me.</p></article><section class='box' id='comments' data-post='curl-riverxia-sh-bash'><noscript>comments need javascript.</noscript></section>
 <footer><hr>this page is best viewed in anything, at any resolution.<br>hand-made, no trackers. js only for the visitor counter and blog comments. &copy; 2026 riverxia &middot; <a href="https://github.com/TogiFerretFerret/Profile-Website">source</a></footer>
 </main>
+<aside class="site-extras" aria-label="Elsewhere and site extras">
+<div class="box"><h3>elsewhere</h3><div class="btns"><a class="b88" style="background:#000;color:#fff" href="https://github.com/TogiFerretFerret">GitHub</a><a class="b88" style="background:#900;color:#fff" href="https://ctftime.org/user/249194">CTFtime</a><a class="b88" style="background:#e4a;color:#fff" href="https://osu.ppy.sh/users/34415790">osu!</a><a class="b88" style="background:#900;color:#fc9" href="https://archiveofourown.org/users/Riverxia">AO3</a></div></div>
+<div class="box mybtn"><h3>link to me</h3><p><picture><source media="(prefers-reduced-motion: reduce)" srcset="/riverxia.png"><img src="/riverxia.gif" width="88" height="31" alt="riverxia site button"></picture></p>
+<details><summary class="dim">copy the html</summary><textarea readonly rows="5" onfocus="this.select()">&lt;a href=&quot;https://togiferretferret.github.io/&quot;&gt;&lt;img src=&quot;https://togiferretferret.github.io/riverxia.gif&quot; width=&quot;88&quot; height=&quot;31&quot; alt=&quot;riverxia&quot;&gt;&lt;/a&gt;</textarea></details></div>
+<div class="box"><h3>stats</h3><p class="cnt">you are visitor<br><b id="hits">???????</b></p></div>
+</aside>
 </div>
 <script>(function(){var P="riverxia-dev-portfolio",K="AIzaSyC1dC4f5h8_WeOQnvrblH3VJ8pdeU4Iey4",
 D="projects/"+P+"/databases/(default)/documents",U="https://firestore.googleapis.com/v1/",el=document.getElementById("hits");

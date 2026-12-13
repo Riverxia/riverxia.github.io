@@ -3,6 +3,10 @@
 
 [1;93mcurl riverxia.sh | bash[0m
 
+  The site now lives on GitHub Pages. The Cloudflare examples below describe
+  the original deployment. Use the commands at the end for the current
+  terminal site and dotfiles installer. The paste service was retired.
+
 i have too many subdomains and i regret nothing.
 
 this started as a joke: what if you could run my website? not open it, *run*
@@ -50,7 +54,7 @@ in the right name. wget2 (the new one, what i have) still saves index.html,
 because it keeps the original name unless you pass --trust-server-names.
 same for --content-disposition. both off by default.
 
-so what works is:
+on the old deployment, this is what worked:
 
 [96m  sh[0m
   curl -s riverxia.sh | bash                   # the normal way
@@ -77,8 +81,8 @@ some things that were annoying:
   - no tty, no tui. if stdout isn't a terminal or there's no /dev/tty, it
   falls back to dumping everything as plain text (--plain forces it).
   - posts are fetched lazily. the script embeds the post *list* but not the
-  post bodies. pressing enter runs curl blog.riverxia.sh/<slug>.md | less
-  -R, so i copy each post's markdown next to its html at build time.
+  post bodies. pressing enter now fetches a preformatted <slug>.txt file
+  from the blog and opens it in the pager.
   - old-bash manners. no associative arrays and no mapfile, so it mostly
   behaves on macos's ancient bash 3.2. (i haven't tested it there, and the
   arrow keys probably want bash 4 for read -t 0.05. h/j/k/l will work
@@ -140,13 +144,13 @@ secrets in a file *outside* the repo, source it from config.fish, erase the
 universal variables, and put fish_variables* in .gitignore and untrack it.
 if you've ever typed set -Ux SOMETHING_KEY ..., go look at your own.
 
-[1;93mpaste.riverxia.sh[0m
+[1;93mthe old pastebin[0m
 
 a pastebin, because every project needs one and workers kv is *right there*.
 
 [96m  sh[0m
-  echo hello | curl --data-binary @- paste.riverxia.sh
-  curl -T notes.txt "paste.riverxia.sh?ttl=1d"
+  echo hello | curl --data-binary @- "$PASTE_URL"
+  curl -T notes.txt "$PASTE_URL?ttl=1d"
 
 you get a url back. an 8-character random id maps to the text in kv. it's
 tiny on purpose:
@@ -187,10 +191,9 @@ explicitly. now it's a real 404 with a tiny ascii cat on it.
 
 [1;93mso[0m
 
-  - try it: curl -s riverxia.sh | bash
-  - steal my dots (carefully): curl -s dots.riverxia.sh | bash -s --
-  --dry-run
-  - paste something: echo hi | curl --data-binary @- paste.riverxia.sh
+  - try it: curl -fsSL https://togiferretferret.github.io/riverxia.sh | bash
+  - steal my dots (carefully): curl -fsSL
+  https://togiferretferret.github.io/dots/dots.sh | bash -s -- --dry-run
 
 and read the scripts before you pipe them into your shell. you should do
 that for everyone, including me.
