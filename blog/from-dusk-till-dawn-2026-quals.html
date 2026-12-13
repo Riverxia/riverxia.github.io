@@ -3,18 +3,6 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>from dusk till dawn 2026 quals - riverxia</title>
 <meta name="description" content="16 solves, 6 writeups. we went hard on this one. italian CTF with rome finals for top 5.">
-<script>(() => {
-  const choice = new URLSearchParams(location.search).get("view");
-  let tv = choice === "tv";
-  try {
-    if (choice === "tv" || choice === "standard") {
-      localStorage.setItem("riverxia-view", choice);
-    } else {
-      tv = localStorage.getItem("riverxia-view") === "tv";
-    }
-  } catch {}
-  if (tv) document.documentElement.dataset.view = "tv";
-})();</script>
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon.png">
 <link rel="stylesheet" href="/style.css">
 </head><body>
@@ -111,7 +99,7 @@
 <h2>final thoughts</h2>
 <p>16/22 is solid for a 24hr CTF. the ones we couldn't crack: Shaka (informix JDBC with no outbound networking — absolutely demonic), Innuendo (halo2 ZK proof forgery — we wrote a phd thesis worth of analysis and still couldn't find the exploit), and the remaining binary challenges (no x86 on our aarch64 daily driver, skill issue).</p>
 <p>shoutout to fibonhack for a genuinely good CTF. challenges were creative and well-balanced. see you in the next one o7</p></article><section class='box' id='comments' data-post='10'><noscript>comments need javascript.</noscript></section>
-<footer><hr>this page is best viewed in anything, at any resolution.<br>hand-made, no trackers. &copy; 2026 riverxia &middot; <a href="https://github.com/TogiFerretFerret/Profile-Website">source</a> &middot; <a class="tv-on" href="?view=tv">TV view</a><a class="tv-off" href="?view=standard">Standard view</a></footer>
+<footer><hr>this page is best viewed in anything, at any resolution.<br>hand-made, no trackers. &copy; 2026 riverxia &middot; <a href="https://github.com/TogiFerretFerret/Profile-Website">source</a></footer>
 </main>
 <aside class="site-extras" aria-label="Elsewhere and site extras">
 <div class="box"><h3>elsewhere</h3><div class="btns"><a class="b88" style="background:#000;color:#fff" href="https://github.com/TogiFerretFerret">GitHub</a><a class="b88" style="background:#900;color:#fff" href="https://ctftime.org/user/249194">CTFtime</a><a class="b88" style="background:#e4a;color:#fff" href="https://osu.ppy.sh/users/34415790">osu!</a><a class="b88" style="background:#900;color:#fc9" href="https://archiveofourown.org/users/Riverxia">AO3</a></div></div>

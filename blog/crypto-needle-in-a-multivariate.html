@@ -3,18 +3,6 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>crypto: needle in a multivariate (sekai ctf) - riverxia</title>
 <meta name="description" content="A multivariate-quadratic signature with no norm check. The 200 published signatures leak the hidden basis — BKZ it back, read off the secret p·I/q·I blocks, and forge with four squares.">
-<script>(() => {
-  const choice = new URLSearchParams(location.search).get("view");
-  let tv = choice === "tv";
-  try {
-    if (choice === "tv" || choice === "standard") {
-      localStorage.setItem("riverxia-view", choice);
-    } else {
-      tv = localStorage.getItem("riverxia-view") === "tv";
-    }
-  } catch {}
-  if (tv) document.documentElement.dataset.view = "tv";
-})();</script>
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon.png">
 <link rel="stylesheet" href="/style.css">
 <link rel="stylesheet" href="katex/katex.min.css">
@@ -157,7 +145,7 @@ Signature:<span style="color: #666"> </span>SEKAI<span style="color: #D0D0D0">{<
 <h2>flag</h2>
 <div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code>SEKAI{y0U_f0uND_th3_n33dL3!!!_https://youtu.be/Sloi-L5FHBY}
 </code></pre></div></article><section class='box' id='comments' data-post='12'><noscript>comments need javascript.</noscript></section>
-<footer><hr>this page is best viewed in anything, at any resolution.<br>hand-made, no trackers. &copy; 2026 riverxia &middot; <a href="https://github.com/TogiFerretFerret/Profile-Website">source</a> &middot; <a class="tv-on" href="?view=tv">TV view</a><a class="tv-off" href="?view=standard">Standard view</a></footer>
+<footer><hr>this page is best viewed in anything, at any resolution.<br>hand-made, no trackers. &copy; 2026 riverxia &middot; <a href="https://github.com/TogiFerretFerret/Profile-Website">source</a></footer>
 </main>
 <aside class="site-extras" aria-label="Elsewhere and site extras">
 <div class="box"><h3>elsewhere</h3><div class="btns"><a class="b88" style="background:#000;color:#fff" href="https://github.com/TogiFerretFerret">GitHub</a><a class="b88" style="background:#900;color:#fff" href="https://ctftime.org/user/249194">CTFtime</a><a class="b88" style="background:#e4a;color:#fff" href="https://osu.ppy.sh/users/34415790">osu!</a><a class="b88" style="background:#900;color:#fc9" href="https://archiveofourown.org/users/Riverxia">AO3</a></div></div>

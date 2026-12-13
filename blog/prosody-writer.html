@@ -3,18 +3,6 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>prosody writer — a poetry editor that scans your verse as you type - riverxia</title>
 <meta name="description" content="a realtime poetry editor that shows stress, meter, rhyme, sound devices and form while you write. the parser is an incremental dynamic program that picks the best scansion without ever enumerating the exponential pile of pronunciations. i wrote it by hand because i ran out of codex usage.">
-<script>(() => {
-  const choice = new URLSearchParams(location.search).get("view");
-  let tv = choice === "tv";
-  try {
-    if (choice === "tv" || choice === "standard") {
-      localStorage.setItem("riverxia-view", choice);
-    } else {
-      tv = localStorage.getItem("riverxia-view") === "tv";
-    }
-  } catch {}
-  if (tv) document.documentElement.dataset.view = "tv";
-})();</script>
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon.png">
 <link rel="stylesheet" href="/style.css">
 </head><body>
@@ -166,7 +154,7 @@ git<span style="color: #666"> </span>clone<span style="color: #666"> </span>http
 
 <p>then open <code>localhost:8000</code> and write something. there's also a codespaces setup if you'd rather not install anything.</p>
 <p>it started because i looked at a working poetry tool and thought "i could make this 2^64 times more complicated", and it ended up as the most fun algorithm i've written this month.</p></article><section class='box' id='comments' data-post='prosody-writer'><noscript>comments need javascript.</noscript></section>
-<footer><hr>this page is best viewed in anything, at any resolution.<br>hand-made, no trackers. &copy; 2026 riverxia &middot; <a href="https://github.com/TogiFerretFerret/Profile-Website">source</a> &middot; <a class="tv-on" href="?view=tv">TV view</a><a class="tv-off" href="?view=standard">Standard view</a></footer>
+<footer><hr>this page is best viewed in anything, at any resolution.<br>hand-made, no trackers. &copy; 2026 riverxia &middot; <a href="https://github.com/TogiFerretFerret/Profile-Website">source</a></footer>
 </main>
 <aside class="site-extras" aria-label="Elsewhere and site extras">
 <div class="box"><h3>elsewhere</h3><div class="btns"><a class="b88" style="background:#000;color:#fff" href="https://github.com/TogiFerretFerret">GitHub</a><a class="b88" style="background:#900;color:#fff" href="https://ctftime.org/user/249194">CTFtime</a><a class="b88" style="background:#e4a;color:#fff" href="https://osu.ppy.sh/users/34415790">osu!</a><a class="b88" style="background:#900;color:#fc9" href="https://archiveofourown.org/users/Riverxia">AO3</a></div></div>

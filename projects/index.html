@@ -3,18 +3,6 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>projects - riverxia</title>
 <meta name="description" content="projects - riverxia">
-<script>(() => {
-  const choice = new URLSearchParams(location.search).get("view");
-  let tv = choice === "tv";
-  try {
-    if (choice === "tv" || choice === "standard") {
-      localStorage.setItem("riverxia-view", choice);
-    } else {
-      tv = localStorage.getItem("riverxia-view") === "tv";
-    }
-  } catch {}
-  if (tv) document.documentElement.dataset.view = "tv";
-})();</script>
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon.png">
 <link rel="stylesheet" href="/style.css">
 </head><body>
@@ -27,7 +15,7 @@
 </nav>
 <main id="main-content" tabindex="-1">
 <h1>projects</h1><section class="selected-work"><h2>selected projects</h2><div class="selected-grid"><section class="box selected-project"><h3>Prosody Writer</h3><p>A poetry editor that scans stress and meter as you type. Its incremental parser reuses work across edits.</p><p class="dim">Python, FastAPI, Prosodic, JavaScript</p><p><a href="https://github.com/TogiFerretFerret/prosody-writer">[repo]</a> <a href="/blog/prosody-writer.html">[writeup]</a></p><a href="/blog/assets/prosody-writer.webp"><img src="/blog/assets/prosody-writer.webp" width="1000" height="617" alt="Prosody Writer showing two lines of verse alongside stress and meter analysis" loading="lazy" decoding="async"></a><figure class="project-flow"><figcaption>Architecture</figcaption><ol><li>Browser editor</li><li>FastAPI</li><li>Prosodic pronunciations</li><li>Incremental dynamic program</li></ol></figure></section><section class="box selected-project"><h3>cctf.rs</h3><p>A headless CTF platform in Rust with live scoring and isolated challenge instances for each team.</p><p class="dim">Rust, Kubernetes</p><p><a href="https://github.com/TogiFerretFerret/cctf.rs">[repo]</a> <a href="/blog/cctf-rs.html">[writeup]</a></p><figure class="project-flow"><figcaption>Architecture</figcaption><ol><li>Web UI or CLI</li><li>Rust API · JSON + SSE</li><li>Scoring and instance services</li><li>PostgreSQL · Kubernetes</li></ol></figure></section><section class="box selected-project"><h3>Hyprland dots</h3><p>A custom Hyprland desktop for Apple silicon with a Quickshell dashboard and wallpaper-driven colors.</p><p class="dim">Lua, QML, Python, GLSL</p><p><a href="/dots/">[gallery + installer]</a> <a href="https://github.com/TogiFerretFerret/dotfiles">[repo]</a></p><a href="/dots/shots/terminal-wide.webp"><img src="/dots/shots/terminal-wide.webp" width="1600" height="1000" alt="Hyprland desktop with the terminal and NERV-style Fastfetch dashboard" loading="lazy" decoding="async"></a><figure class="project-flow"><figcaption>Architecture</figcaption><ol><li>Wallpaper</li><li>CIELAB color extraction</li><li>Shared theme</li><li>Hyprland and Quickshell</li></ol></figure></section></div></section><h2>other projects</h2><div class='cols'><section class='box'><h2>Personal Website</h2><p class='dim'>2026</p><p>this site. static pages, a curl-able terminal version, and a one-line dotfiles installer.</p><p class='dim'>stack: Python, HTML, CSS</p><p><a href="/blog/website-is-a-makefile.html">[writeup]</a></p></section><section class='box'><h2>AI Vision Assistant</h2><p class='dim'>2025, wip</p><p>real-time visual analysis assistant.</p><p class='dim'>stack: Python, TensorFlow, OpenCV</p></section><section class='box'><h2>Neovim Dots</h2><p class='dim'>2025-2026, wip</p><p>custom neovim config for speed and competitive programming.</p><p class='dim'>stack: Lua, Vimscript</p><p><a href="https://github.com/TogiFerretFerret/nvim-dots">[repo]</a> <a href="/blog/nvim-is-the-goat.html">[writeup]</a></p></section><section class='box'><h2>Aluminum (HCHS Alt)</h2><p class='dim'>2025-2026, wip</p><p>reverse engineered Blackbaud client. closed source.</p><p class='dim'>stack: Python, Flask, Node.js</p></section><section class='box'><h2>CP Trainer</h2><p class='dim'>2024</p><p>practice algorithm problems with automated testing.</p><p class='dim'>stack: Next.js, Node.js, PostgreSQL</p></section><section class='box'><h2>osu! Analyzer</h2><p class='dim'>2024, deprecated</p><p>gameplay data analysis.</p><p class='dim'>stack: Python, Flask, TensorFlow</p></section></div>
-<footer><hr>this page is best viewed in anything, at any resolution.<br>hand-made, no trackers. &copy; 2026 riverxia &middot; <a href="https://github.com/TogiFerretFerret/Profile-Website">source</a> &middot; <a class="tv-on" href="?view=tv">TV view</a><a class="tv-off" href="?view=standard">Standard view</a></footer>
+<footer><hr>this page is best viewed in anything, at any resolution.<br>hand-made, no trackers. &copy; 2026 riverxia &middot; <a href="https://github.com/TogiFerretFerret/Profile-Website">source</a></footer>
 </main>
 <aside class="site-extras" aria-label="Elsewhere and site extras">
 <div class="box"><h3>elsewhere</h3><div class="btns"><a class="b88" style="background:#000;color:#fff" href="https://github.com/TogiFerretFerret">GitHub</a><a class="b88" style="background:#900;color:#fff" href="https://ctftime.org/user/249194">CTFtime</a><a class="b88" style="background:#e4a;color:#fff" href="https://osu.ppy.sh/users/34415790">osu!</a><a class="b88" style="background:#900;color:#fc9" href="https://archiveofourown.org/users/Riverxia">AO3</a></div></div>

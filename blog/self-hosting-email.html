@@ -3,18 +3,6 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>i self-host my email now (and every wrong turn i took) - riverxia</title>
 <meta name="description" content="postfix, dovecot, rspamd, opendkim and roundcube on a cheap vps so i can have a real address on my own domain. the dns you actually need, and every dumb thing that broke on the way.">
-<script>(() => {
-  const choice = new URLSearchParams(location.search).get("view");
-  let tv = choice === "tv";
-  try {
-    if (choice === "tv" || choice === "standard") {
-      localStorage.setItem("riverxia-view", choice);
-    } else {
-      tv = localStorage.getItem("riverxia-view") === "tv";
-    }
-  } catch {}
-  if (tv) document.documentElement.dataset.view = "tv";
-})();</script>
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon.png">
 <link rel="stylesheet" href="/style.css">
 </head><body>
@@ -137,7 +125,7 @@ _submissions._tcp.example.com. SRV  0 1 465 mail.example.com.
 <p><strong>the dns got fixed for me.</strong> onboarding the domain in cloudflare added a bounce subdomain with its own spf record, and a dkim key for my domain. with relaxed dmarc alignment that's how mail coming from a completely different ip can still pass dmarc, even though my root spf record only lists my own server. (i haven't gone through the headers to see which signature gmail credited, so i'm not making claims about that.)</p>
 <p>the result: a test message to gmail came back <code>250 2.0.0 Ok</code> from the relay and <strong>did not go to spam</strong>. no ptr, no helo gymnastics, and the thing that was blocking my own mail is now cloudflare's problem.</p>
 <p>so it's not <em>purely</em> self-hosted anymore, and i'm fine with that. the mailbox, the spam filtering, the webmail and every message i receive are still mine. only the last hop out is rented, from the cloudflare smtp relay. the helo fix above still matters for anything that sends directly, so i left it in.</p></article><section class='box' id='comments' data-post='16'><noscript>comments need javascript.</noscript></section>
-<footer><hr>this page is best viewed in anything, at any resolution.<br>hand-made, no trackers. &copy; 2026 riverxia &middot; <a href="https://github.com/TogiFerretFerret/Profile-Website">source</a> &middot; <a class="tv-on" href="?view=tv">TV view</a><a class="tv-off" href="?view=standard">Standard view</a></footer>
+<footer><hr>this page is best viewed in anything, at any resolution.<br>hand-made, no trackers. &copy; 2026 riverxia &middot; <a href="https://github.com/TogiFerretFerret/Profile-Website">source</a></footer>
 </main>
 <aside class="site-extras" aria-label="Elsewhere and site extras">
 <div class="box"><h3>elsewhere</h3><div class="btns"><a class="b88" style="background:#000;color:#fff" href="https://github.com/TogiFerretFerret">GitHub</a><a class="b88" style="background:#900;color:#fff" href="https://ctftime.org/user/249194">CTFtime</a><a class="b88" style="background:#e4a;color:#fff" href="https://osu.ppy.sh/users/34415790">osu!</a><a class="b88" style="background:#900;color:#fc9" href="https://archiveofourown.org/users/Riverxia">AO3</a></div></div>
