@@ -236,28 +236,28 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
 </tbody>
 </table>
 <h3>Merge sort</h3>
-<pre class="codehilite"><code class="language-cpp">void msort(vector&lt;int&gt;&amp; a, int l, int r) {
-    if (r-l &lt;= 1) return;
-    int m = (l+r)/2;
-    msort(a,l,m);
-    msort(a,m,r);
-    inplace_merge(a.begin()+l,
-                  a.begin()+m,
-                  a.begin()+r);
-}
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #6EBF26; font-weight: bold">void</span><span style="color: #666"> </span><span style="color: #71ADFF">msort</span><span style="color: #D0D0D0">(vector&lt;</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #D0D0D0">&gt;&amp;</span><span style="color: #666"> </span><span style="color: #D0D0D0">a,</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">l,</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">r)</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">if</span><span style="color: #666"> </span><span style="color: #D0D0D0">(r-l</span><span style="color: #666"> </span><span style="color: #D0D0D0">&lt;=</span><span style="color: #666"> </span><span style="color: #51B2FD">1</span><span style="color: #D0D0D0">)</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">return</span><span style="color: #D0D0D0">;</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">m</span><span style="color: #666"> </span><span style="color: #D0D0D0">=</span><span style="color: #666"> </span><span style="color: #D0D0D0">(l+r)/</span><span style="color: #51B2FD">2</span><span style="color: #D0D0D0">;</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">msort(a,l,m);</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">msort(a,m,r);</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">inplace_merge(a.begin()+l,</span>
+<span style="color: #666">                  </span><span style="color: #D0D0D0">a.begin()+m,</span>
+<span style="color: #666">                  </span><span style="color: #D0D0D0">a.begin()+r);</span>
+<span style="color: #D0D0D0">}</span>
+</code></pre></div>
 
 <p>The recursive decomposition is elegant.</p>
 <p>The standard library has been assigned the inconvenient part.</p>
 <h3>Counting sort</h3>
-<pre class="codehilite"><code class="language-cpp">void csort(vector&lt;int&gt;&amp; a, int K) {
-    vector&lt;int&gt; cnt(K+1);
-    for (int x : a) ++cnt[x];
-    int p = 0;
-    for (int x=0; x&lt;=K; ++x)
-        while (cnt[x]--) a[p++] = x;
-}
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #6EBF26; font-weight: bold">void</span><span style="color: #666"> </span><span style="color: #71ADFF">csort</span><span style="color: #D0D0D0">(vector&lt;</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #D0D0D0">&gt;&amp;</span><span style="color: #666"> </span><span style="color: #D0D0D0">a,</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">K)</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">vector&lt;</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #D0D0D0">&gt;</span><span style="color: #666"> </span><span style="color: #D0D0D0">cnt(K+</span><span style="color: #51B2FD">1</span><span style="color: #D0D0D0">);</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">for</span><span style="color: #666"> </span><span style="color: #D0D0D0">(</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">x</span><span style="color: #666"> </span><span style="color: #D0D0D0">:</span><span style="color: #666"> </span><span style="color: #D0D0D0">a)</span><span style="color: #666"> </span><span style="color: #D0D0D0">++cnt[x];</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">p</span><span style="color: #666"> </span><span style="color: #D0D0D0">=</span><span style="color: #666"> </span><span style="color: #51B2FD">0</span><span style="color: #D0D0D0">;</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">for</span><span style="color: #666"> </span><span style="color: #D0D0D0">(</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">x=</span><span style="color: #51B2FD">0</span><span style="color: #D0D0D0">;</span><span style="color: #666"> </span><span style="color: #D0D0D0">x&lt;=K;</span><span style="color: #666"> </span><span style="color: #D0D0D0">++x)</span>
+<span style="color: #666">        </span><span style="color: #6EBF26; font-weight: bold">while</span><span style="color: #666"> </span><span style="color: #D0D0D0">(cnt[x]--)</span><span style="color: #666"> </span><span style="color: #D0D0D0">a[p++]</span><span style="color: #666"> </span><span style="color: #D0D0D0">=</span><span style="color: #666"> </span><span style="color: #D0D0D0">x;</span>
+<span style="color: #D0D0D0">}</span>
+</code></pre></div>
 
 <p>Assumes every value belongs to <code>[0,K]</code>.</p>
 <p>Complexity: O(n+K).</p>
@@ -310,16 +310,16 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
 </tbody>
 </table>
 <h3>First true</h3>
-<pre class="codehilite"><code class="language-cpp">template&lt;class F&gt;
-ll first_true(ll l, ll r, F ok) {
-    while (l &lt; r) {
-        ll m = l + (r-l)/2;
-        if (ok(m)) r = m;
-        else l = m+1;
-    }
-    return l;
-}
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #6EBF26; font-weight: bold">template</span><span style="color: #D0D0D0">&lt;</span><span style="color: #6EBF26; font-weight: bold">class</span><span style="color: #666"> </span><span style="color: #71ADFF; text-decoration: underline">F</span><span style="color: #D0D0D0">&gt;</span>
+<span style="color: #D0D0D0">ll</span><span style="color: #666"> </span><span style="color: #D0D0D0">first_true(ll</span><span style="color: #666"> </span><span style="color: #D0D0D0">l,</span><span style="color: #666"> </span><span style="color: #D0D0D0">ll</span><span style="color: #666"> </span><span style="color: #D0D0D0">r,</span><span style="color: #666"> </span><span style="color: #D0D0D0">F</span><span style="color: #666"> </span><span style="color: #D0D0D0">ok)</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">while</span><span style="color: #666"> </span><span style="color: #D0D0D0">(l</span><span style="color: #666"> </span><span style="color: #D0D0D0">&lt;</span><span style="color: #666"> </span><span style="color: #D0D0D0">r)</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">        </span><span style="color: #D0D0D0">ll</span><span style="color: #666"> </span><span style="color: #D0D0D0">m</span><span style="color: #666"> </span><span style="color: #D0D0D0">=</span><span style="color: #666"> </span><span style="color: #D0D0D0">l</span><span style="color: #666"> </span><span style="color: #D0D0D0">+</span><span style="color: #666"> </span><span style="color: #D0D0D0">(r-l)/</span><span style="color: #51B2FD">2</span><span style="color: #D0D0D0">;</span>
+<span style="color: #666">        </span><span style="color: #6EBF26; font-weight: bold">if</span><span style="color: #666"> </span><span style="color: #D0D0D0">(ok(m))</span><span style="color: #666"> </span><span style="color: #D0D0D0">r</span><span style="color: #666"> </span><span style="color: #D0D0D0">=</span><span style="color: #666"> </span><span style="color: #D0D0D0">m;</span>
+<span style="color: #666">        </span><span style="color: #6EBF26; font-weight: bold">else</span><span style="color: #666"> </span><span style="color: #D0D0D0">l</span><span style="color: #666"> </span><span style="color: #D0D0D0">=</span><span style="color: #666"> </span><span style="color: #D0D0D0">m+</span><span style="color: #51B2FD">1</span><span style="color: #D0D0D0">;</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">}</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">return</span><span style="color: #666"> </span><span style="color: #D0D0D0">l;</span>
+<span style="color: #D0D0D0">}</span>
+</code></pre></div>
 
 <p>Assumes a false-to-true monotone predicate, a true upper endpoint, and representable interval arithmetic.</p>
 <p>The implementation is approximately six lines.</p>
@@ -364,36 +364,36 @@ ll first_true(ll l, ll r, F ok) {
 </tbody>
 </table>
 <h3>Longest subarray with sum at most K</h3>
-<pre class="codehilite"><code class="language-cpp">int longest(vector&lt;int&gt;&amp; a, ll K) {
-    int ans=0, l=0;
-    ll sum=0;
-    for (int r=0; r&lt;(int)a.size(); ++r) {
-        sum += a[r];
-        while (l&lt;=r &amp;&amp; sum&gt;K)
-            sum -= a[l++];
-        ans=max(ans,r-l+1);
-    }
-    return ans;
-}
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #71ADFF">longest</span><span style="color: #D0D0D0">(vector&lt;</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #D0D0D0">&gt;&amp;</span><span style="color: #666"> </span><span style="color: #D0D0D0">a,</span><span style="color: #666"> </span><span style="color: #D0D0D0">ll</span><span style="color: #666"> </span><span style="color: #D0D0D0">K)</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">ans=</span><span style="color: #51B2FD">0</span><span style="color: #D0D0D0">,</span><span style="color: #666"> </span><span style="color: #D0D0D0">l=</span><span style="color: #51B2FD">0</span><span style="color: #D0D0D0">;</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">ll</span><span style="color: #666"> </span><span style="color: #D0D0D0">sum=</span><span style="color: #51B2FD">0</span><span style="color: #D0D0D0">;</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">for</span><span style="color: #666"> </span><span style="color: #D0D0D0">(</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">r=</span><span style="color: #51B2FD">0</span><span style="color: #D0D0D0">;</span><span style="color: #666"> </span><span style="color: #D0D0D0">r&lt;(</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #D0D0D0">)a.size();</span><span style="color: #666"> </span><span style="color: #D0D0D0">++r)</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">        </span><span style="color: #D0D0D0">sum</span><span style="color: #666"> </span><span style="color: #D0D0D0">+=</span><span style="color: #666"> </span><span style="color: #D0D0D0">a[r];</span>
+<span style="color: #666">        </span><span style="color: #6EBF26; font-weight: bold">while</span><span style="color: #666"> </span><span style="color: #D0D0D0">(l&lt;=r</span><span style="color: #666"> </span><span style="color: #D0D0D0">&amp;&amp;</span><span style="color: #666"> </span><span style="color: #D0D0D0">sum&gt;K)</span>
+<span style="color: #666">            </span><span style="color: #D0D0D0">sum</span><span style="color: #666"> </span><span style="color: #D0D0D0">-=</span><span style="color: #666"> </span><span style="color: #D0D0D0">a[l++];</span>
+<span style="color: #666">        </span><span style="color: #D0D0D0">ans=max(ans,r-l+</span><span style="color: #51B2FD">1</span><span style="color: #D0D0D0">);</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">}</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">return</span><span style="color: #666"> </span><span style="color: #D0D0D0">ans;</span>
+<span style="color: #D0D0D0">}</span>
+</code></pre></div>
 
 <p>Requires nonnegative array elements and K ≥ 0.</p>
 <p>The monotonicity is the algorithm.</p>
 <p>The pointers are merely its employees.</p>
 <h3>Next strictly greater element</h3>
-<pre class="codehilite"><code class="language-cpp">vector&lt;int&gt; nxt(vector&lt;int&gt;&amp; a) {
-    int n=a.size();
-    vector&lt;int&gt; ans(n,-1), st;
-    for (int i=0; i&lt;n; ++i) {
-        while (!st.empty() &amp;&amp; a[st.back()]&lt;a[i]) {
-            ans[st.back()]=i;
-            st.pop_back();
-        }
-        st.push_back(i);
-    }
-    return ans;
-}
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #D0D0D0">vector&lt;</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #D0D0D0">&gt;</span><span style="color: #666"> </span><span style="color: #D0D0D0">nxt(vector&lt;</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #D0D0D0">&gt;&amp;</span><span style="color: #666"> </span><span style="color: #D0D0D0">a)</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">n=a.size();</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">vector&lt;</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #D0D0D0">&gt;</span><span style="color: #666"> </span><span style="color: #D0D0D0">ans(n,</span><span style="color: #51B2FD">-1</span><span style="color: #D0D0D0">),</span><span style="color: #666"> </span><span style="color: #D0D0D0">st;</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">for</span><span style="color: #666"> </span><span style="color: #D0D0D0">(</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">i=</span><span style="color: #51B2FD">0</span><span style="color: #D0D0D0">;</span><span style="color: #666"> </span><span style="color: #D0D0D0">i&lt;n;</span><span style="color: #666"> </span><span style="color: #D0D0D0">++i)</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">        </span><span style="color: #6EBF26; font-weight: bold">while</span><span style="color: #666"> </span><span style="color: #D0D0D0">(!st.empty()</span><span style="color: #666"> </span><span style="color: #D0D0D0">&amp;&amp;</span><span style="color: #666"> </span><span style="color: #D0D0D0">a[st.back()]&lt;a[i])</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">            </span><span style="color: #D0D0D0">ans[st.back()]=i;</span>
+<span style="color: #666">            </span><span style="color: #D0D0D0">st.pop_back();</span>
+<span style="color: #666">        </span><span style="color: #D0D0D0">}</span>
+<span style="color: #666">        </span><span style="color: #D0D0D0">st.push_back(i);</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">}</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">return</span><span style="color: #666"> </span><span style="color: #D0D0D0">ans;</span>
+<span style="color: #D0D0D0">}</span>
+</code></pre></div>
 
 <p>Every index enters the stack once.</p>
 <p>Every index leaves at most once.</p>
@@ -438,37 +438,37 @@ ll first_true(ll l, ll r, F ok) {
 </tbody>
 </table>
 <h3>Prefix sums</h3>
-<pre class="codehilite"><code class="language-cpp">vector&lt;ll&gt; p(n+1);
-for (int i=0; i&lt;n; ++i)
-    p[i+1]=p[i]+a[i];
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #D0D0D0">vector&lt;ll&gt;</span><span style="color: #666"> </span><span style="color: #D0D0D0">p(n+</span><span style="color: #51B2FD">1</span><span style="color: #D0D0D0">);</span>
+<span style="color: #6EBF26; font-weight: bold">for</span><span style="color: #666"> </span><span style="color: #D0D0D0">(</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">i=</span><span style="color: #51B2FD">0</span><span style="color: #D0D0D0">;</span><span style="color: #666"> </span><span style="color: #D0D0D0">i&lt;n;</span><span style="color: #666"> </span><span style="color: #D0D0D0">++i)</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">p[i+</span><span style="color: #51B2FD">1</span><span style="color: #D0D0D0">]=p[i]+a[i];</span>
 
-auto sum = [&amp;](int l,int r) {
-    return p[r]-p[l];
-};
-</code></pre>
+<span style="color: #6EBF26; font-weight: bold">auto</span><span style="color: #666"> </span><span style="color: #D0D0D0">sum</span><span style="color: #666"> </span><span style="color: #D0D0D0">=</span><span style="color: #666"> </span><span style="color: #D0D0D0">[&amp;](</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">l,</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">r)</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">return</span><span style="color: #666"> </span><span style="color: #D0D0D0">p[r]-p[l];</span>
+<span style="color: #D0D0D0">};</span>
+</code></pre></div>
 
 <p>The interval is half-open.</p>
 <p>This is a deliberate architectural decision intended to reduce future suffering.</p>
 <h3>Range additions</h3>
-<pre class="codehilite"><code class="language-cpp">vector&lt;ll&gt; d(n+1);
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #D0D0D0">vector&lt;ll&gt;</span><span style="color: #666"> </span><span style="color: #D0D0D0">d(n+</span><span style="color: #51B2FD">1</span><span style="color: #D0D0D0">);</span>
 
-auto add = [&amp;](int l,int r,ll x) {
-    d[l]+=x;
-    d[r]-=x;
-};
+<span style="color: #6EBF26; font-weight: bold">auto</span><span style="color: #666"> </span><span style="color: #D0D0D0">add</span><span style="color: #666"> </span><span style="color: #D0D0D0">=</span><span style="color: #666"> </span><span style="color: #D0D0D0">[&amp;](</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">l,</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">r,ll</span><span style="color: #666"> </span><span style="color: #D0D0D0">x)</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">d[l]+=x;</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">d[r]-=x;</span>
+<span style="color: #D0D0D0">};</span>
 
-for (int i=1; i&lt;n; ++i)
-    d[i]+=d[i-1];
-</code></pre>
+<span style="color: #6EBF26; font-weight: bold">for</span><span style="color: #666"> </span><span style="color: #D0D0D0">(</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">i=</span><span style="color: #51B2FD">1</span><span style="color: #D0D0D0">;</span><span style="color: #666"> </span><span style="color: #D0D0D0">i&lt;n;</span><span style="color: #666"> </span><span style="color: #D0D0D0">++i)</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">d[i]+=d[i</span><span style="color: #51B2FD">-1</span><span style="color: #D0D0D0">];</span>
+</code></pre></div>
 
 <p>Range updates on <code>[l,r)</code> are constant time before reconstruction.</p>
 <p>The array has deferred its administrative obligations.</p>
 <h3>SOS DP</h3>
-<pre class="codehilite"><code class="language-cpp">for (int b=0; b&lt;k; ++b)
-    for (int m=0; m&lt;(1&lt;&lt;k); ++m)
-        if (m&amp;(1&lt;&lt;b))
-            f[m]+=f[m^(1&lt;&lt;b)];
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #6EBF26; font-weight: bold">for</span><span style="color: #666"> </span><span style="color: #D0D0D0">(</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">b=</span><span style="color: #51B2FD">0</span><span style="color: #D0D0D0">;</span><span style="color: #666"> </span><span style="color: #D0D0D0">b&lt;k;</span><span style="color: #666"> </span><span style="color: #D0D0D0">++b)</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">for</span><span style="color: #666"> </span><span style="color: #D0D0D0">(</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">m=</span><span style="color: #51B2FD">0</span><span style="color: #D0D0D0">;</span><span style="color: #666"> </span><span style="color: #D0D0D0">m&lt;(</span><span style="color: #51B2FD">1</span><span style="color: #D0D0D0">&lt;&lt;k);</span><span style="color: #666"> </span><span style="color: #D0D0D0">++m)</span>
+<span style="color: #666">        </span><span style="color: #6EBF26; font-weight: bold">if</span><span style="color: #666"> </span><span style="color: #D0D0D0">(m&amp;(</span><span style="color: #51B2FD">1</span><span style="color: #D0D0D0">&lt;&lt;b))</span>
+<span style="color: #666">            </span><span style="color: #D0D0D0">f[m]+=f[m^(</span><span style="color: #51B2FD">1</span><span style="color: #D0D0D0">&lt;&lt;b)];</span>
+</code></pre></div>
 
 <p>Afterward, <code>f[m]</code> contains the sum of the original values over all submasks of <code>m</code>.</p>
 <p>Complexity: O(k·2ᵏ).</p>
@@ -521,16 +521,16 @@ for (int i=1; i&lt;n; ++i)
 </tbody>
 </table>
 <h3>Interval scheduling</h3>
-<pre class="codehilite"><code class="language-cpp">sort(seg.begin(),seg.end(),[](auto a,auto b) {
-    return a.second&lt;b.second;
-});
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #D0D0D0">sort(seg.begin(),seg.end(),[](</span><span style="color: #6EBF26; font-weight: bold">auto</span><span style="color: #666"> </span><span style="color: #D0D0D0">a,</span><span style="color: #6EBF26; font-weight: bold">auto</span><span style="color: #666"> </span><span style="color: #D0D0D0">b)</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">return</span><span style="color: #666"> </span><span style="color: #D0D0D0">a.second&lt;b.second;</span>
+<span style="color: #D0D0D0">});</span>
 
-ll last=LLONG_MIN;
-int ans=0;
-for (auto [l,r] : seg)
-    if (l&gt;=last)
-        ++ans,last=r;
-</code></pre>
+<span style="color: #D0D0D0">ll</span><span style="color: #666"> </span><span style="color: #D0D0D0">last=LLONG_MIN;</span>
+<span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">ans=</span><span style="color: #51B2FD">0</span><span style="color: #D0D0D0">;</span>
+<span style="color: #6EBF26; font-weight: bold">for</span><span style="color: #666"> </span><span style="color: #D0D0D0">(</span><span style="color: #6EBF26; font-weight: bold">auto</span><span style="color: #666"> </span><span style="color: #D0D0D0">[l,r]</span><span style="color: #666"> </span><span style="color: #D0D0D0">:</span><span style="color: #666"> </span><span style="color: #D0D0D0">seg)</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">if</span><span style="color: #666"> </span><span style="color: #D0D0D0">(l&gt;=last)</span>
+<span style="color: #666">        </span><span style="color: #D0D0D0">++ans,last=r;</span>
+</code></pre></div>
 
 <p>Select the maximum number of compatible half-open intervals.</p>
 <p>The earliest finishing interval has the least objectionable effect on the future.</p>
@@ -581,35 +581,35 @@ for (auto [l,r] : seg)
 </tbody>
 </table>
 <h3>BFS</h3>
-<pre class="codehilite"><code class="language-cpp">vector&lt;int&gt; d(n,-1);
-queue&lt;int&gt; q;
-d[s]=0;
-q.push(s);
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #D0D0D0">vector&lt;</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #D0D0D0">&gt;</span><span style="color: #666"> </span><span style="color: #D0D0D0">d(n,</span><span style="color: #51B2FD">-1</span><span style="color: #D0D0D0">);</span>
+<span style="color: #D0D0D0">queue&lt;</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #D0D0D0">&gt;</span><span style="color: #666"> </span><span style="color: #D0D0D0">q;</span>
+<span style="color: #D0D0D0">d[s]=</span><span style="color: #51B2FD">0</span><span style="color: #D0D0D0">;</span>
+<span style="color: #D0D0D0">q.push(s);</span>
 
-while (!q.empty()) {
-    int u=q.front(); q.pop();
-    for (int v:g[u])
-        if (d[v]==-1)
-            d[v]=d[u]+1,q.push(v);
-}
-</code></pre>
+<span style="color: #6EBF26; font-weight: bold">while</span><span style="color: #666"> </span><span style="color: #D0D0D0">(!q.empty())</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">u=q.front();</span><span style="color: #666"> </span><span style="color: #D0D0D0">q.pop();</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">for</span><span style="color: #666"> </span><span style="color: #D0D0D0">(</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">v:g[u])</span>
+<span style="color: #666">        </span><span style="color: #6EBF26; font-weight: bold">if</span><span style="color: #666"> </span><span style="color: #D0D0D0">(d[v]==</span><span style="color: #51B2FD">-1</span><span style="color: #D0D0D0">)</span>
+<span style="color: #666">            </span><span style="color: #D0D0D0">d[v]=d[u]+</span><span style="color: #51B2FD">1</span><span style="color: #D0D0D0">,q.push(v);</span>
+<span style="color: #D0D0D0">}</span>
+</code></pre></div>
 
 <p>Shortest paths in an unweighted graph.</p>
 <p>The queue has become a distance-based administrative institution.</p>
 <h3>Kahn's algorithm</h3>
-<pre class="codehilite"><code class="language-cpp">queue&lt;int&gt; q;
-vector&lt;int&gt; order;
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #D0D0D0">queue&lt;</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #D0D0D0">&gt;</span><span style="color: #666"> </span><span style="color: #D0D0D0">q;</span>
+<span style="color: #D0D0D0">vector&lt;</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #D0D0D0">&gt;</span><span style="color: #666"> </span><span style="color: #D0D0D0">order;</span>
 
-for (int i=0; i&lt;n; ++i)
-    if (!indeg[i]) q.push(i);
+<span style="color: #6EBF26; font-weight: bold">for</span><span style="color: #666"> </span><span style="color: #D0D0D0">(</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">i=</span><span style="color: #51B2FD">0</span><span style="color: #D0D0D0">;</span><span style="color: #666"> </span><span style="color: #D0D0D0">i&lt;n;</span><span style="color: #666"> </span><span style="color: #D0D0D0">++i)</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">if</span><span style="color: #666"> </span><span style="color: #D0D0D0">(!indeg[i])</span><span style="color: #666"> </span><span style="color: #D0D0D0">q.push(i);</span>
 
-while (!q.empty()) {
-    int u=q.front(); q.pop();
-    order.push_back(u);
-    for (int v:g[u])
-        if (--indeg[v]==0) q.push(v);
-}
-</code></pre>
+<span style="color: #6EBF26; font-weight: bold">while</span><span style="color: #666"> </span><span style="color: #D0D0D0">(!q.empty())</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">u=q.front();</span><span style="color: #666"> </span><span style="color: #D0D0D0">q.pop();</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">order.push_back(u);</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">for</span><span style="color: #666"> </span><span style="color: #D0D0D0">(</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">v:g[u])</span>
+<span style="color: #666">        </span><span style="color: #6EBF26; font-weight: bold">if</span><span style="color: #666"> </span><span style="color: #D0D0D0">(--indeg[v]==</span><span style="color: #51B2FD">0</span><span style="color: #D0D0D0">)</span><span style="color: #666"> </span><span style="color: #D0D0D0">q.push(v);</span>
+<span style="color: #D0D0D0">}</span>
+</code></pre></div>
 
 <p>If fewer than n vertices are processed, the graph contains a cycle.</p>
 <p>Bazel would like to know who declared these dependencies.</p>
@@ -665,53 +665,53 @@ while (!q.empty()) {
 </tbody>
 </table>
 <h3>Dijkstra</h3>
-<pre class="codehilite"><code class="language-cpp">vector&lt;ll&gt; d(n,LLONG_MAX);
-priority_queue&lt;pair&lt;ll,int&gt;,
-    vector&lt;pair&lt;ll,int&gt;&gt;,
-    greater&lt;pair&lt;ll,int&gt;&gt;&gt; pq;
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #D0D0D0">vector&lt;ll&gt;</span><span style="color: #666"> </span><span style="color: #D0D0D0">d(n,LLONG_MAX);</span>
+<span style="color: #D0D0D0">priority_queue&lt;pair&lt;ll,</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #D0D0D0">&gt;,</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">vector&lt;pair&lt;ll,</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #D0D0D0">&gt;&gt;,</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">greater&lt;pair&lt;ll,</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #D0D0D0">&gt;&gt;&gt;</span><span style="color: #666"> </span><span style="color: #D0D0D0">pq;</span>
 
-d[s]=0;
-pq.emplace(0,s);
+<span style="color: #D0D0D0">d[s]=</span><span style="color: #51B2FD">0</span><span style="color: #D0D0D0">;</span>
+<span style="color: #D0D0D0">pq.emplace(</span><span style="color: #51B2FD">0</span><span style="color: #D0D0D0">,s);</span>
 
-while (!pq.empty()) {
-    auto [du,u]=pq.top(); pq.pop();
-    if (du!=d[u]) continue;
-    for (auto [v,w]:g[u])
-        if (du+w&lt;d[v])
-            pq.emplace(d[v]=du+w,v);
-}
-</code></pre>
+<span style="color: #6EBF26; font-weight: bold">while</span><span style="color: #666"> </span><span style="color: #D0D0D0">(!pq.empty())</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">auto</span><span style="color: #666"> </span><span style="color: #D0D0D0">[du,u]=pq.top();</span><span style="color: #666"> </span><span style="color: #D0D0D0">pq.pop();</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">if</span><span style="color: #666"> </span><span style="color: #D0D0D0">(du!=d[u])</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">continue</span><span style="color: #D0D0D0">;</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">for</span><span style="color: #666"> </span><span style="color: #D0D0D0">(</span><span style="color: #6EBF26; font-weight: bold">auto</span><span style="color: #666"> </span><span style="color: #D0D0D0">[v,w]:g[u])</span>
+<span style="color: #666">        </span><span style="color: #6EBF26; font-weight: bold">if</span><span style="color: #666"> </span><span style="color: #D0D0D0">(du+w&lt;d[v])</span>
+<span style="color: #666">            </span><span style="color: #D0D0D0">pq.emplace(d[v]=du+w,v);</span>
+<span style="color: #D0D0D0">}</span>
+</code></pre></div>
 
 <p>Requires nonnegative edge weights and representable distance arithmetic.</p>
 <p>The priority queue contains outdated information.</p>
 <p>We have decided that removing it proactively is unnecessary.</p>
 <h3>0-1 BFS</h3>
-<pre class="codehilite"><code class="language-cpp">vector&lt;int&gt; d(n,INT_MAX);
-deque&lt;int&gt; q;
-d[s]=0;
-q.push_front(s);
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #D0D0D0">vector&lt;</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #D0D0D0">&gt;</span><span style="color: #666"> </span><span style="color: #D0D0D0">d(n,INT_MAX);</span>
+<span style="color: #D0D0D0">deque&lt;</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #D0D0D0">&gt;</span><span style="color: #666"> </span><span style="color: #D0D0D0">q;</span>
+<span style="color: #D0D0D0">d[s]=</span><span style="color: #51B2FD">0</span><span style="color: #D0D0D0">;</span>
+<span style="color: #D0D0D0">q.push_front(s);</span>
 
-while (!q.empty()) {
-    int u=q.front(); q.pop_front();
-    for (auto [v,w]:g[u]) {
-        if (d[u]+w&gt;=d[v]) continue;
-        d[v]=d[u]+w;
-        if (w) q.push_back(v);
-        else q.push_front(v);
-    }
-}
-</code></pre>
+<span style="color: #6EBF26; font-weight: bold">while</span><span style="color: #666"> </span><span style="color: #D0D0D0">(!q.empty())</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">u=q.front();</span><span style="color: #666"> </span><span style="color: #D0D0D0">q.pop_front();</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">for</span><span style="color: #666"> </span><span style="color: #D0D0D0">(</span><span style="color: #6EBF26; font-weight: bold">auto</span><span style="color: #666"> </span><span style="color: #D0D0D0">[v,w]:g[u])</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">        </span><span style="color: #6EBF26; font-weight: bold">if</span><span style="color: #666"> </span><span style="color: #D0D0D0">(d[u]+w&gt;=d[v])</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">continue</span><span style="color: #D0D0D0">;</span>
+<span style="color: #666">        </span><span style="color: #D0D0D0">d[v]=d[u]+w;</span>
+<span style="color: #666">        </span><span style="color: #6EBF26; font-weight: bold">if</span><span style="color: #666"> </span><span style="color: #D0D0D0">(w)</span><span style="color: #666"> </span><span style="color: #D0D0D0">q.push_back(v);</span>
+<span style="color: #666">        </span><span style="color: #6EBF26; font-weight: bold">else</span><span style="color: #666"> </span><span style="color: #D0D0D0">q.push_front(v);</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">}</span>
+<span style="color: #D0D0D0">}</span>
+</code></pre></div>
 
 <p>Requires weights in <code>{0,1}</code>.</p>
 <p>The heap has been dismissed because the edge weights agreed to cooperate.</p>
 <h3>Floyd–Warshall</h3>
-<pre class="codehilite"><code class="language-cpp">for (int k=0; k&lt;n; ++k)
-    for (int i=0; i&lt;n; ++i)
-        for (int j=0; j&lt;n; ++j)
-            if (d[i][k]!=INF &amp;&amp; d[k][j]!=INF)
-                d[i][j]=min(d[i][j],
-                            d[i][k]+d[k][j]);
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #6EBF26; font-weight: bold">for</span><span style="color: #666"> </span><span style="color: #D0D0D0">(</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">k=</span><span style="color: #51B2FD">0</span><span style="color: #D0D0D0">;</span><span style="color: #666"> </span><span style="color: #D0D0D0">k&lt;n;</span><span style="color: #666"> </span><span style="color: #D0D0D0">++k)</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">for</span><span style="color: #666"> </span><span style="color: #D0D0D0">(</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">i=</span><span style="color: #51B2FD">0</span><span style="color: #D0D0D0">;</span><span style="color: #666"> </span><span style="color: #D0D0D0">i&lt;n;</span><span style="color: #666"> </span><span style="color: #D0D0D0">++i)</span>
+<span style="color: #666">        </span><span style="color: #6EBF26; font-weight: bold">for</span><span style="color: #666"> </span><span style="color: #D0D0D0">(</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">j=</span><span style="color: #51B2FD">0</span><span style="color: #D0D0D0">;</span><span style="color: #666"> </span><span style="color: #D0D0D0">j&lt;n;</span><span style="color: #666"> </span><span style="color: #D0D0D0">++j)</span>
+<span style="color: #666">            </span><span style="color: #6EBF26; font-weight: bold">if</span><span style="color: #666"> </span><span style="color: #D0D0D0">(d[i][k]!=INF</span><span style="color: #666"> </span><span style="color: #D0D0D0">&amp;&amp;</span><span style="color: #666"> </span><span style="color: #D0D0D0">d[k][j]!=INF)</span>
+<span style="color: #666">                </span><span style="color: #D0D0D0">d[i][j]=min(d[i][j],</span>
+<span style="color: #666">                            </span><span style="color: #D0D0D0">d[i][k]+d[k][j]);</span>
+</code></pre></div>
 
 <p>Initialize diagonal entries to zero and absent edges to INF. Finite sums must remain representable.</p>
 <p>The intermediate vertex loop must be outermost.</p>
@@ -765,51 +765,51 @@ while (!q.empty()) {
 </tbody>
 </table>
 <h3>Disjoint set union</h3>
-<pre class="codehilite"><code class="language-cpp">struct DSU {
-    vector&lt;int&gt; p,sz;
-    DSU(int n):p(n),sz(n,1) {
-        iota(p.begin(),p.end(),0);
-    }
-    int find(int x) {
-        return p[x]==x ? x : p[x]=find(p[x]);
-    }
-    bool unite(int a,int b) {
-        a=find(a); b=find(b);
-        if (a==b) return false;
-        if (sz[a]&lt;sz[b]) swap(a,b);
-        p[b]=a; sz[a]+=sz[b];
-        return true;
-    }
-};
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #6EBF26; font-weight: bold">struct</span><span style="color: #666"> </span><span style="color: #71ADFF; text-decoration: underline">DSU</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">vector&lt;</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #D0D0D0">&gt;</span><span style="color: #666"> </span><span style="color: #D0D0D0">p,sz;</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">DSU(</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">n):p(n),sz(n,</span><span style="color: #51B2FD">1</span><span style="color: #D0D0D0">)</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">        </span><span style="color: #D0D0D0">iota(p.begin(),p.end(),</span><span style="color: #51B2FD">0</span><span style="color: #D0D0D0">);</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">}</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">find(</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">x)</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">        </span><span style="color: #6EBF26; font-weight: bold">return</span><span style="color: #666"> </span><span style="color: #D0D0D0">p[x]==x</span><span style="color: #666"> </span><span style="color: #D0D0D0">?</span><span style="color: #666"> </span><span style="color: #D0D0D0">x</span><span style="color: #666"> </span><span style="color: #D0D0D0">:</span><span style="color: #666"> </span><span style="color: #D0D0D0">p[x]=find(p[x]);</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">}</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">bool</span><span style="color: #666"> </span><span style="color: #D0D0D0">unite(</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">a,</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">b)</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">        </span><span style="color: #D0D0D0">a=find(a);</span><span style="color: #666"> </span><span style="color: #D0D0D0">b=find(b);</span>
+<span style="color: #666">        </span><span style="color: #6EBF26; font-weight: bold">if</span><span style="color: #666"> </span><span style="color: #D0D0D0">(a==b)</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">return</span><span style="color: #666"> </span><span style="color: #2FBCCD">false</span><span style="color: #D0D0D0">;</span>
+<span style="color: #666">        </span><span style="color: #6EBF26; font-weight: bold">if</span><span style="color: #666"> </span><span style="color: #D0D0D0">(sz[a]&lt;sz[b])</span><span style="color: #666"> </span><span style="color: #D0D0D0">swap(a,b);</span>
+<span style="color: #666">        </span><span style="color: #D0D0D0">p[b]=a;</span><span style="color: #666"> </span><span style="color: #D0D0D0">sz[a]+=sz[b];</span>
+<span style="color: #666">        </span><span style="color: #6EBF26; font-weight: bold">return</span><span style="color: #666"> </span><span style="color: #2FBCCD">true</span><span style="color: #D0D0D0">;</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">}</span>
+<span style="color: #D0D0D0">};</span>
+</code></pre></div>
 
 <p>Amortized O(α(n)) per operation.</p>
 <p>The inverse Ackermann function has entered competitive programming primarily to explain why something that behaves like constant time is not technically constant time.</p>
 <h3>Tarjan SCC</h3>
-<pre class="codehilite"><code class="language-cpp">void dfs(int u) {
-    tin[u]=low[u]=++timer;
-    st.push_back(u);
-    on[u]=true;
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #6EBF26; font-weight: bold">void</span><span style="color: #666"> </span><span style="color: #71ADFF">dfs</span><span style="color: #D0D0D0">(</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">u)</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">tin[u]=low[u]=++timer;</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">st.push_back(u);</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">on[u]=</span><span style="color: #2FBCCD">true</span><span style="color: #D0D0D0">;</span>
 
-    for (int v:g[u]) {
-        if (!tin[v]) {
-            dfs(v);
-            low[u]=min(low[u],low[v]);
-        } else if (on[v])
-            low[u]=min(low[u],tin[v]);
-    }
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">for</span><span style="color: #666"> </span><span style="color: #D0D0D0">(</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">v:g[u])</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">        </span><span style="color: #6EBF26; font-weight: bold">if</span><span style="color: #666"> </span><span style="color: #D0D0D0">(!tin[v])</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">            </span><span style="color: #D0D0D0">dfs(v);</span>
+<span style="color: #666">            </span><span style="color: #D0D0D0">low[u]=min(low[u],low[v]);</span>
+<span style="color: #666">        </span><span style="color: #D0D0D0">}</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">else</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">if</span><span style="color: #666"> </span><span style="color: #D0D0D0">(on[v])</span>
+<span style="color: #666">            </span><span style="color: #D0D0D0">low[u]=min(low[u],tin[v]);</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">}</span>
 
-    if (low[u]==tin[u]) {
-        int v;
-        do {
-            v=st.back(); st.pop_back();
-            on[v]=false;
-            comp[v]=cc;
-        } while (v!=u);
-        ++cc;
-    }
-}
-</code></pre>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">if</span><span style="color: #666"> </span><span style="color: #D0D0D0">(low[u]==tin[u])</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">        </span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">v;</span>
+<span style="color: #666">        </span><span style="color: #6EBF26; font-weight: bold">do</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">            </span><span style="color: #D0D0D0">v=st.back();</span><span style="color: #666"> </span><span style="color: #D0D0D0">st.pop_back();</span>
+<span style="color: #666">            </span><span style="color: #D0D0D0">on[v]=</span><span style="color: #2FBCCD">false</span><span style="color: #D0D0D0">;</span>
+<span style="color: #666">            </span><span style="color: #D0D0D0">comp[v]=cc;</span>
+<span style="color: #666">        </span><span style="color: #D0D0D0">}</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">while</span><span style="color: #666"> </span><span style="color: #D0D0D0">(v!=u);</span>
+<span style="color: #666">        </span><span style="color: #D0D0D0">++cc;</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">}</span>
+<span style="color: #D0D0D0">}</span>
+</code></pre></div>
 
 <p>Assumes zero-initialized traversal state, an initially empty stack, and a DFS invocation for every unvisited vertex.</p>
 <p>The entire strongly connected component has been identified through a carefully maintained understanding of which vertices remain administratively unresolved.</p>
@@ -845,14 +845,14 @@ while (!q.empty()) {
 </tbody>
 </table>
 <h3>Kruskal</h3>
-<pre class="codehilite"><code class="language-cpp">sort(edges.begin(),edges.end());
-DSU uf(n);
-ll cost=0;
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #D0D0D0">sort(edges.begin(),edges.end());</span>
+<span style="color: #D0D0D0">DSU</span><span style="color: #666"> </span><span style="color: #71ADFF">uf</span><span style="color: #D0D0D0">(n);</span>
+<span style="color: #D0D0D0">ll</span><span style="color: #666"> </span><span style="color: #D0D0D0">cost=</span><span style="color: #51B2FD">0</span><span style="color: #D0D0D0">;</span>
 
-for (auto [w,u,v]:edges)
-    if (uf.unite(u,v))
-        cost+=w;
-</code></pre>
+<span style="color: #6EBF26; font-weight: bold">for</span><span style="color: #666"> </span><span style="color: #D0D0D0">(</span><span style="color: #6EBF26; font-weight: bold">auto</span><span style="color: #666"> </span><span style="color: #D0D0D0">[w,u,v]:edges)</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">if</span><span style="color: #666"> </span><span style="color: #D0D0D0">(uf.unite(u,v))</span>
+<span style="color: #666">        </span><span style="color: #D0D0D0">cost+=w;</span>
+</code></pre></div>
 
 <p>Assumes edges are tuples ordered by weight.</p>
 <p>For a disconnected graph, this produces a minimum spanning forest.</p>
@@ -905,59 +905,59 @@ for (auto [w,u,v]:edges)
 </tbody>
 </table>
 <h3>Dinic's algorithm</h3>
-<pre class="codehilite"><code class="language-cpp">struct Dinic {
-    struct E { int v,rev; ll cap; };
-    vector&lt;vector&lt;E&gt;&gt; g;
-    vector&lt;int&gt; lv,it;
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #6EBF26; font-weight: bold">struct</span><span style="color: #666"> </span><span style="color: #71ADFF; text-decoration: underline">Dinic</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">struct</span><span style="color: #666"> </span><span style="color: #71ADFF; text-decoration: underline">E</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">v,rev;</span><span style="color: #666"> </span><span style="color: #D0D0D0">ll</span><span style="color: #666"> </span><span style="color: #D0D0D0">cap;</span><span style="color: #666"> </span><span style="color: #D0D0D0">};</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">vector&lt;vector&lt;E&gt;&gt;</span><span style="color: #666"> </span><span style="color: #D0D0D0">g;</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">vector&lt;</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #D0D0D0">&gt;</span><span style="color: #666"> </span><span style="color: #D0D0D0">lv,it;</span>
 
-    Dinic(int n):g(n),lv(n),it(n) {}
+<span style="color: #666">    </span><span style="color: #D0D0D0">Dinic(</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">n):g(n),lv(n),it(n)</span><span style="color: #666"> </span><span style="color: #D0D0D0">{}</span>
 
-    void add(int u,int v,ll c) {
-        int a=g[u].size(), b=g[v].size();
-        g[u].push_back({v,b+(u==v),c});
-        g[v].push_back({u,a,0});
-    }
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">void</span><span style="color: #666"> </span><span style="color: #D0D0D0">add(</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">u,</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">v,ll</span><span style="color: #666"> </span><span style="color: #D0D0D0">c)</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">        </span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">a=g[u].size(),</span><span style="color: #666"> </span><span style="color: #D0D0D0">b=g[v].size();</span>
+<span style="color: #666">        </span><span style="color: #D0D0D0">g[u].push_back({v,b+(u==v),c});</span>
+<span style="color: #666">        </span><span style="color: #D0D0D0">g[v].push_back({u,a,</span><span style="color: #51B2FD">0</span><span style="color: #D0D0D0">});</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">}</span>
 
-    bool bfs(int s,int t) {
-        fill(lv.begin(),lv.end(),-1);
-        queue&lt;int&gt; q;
-        lv[s]=0; q.push(s);
-        while (!q.empty()) {
-            int u=q.front(); q.pop();
-            for (auto&amp; e:g[u])
-                if (e.cap&gt;0 &amp;&amp; lv[e.v]&lt;0)
-                    lv[e.v]=lv[u]+1,q.push(e.v);
-        }
-        return lv[t]&gt;=0;
-    }
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">bool</span><span style="color: #666"> </span><span style="color: #D0D0D0">bfs(</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">s,</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">t)</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">        </span><span style="color: #D0D0D0">fill(lv.begin(),lv.end(),</span><span style="color: #51B2FD">-1</span><span style="color: #D0D0D0">);</span>
+<span style="color: #666">        </span><span style="color: #D0D0D0">queue&lt;</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #D0D0D0">&gt;</span><span style="color: #666"> </span><span style="color: #D0D0D0">q;</span>
+<span style="color: #666">        </span><span style="color: #D0D0D0">lv[s]=</span><span style="color: #51B2FD">0</span><span style="color: #D0D0D0">;</span><span style="color: #666"> </span><span style="color: #D0D0D0">q.push(s);</span>
+<span style="color: #666">        </span><span style="color: #6EBF26; font-weight: bold">while</span><span style="color: #666"> </span><span style="color: #D0D0D0">(!q.empty())</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">            </span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">u=q.front();</span><span style="color: #666"> </span><span style="color: #D0D0D0">q.pop();</span>
+<span style="color: #666">            </span><span style="color: #6EBF26; font-weight: bold">for</span><span style="color: #666"> </span><span style="color: #D0D0D0">(</span><span style="color: #6EBF26; font-weight: bold">auto</span><span style="color: #D0D0D0">&amp;</span><span style="color: #666"> </span><span style="color: #D0D0D0">e:g[u])</span>
+<span style="color: #666">                </span><span style="color: #6EBF26; font-weight: bold">if</span><span style="color: #666"> </span><span style="color: #D0D0D0">(e.cap&gt;</span><span style="color: #51B2FD">0</span><span style="color: #666"> </span><span style="color: #D0D0D0">&amp;&amp;</span><span style="color: #666"> </span><span style="color: #D0D0D0">lv[e.v]&lt;</span><span style="color: #51B2FD">0</span><span style="color: #D0D0D0">)</span>
+<span style="color: #666">                    </span><span style="color: #D0D0D0">lv[e.v]=lv[u]+</span><span style="color: #51B2FD">1</span><span style="color: #D0D0D0">,q.push(e.v);</span>
+<span style="color: #666">        </span><span style="color: #D0D0D0">}</span>
+<span style="color: #666">        </span><span style="color: #6EBF26; font-weight: bold">return</span><span style="color: #666"> </span><span style="color: #D0D0D0">lv[t]&gt;=</span><span style="color: #51B2FD">0</span><span style="color: #D0D0D0">;</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">}</span>
 
-    ll dfs(int u,int t,ll f) {
-        if (u==t) return f;
-        for (int&amp; i=it[u]; i&lt;(int)g[u].size(); ++i) {
-            auto&amp; e=g[u][i];
-            if (e.cap&lt;=0 || lv[e.v]!=lv[u]+1)
-                continue;
-            ll x=dfs(e.v,t,min(f,e.cap));
-            if (x) {
-                e.cap-=x;
-                g[e.v][e.rev].cap+=x;
-                return x;
-            }
-        }
-        return 0;
-    }
+<span style="color: #666">    </span><span style="color: #D0D0D0">ll</span><span style="color: #666"> </span><span style="color: #D0D0D0">dfs(</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">u,</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">t,ll</span><span style="color: #666"> </span><span style="color: #D0D0D0">f)</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">        </span><span style="color: #6EBF26; font-weight: bold">if</span><span style="color: #666"> </span><span style="color: #D0D0D0">(u==t)</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">return</span><span style="color: #666"> </span><span style="color: #D0D0D0">f;</span>
+<span style="color: #666">        </span><span style="color: #6EBF26; font-weight: bold">for</span><span style="color: #666"> </span><span style="color: #D0D0D0">(</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #D0D0D0">&amp;</span><span style="color: #666"> </span><span style="color: #D0D0D0">i=it[u];</span><span style="color: #666"> </span><span style="color: #D0D0D0">i&lt;(</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #D0D0D0">)g[u].size();</span><span style="color: #666"> </span><span style="color: #D0D0D0">++i)</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">            </span><span style="color: #6EBF26; font-weight: bold">auto</span><span style="color: #D0D0D0">&amp;</span><span style="color: #666"> </span><span style="color: #D0D0D0">e=g[u][i];</span>
+<span style="color: #666">            </span><span style="color: #6EBF26; font-weight: bold">if</span><span style="color: #666"> </span><span style="color: #D0D0D0">(e.cap&lt;=</span><span style="color: #51B2FD">0</span><span style="color: #666"> </span><span style="color: #D0D0D0">||</span><span style="color: #666"> </span><span style="color: #D0D0D0">lv[e.v]!=lv[u]+</span><span style="color: #51B2FD">1</span><span style="color: #D0D0D0">)</span>
+<span style="color: #666">                </span><span style="color: #6EBF26; font-weight: bold">continue</span><span style="color: #D0D0D0">;</span>
+<span style="color: #666">            </span><span style="color: #D0D0D0">ll</span><span style="color: #666"> </span><span style="color: #D0D0D0">x=dfs(e.v,t,min(f,e.cap));</span>
+<span style="color: #666">            </span><span style="color: #6EBF26; font-weight: bold">if</span><span style="color: #666"> </span><span style="color: #D0D0D0">(x)</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">                </span><span style="color: #D0D0D0">e.cap-=x;</span>
+<span style="color: #666">                </span><span style="color: #D0D0D0">g[e.v][e.rev].cap+=x;</span>
+<span style="color: #666">                </span><span style="color: #6EBF26; font-weight: bold">return</span><span style="color: #666"> </span><span style="color: #D0D0D0">x;</span>
+<span style="color: #666">            </span><span style="color: #D0D0D0">}</span>
+<span style="color: #666">        </span><span style="color: #D0D0D0">}</span>
+<span style="color: #666">        </span><span style="color: #6EBF26; font-weight: bold">return</span><span style="color: #666"> </span><span style="color: #51B2FD">0</span><span style="color: #D0D0D0">;</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">}</span>
 
-    ll flow(int s,int t) {
-        ll ans=0;
-        while (bfs(s,t)) {
-            fill(it.begin(),it.end(),0);
-            while (ll f=dfs(s,t,LLONG_MAX))
-                ans+=f;
-        }
-        return ans;
-    }
-};
-</code></pre>
+<span style="color: #666">    </span><span style="color: #D0D0D0">ll</span><span style="color: #666"> </span><span style="color: #D0D0D0">flow(</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">s,</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">t)</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">        </span><span style="color: #D0D0D0">ll</span><span style="color: #666"> </span><span style="color: #D0D0D0">ans=</span><span style="color: #51B2FD">0</span><span style="color: #D0D0D0">;</span>
+<span style="color: #666">        </span><span style="color: #6EBF26; font-weight: bold">while</span><span style="color: #666"> </span><span style="color: #D0D0D0">(bfs(s,t))</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">            </span><span style="color: #D0D0D0">fill(it.begin(),it.end(),</span><span style="color: #51B2FD">0</span><span style="color: #D0D0D0">);</span>
+<span style="color: #666">            </span><span style="color: #6EBF26; font-weight: bold">while</span><span style="color: #666"> </span><span style="color: #D0D0D0">(ll</span><span style="color: #666"> </span><span style="color: #D0D0D0">f=dfs(s,t,LLONG_MAX))</span>
+<span style="color: #666">                </span><span style="color: #D0D0D0">ans+=f;</span>
+<span style="color: #666">        </span><span style="color: #D0D0D0">}</span>
+<span style="color: #666">        </span><span style="color: #6EBF26; font-weight: bold">return</span><span style="color: #666"> </span><span style="color: #D0D0D0">ans;</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">}</span>
+<span style="color: #D0D0D0">};</span>
+</code></pre></div>
 
 <p>Assumes nonnegative capacities, distinct source and sink, and representable total flow.</p>
 <p>General worst-case complexity: O(V²E), with better bounds for important special cases.</p>
@@ -1007,17 +1007,17 @@ for (auto [w,u,v]:edges)
 </tbody>
 </table>
 <h3>Kuhn matching</h3>
-<pre class="codehilite"><code class="language-cpp">bool aug(int u) {
-    if (vis[u]) return false;
-    vis[u]=true;
-    for (int v:g[u])
-        if (mt[v]==-1 || aug(mt[v])) {
-            mt[v]=u;
-            return true;
-        }
-    return false;
-}
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #6EBF26; font-weight: bold">bool</span><span style="color: #666"> </span><span style="color: #71ADFF">aug</span><span style="color: #D0D0D0">(</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">u)</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">if</span><span style="color: #666"> </span><span style="color: #D0D0D0">(vis[u])</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">return</span><span style="color: #666"> </span><span style="color: #2FBCCD">false</span><span style="color: #D0D0D0">;</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">vis[u]=</span><span style="color: #2FBCCD">true</span><span style="color: #D0D0D0">;</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">for</span><span style="color: #666"> </span><span style="color: #D0D0D0">(</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">v:g[u])</span>
+<span style="color: #666">        </span><span style="color: #6EBF26; font-weight: bold">if</span><span style="color: #666"> </span><span style="color: #D0D0D0">(mt[v]==</span><span style="color: #51B2FD">-1</span><span style="color: #666"> </span><span style="color: #D0D0D0">||</span><span style="color: #666"> </span><span style="color: #D0D0D0">aug(mt[v]))</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">            </span><span style="color: #D0D0D0">mt[v]=u;</span>
+<span style="color: #666">            </span><span style="color: #6EBF26; font-weight: bold">return</span><span style="color: #666"> </span><span style="color: #2FBCCD">true</span><span style="color: #D0D0D0">;</span>
+<span style="color: #666">        </span><span style="color: #D0D0D0">}</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">return</span><span style="color: #666"> </span><span style="color: #2FBCCD">false</span><span style="color: #D0D0D0">;</span>
+<span style="color: #D0D0D0">}</span>
+</code></pre></div>
 
 <p>Initialize right-side matches to -1. Clear left-side visitation before attempting each unmatched left vertex.</p>
 <p>The matching is not necessarily permanent.</p>
@@ -1090,42 +1090,42 @@ for (auto [w,u,v]:edges)
 </tbody>
 </table>
 <h3>0-1 knapsack</h3>
-<pre class="codehilite"><code class="language-cpp">vector&lt;ll&gt; dp(W+1);
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #D0D0D0">vector&lt;ll&gt;</span><span style="color: #666"> </span><span style="color: #D0D0D0">dp(W+</span><span style="color: #51B2FD">1</span><span style="color: #D0D0D0">);</span>
 
-for (auto [w,v]:items)
-    for (int j=W; j&gt;=w; --j)
-        dp[j]=max(dp[j],dp[j-w]+v);
-</code></pre>
+<span style="color: #6EBF26; font-weight: bold">for</span><span style="color: #666"> </span><span style="color: #D0D0D0">(</span><span style="color: #6EBF26; font-weight: bold">auto</span><span style="color: #666"> </span><span style="color: #D0D0D0">[w,v]:items)</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">for</span><span style="color: #666"> </span><span style="color: #D0D0D0">(</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">j=W;</span><span style="color: #666"> </span><span style="color: #D0D0D0">j&gt;=w;</span><span style="color: #666"> </span><span style="color: #D0D0D0">--j)</span>
+<span style="color: #666">        </span><span style="color: #D0D0D0">dp[j]=max(dp[j],dp[j-w]+v);</span>
+</code></pre></div>
 
 <p>Complexity: O(nW), pseudopolynomial.</p>
 <p>The loop runs backward.</p>
 <p>Running it forward gives the item permission to reproduce.</p>
 <h3>Longest increasing subsequence</h3>
-<pre class="codehilite"><code class="language-cpp">vector&lt;int&gt; t;
-for (int x:a) {
-    auto it=lower_bound(t.begin(),t.end(),x);
-    if (it==t.end()) t.push_back(x);
-    else *it=x;
-}
-int ans=t.size();
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #D0D0D0">vector&lt;</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #D0D0D0">&gt;</span><span style="color: #666"> </span><span style="color: #D0D0D0">t;</span>
+<span style="color: #6EBF26; font-weight: bold">for</span><span style="color: #666"> </span><span style="color: #D0D0D0">(</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">x:a)</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">auto</span><span style="color: #666"> </span><span style="color: #D0D0D0">it=lower_bound(t.begin(),t.end(),x);</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">if</span><span style="color: #666"> </span><span style="color: #D0D0D0">(it==t.end())</span><span style="color: #666"> </span><span style="color: #D0D0D0">t.push_back(x);</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">else</span><span style="color: #666"> </span><span style="color: #D0D0D0">*it=x;</span>
+<span style="color: #D0D0D0">}</span>
+<span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">ans=t.size();</span>
+</code></pre></div>
 
 <p>Complexity: O(n log n).</p>
 <p>The array <code>t</code> stores minimal achievable tail values, not necessarily an actual subsequence.</p>
 <p>The implementation is six lines.</p>
 <p>The invariant is the entire solution.</p>
 <h3>Bitmask TSP</h3>
-<pre class="codehilite"><code class="language-cpp">dp[1][0]=0;
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #D0D0D0">dp[</span><span style="color: #51B2FD">1</span><span style="color: #D0D0D0">][</span><span style="color: #51B2FD">0</span><span style="color: #D0D0D0">]=</span><span style="color: #51B2FD">0</span><span style="color: #D0D0D0">;</span>
 
-for (int m=1; m&lt;(1&lt;&lt;n); ++m)
-    for (int u=0; u&lt;n; ++u)
-        if ((m&gt;&gt;u&amp;1) &amp;&amp; dp[m][u]!=INF)
-            for (int v=0; v&lt;n; ++v)
-                if (!(m&gt;&gt;v&amp;1))
-                    dp[m|(1&lt;&lt;v)][v]=min(
-                        dp[m|(1&lt;&lt;v)][v],
-                        dp[m][u]+w[u][v]);
-</code></pre>
+<span style="color: #6EBF26; font-weight: bold">for</span><span style="color: #666"> </span><span style="color: #D0D0D0">(</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">m=</span><span style="color: #51B2FD">1</span><span style="color: #D0D0D0">;</span><span style="color: #666"> </span><span style="color: #D0D0D0">m&lt;(</span><span style="color: #51B2FD">1</span><span style="color: #D0D0D0">&lt;&lt;n);</span><span style="color: #666"> </span><span style="color: #D0D0D0">++m)</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">for</span><span style="color: #666"> </span><span style="color: #D0D0D0">(</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">u=</span><span style="color: #51B2FD">0</span><span style="color: #D0D0D0">;</span><span style="color: #666"> </span><span style="color: #D0D0D0">u&lt;n;</span><span style="color: #666"> </span><span style="color: #D0D0D0">++u)</span>
+<span style="color: #666">        </span><span style="color: #6EBF26; font-weight: bold">if</span><span style="color: #666"> </span><span style="color: #D0D0D0">((m&gt;&gt;u&amp;</span><span style="color: #51B2FD">1</span><span style="color: #D0D0D0">)</span><span style="color: #666"> </span><span style="color: #D0D0D0">&amp;&amp;</span><span style="color: #666"> </span><span style="color: #D0D0D0">dp[m][u]!=INF)</span>
+<span style="color: #666">            </span><span style="color: #6EBF26; font-weight: bold">for</span><span style="color: #666"> </span><span style="color: #D0D0D0">(</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">v=</span><span style="color: #51B2FD">0</span><span style="color: #D0D0D0">;</span><span style="color: #666"> </span><span style="color: #D0D0D0">v&lt;n;</span><span style="color: #666"> </span><span style="color: #D0D0D0">++v)</span>
+<span style="color: #666">                </span><span style="color: #6EBF26; font-weight: bold">if</span><span style="color: #666"> </span><span style="color: #D0D0D0">(!(m&gt;&gt;v&amp;</span><span style="color: #51B2FD">1</span><span style="color: #D0D0D0">))</span>
+<span style="color: #666">                    </span><span style="color: #D0D0D0">dp[m|(</span><span style="color: #51B2FD">1</span><span style="color: #D0D0D0">&lt;&lt;v)][v]=min(</span>
+<span style="color: #666">                        </span><span style="color: #D0D0D0">dp[m|(</span><span style="color: #51B2FD">1</span><span style="color: #D0D0D0">&lt;&lt;v)][v],</span>
+<span style="color: #666">                        </span><span style="color: #D0D0D0">dp[m][u]+w[u][v]);</span>
+</code></pre></div>
 
 <p>Initialize all other states to INF. This computes paths starting at vertex zero; add the return edge when evaluating a tour.</p>
 <p>Complexity: O(n²2ⁿ).</p>
@@ -1184,53 +1184,53 @@ for (int m=1; m&lt;(1&lt;&lt;n); ++m)
 <h3>Divide-and-conquer optimization</h3>
 <p>For a recurrence of the form</p>
 <div class="math-display"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mrow><mi mathvariant="normal">d</mi><mi mathvariant="normal">p</mi></mrow><mo stretchy="false">[</mo><mi>m</mi><mo stretchy="false">]</mo><mo>=</mo><munder><mrow><mi>min</mi><mo>⁡</mo></mrow><mrow><mn>0</mn><mo>≤</mo><mi>k</mi><mo>&lt;</mo><mi>m</mi></mrow></munder><mo fence="true" stretchy="true" minsize="1.2em" maxsize="1.2em">(</mo><mrow><mi mathvariant="normal">p</mi><mi mathvariant="normal">r</mi><mi mathvariant="normal">e</mi><mi mathvariant="normal">v</mi></mrow><mo stretchy="false">[</mo><mi>k</mi><mo stretchy="false">]</mo><mo>+</mo><mrow><mi mathvariant="normal">c</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">s</mi><mi mathvariant="normal">t</mi></mrow><mo stretchy="false">(</mo><mi>k</mi><mo separator="true">,</mo><mi>m</mi><mo stretchy="false">)</mo><mo fence="true" stretchy="true" minsize="1.2em" maxsize="1.2em">)</mo></mrow><annotation encoding="application/x-tex">\mathrm{dp}[m] = \min_{0 \le k &lt; m}\bigl(\mathrm{prev}[k] + \mathrm{cost}(k,m)\bigr)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord"><span class="mord mathrm">dp</span></span><span class="mopen">[</span><span class="mord mathnormal">m</span><span class="mclose">]</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1.6973em;vertical-align:-0.8473em;"></span><span class="mop op-limits"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.6679em;"><span style="top:-2.3479em;margin-left:0em;"><span class="pstrut" style="height:3em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">0</span><span class="mrel mtight">≤</span><span class="mord mathnormal mtight" style="margin-right:0.0315em;">k</span><span class="mrel mtight">&lt;</span><span class="mord mathnormal mtight">m</span></span></span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span><span class="mop">min</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.8473em;"><span></span></span></span></span></span><span class="mopen"><span class="delimsizing size1">(</span></span><span class="mord"><span class="mord mathrm" style="margin-right:0.0139em;">prev</span></span><span class="mopen">[</span><span class="mord mathnormal" style="margin-right:0.0315em;">k</span><span class="mclose">]</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1.2em;vertical-align:-0.35em;"></span><span class="mord"><span class="mord mathrm">cost</span></span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.0315em;">k</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">m</span><span class="mclose">)</span><span class="mclose"><span class="delimsizing size1">)</span></span></span></span></span></span></div>
-<pre class="codehilite"><code class="language-cpp">void solve(int l,int r,int optl,int optr) {
-    if (l&gt;r) return;
-    int m=(l+r)/2, best=optl;
-    dp[m]=INF;
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #6EBF26; font-weight: bold">void</span><span style="color: #666"> </span><span style="color: #71ADFF">solve</span><span style="color: #D0D0D0">(</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">l,</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">r,</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">optl,</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">optr)</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">if</span><span style="color: #666"> </span><span style="color: #D0D0D0">(l&gt;r)</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">return</span><span style="color: #D0D0D0">;</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">m=(l+r)/</span><span style="color: #51B2FD">2</span><span style="color: #D0D0D0">,</span><span style="color: #666"> </span><span style="color: #D0D0D0">best=optl;</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">dp[m]=INF;</span>
 
-    for (int k=optl; k&lt;=min(m-1,optr); ++k) {
-        if (prev[k]==INF) continue;
-        ll x=prev[k]+cost(k,m);
-        if (x&lt;dp[m])
-            dp[m]=x,best=k;
-    }
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">for</span><span style="color: #666"> </span><span style="color: #D0D0D0">(</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">k=optl;</span><span style="color: #666"> </span><span style="color: #D0D0D0">k&lt;=min(m</span><span style="color: #51B2FD">-1</span><span style="color: #D0D0D0">,optr);</span><span style="color: #666"> </span><span style="color: #D0D0D0">++k)</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">        </span><span style="color: #6EBF26; font-weight: bold">if</span><span style="color: #666"> </span><span style="color: #D0D0D0">(prev[k]==INF)</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">continue</span><span style="color: #D0D0D0">;</span>
+<span style="color: #666">        </span><span style="color: #D0D0D0">ll</span><span style="color: #666"> </span><span style="color: #D0D0D0">x=prev[k]+cost(k,m);</span>
+<span style="color: #666">        </span><span style="color: #6EBF26; font-weight: bold">if</span><span style="color: #666"> </span><span style="color: #D0D0D0">(x&lt;dp[m])</span>
+<span style="color: #666">            </span><span style="color: #D0D0D0">dp[m]=x,best=k;</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">}</span>
 
-    solve(l,m-1,optl,best);
-    solve(m+1,r,best,optr);
-}
-</code></pre>
+<span style="color: #666">    </span><span style="color: #D0D0D0">solve(l,m</span><span style="color: #51B2FD">-1</span><span style="color: #D0D0D0">,optl,best);</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">solve(m+</span><span style="color: #51B2FD">1</span><span style="color: #D0D0D0">,r,best,optr);</span>
+<span style="color: #D0D0D0">}</span>
+</code></pre></div>
 
 <p>Requires monotone optimal split points and valid candidate ranges. With constant-time cost evaluation, a standard layer takes O(n log n).</p>
 <p>The algorithm is not applicable merely because the recurrence contains two nested loops.</p>
 <p>The proof is mandatory.</p>
 <h3>Knuth optimization</h3>
 <p>For suitable interval recurrences:</p>
-<pre class="codehilite"><code class="language-cpp">for (int i=0; i&lt;n; ++i)
-    dp[i][i]=0,opt[i][i]=i;
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #6EBF26; font-weight: bold">for</span><span style="color: #666"> </span><span style="color: #D0D0D0">(</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">i=</span><span style="color: #51B2FD">0</span><span style="color: #D0D0D0">;</span><span style="color: #666"> </span><span style="color: #D0D0D0">i&lt;n;</span><span style="color: #666"> </span><span style="color: #D0D0D0">++i)</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">dp[i][i]=</span><span style="color: #51B2FD">0</span><span style="color: #D0D0D0">,opt[i][i]=i;</span>
 
-for (int len=2; len&lt;=n; ++len)
-    for (int l=0,r=len-1; r&lt;n; ++l,++r) {
-        dp[l][r]=INF;
-        for (int k=opt[l][r-1];
-             k&lt;=min(r-1,opt[l+1][r]); ++k) {
-            ll x=dp[l][k]+dp[k+1][r]+cost(l,r);
-            if (x&lt;=dp[l][r])
-                dp[l][r]=x,opt[l][r]=k;
-        }
-    }
-</code></pre>
+<span style="color: #6EBF26; font-weight: bold">for</span><span style="color: #666"> </span><span style="color: #D0D0D0">(</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">len=</span><span style="color: #51B2FD">2</span><span style="color: #D0D0D0">;</span><span style="color: #666"> </span><span style="color: #D0D0D0">len&lt;=n;</span><span style="color: #666"> </span><span style="color: #D0D0D0">++len)</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">for</span><span style="color: #666"> </span><span style="color: #D0D0D0">(</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">l=</span><span style="color: #51B2FD">0</span><span style="color: #D0D0D0">,r=len</span><span style="color: #51B2FD">-1</span><span style="color: #D0D0D0">;</span><span style="color: #666"> </span><span style="color: #D0D0D0">r&lt;n;</span><span style="color: #666"> </span><span style="color: #D0D0D0">++l,++r)</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">        </span><span style="color: #D0D0D0">dp[l][r]=INF;</span>
+<span style="color: #666">        </span><span style="color: #6EBF26; font-weight: bold">for</span><span style="color: #666"> </span><span style="color: #D0D0D0">(</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">k=opt[l][r</span><span style="color: #51B2FD">-1</span><span style="color: #D0D0D0">];</span>
+<span style="color: #666">             </span><span style="color: #D0D0D0">k&lt;=min(r</span><span style="color: #51B2FD">-1</span><span style="color: #D0D0D0">,opt[l+</span><span style="color: #51B2FD">1</span><span style="color: #D0D0D0">][r]);</span><span style="color: #666"> </span><span style="color: #D0D0D0">++k)</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">            </span><span style="color: #D0D0D0">ll</span><span style="color: #666"> </span><span style="color: #D0D0D0">x=dp[l][k]+dp[k+</span><span style="color: #51B2FD">1</span><span style="color: #D0D0D0">][r]+cost(l,r);</span>
+<span style="color: #666">            </span><span style="color: #6EBF26; font-weight: bold">if</span><span style="color: #666"> </span><span style="color: #D0D0D0">(x&lt;=dp[l][r])</span>
+<span style="color: #666">                </span><span style="color: #D0D0D0">dp[l][r]=x,opt[l][r]=k;</span>
+<span style="color: #666">        </span><span style="color: #D0D0D0">}</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">}</span>
+</code></pre></div>
 
 <p>Requires the appropriate monotonicity of optimal split points, typically established through conditions such as the quadrangle inequality and interval monotonicity.</p>
 <p>The O(n³) interval DP has been reduced to O(n²).</p>
 <p>Donald Knuth has once again made the programmer's implementation shorter and their proof longer.</p>
 <h3>Bitset subset sum</h3>
-<pre class="codehilite"><code class="language-cpp">bitset&lt;MAX_SUM+1&gt; dp;
-dp[0]=1;
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #D0D0D0">bitset&lt;MAX_SUM+</span><span style="color: #51B2FD">1</span><span style="color: #D0D0D0">&gt;</span><span style="color: #666"> </span><span style="color: #D0D0D0">dp;</span>
+<span style="color: #D0D0D0">dp[</span><span style="color: #51B2FD">0</span><span style="color: #D0D0D0">]=</span><span style="color: #51B2FD">1</span><span style="color: #D0D0D0">;</span>
 
-for (int x:a)
-    dp |= dp&lt;&lt;x;
-</code></pre>
+<span style="color: #6EBF26; font-weight: bold">for</span><span style="color: #666"> </span><span style="color: #D0D0D0">(</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">x:a)</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">dp</span><span style="color: #666"> </span><span style="color: #D0D0D0">|=</span><span style="color: #666"> </span><span style="color: #D0D0D0">dp&lt;&lt;x;</span>
+</code></pre></div>
 
 <p>Assumes nonnegative item weights.</p>
 <p>A substantial quantity of Boolean DP has been compressed into one expression.</p>
@@ -1283,33 +1283,33 @@ for (int x:a)
 </tbody>
 </table>
 <h3>Mo's algorithm</h3>
-<pre class="codehilite"><code class="language-cpp">int B=max(1,(int)sqrt(n));
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">B=max(</span><span style="color: #51B2FD">1</span><span style="color: #D0D0D0">,(</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #D0D0D0">)sqrt(n));</span>
 
-sort(qs.begin(),qs.end(),[&amp;](auto a,auto b) {
-    int x=a.l/B,y=b.l/B;
-    if (x!=y) return x&lt;y;
-    return x&amp;1 ? a.r&gt;b.r : a.r&lt;b.r;
-});
+<span style="color: #D0D0D0">sort(qs.begin(),qs.end(),[&amp;](</span><span style="color: #6EBF26; font-weight: bold">auto</span><span style="color: #666"> </span><span style="color: #D0D0D0">a,</span><span style="color: #6EBF26; font-weight: bold">auto</span><span style="color: #666"> </span><span style="color: #D0D0D0">b)</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">x=a.l/B,y=b.l/B;</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">if</span><span style="color: #666"> </span><span style="color: #D0D0D0">(x!=y)</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">return</span><span style="color: #666"> </span><span style="color: #D0D0D0">x&lt;y;</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">return</span><span style="color: #666"> </span><span style="color: #D0D0D0">x&amp;</span><span style="color: #51B2FD">1</span><span style="color: #666"> </span><span style="color: #D0D0D0">?</span><span style="color: #666"> </span><span style="color: #D0D0D0">a.r&gt;b.r</span><span style="color: #666"> </span><span style="color: #D0D0D0">:</span><span style="color: #666"> </span><span style="color: #D0D0D0">a.r&lt;b.r;</span>
+<span style="color: #D0D0D0">});</span>
 
-int l=0,r=-1;
-for (auto q:qs) {
-    while (l&gt;q.l) add(--l);
-    while (r&lt;q.r) add(++r);
-    while (l&lt;q.l) rem(l++);
-    while (r&gt;q.r) rem(r--);
-    ans[q.id]=get();
-}
-</code></pre>
+<span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">l=</span><span style="color: #51B2FD">0</span><span style="color: #D0D0D0">,r=</span><span style="color: #51B2FD">-1</span><span style="color: #D0D0D0">;</span>
+<span style="color: #6EBF26; font-weight: bold">for</span><span style="color: #666"> </span><span style="color: #D0D0D0">(</span><span style="color: #6EBF26; font-weight: bold">auto</span><span style="color: #666"> </span><span style="color: #D0D0D0">q:qs)</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">while</span><span style="color: #666"> </span><span style="color: #D0D0D0">(l&gt;q.l)</span><span style="color: #666"> </span><span style="color: #D0D0D0">add(--l);</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">while</span><span style="color: #666"> </span><span style="color: #D0D0D0">(r&lt;q.r)</span><span style="color: #666"> </span><span style="color: #D0D0D0">add(++r);</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">while</span><span style="color: #666"> </span><span style="color: #D0D0D0">(l&lt;q.l)</span><span style="color: #666"> </span><span style="color: #D0D0D0">rem(l++);</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">while</span><span style="color: #666"> </span><span style="color: #D0D0D0">(r&gt;q.r)</span><span style="color: #666"> </span><span style="color: #D0D0D0">rem(r--);</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">ans[q.id]=get();</span>
+<span style="color: #D0D0D0">}</span>
+</code></pre></div>
 
 <p>For inclusive intervals and suitable constant-time update operations.</p>
 <p>Typical complexity with this block size: O(q log q + (n+q)√n).</p>
 <p>The original query order has been declared an unnecessary constraint.</p>
 <h3>Submask enumeration</h3>
-<pre class="codehilite"><code class="language-cpp">for (int s=m;;s=(s-1)&amp;m) {
-    process(s);
-    if (!s) break;
-}
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #6EBF26; font-weight: bold">for</span><span style="color: #666"> </span><span style="color: #D0D0D0">(</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">s=m;;s=(s</span><span style="color: #51B2FD">-1</span><span style="color: #D0D0D0">)&amp;m)</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">process(s);</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">if</span><span style="color: #666"> </span><span style="color: #D0D0D0">(!s)</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">break</span><span style="color: #D0D0D0">;</span>
+<span style="color: #D0D0D0">}</span>
+</code></pre></div>
 
 <p>Enumerating every submask of every k-bit mask takes O(3ᵏ).</p>
 <p>The programmer sees two nested loops over masks and assumes O(4ᵏ).</p>
@@ -1377,32 +1377,32 @@ for (auto q:qs) {
 </tbody>
 </table>
 <h3>Binary lifting</h3>
-<pre class="codehilite"><code class="language-cpp">for (int j=1; j&lt;LOG; ++j)
-    for (int u=0; u&lt;n; ++u)
-        up[j][u]=up[j-1][up[j-1][u]];
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #6EBF26; font-weight: bold">for</span><span style="color: #666"> </span><span style="color: #D0D0D0">(</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">j=</span><span style="color: #51B2FD">1</span><span style="color: #D0D0D0">;</span><span style="color: #666"> </span><span style="color: #D0D0D0">j&lt;LOG;</span><span style="color: #666"> </span><span style="color: #D0D0D0">++j)</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">for</span><span style="color: #666"> </span><span style="color: #D0D0D0">(</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">u=</span><span style="color: #51B2FD">0</span><span style="color: #D0D0D0">;</span><span style="color: #666"> </span><span style="color: #D0D0D0">u&lt;n;</span><span style="color: #666"> </span><span style="color: #D0D0D0">++u)</span>
+<span style="color: #666">        </span><span style="color: #D0D0D0">up[j][u]=up[j</span><span style="color: #51B2FD">-1</span><span style="color: #D0D0D0">][up[j</span><span style="color: #51B2FD">-1</span><span style="color: #D0D0D0">][u]];</span>
 
-int jump(int u,int k) {
-    for (int j=0; j&lt;LOG; ++j)
-        if (k&gt;&gt;j&amp;1) u=up[j][u];
-    return u;
-}
-</code></pre>
+<span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #71ADFF">jump</span><span style="color: #D0D0D0">(</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">u,</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">k)</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">for</span><span style="color: #666"> </span><span style="color: #D0D0D0">(</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">j=</span><span style="color: #51B2FD">0</span><span style="color: #D0D0D0">;</span><span style="color: #666"> </span><span style="color: #D0D0D0">j&lt;LOG;</span><span style="color: #666"> </span><span style="color: #D0D0D0">++j)</span>
+<span style="color: #666">        </span><span style="color: #6EBF26; font-weight: bold">if</span><span style="color: #666"> </span><span style="color: #D0D0D0">(k&gt;&gt;j&amp;</span><span style="color: #51B2FD">1</span><span style="color: #D0D0D0">)</span><span style="color: #666"> </span><span style="color: #D0D0D0">u=up[j][u];</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">return</span><span style="color: #666"> </span><span style="color: #D0D0D0">u;</span>
+<span style="color: #D0D0D0">}</span>
+</code></pre></div>
 
 <p>Initialize <code>up[0]</code> with parents, make the root its own parent, and choose LOG large enough for all supported jumps.</p>
 <p>The tree has acquired a sparse table for ancestry.</p>
 <h3>Lowest common ancestor</h3>
-<pre class="codehilite"><code class="language-cpp">int lca(int u,int v) {
-    if (dep[u]&lt;dep[v]) swap(u,v);
-    u=jump(u,dep[u]-dep[v]);
-    if (u==v) return u;
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #71ADFF">lca</span><span style="color: #D0D0D0">(</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">u,</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">v)</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">if</span><span style="color: #666"> </span><span style="color: #D0D0D0">(dep[u]&lt;dep[v])</span><span style="color: #666"> </span><span style="color: #D0D0D0">swap(u,v);</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">u=jump(u,dep[u]-dep[v]);</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">if</span><span style="color: #666"> </span><span style="color: #D0D0D0">(u==v)</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">return</span><span style="color: #666"> </span><span style="color: #D0D0D0">u;</span>
 
-    for (int j=LOG-1; j&gt;=0; --j)
-        if (up[j][u]!=up[j][v])
-            u=up[j][u],v=up[j][v];
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">for</span><span style="color: #666"> </span><span style="color: #D0D0D0">(</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">j=LOG</span><span style="color: #51B2FD">-1</span><span style="color: #D0D0D0">;</span><span style="color: #666"> </span><span style="color: #D0D0D0">j&gt;=</span><span style="color: #51B2FD">0</span><span style="color: #D0D0D0">;</span><span style="color: #666"> </span><span style="color: #D0D0D0">--j)</span>
+<span style="color: #666">        </span><span style="color: #6EBF26; font-weight: bold">if</span><span style="color: #666"> </span><span style="color: #D0D0D0">(up[j][u]!=up[j][v])</span>
+<span style="color: #666">            </span><span style="color: #D0D0D0">u=up[j][u],v=up[j][v];</span>
 
-    return up[0][u];
-}
-</code></pre>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">return</span><span style="color: #666"> </span><span style="color: #D0D0D0">up[</span><span style="color: #51B2FD">0</span><span style="color: #D0D0D0">][u];</span>
+<span style="color: #D0D0D0">}</span>
+</code></pre></div>
 
 <p>The two vertices have been promoted until their immediate administrative superior is identical.</p>
 <h3>Centroid decomposition</h3>
@@ -1483,43 +1483,43 @@ int jump(int u,int k) {
 </tbody>
 </table>
 <h3>Prefix function</h3>
-<pre class="codehilite"><code class="language-cpp">vector&lt;int&gt; pi(s.size());
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #D0D0D0">vector&lt;</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #D0D0D0">&gt;</span><span style="color: #666"> </span><span style="color: #D0D0D0">pi(s.size());</span>
 
-for (int i=1; i&lt;(int)s.size(); ++i) {
-    int j=pi[i-1];
-    while (j &amp;&amp; s[i]!=s[j])
-        j=pi[j-1];
-    if (s[i]==s[j]) ++j;
-    pi[i]=j;
-}
-</code></pre>
+<span style="color: #6EBF26; font-weight: bold">for</span><span style="color: #666"> </span><span style="color: #D0D0D0">(</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">i=</span><span style="color: #51B2FD">1</span><span style="color: #D0D0D0">;</span><span style="color: #666"> </span><span style="color: #D0D0D0">i&lt;(</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #D0D0D0">)s.size();</span><span style="color: #666"> </span><span style="color: #D0D0D0">++i)</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">j=pi[i</span><span style="color: #51B2FD">-1</span><span style="color: #D0D0D0">];</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">while</span><span style="color: #666"> </span><span style="color: #D0D0D0">(j</span><span style="color: #666"> </span><span style="color: #D0D0D0">&amp;&amp;</span><span style="color: #666"> </span><span style="color: #D0D0D0">s[i]!=s[j])</span>
+<span style="color: #666">        </span><span style="color: #D0D0D0">j=pi[j</span><span style="color: #51B2FD">-1</span><span style="color: #D0D0D0">];</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">if</span><span style="color: #666"> </span><span style="color: #D0D0D0">(s[i]==s[j])</span><span style="color: #666"> </span><span style="color: #D0D0D0">++j;</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">pi[i]=j;</span>
+<span style="color: #D0D0D0">}</span>
+</code></pre></div>
 
 <p>The string has documented the longest proper border of every prefix.</p>
 <p>KMP uses this information to avoid reconsidering comparisons that have already been resolved.</p>
 <h3>Z-function</h3>
-<pre class="codehilite"><code class="language-cpp">int n=s.size();
-vector&lt;int&gt; z(n);
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">n=s.size();</span>
+<span style="color: #D0D0D0">vector&lt;</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #D0D0D0">&gt;</span><span style="color: #666"> </span><span style="color: #D0D0D0">z(n);</span>
 
-for (int i=1,l=0,r=0; i&lt;n; ++i) {
-    if (i&lt;r) z[i]=min(r-i,z[i-l]);
-    while (i+z[i]&lt;n &amp;&amp; s[z[i]]==s[i+z[i]])
-        ++z[i];
-    if (i+z[i]&gt;r) l=i,r=i+z[i];
-}
-</code></pre>
+<span style="color: #6EBF26; font-weight: bold">for</span><span style="color: #666"> </span><span style="color: #D0D0D0">(</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">i=</span><span style="color: #51B2FD">1</span><span style="color: #D0D0D0">,l=</span><span style="color: #51B2FD">0</span><span style="color: #D0D0D0">,r=</span><span style="color: #51B2FD">0</span><span style="color: #D0D0D0">;</span><span style="color: #666"> </span><span style="color: #D0D0D0">i&lt;n;</span><span style="color: #666"> </span><span style="color: #D0D0D0">++i)</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">if</span><span style="color: #666"> </span><span style="color: #D0D0D0">(i&lt;r)</span><span style="color: #666"> </span><span style="color: #D0D0D0">z[i]=min(r-i,z[i-l]);</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">while</span><span style="color: #666"> </span><span style="color: #D0D0D0">(i+z[i]&lt;n</span><span style="color: #666"> </span><span style="color: #D0D0D0">&amp;&amp;</span><span style="color: #666"> </span><span style="color: #D0D0D0">s[z[i]]==s[i+z[i]])</span>
+<span style="color: #666">        </span><span style="color: #D0D0D0">++z[i];</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">if</span><span style="color: #666"> </span><span style="color: #D0D0D0">(i+z[i]&gt;r)</span><span style="color: #666"> </span><span style="color: #D0D0D0">l=i,r=i+z[i];</span>
+<span style="color: #D0D0D0">}</span>
+</code></pre></div>
 
 <p>The current matching interval has been reused as historical evidence.</p>
 <h3>Manacher: odd palindromes</h3>
-<pre class="codehilite"><code class="language-cpp">vector&lt;int&gt; d(n);
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #D0D0D0">vector&lt;</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #D0D0D0">&gt;</span><span style="color: #666"> </span><span style="color: #D0D0D0">d(n);</span>
 
-for (int i=0,l=0,r=-1; i&lt;n; ++i) {
-    int k=i&gt;r ? 1 : min(d[l+r-i],r-i+1);
-    while (i-k&gt;=0 &amp;&amp; i+k&lt;n &amp;&amp; s[i-k]==s[i+k])
-        ++k;
-    d[i]=k--;
-    if (i+k&gt;r) l=i-k,r=i+k;
-}
-</code></pre>
+<span style="color: #6EBF26; font-weight: bold">for</span><span style="color: #666"> </span><span style="color: #D0D0D0">(</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">i=</span><span style="color: #51B2FD">0</span><span style="color: #D0D0D0">,l=</span><span style="color: #51B2FD">0</span><span style="color: #D0D0D0">,r=</span><span style="color: #51B2FD">-1</span><span style="color: #D0D0D0">;</span><span style="color: #666"> </span><span style="color: #D0D0D0">i&lt;n;</span><span style="color: #666"> </span><span style="color: #D0D0D0">++i)</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">k=i&gt;r</span><span style="color: #666"> </span><span style="color: #D0D0D0">?</span><span style="color: #666"> </span><span style="color: #51B2FD">1</span><span style="color: #666"> </span><span style="color: #D0D0D0">:</span><span style="color: #666"> </span><span style="color: #D0D0D0">min(d[l+r-i],r-i+</span><span style="color: #51B2FD">1</span><span style="color: #D0D0D0">);</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">while</span><span style="color: #666"> </span><span style="color: #D0D0D0">(i-k&gt;=</span><span style="color: #51B2FD">0</span><span style="color: #666"> </span><span style="color: #D0D0D0">&amp;&amp;</span><span style="color: #666"> </span><span style="color: #D0D0D0">i+k&lt;n</span><span style="color: #666"> </span><span style="color: #D0D0D0">&amp;&amp;</span><span style="color: #666"> </span><span style="color: #D0D0D0">s[i-k]==s[i+k])</span>
+<span style="color: #666">        </span><span style="color: #D0D0D0">++k;</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">d[i]=k--;</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">if</span><span style="color: #666"> </span><span style="color: #D0D0D0">(i+k&gt;r)</span><span style="color: #666"> </span><span style="color: #D0D0D0">l=i-k,r=i+k;</span>
+<span style="color: #D0D0D0">}</span>
+</code></pre></div>
 
 <p><code>d[i]</code> counts the odd palindrome radius including its center.</p>
 <p>Even palindromes require a corresponding pass or an appropriate transformed representation.</p>
@@ -1592,45 +1592,45 @@ for (int i=0,l=0,r=-1; i&lt;n; ++i) {
 </tbody>
 </table>
 <h3>Binary exponentiation</h3>
-<pre class="codehilite"><code class="language-cpp">ll power(ll a,ll b,ll mod) {
-    ll r=1%mod;
-    while (b) {
-        if (b&amp;1) r=(__int128)r*a%mod;
-        a=(__int128)a*a%mod;
-        b&gt;&gt;=1;
-    }
-    return r;
-}
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #D0D0D0">ll</span><span style="color: #666"> </span><span style="color: #71ADFF">power</span><span style="color: #D0D0D0">(ll</span><span style="color: #666"> </span><span style="color: #D0D0D0">a,ll</span><span style="color: #666"> </span><span style="color: #D0D0D0">b,ll</span><span style="color: #666"> </span><span style="color: #D0D0D0">mod)</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">ll</span><span style="color: #666"> </span><span style="color: #D0D0D0">r=</span><span style="color: #51B2FD">1</span><span style="color: #D0D0D0">%mod;</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">while</span><span style="color: #666"> </span><span style="color: #D0D0D0">(b)</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">        </span><span style="color: #6EBF26; font-weight: bold">if</span><span style="color: #666"> </span><span style="color: #D0D0D0">(b&amp;</span><span style="color: #51B2FD">1</span><span style="color: #D0D0D0">)</span><span style="color: #666"> </span><span style="color: #D0D0D0">r=(</span><span style="color: #6EBF26; font-weight: bold">__int128</span><span style="color: #D0D0D0">)r*a%mod;</span>
+<span style="color: #666">        </span><span style="color: #D0D0D0">a=(</span><span style="color: #6EBF26; font-weight: bold">__int128</span><span style="color: #D0D0D0">)a*a%mod;</span>
+<span style="color: #666">        </span><span style="color: #D0D0D0">b&gt;&gt;=</span><span style="color: #51B2FD">1</span><span style="color: #D0D0D0">;</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">}</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">return</span><span style="color: #666"> </span><span style="color: #D0D0D0">r;</span>
+<span style="color: #D0D0D0">}</span>
+</code></pre></div>
 
 <p>Assumes nonnegative base and exponent, positive modulus, and a compiler supporting <code>__int128</code>.</p>
 <p>The exponent has been reduced to its binary administrative structure.</p>
 <h3>Extended Euclid</h3>
-<pre class="codehilite"><code class="language-cpp">ll egcd(ll a,ll b,ll&amp; x,ll&amp; y) {
-    if (!b) {
-        x=1; y=0;
-        return a;
-    }
-    ll g=egcd(b,a%b,y,x);
-    y-=a/b*x;
-    return g;
-}
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #D0D0D0">ll</span><span style="color: #666"> </span><span style="color: #71ADFF">egcd</span><span style="color: #D0D0D0">(ll</span><span style="color: #666"> </span><span style="color: #D0D0D0">a,ll</span><span style="color: #666"> </span><span style="color: #D0D0D0">b,ll&amp;</span><span style="color: #666"> </span><span style="color: #D0D0D0">x,ll&amp;</span><span style="color: #666"> </span><span style="color: #D0D0D0">y)</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">if</span><span style="color: #666"> </span><span style="color: #D0D0D0">(!b)</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">        </span><span style="color: #D0D0D0">x=</span><span style="color: #51B2FD">1</span><span style="color: #D0D0D0">;</span><span style="color: #666"> </span><span style="color: #D0D0D0">y=</span><span style="color: #51B2FD">0</span><span style="color: #D0D0D0">;</span>
+<span style="color: #666">        </span><span style="color: #6EBF26; font-weight: bold">return</span><span style="color: #666"> </span><span style="color: #D0D0D0">a;</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">}</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">ll</span><span style="color: #666"> </span><span style="color: #D0D0D0">g=egcd(b,a%b,y,x);</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">y-=a/b*x;</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">return</span><span style="color: #666"> </span><span style="color: #D0D0D0">g;</span>
+<span style="color: #D0D0D0">}</span>
+</code></pre></div>
 
 <p>For nonnegative inputs and representable coefficient arithmetic, returns g such that <code>ax+by=g=gcd(a,b)</code>.</p>
 <p>The algorithm has not merely supplied an answer.</p>
 <p>It has supplied evidence.</p>
 <h3>Linear sieve</h3>
-<pre class="codehilite"><code class="language-cpp">vector&lt;int&gt; lp(n+1),pr;
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #D0D0D0">vector&lt;</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #D0D0D0">&gt;</span><span style="color: #666"> </span><span style="color: #D0D0D0">lp(n+</span><span style="color: #51B2FD">1</span><span style="color: #D0D0D0">),pr;</span>
 
-for (int i=2; i&lt;=n; ++i) {
-    if (!lp[i]) lp[i]=i,pr.push_back(i);
-    for (int p:pr) {
-        if (p&gt;lp[i] || 1LL*i*p&gt;n) break;
-        lp[i*p]=p;
-    }
-}
-</code></pre>
+<span style="color: #6EBF26; font-weight: bold">for</span><span style="color: #666"> </span><span style="color: #D0D0D0">(</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">i=</span><span style="color: #51B2FD">2</span><span style="color: #D0D0D0">;</span><span style="color: #666"> </span><span style="color: #D0D0D0">i&lt;=n;</span><span style="color: #666"> </span><span style="color: #D0D0D0">++i)</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">if</span><span style="color: #666"> </span><span style="color: #D0D0D0">(!lp[i])</span><span style="color: #666"> </span><span style="color: #D0D0D0">lp[i]=i,pr.push_back(i);</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">for</span><span style="color: #666"> </span><span style="color: #D0D0D0">(</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">p:pr)</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">        </span><span style="color: #6EBF26; font-weight: bold">if</span><span style="color: #666"> </span><span style="color: #D0D0D0">(p&gt;lp[i]</span><span style="color: #666"> </span><span style="color: #D0D0D0">||</span><span style="color: #666"> </span><span style="color: #51B2FD">1L</span><span style="color: #D0D0D0">L*i*p&gt;n)</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">break</span><span style="color: #D0D0D0">;</span>
+<span style="color: #666">        </span><span style="color: #D0D0D0">lp[i*p]=p;</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">}</span>
+<span style="color: #D0D0D0">}</span>
+</code></pre></div>
 
 <p>Each composite is assigned its smallest prime factor through one relevant inner-loop update.</p>
 <p>The ordinary sieve was already fast.</p>
@@ -1691,40 +1691,40 @@ for (int i=2; i&lt;=n; ++i) {
 </tbody>
 </table>
 <h3>Iterative NTT</h3>
-<pre class="codehilite"><code class="language-cpp">const int MOD=998244353,G=3;
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #6EBF26; font-weight: bold">const</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">MOD=</span><span style="color: #51B2FD">998244353</span><span style="color: #D0D0D0">,G=</span><span style="color: #51B2FD">3</span><span style="color: #D0D0D0">;</span>
 
-void ntt(vector&lt;int&gt;&amp; a,bool inv) {
-    int n=a.size();
+<span style="color: #6EBF26; font-weight: bold">void</span><span style="color: #666"> </span><span style="color: #71ADFF">ntt</span><span style="color: #D0D0D0">(vector&lt;</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #D0D0D0">&gt;&amp;</span><span style="color: #666"> </span><span style="color: #D0D0D0">a,</span><span style="color: #6EBF26; font-weight: bold">bool</span><span style="color: #666"> </span><span style="color: #D0D0D0">inv)</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">n=a.size();</span>
 
-    for (int i=1,j=0; i&lt;n; ++i) {
-        int b=n&gt;&gt;1;
-        for (;j&amp;b;b&gt;&gt;=1) j^=b;
-        j^=b;
-        if (i&lt;j) swap(a[i],a[j]);
-    }
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">for</span><span style="color: #666"> </span><span style="color: #D0D0D0">(</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">i=</span><span style="color: #51B2FD">1</span><span style="color: #D0D0D0">,j=</span><span style="color: #51B2FD">0</span><span style="color: #D0D0D0">;</span><span style="color: #666"> </span><span style="color: #D0D0D0">i&lt;n;</span><span style="color: #666"> </span><span style="color: #D0D0D0">++i)</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">        </span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">b=n&gt;&gt;</span><span style="color: #51B2FD">1</span><span style="color: #D0D0D0">;</span>
+<span style="color: #666">        </span><span style="color: #6EBF26; font-weight: bold">for</span><span style="color: #666"> </span><span style="color: #D0D0D0">(;j&amp;b;b&gt;&gt;=</span><span style="color: #51B2FD">1</span><span style="color: #D0D0D0">)</span><span style="color: #666"> </span><span style="color: #D0D0D0">j^=b;</span>
+<span style="color: #666">        </span><span style="color: #D0D0D0">j^=b;</span>
+<span style="color: #666">        </span><span style="color: #6EBF26; font-weight: bold">if</span><span style="color: #666"> </span><span style="color: #D0D0D0">(i&lt;j)</span><span style="color: #666"> </span><span style="color: #D0D0D0">swap(a[i],a[j]);</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">}</span>
 
-    for (int len=2; len&lt;=n; len&lt;&lt;=1) {
-        int w0=power(G,(MOD-1)/len,MOD);
-        if (inv) w0=power(w0,MOD-2,MOD);
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">for</span><span style="color: #666"> </span><span style="color: #D0D0D0">(</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">len=</span><span style="color: #51B2FD">2</span><span style="color: #D0D0D0">;</span><span style="color: #666"> </span><span style="color: #D0D0D0">len&lt;=n;</span><span style="color: #666"> </span><span style="color: #D0D0D0">len&lt;&lt;=</span><span style="color: #51B2FD">1</span><span style="color: #D0D0D0">)</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">        </span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">w0=power(G,(MOD</span><span style="color: #51B2FD">-1</span><span style="color: #D0D0D0">)/len,MOD);</span>
+<span style="color: #666">        </span><span style="color: #6EBF26; font-weight: bold">if</span><span style="color: #666"> </span><span style="color: #D0D0D0">(inv)</span><span style="color: #666"> </span><span style="color: #D0D0D0">w0=power(w0,MOD</span><span style="color: #51B2FD">-2</span><span style="color: #D0D0D0">,MOD);</span>
 
-        for (int i=0; i&lt;n; i+=len) {
-            ll w=1;
-            for (int j=0; j&lt;len/2; ++j) {
-                int u=a[i+j];
-                int v=w*a[i+j+len/2]%MOD;
-                a[i+j]=(u+v)%MOD;
-                a[i+j+len/2]=(u-v+MOD)%MOD;
-                w=w*w0%MOD;
-            }
-        }
-    }
+<span style="color: #666">        </span><span style="color: #6EBF26; font-weight: bold">for</span><span style="color: #666"> </span><span style="color: #D0D0D0">(</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">i=</span><span style="color: #51B2FD">0</span><span style="color: #D0D0D0">;</span><span style="color: #666"> </span><span style="color: #D0D0D0">i&lt;n;</span><span style="color: #666"> </span><span style="color: #D0D0D0">i+=len)</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">            </span><span style="color: #D0D0D0">ll</span><span style="color: #666"> </span><span style="color: #D0D0D0">w=</span><span style="color: #51B2FD">1</span><span style="color: #D0D0D0">;</span>
+<span style="color: #666">            </span><span style="color: #6EBF26; font-weight: bold">for</span><span style="color: #666"> </span><span style="color: #D0D0D0">(</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">j=</span><span style="color: #51B2FD">0</span><span style="color: #D0D0D0">;</span><span style="color: #666"> </span><span style="color: #D0D0D0">j&lt;len/</span><span style="color: #51B2FD">2</span><span style="color: #D0D0D0">;</span><span style="color: #666"> </span><span style="color: #D0D0D0">++j)</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">                </span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">u=a[i+j];</span>
+<span style="color: #666">                </span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">v=w*a[i+j+len/</span><span style="color: #51B2FD">2</span><span style="color: #D0D0D0">]%MOD;</span>
+<span style="color: #666">                </span><span style="color: #D0D0D0">a[i+j]=(u+v)%MOD;</span>
+<span style="color: #666">                </span><span style="color: #D0D0D0">a[i+j+len/</span><span style="color: #51B2FD">2</span><span style="color: #D0D0D0">]=(u-v+MOD)%MOD;</span>
+<span style="color: #666">                </span><span style="color: #D0D0D0">w=w*w0%MOD;</span>
+<span style="color: #666">            </span><span style="color: #D0D0D0">}</span>
+<span style="color: #666">        </span><span style="color: #D0D0D0">}</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">}</span>
 
-    if (inv) {
-        ll z=power(n,MOD-2,MOD);
-        for (int&amp; x:a) x=x*z%MOD;
-    }
-}
-</code></pre>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">if</span><span style="color: #666"> </span><span style="color: #D0D0D0">(inv)</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">        </span><span style="color: #D0D0D0">ll</span><span style="color: #666"> </span><span style="color: #D0D0D0">z=power(n,MOD</span><span style="color: #51B2FD">-2</span><span style="color: #D0D0D0">,MOD);</span>
+<span style="color: #666">        </span><span style="color: #6EBF26; font-weight: bold">for</span><span style="color: #666"> </span><span style="color: #D0D0D0">(</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #D0D0D0">&amp;</span><span style="color: #666"> </span><span style="color: #D0D0D0">x:a)</span><span style="color: #666"> </span><span style="color: #D0D0D0">x=x*z%MOD;</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">}</span>
+<span style="color: #D0D0D0">}</span>
+</code></pre></div>
 
 <p>Requires a positive power-of-two length no larger than 2²³ and normalized modular coefficients. Uses the modular exponentiation function from the preceding section.</p>
 <p>To multiply polynomials, pad both to a sufficient common length, transform, multiply pointwise, and inverse-transform.</p>
@@ -1778,26 +1778,26 @@ void ntt(vector&lt;int&gt;&amp; a,bool inv) {
 </tbody>
 </table>
 <h3>XOR basis</h3>
-<pre class="codehilite"><code class="language-cpp">ull b[64]={};
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #D0D0D0">ull</span><span style="color: #666"> </span><span style="color: #D0D0D0">b[</span><span style="color: #51B2FD">64</span><span style="color: #D0D0D0">]={};</span>
 
-void insert(ull x) {
-    for (int i=63; i&gt;=0; --i) {
-        if (!(x&gt;&gt;i&amp;1)) continue;
-        if (!b[i]) {
-            b[i]=x;
-            return;
-        }
-        x^=b[i];
-    }
-}
+<span style="color: #6EBF26; font-weight: bold">void</span><span style="color: #666"> </span><span style="color: #71ADFF">insert</span><span style="color: #D0D0D0">(ull</span><span style="color: #666"> </span><span style="color: #D0D0D0">x)</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">for</span><span style="color: #666"> </span><span style="color: #D0D0D0">(</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">i=</span><span style="color: #51B2FD">63</span><span style="color: #D0D0D0">;</span><span style="color: #666"> </span><span style="color: #D0D0D0">i&gt;=</span><span style="color: #51B2FD">0</span><span style="color: #D0D0D0">;</span><span style="color: #666"> </span><span style="color: #D0D0D0">--i)</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">        </span><span style="color: #6EBF26; font-weight: bold">if</span><span style="color: #666"> </span><span style="color: #D0D0D0">(!(x&gt;&gt;i&amp;</span><span style="color: #51B2FD">1</span><span style="color: #D0D0D0">))</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">continue</span><span style="color: #D0D0D0">;</span>
+<span style="color: #666">        </span><span style="color: #6EBF26; font-weight: bold">if</span><span style="color: #666"> </span><span style="color: #D0D0D0">(!b[i])</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">            </span><span style="color: #D0D0D0">b[i]=x;</span>
+<span style="color: #666">            </span><span style="color: #6EBF26; font-weight: bold">return</span><span style="color: #D0D0D0">;</span>
+<span style="color: #666">        </span><span style="color: #D0D0D0">}</span>
+<span style="color: #666">        </span><span style="color: #D0D0D0">x^=b[i];</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">}</span>
+<span style="color: #D0D0D0">}</span>
 
-ull maximum() {
-    ull x=0;
-    for (int i=63; i&gt;=0; --i)
-        x=max(x,x^b[i]);
-    return x;
-}
-</code></pre>
+<span style="color: #D0D0D0">ull</span><span style="color: #666"> </span><span style="color: #71ADFF">maximum</span><span style="color: #D0D0D0">()</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">ull</span><span style="color: #666"> </span><span style="color: #D0D0D0">x=</span><span style="color: #51B2FD">0</span><span style="color: #D0D0D0">;</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">for</span><span style="color: #666"> </span><span style="color: #D0D0D0">(</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">i=</span><span style="color: #51B2FD">63</span><span style="color: #D0D0D0">;</span><span style="color: #666"> </span><span style="color: #D0D0D0">i&gt;=</span><span style="color: #51B2FD">0</span><span style="color: #D0D0D0">;</span><span style="color: #666"> </span><span style="color: #D0D0D0">--i)</span>
+<span style="color: #666">        </span><span style="color: #D0D0D0">x=max(x,x^b[i]);</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">return</span><span style="color: #666"> </span><span style="color: #D0D0D0">x;</span>
+<span style="color: #D0D0D0">}</span>
+</code></pre></div>
 
 <p>Assumes <code>ull</code> is an unsigned 64-bit integer.</p>
 <p>Your subset-XOR problem has become Gaussian elimination over GF(2).</p>
@@ -1863,46 +1863,46 @@ ull maximum() {
 </tbody>
 </table>
 <h3>Orientation</h3>
-<pre class="codehilite"><code class="language-cpp">using P=pair&lt;ll,ll&gt;;
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #6EBF26; font-weight: bold">using</span><span style="color: #666"> </span><span style="color: #D0D0D0">P=pair&lt;ll,ll&gt;;</span>
 
-__int128 cross(P a,P b,P c) {
-    return ((__int128)b.first-a.first)*
-           ((__int128)c.second-a.second)
-         - ((__int128)b.second-a.second)*
-           ((__int128)c.first-a.first);
-}
-</code></pre>
+<span style="color: #6EBF26; font-weight: bold">__int128</span><span style="color: #666"> </span><span style="color: #71ADFF">cross</span><span style="color: #D0D0D0">(P</span><span style="color: #666"> </span><span style="color: #D0D0D0">a,P</span><span style="color: #666"> </span><span style="color: #D0D0D0">b,P</span><span style="color: #666"> </span><span style="color: #D0D0D0">c)</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">return</span><span style="color: #666"> </span><span style="color: #D0D0D0">((</span><span style="color: #6EBF26; font-weight: bold">__int128</span><span style="color: #D0D0D0">)b.first-a.first)*</span>
+<span style="color: #666">           </span><span style="color: #D0D0D0">((</span><span style="color: #6EBF26; font-weight: bold">__int128</span><span style="color: #D0D0D0">)c.second-a.second)</span>
+<span style="color: #666">         </span><span style="color: #D0D0D0">-</span><span style="color: #666"> </span><span style="color: #D0D0D0">((</span><span style="color: #6EBF26; font-weight: bold">__int128</span><span style="color: #D0D0D0">)b.second-a.second)*</span>
+<span style="color: #666">           </span><span style="color: #D0D0D0">((</span><span style="color: #6EBF26; font-weight: bold">__int128</span><span style="color: #D0D0D0">)c.first-a.first);</span>
+<span style="color: #D0D0D0">}</span>
+</code></pre></div>
 
 <p>Positive means counterclockwise, negative means clockwise, and zero means collinear.</p>
 <p>Assumes coordinate differences and products fit the widened arithmetic.</p>
 <p>Computational geometry frequently begins by avoiding division.</p>
 <p>This is an excellent policy.</p>
 <h3>Convex hull</h3>
-<pre class="codehilite"><code class="language-cpp">vector&lt;P&gt; hull(vector&lt;P&gt; p) {
-    sort(p.begin(),p.end());
-    p.erase(unique(p.begin(),p.end()),p.end());
-    if (p.size()&lt;2) return p;
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #D0D0D0">vector&lt;P&gt;</span><span style="color: #666"> </span><span style="color: #D0D0D0">hull(vector&lt;P&gt;</span><span style="color: #666"> </span><span style="color: #D0D0D0">p)</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">sort(p.begin(),p.end());</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">p.erase(unique(p.begin(),p.end()),p.end());</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">if</span><span style="color: #666"> </span><span style="color: #D0D0D0">(p.size()&lt;</span><span style="color: #51B2FD">2</span><span style="color: #D0D0D0">)</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">return</span><span style="color: #666"> </span><span style="color: #D0D0D0">p;</span>
 
-    vector&lt;P&gt; h;
-    for (P x:p) {
-        while (h.size()&gt;1 &amp;&amp;
-               cross(h[h.size()-2],h.back(),x)&lt;=0)
-            h.pop_back();
-        h.push_back(x);
-    }
+<span style="color: #666">    </span><span style="color: #D0D0D0">vector&lt;P&gt;</span><span style="color: #666"> </span><span style="color: #D0D0D0">h;</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">for</span><span style="color: #666"> </span><span style="color: #D0D0D0">(P</span><span style="color: #666"> </span><span style="color: #D0D0D0">x:p)</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">        </span><span style="color: #6EBF26; font-weight: bold">while</span><span style="color: #666"> </span><span style="color: #D0D0D0">(h.size()&gt;</span><span style="color: #51B2FD">1</span><span style="color: #666"> </span><span style="color: #D0D0D0">&amp;&amp;</span>
+<span style="color: #666">               </span><span style="color: #D0D0D0">cross(h[h.size()</span><span style="color: #51B2FD">-2</span><span style="color: #D0D0D0">],h.back(),x)&lt;=</span><span style="color: #51B2FD">0</span><span style="color: #D0D0D0">)</span>
+<span style="color: #666">            </span><span style="color: #D0D0D0">h.pop_back();</span>
+<span style="color: #666">        </span><span style="color: #D0D0D0">h.push_back(x);</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">}</span>
 
-    int k=h.size();
-    for (int i=(int)p.size()-2; i&gt;=0; --i) {
-        while ((int)h.size()&gt;k &amp;&amp;
-               cross(h[h.size()-2],h.back(),p[i])&lt;=0)
-            h.pop_back();
-        h.push_back(p[i]);
-    }
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">k=h.size();</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">for</span><span style="color: #666"> </span><span style="color: #D0D0D0">(</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">i=(</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #D0D0D0">)p.size()</span><span style="color: #51B2FD">-2</span><span style="color: #D0D0D0">;</span><span style="color: #666"> </span><span style="color: #D0D0D0">i&gt;=</span><span style="color: #51B2FD">0</span><span style="color: #D0D0D0">;</span><span style="color: #666"> </span><span style="color: #D0D0D0">--i)</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">        </span><span style="color: #6EBF26; font-weight: bold">while</span><span style="color: #666"> </span><span style="color: #D0D0D0">((</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #D0D0D0">)h.size()&gt;k</span><span style="color: #666"> </span><span style="color: #D0D0D0">&amp;&amp;</span>
+<span style="color: #666">               </span><span style="color: #D0D0D0">cross(h[h.size()</span><span style="color: #51B2FD">-2</span><span style="color: #D0D0D0">],h.back(),p[i])&lt;=</span><span style="color: #51B2FD">0</span><span style="color: #D0D0D0">)</span>
+<span style="color: #666">            </span><span style="color: #D0D0D0">h.pop_back();</span>
+<span style="color: #666">        </span><span style="color: #D0D0D0">h.push_back(p[i]);</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">}</span>
 
-    h.pop_back();
-    return h;
-}
-</code></pre>
+<span style="color: #666">    </span><span style="color: #D0D0D0">h.pop_back();</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">return</span><span style="color: #666"> </span><span style="color: #D0D0D0">h;</span>
+<span style="color: #D0D0D0">}</span>
+</code></pre></div>
 
 <p>Returns the extreme hull vertices, excluding intermediate collinear boundary points.</p>
 <p>Complexity: O(n log n).</p>
@@ -1955,11 +1955,11 @@ __int128 cross(P a,P b,P c) {
 </tbody>
 </table>
 <h3>Reservoir sampling</h3>
-<pre class="codehilite"><code class="language-cpp">int chosen=-1;
-for (int i=0; i&lt;n; ++i)
-    if (uniform_int_distribution&lt;int&gt;(0,i)(rng)==0)
-        chosen=i;
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">chosen=</span><span style="color: #51B2FD">-1</span><span style="color: #D0D0D0">;</span>
+<span style="color: #6EBF26; font-weight: bold">for</span><span style="color: #666"> </span><span style="color: #D0D0D0">(</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">i=</span><span style="color: #51B2FD">0</span><span style="color: #D0D0D0">;</span><span style="color: #666"> </span><span style="color: #D0D0D0">i&lt;n;</span><span style="color: #666"> </span><span style="color: #D0D0D0">++i)</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">if</span><span style="color: #666"> </span><span style="color: #D0D0D0">(uniform_int_distribution&lt;</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #D0D0D0">&gt;(</span><span style="color: #51B2FD">0</span><span style="color: #D0D0D0">,i)(rng)==</span><span style="color: #51B2FD">0</span><span style="color: #D0D0D0">)</span>
+<span style="color: #666">        </span><span style="color: #D0D0D0">chosen=i;</span>
+</code></pre></div>
 
 <p>Each item has equal probability of being selected.</p>
 <p>The algorithm remembers one applicant.</p>
@@ -1975,16 +1975,16 @@ for (int i=0; i&lt;n; ++i)
 <p>The competitive programmer divides the input into two halves.</p>
 <p>Each half contains approximately twenty elements.</p>
 <p>The two exponential computations have become substantially more affordable.</p>
-<pre class="codehilite"><code class="language-cpp">vector&lt;ll&gt; sums(vector&lt;ll&gt; a) {
-    vector&lt;ll&gt; s={0};
-    for (ll x:a) {
-        int k=s.size();
-        for (int i=0; i&lt;k; ++i)
-            s.push_back(s[i]+x);
-    }
-    return s;
-}
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #D0D0D0">vector&lt;ll&gt;</span><span style="color: #666"> </span><span style="color: #D0D0D0">sums(vector&lt;ll&gt;</span><span style="color: #666"> </span><span style="color: #D0D0D0">a)</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">vector&lt;ll&gt;</span><span style="color: #666"> </span><span style="color: #D0D0D0">s={</span><span style="color: #51B2FD">0</span><span style="color: #D0D0D0">};</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">for</span><span style="color: #666"> </span><span style="color: #D0D0D0">(ll</span><span style="color: #666"> </span><span style="color: #D0D0D0">x:a)</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">        </span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">k=s.size();</span>
+<span style="color: #666">        </span><span style="color: #6EBF26; font-weight: bold">for</span><span style="color: #666"> </span><span style="color: #D0D0D0">(</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">i=</span><span style="color: #51B2FD">0</span><span style="color: #D0D0D0">;</span><span style="color: #666"> </span><span style="color: #D0D0D0">i&lt;k;</span><span style="color: #666"> </span><span style="color: #D0D0D0">++i)</span>
+<span style="color: #666">            </span><span style="color: #D0D0D0">s.push_back(s[i]+x);</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">}</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">return</span><span style="color: #666"> </span><span style="color: #D0D0D0">s;</span>
+<span style="color: #D0D0D0">}</span>
+</code></pre></div>
 
 <p>For subset sum, generate the sums of both halves, sort one collection, and binary-search for the required complement of each sum in the other collection.</p>
 <p>Typical complexity: O(n·2^(n/2)).</p>
@@ -2034,20 +2034,20 @@ for (int i=0; i&lt;n; ++i)
 </tbody>
 </table>
 <h3>Grundy numbers on a DAG</h3>
-<pre class="codehilite"><code class="language-cpp">int grundy(int u) {
-    if (dp[u]!=-1) return dp[u];
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #71ADFF">grundy</span><span style="color: #D0D0D0">(</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">u)</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">if</span><span style="color: #666"> </span><span style="color: #D0D0D0">(dp[u]!=</span><span style="color: #51B2FD">-1</span><span style="color: #D0D0D0">)</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">return</span><span style="color: #666"> </span><span style="color: #D0D0D0">dp[u];</span>
 
-    vector&lt;bool&gt; seen(g[u].size()+1);
-    for (int v:g[u]) {
-        int x=grundy(v);
-        if (x&lt;(int)seen.size()) seen[x]=true;
-    }
+<span style="color: #666">    </span><span style="color: #D0D0D0">vector&lt;</span><span style="color: #6EBF26; font-weight: bold">bool</span><span style="color: #D0D0D0">&gt;</span><span style="color: #666"> </span><span style="color: #D0D0D0">seen(g[u].size()+</span><span style="color: #51B2FD">1</span><span style="color: #D0D0D0">);</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">for</span><span style="color: #666"> </span><span style="color: #D0D0D0">(</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">v:g[u])</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">        </span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">x=grundy(v);</span>
+<span style="color: #666">        </span><span style="color: #6EBF26; font-weight: bold">if</span><span style="color: #666"> </span><span style="color: #D0D0D0">(x&lt;(</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #D0D0D0">)seen.size())</span><span style="color: #666"> </span><span style="color: #D0D0D0">seen[x]=</span><span style="color: #2FBCCD">true</span><span style="color: #D0D0D0">;</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">}</span>
 
-    int x=0;
-    while (seen[x]) ++x;
-    return dp[u]=x;
-}
-</code></pre>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">x=</span><span style="color: #51B2FD">0</span><span style="color: #D0D0D0">;</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">while</span><span style="color: #666"> </span><span style="color: #D0D0D0">(seen[x])</span><span style="color: #666"> </span><span style="color: #D0D0D0">++x;</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">return</span><span style="color: #666"> </span><span style="color: #D0D0D0">dp[u]=x;</span>
+<span style="color: #D0D0D0">}</span>
+</code></pre></div>
 
 <p>Assumes a finite acyclic impartial normal-play game graph and memoization initialized to -1.</p>
 <p>The XOR of independent component Grundy numbers determines whether the combined position is winning.</p>

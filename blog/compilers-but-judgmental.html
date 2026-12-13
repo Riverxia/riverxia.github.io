@@ -500,12 +500,12 @@
 <h3>The dangling else</h3>
 <p>A conditional statement contains another conditional statement.</p>
 <p>An <code>else</code> appears.</p>
-<pre class="codehilite"><code class="language-c">if (a)
-    if (b)
-        do_this();
-else
-    do_that();
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #6EBF26; font-weight: bold">if</span><span style="color: #666"> </span><span style="color: #D0D0D0">(a)</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">if</span><span style="color: #666"> </span><span style="color: #D0D0D0">(b)</span>
+<span style="color: #666">        </span><span style="color: #D0D0D0">do_this();</span>
+<span style="color: #6EBF26; font-weight: bold">else</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">do_that();</span>
+</code></pre></div>
 
 <p>Which conditional statement owns the <code>else</code>?</p>
 <p>Humanity has developed formal grammatical conventions to resolve this dispute.</p>
@@ -711,12 +711,12 @@ else
 </table>
 <h3>The SSA transformation</h3>
 <p>The programmer writes:</p>
-<pre class="codehilite"><code class="language-text">x = x + 1
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code>x = x + 1
+</code></pre></div>
 
 <p>The compiler would prefer:</p>
-<pre class="codehilite"><code class="language-text">x2 = x1 + 1
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code>x2 = x1 + 1
+</code></pre></div>
 
 <p>The programmer considers this an assignment.</p>
 <p>The compiler considers it the creation of a new identity.</p>
@@ -1360,8 +1360,8 @@ else
 <p>The compiler produces an object file.</p>
 <p>The linker attempts to locate the function's definition.</p>
 <p>The definition does not exist.</p>
-<pre class="codehilite"><code class="language-text">undefined reference
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code>undefined reference
+</code></pre></div>
 
 <p>The compiler was not lying.</p>
 <p>It was operating under a contractual arrangement that someone else failed to fulfill.</p>
@@ -2078,8 +2078,8 @@ else
 <p>Make recipes traditionally begin with a tab character.</p>
 <p>Spaces are not tabs.</p>
 <p>Your editor has converted the tab into spaces.</p>
-<pre class="codehilite"><code class="language-text">missing separator
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code>missing separator
+</code></pre></div>
 
 <p>The build system has rejected your whitespace on constitutional grounds.</p>
 <p>Python is observing from a distance.</p>
@@ -3183,8 +3183,8 @@ else
 <p>You step forward.</p>
 <p>The debugger returns to line 43.</p>
 <p>You inspect a variable.</p>
-<pre class="codehilite"><code class="language-text">&lt;optimized out&gt;
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code>&lt;optimized out&gt;
+</code></pre></div>
 
 <p>You inspect the assembly.</p>
 <p>The compiler has merged two functions, removed a branch, unrolled a loop, and allocated the remaining values according to a register assignment that no longer resembles your source-level variable declarations.</p>
@@ -3353,8 +3353,8 @@ else
 <p>They have verified the dependency declarations.</p>
 <p>They have determined that the build infrastructure is functioning exactly as intended.</p>
 <p>The compiler reports:</p>
-<pre class="codehilite"><code class="language-text">error: expected ';'
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code>error: expected ';'
+</code></pre></div>
 
 <p>The build took 0.17 seconds.</p>
 <p><em>Silicon. Judged.</em></p>

@@ -24,17 +24,17 @@
 <p>the theme running through everything is neon genesis evangelion. the hyprland repo is literally called "EVA-00 // ASAHI". that's also why the login screen is the way it is, which i'll get to, because it's the part i'm proudest of.</p>
 <h2>1. hyprland, but in lua</h2>
 <p>the compositor config is not the usual <code>hyprland.conf</code>. it's <strong>lua</strong>: one <code>hyprland.lua</code> entry point and a folder of small modules.</p>
-<pre class="codehilite"><code>hyprland.lua
-modules/
-  hardware.lua    monitors
-  envvars.lua     wayland / xdg environment
-  autostart.lua   things that launch on login
-  graphics.lua    animations, blur, glow, borders, rounding
-  colors.lua      accent colors, overwritten by the wallpaper scripts
-  plugins.lua     hyprpm
-  binds.lua       every keybinding
-  rules.lua       window rules
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #D0D0D0">hyprland.lua</span>
+<span style="color: #D0D0D0">modules/</span>
+<span style="color: #666">  </span><span style="color: #D0D0D0">hardware.lua</span><span style="color: #666">    </span><span style="color: #D0D0D0">monitors</span>
+<span style="color: #666">  </span><span style="color: #D0D0D0">envvars.lua</span><span style="color: #666">     </span><span style="color: #D0D0D0">wayland</span><span style="color: #666"> </span><span style="color: #D0D0D0">/</span><span style="color: #666"> </span><span style="color: #D0D0D0">xdg</span><span style="color: #666"> </span><span style="color: #D0D0D0">environment</span>
+<span style="color: #666">  </span><span style="color: #D0D0D0">autostart.lua</span><span style="color: #666">   </span><span style="color: #D0D0D0">things</span><span style="color: #666"> </span><span style="color: #D0D0D0">that</span><span style="color: #666"> </span><span style="color: #D0D0D0">launch</span><span style="color: #666"> </span><span style="color: #D0D0D0">on</span><span style="color: #666"> </span><span style="color: #D0D0D0">login</span>
+<span style="color: #666">  </span><span style="color: #D0D0D0">graphics.lua</span><span style="color: #666">    </span><span style="color: #D0D0D0">animations,</span><span style="color: #666"> </span><span style="color: #D0D0D0">blur,</span><span style="color: #666"> </span><span style="color: #D0D0D0">glow,</span><span style="color: #666"> </span><span style="color: #D0D0D0">borders,</span><span style="color: #666"> </span><span style="color: #D0D0D0">rounding</span>
+<span style="color: #666">  </span><span style="color: #D0D0D0">colors.lua</span><span style="color: #666">      </span><span style="color: #D0D0D0">accent</span><span style="color: #666"> </span><span style="color: #D0D0D0">colors,</span><span style="color: #666"> </span><span style="color: #D0D0D0">overwritten</span><span style="color: #666"> </span><span style="color: #D0D0D0">by</span><span style="color: #666"> </span><span style="color: #D0D0D0">the</span><span style="color: #666"> </span><span style="color: #D0D0D0">wallpaper</span><span style="color: #666"> </span><span style="color: #D0D0D0">scripts</span>
+<span style="color: #666">  </span><span style="color: #D0D0D0">plugins.lua</span><span style="color: #666">     </span><span style="color: #D0D0D0">hyprpm</span>
+<span style="color: #666">  </span><span style="color: #D0D0D0">binds.lua</span><span style="color: #666">       </span><span style="color: #D0D0D0">every</span><span style="color: #666"> </span><span style="color: #D0D0D0">keybinding</span>
+<span style="color: #666">  </span><span style="color: #D0D0D0">rules.lua</span><span style="color: #666">       </span><span style="color: #D0D0D0">window</span><span style="color: #666"> </span><span style="color: #D0D0D0">rules</span>
+</code></pre></div>
 
 <p>about 400 lines total. the nice thing about lua is that i can share variables between modules and write actual logic instead of copy-pasting. the borders are a gradient (<code>rgba(5093e3ee)</code> to <code>rgba(f1afffee)</code> at 45 degrees), blue into lavender, which is the unit-00 palette i keep stealing from.</p>
 <p>the readme for it says i made it because i was "frustrated with how most setups are just a mix of other people's configs glued together", which is a very serious sentence to put on a repo about a pretty desktop.</p>
@@ -83,28 +83,28 @@ trust guys</p>
 <p>the part i promised. my sddm (the login manager) theme is called <strong>nerv</strong>, and it's a still image from evangelion: the airship scene, with the display on the blimp.</p>
 <p>i wanted the <strong>time to appear on that display</strong>, as if it's part of the picture. a flat text label pasted on top of an image looks fake. the blimp's screen is seen at an angle, so the text has to be skewed to match.</p>
 <p>so the clock is <strong>perspective-matched</strong>. i found the four corners of the screen in the image, as fractions of the screen size:</p>
-<pre class="codehilite"><code>// BLIMP CLOCK: perspective-matched overlay on the airship display
-// Quad corners (calibrated):
-//   TL(0.570, 0.320)  TR(0.655, 0.319)
-//   BL(0.575, 0.385)  BR(0.6566, 0.3867)
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #ABABAB; font-style: italic">// BLIMP CLOCK: perspective-matched overlay on the airship display</span>
+<span style="color: #ABABAB; font-style: italic">// Quad corners (calibrated):</span>
+<span style="color: #ABABAB; font-style: italic">//   TL(0.570, 0.320)  TR(0.655, 0.319)</span>
+<span style="color: #ABABAB; font-style: italic">//   BL(0.575, 0.385)  BR(0.6566, 0.3867)</span>
+</code></pre></div>
 
 <p>the corners aren't a rectangle, which is the whole point. the clock element is positioned at the center of that quad (<code>x = width * 0.6153</code>, <code>y = height * 0.3526</code>), sized to fit it (8% of the width by 9% of the height), and then rotated in 3d:</p>
-<pre class="codehilite"><code class="language-qml">transform: Rotation {
-    axis { x: 0.04; y: 0.2; z: 0.0 }
-    angle: 15
-}
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #6EBF26; font-weight: bold">transform:</span> <span style="color: #D0D0D0">Rotation</span> <span style="color: #D0D0D0">{</span>
+    <span style="color: #D0D0D0">axis</span> <span style="color: #D0D0D0">{</span> <span style="color: #6EBF26; font-weight: bold">x:</span> <span style="color: #51B2FD">0.04</span><span style="color: #D0D0D0">;</span> <span style="color: #6EBF26; font-weight: bold">y:</span> <span style="color: #51B2FD">0.2</span><span style="color: #D0D0D0">;</span> <span style="color: #6EBF26; font-weight: bold">z:</span> <span style="color: #51B2FD">0.0</span> <span style="color: #D0D0D0">}</span>
+    <span style="color: #6EBF26; font-weight: bold">angle:</span> <span style="color: #51B2FD">15</span>
+<span style="color: #D0D0D0">}</span>
+</code></pre></div>
 
 <p>and the text itself is intentionally low-fi. it's an 18 pixel font with <strong>antialiasing and smoothing turned off</strong>, then scaled up by 2.5, so it comes out chunky and blocky like an old display:</p>
-<pre class="codehilite"><code class="language-qml">Text {
-    text: Qt.formatTime(new Date(), &quot;hh:mm&quot;)
-    font.pixelSize: 18
-    smooth: false
-    antialiasing: false
-    transform: Scale { xScale: pixelScale(2.5); yScale: pixelScale(2.5) }
-}
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #D0D0D0">Text</span> <span style="color: #D0D0D0">{</span>
+    <span style="color: #6EBF26; font-weight: bold">text:</span> <span style="color: #D0D0D0">Qt.formatTime(</span><span style="color: #6EBF26; font-weight: bold">new</span> <span style="color: #2FBCCD">Date</span><span style="color: #D0D0D0">(),</span> <span style="color: #ED9D13">"hh:mm"</span><span style="color: #D0D0D0">)</span>
+    <span style="color: #6EBF26; font-weight: bold">font.pixelSize:</span> <span style="color: #51B2FD">18</span>
+    <span style="color: #6EBF26; font-weight: bold">smooth:</span> <span style="color: #6EBF26; font-weight: bold">false</span>
+    <span style="color: #6EBF26; font-weight: bold">antialiasing:</span> <span style="color: #6EBF26; font-weight: bold">false</span>
+    <span style="color: #6EBF26; font-weight: bold">transform:</span> <span style="color: #D0D0D0">Scale</span> <span style="color: #D0D0D0">{</span> <span style="color: #6EBF26; font-weight: bold">xScale:</span> <span style="color: #D0D0D0">pixelScale(</span><span style="color: #51B2FD">2.5</span><span style="color: #D0D0D0">);</span> <span style="color: #6EBF26; font-weight: bold">yScale:</span> <span style="color: #D0D0D0">pixelScale(</span><span style="color: #51B2FD">2.5</span><span style="color: #D0D0D0">)</span> <span style="color: #D0D0D0">}</span>
+<span style="color: #D0D0D0">}</span>
+</code></pre></div>
 
 <p>the result is a clock that sits on the blimp's screen at the correct angle, in pixels that match the artwork, and ticks over every minute. every time i log in, the airship tells me the time.</p>
 <p>the rest of the theme is a dark panel in the jetbrains mono nerd font. the background image is baked into the theme folder (there's a <code>bg-original.png</code> next to the edited <code>bg.png</code>, because i edit things and then regret it).</p>

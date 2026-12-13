@@ -149,12 +149,12 @@
 <p>the small <code>graph.py</code> is still in the repo as a slow reference enumerator, used only by the tests to check the dp.</p>
 <h2>try it</h2>
 <p>on fedora asahi (or any linux with python 3.12 and <code>espeak-ng</code>):</p>
-<pre class="codehilite"><code class="language-sh">sudo dnf install python3.12 espeak-ng
-git clone https://github.com/TogiFerretFerret/prosody-writer.git
-cd prosody-writer
-PYTHON_BIN=python3.12 bash scripts/setup.sh
-.venv/bin/python -m uvicorn prosody_writer.app:app --port 8000
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code>sudo<span style="color: #666"> </span>dnf<span style="color: #666"> </span>install<span style="color: #666"> </span>python3.12<span style="color: #666"> </span>espeak-ng
+git<span style="color: #666"> </span>clone<span style="color: #666"> </span>https://github.com/TogiFerretFerret/prosody-writer.git
+<span style="color: #2FBCCD">cd</span><span style="color: #666"> </span>prosody-writer
+<span style="color: #40FFFF">PYTHON_BIN</span><span style="color: #D0D0D0">=</span>python3.12<span style="color: #666"> </span>bash<span style="color: #666"> </span>scripts/setup.sh
+.venv/bin/python<span style="color: #666"> </span>-m<span style="color: #666"> </span>uvicorn<span style="color: #666"> </span>prosody_writer.app:app<span style="color: #666"> </span>--port<span style="color: #666"> </span><span style="color: #51B2FD">8000</span>
+</code></pre></div>
 
 <p>then open <code>localhost:8000</code> and write something. there's also a codespaces setup if you'd rather not install anything.</p>
 <p>it started because i looked at a working poetry tool and thought "i could make this 2^64 times more complicated", and it ended up as the most fun algorithm i've written this month.</p></article><section class='box' id='comments' data-post='prosody-writer'><noscript>comments need javascript.</noscript></section>

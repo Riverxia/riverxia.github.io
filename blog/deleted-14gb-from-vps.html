@@ -20,27 +20,27 @@
 <main>
 <p><a href='/blog/'>&lt;&lt; back to blog</a></p><h1>i deleted 14 gb from my vps in one sitting</h1><p class='dim'>2026-10-24 &middot; 5 min read <a class='tag' href='/blog/?tag=linux'>linux</a> <a class='tag' href='/blog/?tag=docker'>docker</a> <a class='tag' href='/blog/?tag=devops'>devops</a> <a class='tag' href='/blog/?tag=sysadmin'>sysadmin</a> <a class='tag' href='/blog/?tag=disk'>disk</a></p><article class='box'><h1>i deleted 14 gb from my vps in one sitting</h1>
 <p>i ssh'd into my vps and the login banner said:</p>
-<pre class="codehilite"><code>Usage of /:  21.0% of 95.85GB
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code>Usage of /:  21.0% of 95.85GB
+</code></pre></div>
 
 <p>21% is fine. nothing was wrong. but i looked at that number and asked the most dangerous question in sysadmin: <em>what is using 20%?</em></p>
 <p>by the end of the session the disk was at 7.1 GB used, which is 8%, and i'd freed about 14 GB. here's where it went and what i checked before touching anything.</p>
 <h2>step 1: ask the disk, not your memory</h2>
-<pre class="codehilite"><code class="language-sh">sudo du -xh --max-depth=1 / | sort -rh | head
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code>sudo<span style="color: #666"> </span>du<span style="color: #666"> </span>-xh<span style="color: #666"> </span>--max-depth<span style="color: #D0D0D0">=</span><span style="color: #51B2FD">1</span><span style="color: #666"> </span>/<span style="color: #666"> </span><span style="color: #D0D0D0">|</span><span style="color: #666"> </span>sort<span style="color: #666"> </span>-rh<span style="color: #666"> </span><span style="color: #D0D0D0">|</span><span style="color: #666"> </span>head
+</code></pre></div>
 
 <p>(<code>-x</code> keeps it on one filesystem, so it doesn't wander into other mounts.) the answer:</p>
-<pre class="codehilite"><code>8.8G  /var
-6.7G  /opt
-3.1G  /usr
-1.5G  /home
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #51B2FD">8.8</span><span style="color: #D0D0D0">G</span><span style="color: #666">  </span><span style="color: #D0D0D0">/var</span>
+<span style="color: #51B2FD">6.7</span><span style="color: #D0D0D0">G</span><span style="color: #666">  </span><span style="color: #D0D0D0">/opt</span>
+<span style="color: #51B2FD">3.1</span><span style="color: #D0D0D0">G</span><span style="color: #666">  </span><span style="color: #D0D0D0">/</span><span style="color: #2FBCCD">usr</span>
+<span style="color: #51B2FD">1.5</span><span style="color: #D0D0D0">G</span><span style="color: #666">  </span><span style="color: #D0D0D0">/home</span>
+</code></pre></div>
 
 <p>then i went one level deeper into the big ones. <code>/opt</code> was 6.7 GB, and <strong>all 6.7 GB was one file</strong>: the request-log database of an ai gateway container i'd stopped using. <code>/var</code> had 6.1 GB under <code>containerd</code> and 2 GB of system journal.</p>
 <h3>a gotcha</h3>
 <p><code>docker</code> itself only used 293 MB, which confused me, because i have a lot of images. the images weren't in docker's folder at all. they live in <code>containerd</code>'s, so <code>du</code> on docker's directory tells you almost nothing. the thing to run is:</p>
-<pre class="codehilite"><code class="language-sh">docker system df
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code>docker<span style="color: #666"> </span>system<span style="color: #666"> </span>df
+</code></pre></div>
 
 <p>which reported the truth: about 6.4 GB of images, plus 2.8 GB of <strong>build cache</strong> that nothing was using.</p>
 <h2>step 2: before you delete, check who's using it</h2>

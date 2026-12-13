@@ -29,40 +29,40 @@
 <p>the three test emails i sent that night all went out unsigned, and all of them arrived (one landed in spam, for an unrelated reason that's its own story). i had no idea.</p>
 <h2>the nudge</h2>
 <p>the next morning a google dmarc aggregate report landed in my inbox (the xml-in-a-zip kind that you get when you publish a <code>rua=</code> address). it listed three messages from my server's ip for my domain, with the result:</p>
-<pre class="codehilite"><code>spf: pass     dkim: fail
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code>spf: pass     dkim: fail
+</code></pre></div>
 
 <p>a dkim "fail" with no signature recorded at all. that's what "no signature present" looks like in the report.</p>
 <p>now, honesty about the timeline: that report covered the <em>previous</em> utc day, and ended before i even touched rspamd. so it did <strong>not</strong> catch this bug, and i can't tell you which three messages it counted. but a dkim fail on my own mail was enough to make me stop and test signing properly, instead of assuming. that's the real value of those reports: they're an alarm that goes off even when the cause is somewhere else.</p>
 <h2>actually testing it</h2>
 <p>i made a throwaway mailbox, authenticated like a real mail client and sent mail through each submission port, to myself, then looked for the header:</p>
-<pre class="codehilite"><code>smtps  (465): no DKIM-Signature
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code>smtps  (465): no DKIM-Signature
 submission (587): no DKIM-Signature
 local relay (25 from localhost): DKIM-Signature present
-</code></pre>
+</code></pre></div>
 
 <p>so mail injected locally (like my other service's verification emails) was fine. only mail from <em>logged-in users</em> wasn't signed. and an earlier test of 587, before rspamd, <strong>had</strong> been signed. so something i did that night had broken it.</p>
 <p>a red herring worth knowing about: the "Sent" copy that webmail saves <strong>never</strong> has the dkim header, because it's saved before the mail goes through the milter. don't use your sent folder to check signatures. i nearly did.</p>
 <h2>the cause: a milter macro list</h2>
 <p>opendkim signs mail that comes from "internal" hosts. mail from logged-in users arrives from outside, so how does opendkim know it's mine? postfix passes it a macro, <code>{auth_type}</code>, saying "this client authenticated". that's how opendkim decides to sign.</p>
 <p>postfix's <code>milter_mail_macros</code> defaults to:</p>
-<pre class="codehilite"><code>i {auth_type} {auth_authen} {auth_author} {mail_addr} {mail_host} {mail_mailer}
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #D0D0D0">i</span><span style="color: #666"> </span><span style="color: #D0D0D0">{auth_type}</span><span style="color: #666"> </span><span style="color: #D0D0D0">{auth_authen}</span><span style="color: #666"> </span><span style="color: #D0D0D0">{auth_author}</span><span style="color: #666"> </span><span style="color: #D0D0D0">{mail_addr}</span><span style="color: #666"> </span><span style="color: #D0D0D0">{mail_host}</span><span style="color: #666"> </span><span style="color: #D0D0D0">{mail_mailer}</span>
+</code></pre></div>
 
 <p>what i set it to (from the macro list i remembered from rspamd's milter instructions) was:</p>
-<pre class="codehilite"><code>milter_mail_macros = i {mail_addr} {client_addr} {client_name} {auth_authen}
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #D0D0D0">milter_mail_macros</span><span style="color: #666"> </span><span style="color: #D0D0D0">=</span><span style="color: #666"> </span><span style="color: #D0D0D0">i</span><span style="color: #666"> </span><span style="color: #D0D0D0">{mail_addr}</span><span style="color: #666"> </span><span style="color: #D0D0D0">{client_addr}</span><span style="color: #666"> </span><span style="color: #D0D0D0">{client_name}</span><span style="color: #666"> </span><span style="color: #D0D0D0">{auth_authen}</span>
+</code></pre></div>
 
 <p>see it? <strong><code>{auth_type}</code> is gone.</strong> rspamd is happy (it wants <code>{auth_authen}</code>). opendkim silently decides every authenticated message is external mail it shouldn't touch, and signs nothing. no log line, no warning.</p>
 <h2>the fix</h2>
 <p>put the defaults back and add rspamd's extras on top:</p>
-<pre class="codehilite"><code>milter_mail_macros = i {auth_type} {auth_authen} {auth_author} {mail_addr} {mail_host} {mail_mailer} {client_addr} {client_name}
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #D0D0D0">milter_mail_macros</span><span style="color: #666"> </span><span style="color: #D0D0D0">=</span><span style="color: #666"> </span><span style="color: #D0D0D0">i</span><span style="color: #666"> </span><span style="color: #D0D0D0">{auth_type}</span><span style="color: #666"> </span><span style="color: #D0D0D0">{auth_authen}</span><span style="color: #666"> </span><span style="color: #D0D0D0">{auth_author}</span><span style="color: #666"> </span><span style="color: #D0D0D0">{mail_addr}</span><span style="color: #666"> </span><span style="color: #D0D0D0">{mail_host}</span><span style="color: #666"> </span><span style="color: #D0D0D0">{mail_mailer}</span><span style="color: #666"> </span><span style="color: #D0D0D0">{client_addr}</span><span style="color: #666"> </span><span style="color: #D0D0D0">{client_name}</span>
+</code></pre></div>
 
 <p>then i tested again, on both ports, and this time instead of just <em>looking</em> for a <code>DKIM-Signature</code> header i verified it against the public key in dns:</p>
-<pre class="codehilite"><code>$ opendkim-testmsg &lt; message ; echo $?
-0
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code>$<span style="color: #666"> </span>opendkim-testmsg<span style="color: #666"> </span>&lt;<span style="color: #666"> </span>message<span style="color: #666"> </span><span style="color: #D0D0D0">;</span><span style="color: #666"> </span><span style="color: #2FBCCD">echo</span><span style="color: #666"> </span><span style="color: #40FFFF">$?</span>
+<span style="color: #51B2FD">0</span>
+</code></pre></div>
 
 <p>(<code>opendkim-testmsg</code> prints nothing on success. an exit code of 0 means the signature actually verifies. i spent a minute confused that it was "doing nothing".)</p>
 <p>after the fix: both ports signed, a message to gmail came back clean, rspamd still rejected my spam test string, and the local relay path still worked.</p>

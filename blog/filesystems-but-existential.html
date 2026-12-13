@@ -450,9 +450,9 @@
 <p>Consider a file called <code>a.txt</code>.</p>
 <p>Create a hard link called <code>b.txt</code>.</p>
 <p>Delete <code>a.txt</code>.</p>
-<pre class="codehilite"><code class="language-sh">ln a.txt b.txt
-rm a.txt
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code>ln<span style="color: #666"> </span>a.txt<span style="color: #666"> </span>b.txt
+rm<span style="color: #666"> </span>a.txt
+</code></pre></div>
 
 <p>Has the original file been deleted?</p>
 <p>No.</p>
@@ -804,7 +804,7 @@ rm a.txt
 </tbody>
 </table>
 <p>A perfectly ordinary Linux installation may consist of:</p>
-<pre class="codehilite"><code class="language-text">Physical SSD
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code>Physical SSD
   -&gt; GPT partition
      -&gt; LUKS container
         -&gt; LVM physical volume
@@ -814,7 +814,7 @@ rm a.txt
                     -&gt; Subvolume
                        -&gt; Directory
                           -&gt; File
-</code></pre>
+</code></pre></div>
 
 <p>You wanted to store a JPEG.</p>
 <p>The storage stack would like to discuss ontology.</p>
@@ -1034,11 +1034,11 @@ rm a.txt
 </tbody>
 </table>
 <h3>The eternal <code>df</code> versus <code>du</code> dispute</h3>
-<pre class="codehilite"><code class="language-text">df:   The disk is full.
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code>df:   The disk is full.
 du:   I cannot find enough files to explain that.
 lsof: Have you considered the files that no longer have names?
 df:   Thank you.
-</code></pre>
+</code></pre></div>
 
 <p>The storage was occupied by a deleted log file that a process still had open.</p>
 <p>The file was gone.</p>
@@ -1306,8 +1306,8 @@ df:   Thank you.
 <hr />
 <p>Humanity has developed storage systems capable of retaining petabytes of information, verifying data integrity through mathematical checksums, recovering from hardware failures, maintaining historical snapshots, and distributing files across continents.</p>
 <p>And yet, somewhere, an Arch Linux user is staring at a terminal displaying:</p>
-<pre class="codehilite"><code class="language-text">No space left on device
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code>No space left on device
+</code></pre></div>
 
 <p>There are 87 GiB free.</p>
 <p><em>Bytes. Allegedly.</em></p></article><section class='box' id='comments' data-post='filesystems-but-existential'><noscript>comments need javascript.</noscript></section>

@@ -30,8 +30,8 @@
 <h3>the trick</h3>
 <p>the PRNG (<code>ChaosPRNG</code>) is a 48-bit LCG. the <code>getFragment</code> endpoint leaks the upper 32 bits of the state. brute force the remaining 16 bits (65536 candidates, takes like 0.1s).</p>
 <p>once you recover the seed, you can predict the shuffle permutation for every round. the game's <code>getAllWords()</code> returns words in deterministic sorted order — positions 0-3 are always group 0, 4-7 group 1, etc. so even with hashed words, invert the shuffle = instant solve.</p>
-<pre class="codehilite"><code>seed fragment → brute 16 bits → verify on plaintext round 1 → predict all shuffles → gg
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code>seed fragment → brute 16 bits → verify on plaintext round 1 → predict all shuffles → gg
+</code></pre></div>
 
 <hr />
 <h2>IntegrityCore — pwn (75pts, 64 solves)</h2>
@@ -56,8 +56,8 @@
 <p>x86-64 binary embedding an eBPF tracepoint handler on <code>raw_syscalls/sys_enter</code>. it monitors syscalls of a target process and derives a password character by character.</p>
 <h3>the trick</h3>
 <p>extracted the embedded eBPF ELF at offset 0x3d1b8, disassembled <code>track_syscalls</code>. it maintains a counter (0-159), checks syscall numbers against a pattern array <code>jitter_p</code> (40 values, cycled), and on match computes:</p>
-<pre class="codehilite"><code>char = ((value_array[idx] + tier) &amp; 0xFF) ^ syscall_number
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #71ADFF; text-decoration: underline">char</span><span style="color: #666"> </span><span style="color: #D0D0D0">=</span><span style="color: #666"> </span><span style="color: #D0D0D0">((value_array[idx]</span><span style="color: #666"> </span><span style="color: #D0D0D0">+</span><span style="color: #666"> </span><span style="color: #D0D0D0">tier)</span><span style="color: #666"> </span><span style="color: #D0D0D0">&amp;</span><span style="color: #666"> </span><span style="color: #51B2FD">0xFF</span><span style="color: #D0D0D0">)</span><span style="color: #666"> </span><span style="color: #D0D0D0">^</span><span style="color: #666"> </span><span style="color: #D0D0D0">syscall_number</span>
+</code></pre></div>
 
 <p>where tier is {1, 2, -1, -2} depending on position. four value arrays, 10 chars each, spell out "Born for networks, not security" in l33tspeak. name makes sense now — <strong>e</strong>xtremely <strong>B</strong>ad <strong>P</strong>assword <strong>F</strong>ilter = eBPF.</p>
 <hr />

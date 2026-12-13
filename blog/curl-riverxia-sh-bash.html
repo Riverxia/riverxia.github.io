@@ -23,18 +23,18 @@
 <p>this started as a joke: what if you could run my website? not open it, <em>run</em> it. <code>curl riverxia.sh | bash</code> and you get a tui version of the site in your terminal. then it got out of hand, and now there's a dotfiles installer and a pastebin too. this is how all of it works.</p>
 <h2>the trick</h2>
 <p>the site is a pile of static html on cloudflare workers (one worker per subdomain). static assets can't look at who's asking, so for the homepage i put a tiny worker in front that can:</p>
-<pre class="codehilite"><code class="language-javascript">export default {
-  async fetch(request, env) {
-    const url = new URL(request.url);
-    const ua = request.headers.get(&quot;user-agent&quot;) || &quot;&quot;;
-    if (url.pathname === &quot;/&quot; &amp;&amp; request.method === &quot;GET&quot; &amp;&amp; /^(curl\/|wget|gnu wget)/i.test(ua)) {
-      const r = await env.ASSETS.fetch(new Request(new URL(env.SCRIPT, url), request));
-      return new Response(r.body, { status: r.status, headers: { &quot;content-type&quot;: &quot;text/x-shellscript; charset=utf-8&quot;, vary: &quot;user-agent&quot;, &quot;cache-control&quot;: &quot;no-store&quot; } });
-    }
-    return env.ASSETS.fetch(request);
-  },
-};
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #6EBF26; font-weight: bold">export</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">default</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">  </span><span style="color: #6EBF26; font-weight: bold">async</span><span style="color: #666"> </span><span style="color: #D0D0D0">fetch(request,</span><span style="color: #666"> </span><span style="color: #D0D0D0">env)</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">const</span><span style="color: #666"> </span><span style="color: #D0D0D0">url</span><span style="color: #666"> </span><span style="color: #D0D0D0">=</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">new</span><span style="color: #666"> </span><span style="color: #D0D0D0">URL(request.url);</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">const</span><span style="color: #666"> </span><span style="color: #D0D0D0">ua</span><span style="color: #666"> </span><span style="color: #D0D0D0">=</span><span style="color: #666"> </span><span style="color: #D0D0D0">request.headers.get(</span><span style="color: #ED9D13">"user-agent"</span><span style="color: #D0D0D0">)</span><span style="color: #666"> </span><span style="color: #D0D0D0">||</span><span style="color: #666"> </span><span style="color: #ED9D13">""</span><span style="color: #D0D0D0">;</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">if</span><span style="color: #666"> </span><span style="color: #D0D0D0">(url.pathname</span><span style="color: #666"> </span><span style="color: #D0D0D0">===</span><span style="color: #666"> </span><span style="color: #ED9D13">"/"</span><span style="color: #666"> </span><span style="color: #D0D0D0">&amp;&amp;</span><span style="color: #666"> </span><span style="color: #D0D0D0">request.method</span><span style="color: #666"> </span><span style="color: #D0D0D0">===</span><span style="color: #666"> </span><span style="color: #ED9D13">"GET"</span><span style="color: #666"> </span><span style="color: #D0D0D0">&amp;&amp;</span><span style="color: #666"> </span><span style="color: #ED9D13">/^(curl\/|wget|gnu wget)/i</span><span style="color: #D0D0D0">.test(ua))</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">      </span><span style="color: #6EBF26; font-weight: bold">const</span><span style="color: #666"> </span><span style="color: #D0D0D0">r</span><span style="color: #666"> </span><span style="color: #D0D0D0">=</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">await</span><span style="color: #666"> </span><span style="color: #D0D0D0">env.ASSETS.fetch(</span><span style="color: #6EBF26; font-weight: bold">new</span><span style="color: #666"> </span><span style="color: #D0D0D0">Request(</span><span style="color: #6EBF26; font-weight: bold">new</span><span style="color: #666"> </span><span style="color: #D0D0D0">URL(env.SCRIPT,</span><span style="color: #666"> </span><span style="color: #D0D0D0">url),</span><span style="color: #666"> </span><span style="color: #D0D0D0">request));</span>
+<span style="color: #666">      </span><span style="color: #6EBF26; font-weight: bold">return</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">new</span><span style="color: #666"> </span><span style="color: #D0D0D0">Response(r.body,</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span><span style="color: #666"> </span><span style="color: #D0D0D0">status:</span><span style="color: #666"> </span><span style="color: #D0D0D0">r.status,</span><span style="color: #666"> </span><span style="color: #D0D0D0">headers:</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span><span style="color: #666"> </span><span style="color: #ED9D13">"content-type"</span><span style="color: #D0D0D0">:</span><span style="color: #666"> </span><span style="color: #ED9D13">"text/x-shellscript; charset=utf-8"</span><span style="color: #D0D0D0">,</span><span style="color: #666"> </span><span style="color: #D0D0D0">vary:</span><span style="color: #666"> </span><span style="color: #ED9D13">"user-agent"</span><span style="color: #D0D0D0">,</span><span style="color: #666"> </span><span style="color: #ED9D13">"cache-control"</span><span style="color: #D0D0D0">:</span><span style="color: #666"> </span><span style="color: #ED9D13">"no-store"</span><span style="color: #666"> </span><span style="color: #D0D0D0">}</span><span style="color: #666"> </span><span style="color: #D0D0D0">});</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">}</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">return</span><span style="color: #666"> </span><span style="color: #D0D0D0">env.ASSETS.fetch(request);</span>
+<span style="color: #666">  </span><span style="color: #D0D0D0">},</span>
+<span style="color: #D0D0D0">};</span>
+</code></pre></div>
 
 <p>if the user agent is curl or wget and they asked for <code>/</code>, hand back the script. otherwise it's the normal page. browsers never notice.</p>
 <p>two details that matter. first, <code>run_worker_first: ["/"]</code> in the wrangler config, so <em>only</em> the root goes through the worker and every other file is still a plain static asset (fast, free, cached). second, <code>vary: user-agent</code> and <code>no-store</code>, so no cache anywhere can hand curl the html or hand a browser the script.</p>
@@ -42,10 +42,10 @@
 <p>my original plan was <code>wget riverxia.sh; bash riverxia.sh</code>. cute, symmetrical, and <strong>impossible</strong>.</p>
 <p>wget names the downloaded file after the url you typed. the url is <code>riverxia.sh/</code>, there's no filename in it, so you get <code>index.html</code>. always. i tried the clever fix: redirect wget to <code>/riverxia.sh</code> so the <em>final</em> url ends in the right name. wget2 (the new one, what i have) still saves <code>index.html</code>, because it keeps the original name unless you pass <code>--trust-server-names</code>. same for <code>--content-disposition</code>. both off by default.</p>
 <p>so what works is:</p>
-<pre class="codehilite"><code class="language-sh">curl -s riverxia.sh | bash                   # the normal way
-wget riverxia.sh; bash index.html            # yes, really
-wget riverxia.sh/riverxia.sh; bash riverxia.sh
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code>curl<span style="color: #666"> </span>-s<span style="color: #666"> </span>riverxia.sh<span style="color: #666"> </span><span style="color: #D0D0D0">|</span><span style="color: #666"> </span>bash<span style="color: #666">                   </span><span style="color: #ABABAB; font-style: italic"># the normal way</span>
+wget<span style="color: #666"> </span>riverxia.sh<span style="color: #D0D0D0">;</span><span style="color: #666"> </span>bash<span style="color: #666"> </span>index.html<span style="color: #666">            </span><span style="color: #ABABAB; font-style: italic"># yes, really</span>
+wget<span style="color: #666"> </span>riverxia.sh/riverxia.sh<span style="color: #D0D0D0">;</span><span style="color: #666"> </span>bash<span style="color: #666"> </span>riverxia.sh
+</code></pre></div>
 
 <p><code>bash index.html</code> is honestly kind of funny. i kept it.</p>
 <h2>the tui is just bash</h2>
@@ -80,9 +80,9 @@ wget riverxia.sh/riverxia.sh; bash riverxia.sh
 <p>(it never actually got committed, i checked the history.) the fix is to keep secrets in a file <em>outside</em> the repo, source it from <code>config.fish</code>, erase the universal variables, and put <code>fish_variables*</code> in <code>.gitignore</code> and untrack it. if you've ever typed <code>set -Ux SOMETHING_KEY ...</code>, go look at your own.</p>
 <h2>paste.riverxia.sh</h2>
 <p>a pastebin, because every project needs one and workers kv is <em>right there</em>.</p>
-<pre class="codehilite"><code class="language-sh">echo hello | curl --data-binary @- paste.riverxia.sh
-curl -T notes.txt &quot;paste.riverxia.sh?ttl=1d&quot;
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #2FBCCD">echo</span><span style="color: #666"> </span>hello<span style="color: #666"> </span><span style="color: #D0D0D0">|</span><span style="color: #666"> </span>curl<span style="color: #666"> </span>--data-binary<span style="color: #666"> </span>@-<span style="color: #666"> </span>paste.riverxia.sh
+curl<span style="color: #666"> </span>-T<span style="color: #666"> </span>notes.txt<span style="color: #666"> </span><span style="color: #ED9D13">"paste.riverxia.sh?ttl=1d"</span>
+</code></pre></div>
 
 <p>you get a url back. an 8-character random id maps to the text in kv. it's tiny on purpose:</p>
 <ul>

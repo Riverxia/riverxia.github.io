@@ -25,11 +25,11 @@
 <h2>lambda functions and auto</h2>
 <p>you may be awfully confused why i'd put these two seemingly unrelated things in one category, but trust me, they're pretty similar.</p>
 <p>in c++ there are lambda functions. here's how most (competitive programmers) write them:</p>
-<pre class="codehilite"><code class="language-cpp">// some stuff here
-auto lambdafunction = [&amp;] (int a, string b) {
-    return something;
-};
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #ABABAB; font-style: italic">// some stuff here</span>
+<span style="color: #6EBF26; font-weight: bold">auto</span><span style="color: #666"> </span><span style="color: #D0D0D0">lambdafunction</span><span style="color: #666"> </span><span style="color: #D0D0D0">=</span><span style="color: #666"> </span><span style="color: #D0D0D0">[&amp;]</span><span style="color: #666"> </span><span style="color: #D0D0D0">(</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">a,</span><span style="color: #666"> </span><span style="color: #D0D0D0">string</span><span style="color: #666"> </span><span style="color: #D0D0D0">b)</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">return</span><span style="color: #666"> </span><span style="color: #D0D0D0">something;</span>
+<span style="color: #D0D0D0">};</span>
+</code></pre></div>
 
 <p>or something like that. note the semicolon at the end (very important, because we're defining a variable here!)</p>
 <p>pretty neat, huh?</p>
@@ -40,10 +40,10 @@ auto lambdafunction = [&amp;] (int a, string b) {
 <p><code>size_t</code> is actually just an <code>unsigned long</code>, which is actually just a 32-bit unsigned integer (exactly like an <code>unsigned int</code>, but whatever, because a <code>long</code> is exactly the same as an <code>int</code> for some reason...)</p>
 <p>so because of that, and because <code>size_t</code> isn't actually a type we can reference (but <code>size_type</code> is? which is also an <code>unsigned long</code>?), our return type will be unsigned long.</p>
 <p>here's the proper syntax for defining it then (you might need to scroll right to see the whole block):</p>
-<pre class="codehilite"><code class="language-cpp">function&lt;unsigned long(int,string)&gt; lambdafunction = [&amp;] (int a, string b) -&gt; unsigned long {
-    return something;
-};
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #D0D0D0">function&lt;</span><span style="color: #6EBF26; font-weight: bold">unsigned</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">long</span><span style="color: #D0D0D0">(</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #D0D0D0">,string)&gt;</span><span style="color: #666"> </span><span style="color: #D0D0D0">lambdafunction</span><span style="color: #666"> </span><span style="color: #D0D0D0">=</span><span style="color: #666"> </span><span style="color: #D0D0D0">[&amp;]</span><span style="color: #666"> </span><span style="color: #D0D0D0">(</span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">a,</span><span style="color: #666"> </span><span style="color: #D0D0D0">string</span><span style="color: #666"> </span><span style="color: #D0D0D0">b)</span><span style="color: #666"> </span><span style="color: #D0D0D0">-&gt;</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">unsigned</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">long</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">return</span><span style="color: #666"> </span><span style="color: #D0D0D0">something;</span>
+<span style="color: #D0D0D0">};</span>
+</code></pre></div>
 
 <p>wait, what? it just got like... twice as long!</p>
 <p>yes! yes it did!</p>

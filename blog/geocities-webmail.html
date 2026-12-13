@@ -33,15 +33,15 @@
 <h2>bug 2: the invisible emails</h2>
 <p>this one's the good one.</p>
 <p>roundcube shows an empty-state graphic in the preview pane before you pick a message: a big pale logo on white, which looked terrible on my navy theme. i wanted it gone, so i wrote a rule to hide it:</p>
-<pre class="codehilite"><code class="language-css">iframe[src*=&quot;watermark&quot;] { opacity: 0; }
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #6EBF26; font-weight: bold">iframe</span><span style="color: #D0D0D0">[</span><span style="color: #6EBF26; font-weight: bold">src</span><span style="color: #D0D0D0">*=</span><span style="color: #ED9D13">"watermark"</span><span style="color: #D0D0D0">]</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">opacity</span><span style="color: #D0D0D0">:</span><span style="color: #666"> </span><span style="color: #51B2FD">0</span><span style="color: #D0D0D0">;</span><span style="color: #666"> </span><span style="color: #D0D0D0">}</span>
+</code></pre></div>
 
 <p>the placeholder is a page called <code>watermark.html</code> loaded into an iframe, so matching on <code>src</code> felt perfectly reasonable. it worked: the logo vanished.</p>
 <p>and then <strong>every email i opened was invisible too.</strong></p>
 <p>roundcube doesn't change the iframe's <code>src</code> <em>attribute</em> when you open a message. it loads the message by setting the frame's location directly, so the attribute still says <code>watermark.html</code> forever, even while the frame is showing a message. my rule matched the iframe the entire time and hid whatever was inside it. i had built a theme where reading mail was impossible.</p>
 <p>the fix is to hide the placeholder only when nothing is selected:</p>
-<pre class="codehilite"><code class="language-css">body:not(:has(table.messagelist tr.selected)) iframe#messagecontframe { opacity: 0; }
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #6EBF26; font-weight: bold">body</span><span style="color: #D0D0D0">:</span><span style="color: #FFA500">not</span><span style="color: #D0D0D0">(:</span><span style="color: #FFA500">has</span><span style="color: #D0D0D0">(</span><span style="color: #6EBF26; font-weight: bold">table</span><span style="color: #D0D0D0">.</span><span style="color: #71ADFF; text-decoration: underline">messagelist</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">tr</span><span style="color: #D0D0D0">.</span><span style="color: #71ADFF; text-decoration: underline">selected</span><span style="color: #D0D0D0">))</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">iframe</span><span style="color: #D0D0D0">#</span><span style="color: #71ADFF; text-decoration: underline">messagecontframe</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">opacity</span><span style="color: #D0D0D0">:</span><span style="color: #666"> </span><span style="color: #51B2FD">0</span><span style="color: #D0D0D0">;</span><span style="color: #666"> </span><span style="color: #D0D0D0">}</span>
+</code></pre></div>
 
 <p><code>:has()</code> lets the css look at the <em>selection state of the list</em>, which is the thing that actually changes.</p>
 <h2>a misdiagnosis i'm not proud of</h2>

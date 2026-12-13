@@ -20,40 +20,40 @@
 <main>
 <p><a href='/blog/'>&lt;&lt; back to blog</a></p><h1>misc: teagod staff wifi</h1><p class='dim'>2026-07-05 &middot; 4 min read <a class='tag' href='/blog/?tag=ctf'>ctf</a> <a class='tag' href='/blog/?tag=misc'>misc</a> <a class='tag' href='/blog/?tag=writeup'>writeup</a></p><article class='box'><h1>teagod staff wifi</h1>
 <p>no hack no ctf. the brief: they exposed the RADIUS server used for employees' internal WiFi auth. "can you try logging in?"</p>
-<pre class="codehilite"><code>udp://tearoam.teagod.tech:18120
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code>udp://tearoam.teagod.tech:18120
+</code></pre></div>
 
 <p>udp <code>18120</code> is <code>1812</code> (RADIUS auth) with a <code>0</code> stapled on. enterprise WiFi = 802.1X / EAP. they handed me the whole FreeRADIUS docker bundle, so this is a config-reading challenge before it's anything else.</p>
 <h2>recon</h2>
 <p>three things jump out of the config.</p>
 <p><code>clients.conf</code> — the shared secret is the default, and it accepts <strong>any</strong> source IP:</p>
-<pre class="codehilite"><code>client public_ipv4 {
-    ipaddr = 0.0.0.0/0
-    secret = testing123
-}
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #D0D0D0">client</span><span style="color: #666"> </span><span style="color: #D0D0D0">public_ipv4</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">ipaddr</span><span style="color: #666"> </span><span style="color: #D0D0D0">=</span><span style="color: #666"> </span><span style="color: #51B2FD">0.0.0.0</span><span style="color: #D0D0D0">/</span><span style="color: #51B2FD">0</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">secret</span><span style="color: #666"> </span><span style="color: #D0D0D0">=</span><span style="color: #666"> </span><span style="color: #D0D0D0">testing123</span>
+<span style="color: #D0D0D0">}</span>
+</code></pre></div>
 
 <p>the <code>Dockerfile</code> sneaks the flag into <code>post-auth</code> right after <code>remove_reply_message_if_eap</code>:</p>
-<pre class="codehilite"><code>update reply {
-    Reply-Message := &quot;NHNC{...}&quot;
-}
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #D0D0D0">update</span><span style="color: #666"> </span><span style="color: #D0D0D0">reply</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">Reply-Message</span><span style="color: #666"> </span><span style="color: #D0D0D0">:=</span><span style="color: #666"> </span><span style="color: #ED9D13">"NHNC{...}"</span>
+<span style="color: #D0D0D0">}</span>
+</code></pre></div>
 
 <p><code>remove_reply_message_if_eap</code> normally strips <code>Reply-Message</code> on EAP — but the flag is added <em>after</em> it, so it survives. so the whole game is: <strong>get one Access-Accept and read <code>Reply-Message</code>.</strong></p>
 <p>and <code>mods-enabled/eap</code> — the auth methods. PEAP/TTLS tunnel into inner MSCHAPv2/PAP, which needs a username+password i don't have and am not meant to brute. that leaves <strong>EAP-TLS</strong> (client certificate, no password):</p>
-<pre class="codehilite"><code>tls-config tls-common {
-    certificate_file = ${certdir}/server.pem
-    ca_file          = ${cadir}/ca.pem      # &lt;-- validates CLIENT certs
-    ...
-}
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code>tls-config<span style="color: #666"> </span>tls-common<span style="color: #666"> </span>{
+<span style="color: #666">    </span>certificate_file<span style="color: #666"> </span>=<span style="color: #666"> </span><span style="color: #FF3A3A; font-weight: bold">${</span><span style="color: #D0D0D0">certdir</span><span style="color: #FF3A3A; font-weight: bold">}</span>/server.pem
+<span style="color: #666">    </span>ca_file<span style="color: #666">          </span>=<span style="color: #666"> </span><span style="color: #FF3A3A; font-weight: bold">${</span><span style="color: #D0D0D0">cadir</span><span style="color: #FF3A3A; font-weight: bold">}</span>/ca.pem<span style="color: #666">      </span>#<span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">&lt;--</span><span style="color: #666"> </span><span style="color: #A61717; background-color: #E3D2D2">validates</span><span style="color: #666"> </span><span style="color: #A61717; background-color: #E3D2D2">CLIENT</span><span style="color: #666"> </span><span style="color: #A61717; background-color: #E3D2D2">certs</span>
+<span style="color: #666">    </span><span style="color: #A61717; background-color: #E3D2D2">...</span>
+<span style="color: #A61717; background-color: #E3D2D2">}</span>
+</code></pre></div>
 
 <p>so a client cert that chains to <code>ca.pem</code> logs in. what's <code>ca.pem</code>?</p>
 <h2>the CA is a real public root</h2>
-<pre class="codehilite"><code class="language-bash">$ openssl x509 -in ca.pem -noout -subject -fingerprint -sha256
-subject= CN=Actalis Authentication Root CA, O=Actalis S.p.A., L=Milan, C=IT
-sha256 Fingerprint=55:92:60:84:EC:96:3A:64:B9:6E:2A:BE:01:CE:0B:A8:...:76:60:66
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code>$<span style="color: #666"> </span>openssl<span style="color: #666"> </span>x509<span style="color: #666"> </span>-in<span style="color: #666"> </span>ca.pem<span style="color: #666"> </span>-noout<span style="color: #666"> </span>-subject<span style="color: #666"> </span>-fingerprint<span style="color: #666"> </span>-sha256
+<span style="color: #40FFFF">subject</span><span style="color: #D0D0D0">=</span><span style="color: #666"> </span><span style="color: #40FFFF">CN</span><span style="color: #D0D0D0">=</span>Actalis<span style="color: #666"> </span>Authentication<span style="color: #666"> </span>Root<span style="color: #666"> </span>CA,<span style="color: #666"> </span><span style="color: #40FFFF">O</span><span style="color: #D0D0D0">=</span>Actalis<span style="color: #666"> </span>S.p.A.,<span style="color: #666"> </span><span style="color: #40FFFF">L</span><span style="color: #D0D0D0">=</span>Milan,<span style="color: #666"> </span><span style="color: #40FFFF">C</span><span style="color: #D0D0D0">=</span>IT
+sha256<span style="color: #666"> </span><span style="color: #40FFFF">Fingerprint</span><span style="color: #D0D0D0">=</span><span style="color: #51B2FD">55</span>:92:60:84:EC:96:3A:64:B9:6E:2A:BE:01:CE:0B:A8:...:76:60:66
+</code></pre></div>
 
 <p>that's not a self-signed lab CA. that's the <strong>genuine, publicly-trusted Actalis Authentication Root CA</strong> (fingerprint matches the real one). they set the EAP-TLS <code>ca_file</code> to a public root, which means the server accepts <strong>any certificate issued anywhere under the Actalis PKI</strong> as a valid staff login.</p>
 <p>(the bundled <code>server.pem</code>/<code>server.key</code> are a dead end — that cert chains to a <em>different</em> Actalis root, "TLS Server RSA Root CA 2025", not the Authentication Root, so it won't validate against <code>ca_file</code>.)</p>
@@ -61,35 +61,35 @@ sha256 Fingerprint=55:92:60:84:EC:96:3A:64:B9:6E:2A:BE:01:CE:0B:A8:...:76:60:66
 <h2>the free cert</h2>
 <p>"everything required can be obtained for free." Actalis issues <strong>free S/MIME email certificates</strong>, and they chain exactly to <em>Actalis Authentication Root CA</em> with <code>clientAuth</code> in the EKU. that's my staff badge.</p>
 <p>grab one at <code>extrassl.actalis.it/portal/uapub/freemail</code> — email + terms + captcha, they email a code, you download a <code>.p12</code> and they email its password. burner email is fine; the cert CN ends up being that address, nobody checks it. checking what i got:</p>
-<pre class="codehilite"><code class="language-bash">$ openssl x509 -in leaf.pem -noout -issuer -ext extendedKeyUsage
-issuer= CN=Actalis Client Authentication CA G3, O=Actalis S.p.A., ...
-X509v3 Extended Key Usage: TLS Web Client Authentication, E-mail Protection
-$ openssl verify -purpose sslclient -CAfile ca.pem -untrusted g3_intermediate.pem leaf.pem
-leaf.pem: OK
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code>$<span style="color: #666"> </span>openssl<span style="color: #666"> </span>x509<span style="color: #666"> </span>-in<span style="color: #666"> </span>leaf.pem<span style="color: #666"> </span>-noout<span style="color: #666"> </span>-issuer<span style="color: #666"> </span>-ext<span style="color: #666"> </span>extendedKeyUsage
+<span style="color: #40FFFF">issuer</span><span style="color: #D0D0D0">=</span><span style="color: #666"> </span><span style="color: #40FFFF">CN</span><span style="color: #D0D0D0">=</span>Actalis<span style="color: #666"> </span>Client<span style="color: #666"> </span>Authentication<span style="color: #666"> </span>CA<span style="color: #666"> </span>G3,<span style="color: #666"> </span><span style="color: #40FFFF">O</span><span style="color: #D0D0D0">=</span>Actalis<span style="color: #666"> </span>S.p.A.,<span style="color: #666"> </span>...
+X509v3<span style="color: #666"> </span>Extended<span style="color: #666"> </span>Key<span style="color: #666"> </span>Usage:<span style="color: #666"> </span>TLS<span style="color: #666"> </span>Web<span style="color: #666"> </span>Client<span style="color: #666"> </span>Authentication,<span style="color: #666"> </span>E-mail<span style="color: #666"> </span>Protection
+$<span style="color: #666"> </span>openssl<span style="color: #666"> </span>verify<span style="color: #666"> </span>-purpose<span style="color: #666"> </span>sslclient<span style="color: #666"> </span>-CAfile<span style="color: #666"> </span>ca.pem<span style="color: #666"> </span>-untrusted<span style="color: #666"> </span>g3_intermediate.pem<span style="color: #666"> </span>leaf.pem
+leaf.pem:<span style="color: #666"> </span>OK
+</code></pre></div>
 
 <p><code>clientAuth</code> present, chains clean to the exact root the server trusts. game over, basically.</p>
 <h2>the login</h2>
 <p>drive EAP-TLS with <code>eapol_test</code> (from wpa_supplicant). extract key + leaf + intermediate from the <code>.p12</code>, and set <code>client_cert</code> to <strong>leaf + intermediate only</strong> — drop the root. that's the "if it works locally but not remote, your packet may be too large" hint: the client's Certificate message gets fragmented over RADIUS, and shipping the root too can push it over the edge.</p>
-<pre class="codehilite"><code class="language-ini">network={
-    key_mgmt=IEEE8021X
-    eap=TLS
-    identity=&quot;whatever@teagod.tech&quot;
-    client_cert=&quot;leaf_plus_intermediate.pem&quot;
-    private_key=&quot;key.pem&quot;
-    fragment_size=1300
-}
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #BBB">network</span><span style="color: #D0D0D0">=</span><span style="color: #ED9D13">{</span>
+<span style="color: #666">    </span><span style="color: #BBB">key_mgmt</span><span style="color: #D0D0D0">=</span><span style="color: #ED9D13">IEEE8021X</span>
+<span style="color: #666">    </span><span style="color: #BBB">eap</span><span style="color: #D0D0D0">=</span><span style="color: #ED9D13">TLS</span>
+<span style="color: #666">    </span><span style="color: #BBB">identity</span><span style="color: #D0D0D0">=</span><span style="color: #ED9D13">"whatever@teagod.tech"</span>
+<span style="color: #666">    </span><span style="color: #BBB">client_cert</span><span style="color: #D0D0D0">=</span><span style="color: #ED9D13">"leaf_plus_intermediate.pem"</span>
+<span style="color: #666">    </span><span style="color: #BBB">private_key</span><span style="color: #D0D0D0">=</span><span style="color: #ED9D13">"key.pem"</span>
+<span style="color: #666">    </span><span style="color: #BBB">fragment_size</span><span style="color: #D0D0D0">=</span><span style="color: #ED9D13">1300</span>
+<span style="color: #BBB">}</span>
+</code></pre></div>
 
-<pre class="codehilite"><code class="language-bash">$ eapol_test -c eap.conf -a 35.206.253.234 -p 18120 -s testing123
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code>$<span style="color: #666"> </span>eapol_test<span style="color: #666"> </span>-c<span style="color: #666"> </span>eap.conf<span style="color: #666"> </span>-a<span style="color: #666"> </span><span style="color: #51B2FD">35</span>.206.253.234<span style="color: #666"> </span>-p<span style="color: #666"> </span><span style="color: #51B2FD">18120</span><span style="color: #666"> </span>-s<span style="color: #666"> </span>testing123
+</code></pre></div>
 
 <p>the one gotcha that ate a few tries: with <code>ca_cert</code> set, <strong>my client</strong> tried to validate the <em>server's</em> cert, failed ("unknown CA"), and killed the handshake before ever sending my cert. i don't care who the server is — drop <code>ca_cert</code>, don't verify the server. then:</p>
-<pre class="codehilite"><code>RADIUS message: code=2 (Access-Accept) identifier=12 length=275
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code>RADIUS message: code=2 (Access-Accept) identifier=12 length=275
    Attribute 18 (Reply-Message) length=86
       Value: 'NHNC{Huh...HoW_did_U_10g_iN?_https://zeroday.hitcon.org/vulnerability/ZD-2025-00549}'
 SUCCESS
-</code></pre>
+</code></pre></div>
 
 <p>the server built the chain leaf → G3 → Actalis Authentication Root CA, saw a trusted root, and let me in.</p>
 <h2>why it falls over</h2>
@@ -99,8 +99,8 @@ SUCCESS
 </ul>
 <p>fix: private internal CA for client certs, real shared secret, scoped client IPs.</p>
 <h2>flag</h2>
-<pre class="codehilite"><code>NHNC{Huh...HoW_did_U_10g_iN?_https://zeroday.hitcon.org/vulnerability/ZD-2025-00549}
-</code></pre></article><section class='box' id='comments' data-post='14'><noscript>comments need javascript.</noscript></section>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code>NHNC{Huh...HoW_did_U_10g_iN?_https://zeroday.hitcon.org/vulnerability/ZD-2025-00549}
+</code></pre></div></article><section class='box' id='comments' data-post='14'><noscript>comments need javascript.</noscript></section>
 <footer><hr>this page is best viewed in anything, at any resolution.<br>hand-made, no trackers. js only for the visitor counter and blog comments. &copy; 2026 riverxia &middot; <a href="https://github.com/TogiFerretFerret/Profile-Website">source</a></footer>
 </main>
 </div>

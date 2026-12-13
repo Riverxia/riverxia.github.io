@@ -65,7 +65,7 @@
 <p>(first attempt died with <code>ModuleNotFoundError: No module named 'mitmproxy'</code>. <code>uv run --with mitmproxy</code> fixed it.)</p>
 <h2>the new login</h2>
 <p>here's the new sign-in as it appears in the capture (host, path, status):</p>
-<pre class="codehilite"><code class="language-text">POST sts.sky.blackbaud.com   /azureadb2c/v2/state        200   &lt;- replaces the old .../azureadb2c/state
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code>POST sts.sky.blackbaud.com   /azureadb2c/v2/state        200   &lt;- replaces the old .../azureadb2c/state
 GET  id.blackbaud.com        .../B2C_1A_OIDC/oauth2/v2.0/authorize   302
 GET  accounts.google.com     /o/oauth2/v2/auth           200   (the google sign-in)
 POST id.blackbaud.com        .../oauth2/authresp         302
@@ -76,7 +76,7 @@ POST sts.sky.blackbaud.com   /oauth2/token               200
 POST sts-sso.myschoolapp.com /cookie                     302   &lt;- hands off to the school's host
 POST sts-sso.myschoolapp.com /oauth2/token               200
 POST sts-sso.myschoolapp.com /session/renew|csrf|ttl     200   &lt;- then repeats as a keep-alive loop
-</code></pre>
+</code></pre></div>
 
 <p>three services are involved:</p>
 <ul>
@@ -95,17 +95,17 @@ POST sts-sso.myschoolapp.com /session/renew|csrf|ttl     200   &lt;- then repeat
 <h2>the capture trick</h2>
 <p>this is my favorite part. the hard step is getting the single-use <code>code</code> out of the redirect without a proxy, a headless browser, or touching the login page.</p>
 <p>the trick is that the app registers the login attempt from code, so <em>the browser you sign in with never got the state cookie</em>. when google redirects back, the callback page fails and renders an error instead of redirecting. that failure leaves the <code>code</code> sitting in the url, readable. so a userscript just posts the url to a local listener:</p>
-<pre class="codehilite"><code class="language-js">// the TUI/login.py registered the login attempt from code, so this browser lacks the
-// state cookie and the callback renders an error page instead of redirecting.
-// That leaves the single-use `code` sitting in the URL for us to hand over.
-GM_xmlhttpRequest({ method: &quot;POST&quot;, url: &quot;http://127.0.0.1:8420/cb&quot;, data: location.href, ... });
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #ABABAB; font-style: italic">// the TUI/login.py registered the login attempt from code, so this browser lacks the</span>
+<span style="color: #ABABAB; font-style: italic">// state cookie and the callback renders an error page instead of redirecting.</span>
+<span style="color: #ABABAB; font-style: italic">// That leaves the single-use `code` sitting in the URL for us to hand over.</span>
+<span style="color: #D0D0D0">GM_xmlhttpRequest({</span><span style="color: #666"> </span><span style="color: #D0D0D0">method:</span><span style="color: #666"> </span><span style="color: #ED9D13">"POST"</span><span style="color: #D0D0D0">,</span><span style="color: #666"> </span><span style="color: #D0D0D0">url:</span><span style="color: #666"> </span><span style="color: #ED9D13">"http://127.0.0.1:8420/cb"</span><span style="color: #D0D0D0">,</span><span style="color: #666"> </span><span style="color: #D0D0D0">data:</span><span style="color: #666"> </span><span style="color: #D0D0D0">location.href,</span><span style="color: #666"> </span><span style="color: #D0D0D0">...</span><span style="color: #666"> </span><span style="color: #D0D0D0">});</span>
+</code></pre></div>
 
 <p>661 bytes of javascript. no proxy, no CA, no browser automation. the page "fails" and the failure is the feature.</p>
 <h2>war stories</h2>
 <p><strong>1. http 400 on the school handoff.</strong> after step 4 i got <code>sts-sso/cookie: unexpected HTTP 400</code>, with this body:</p>
-<pre class="codehilite"><code class="language-json">{&quot;errors&quot;:{&quot;StsDestinationUrl&quot;:[&quot;The StsDestinationUrl field is required.&quot;]},&quot;type&quot;:&quot;urn:blackbaud:model-validation-error&quot;,...}
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #D0D0D0">{</span><span style="color: #6EBF26; font-weight: bold">"errors"</span><span style="color: #D0D0D0">:{</span><span style="color: #6EBF26; font-weight: bold">"StsDestinationUrl"</span><span style="color: #D0D0D0">:[</span><span style="color: #ED9D13">"The StsDestinationUrl field is required."</span><span style="color: #D0D0D0">]},</span><span style="color: #6EBF26; font-weight: bold">"type"</span><span style="color: #D0D0D0">:</span><span style="color: #ED9D13">"urn:blackbaud:model-validation-error"</span><span style="color: #D0D0D0">,</span><span style="color: #A61717; background-color: #E3D2D2">...</span><span style="color: #D0D0D0">}</span>
+</code></pre></div>
 
 <p>the <code>/cookie</code> form needs a <code>stsDestinationUrl</code> field that my first reconstruction left out. add it, done.</p>
 <p><strong>2. two cookies with one name.</strong> the sign-in sets <code>AuthSvcToken</code> on <em>two different hosts</em> (the token service and the school's sso), and mixing them up breaks later steps. the fix was to stop treating cookies as one jar and track them per phase, by name instead of by position. the rust test for it is named <code>the_login_flow_keeps_the_two_auth_svc_tokens_apart</code>, which i'm pretty proud of.</p>
@@ -116,9 +116,9 @@ GM_xmlhttpRequest({ method: &quot;POST&quot;, url: &quot;http://127.0.0.1:8420/c
 <li>a 200 whose context has no <code>UserId</code> also means expired.</li>
 </ul>
 <p>a real refusal becomes its own separate error. in the rust client:</p>
-<pre class="codehilite"><code class="language-rust">if status.as_u16() == 401 || status.is_redirection() { return Err(Error::SessionExpired); }
-if status.as_u16() == 403 &amp;&amp; !self.token_valid() { return Err(Error::SessionExpired); }
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #6EBF26; font-weight: bold">if</span><span style="color: #666"> </span><span style="color: #D0D0D0">status.as_u16()</span><span style="color: #666"> </span><span style="color: #D0D0D0">==</span><span style="color: #666"> </span><span style="color: #51B2FD">401</span><span style="color: #666"> </span><span style="color: #D0D0D0">||</span><span style="color: #666"> </span><span style="color: #D0D0D0">status.is_redirection()</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">return</span><span style="color: #666"> </span><span style="color: #2FBCCD">Err</span><span style="color: #D0D0D0">(Error::SessionExpired);</span><span style="color: #666"> </span><span style="color: #D0D0D0">}</span>
+<span style="color: #6EBF26; font-weight: bold">if</span><span style="color: #666"> </span><span style="color: #D0D0D0">status.as_u16()</span><span style="color: #666"> </span><span style="color: #D0D0D0">==</span><span style="color: #666"> </span><span style="color: #51B2FD">403</span><span style="color: #666"> </span><span style="color: #D0D0D0">&amp;&amp;</span><span style="color: #666"> </span><span style="color: #D0D0D0">!</span><span style="color: #2FBCCD">self</span><span style="color: #D0D0D0">.token_valid()</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">return</span><span style="color: #666"> </span><span style="color: #2FBCCD">Err</span><span style="color: #D0D0D0">(Error::SessionExpired);</span><span style="color: #666"> </span><span style="color: #D0D0D0">}</span>
+</code></pre></div>
 
 <p><strong>4. the assignment center lies about things due today.</strong> i found this by comparing the center's status for an item against the assignment's <em>own</em> record for the same item. they disagree for the missing/overdue/due-today buckets, so the fix is to take the status from the item's own record there (a rust constant called <code>STALE_STATUS_BUCKETS</code>).</p>
 <p><strong>5. the gradebook's 403.</strong> <code>hydrategradebook</code> returns 403 unless you send <code>studentUserId</code>. also, the school hides cumulative grades (<code>Access.HasCumulativeAccess</code> is false), so only per-assignment scores are available and any total is just points earned / points possible, unweighted.</p>

@@ -41,15 +41,15 @@
 <p>mailboxes are <em>virtual</em> users. one unix user (<code>vmail</code>) owns everything under <code>/var/vmail</code> and the accounts live in a flat password file. no unix account per mailbox. for a personal server this is plenty.</p>
 <h2>the dns you actually need</h2>
 <p>this is the part that decides whether gmail puts you in the inbox or the bin. all of these matter:</p>
-<pre class="codehilite"><code>mail.example.com.            A      &lt;server ip&gt;        # NOT proxied
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code>mail.example.com.            A      &lt;server ip&gt;        # NOT proxied
 example.com.                 MX 10  mail.example.com.
-example.com.                 TXT    &quot;v=spf1 mx -all&quot;
-mail.example.com.            TXT    &quot;v=spf1 a -all&quot;    # spf for the helo name too
-mail._domainkey.example.com. TXT    &quot;v=DKIM1; h=sha256; k=rsa; p=&lt;public key&gt;&quot;
-_dmarc.example.com.          TXT    &quot;v=DMARC1; p=quarantine; adkim=r; aspf=r&quot;
+example.com.                 TXT    "v=spf1 mx -all"
+mail.example.com.            TXT    "v=spf1 a -all"    # spf for the helo name too
+mail._domainkey.example.com. TXT    "v=DKIM1; h=sha256; k=rsa; p=&lt;public key&gt;"
+_dmarc.example.com.          TXT    "v=DMARC1; p=quarantine; adkim=r; aspf=r"
 _imaps._tcp.example.com.     SRV    0 1 993 mail.example.com.
 _submissions._tcp.example.com. SRV  0 1 465 mail.example.com.
-</code></pre>
+</code></pre></div>
 
 <p>plus <strong>reverse dns</strong> (PTR) on the server's ip, which you set at your vps provider, not in your zone. that one bites later, keep reading.</p>
 <p>do not put the mail hostname behind a cdn proxy. smtp is not http. (cloudflare, i love you, but no)</p>
@@ -60,12 +60,12 @@ _submissions._tcp.example.com. SRV  0 1 465 mail.example.com.
 <li><strong>dovecot.</strong> imap over tls only (993). no plain imap, no pop. it also does auth for postfix over a unix socket and delivers mail via lmtp.</li>
 <li><strong>postfix.</strong> the important knobs:</li>
 </ul>
-<pre class="codehilite"><code>virtual_mailbox_domains = example.com
-virtual_transport       = lmtp:unix:private/dovecot-lmtp
-smtpd_tls_auth_only     = yes
-smtpd_sasl_type         = dovecot
-smtpd_sasl_path         = private/auth
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #D0D0D0">virtual_mailbox_domains</span><span style="color: #666"> </span><span style="color: #D0D0D0">=</span><span style="color: #666"> </span><span style="color: #D0D0D0">example.com</span>
+<span style="color: #D0D0D0">virtual_transport</span><span style="color: #666">       </span><span style="color: #D0D0D0">=</span><span style="color: #666"> </span><span style="color: #D0D0D0">lmtp:unix:</span><span style="color: #6EBF26; font-weight: bold">private</span><span style="color: #D0D0D0">/dovecot-lmtp</span>
+<span style="color: #D0D0D0">smtpd_tls_auth_only</span><span style="color: #666">     </span><span style="color: #D0D0D0">=</span><span style="color: #666"> </span><span style="color: #D0D0D0">yes</span>
+<span style="color: #D0D0D0">smtpd_sasl_type</span><span style="color: #666">         </span><span style="color: #D0D0D0">=</span><span style="color: #666"> </span><span style="color: #D0D0D0">dovecot</span>
+<span style="color: #D0D0D0">smtpd_sasl_path</span><span style="color: #666">         </span><span style="color: #D0D0D0">=</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">private</span><span style="color: #D0D0D0">/auth</span>
+</code></pre></div>
 
 <p>plus two extra listeners in <code>master.cf</code>, submission (587, starttls) and smtps (465), both requiring a login. port 25 is for server-to-server delivery only.</p>
 <ul>
@@ -83,8 +83,8 @@ smtpd_sasl_path         = private/auth
 <p><strong>fail2ban will ban your own webmail.</strong> roundcube logs in from the docker bridge address, so a few wrong passwords bans the container. add the docker range to <code>ignoreip</code>.</p>
 <p><strong>and then: spam. of course spam.</strong> my first test to gmail landed in the spam folder. spf, dkim, and dmarc all passed, so what was wrong? the reverse dns. my server introduced itself as <code>mail.example.com</code> but the ip's PTR record said something else (the provider's default hostname), and i don't control the PTR on this vps. </p>
 <p>the fix: make <em>outgoing</em> mail introduce itself with the name the PTR already uses, which does resolve back to the ip:</p>
-<pre class="codehilite"><code>smtp_helo_name = &lt;the provider's default hostname for the ip&gt;
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code>smtp_helo_name = &lt;the provider's default hostname for the ip&gt;
+</code></pre></div>
 
 <p>only the outgoing helo changes, the banner and tls name stay the same. next test landed in the inbox. </p>
 <h2>checklist for the next unfortunate soul</h2>
@@ -107,20 +107,20 @@ smtpd_sasl_path         = private/auth
 <li><strong>outbound for my own domain is a rented lane:</strong> postfix hands the message to cloudflare's smtp relay instead of delivering it directly.</li>
 </ul>
 <p>the wiring, with placeholder names:</p>
-<pre class="codehilite"><code># master.cf: a separate smtp transport just for the relay
-relay-cf  unix  -  -  n  -  -  smtp
-  -o smtp_tls_wrappermode=yes
-  -o smtp_tls_security_level=encrypt
-  -o smtp_sasl_auth_enable=yes
-  -o smtp_sasl_password_maps=hash:/etc/postfix/sasl_passwd
-  -o smtp_sasl_security_options=noanonymous
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #A61717; background-color: #E3D2D2">#</span><span style="color: #666"> </span><span style="color: #D0D0D0">master.cf:</span><span style="color: #666"> </span><span style="color: #D0D0D0">a</span><span style="color: #666"> </span><span style="color: #D0D0D0">separate</span><span style="color: #666"> </span><span style="color: #D0D0D0">smtp</span><span style="color: #666"> </span><span style="color: #D0D0D0">transport</span><span style="color: #666"> </span><span style="color: #D0D0D0">just</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">for</span><span style="color: #666"> </span><span style="color: #D0D0D0">the</span><span style="color: #666"> </span><span style="color: #D0D0D0">relay</span>
+<span style="color: #D0D0D0">relay-cf</span><span style="color: #666">  </span><span style="color: #D0D0D0">unix</span><span style="color: #666">  </span><span style="color: #D0D0D0">-</span><span style="color: #666">  </span><span style="color: #D0D0D0">-</span><span style="color: #666">  </span><span style="color: #D0D0D0">n</span><span style="color: #666">  </span><span style="color: #D0D0D0">-</span><span style="color: #666">  </span><span style="color: #D0D0D0">-</span><span style="color: #666">  </span><span style="color: #D0D0D0">smtp</span>
+<span style="color: #666">  </span><span style="color: #D0D0D0">-o</span><span style="color: #666"> </span><span style="color: #D0D0D0">smtp_tls_wrappermode=yes</span>
+<span style="color: #666">  </span><span style="color: #D0D0D0">-o</span><span style="color: #666"> </span><span style="color: #D0D0D0">smtp_tls_security_level=encrypt</span>
+<span style="color: #666">  </span><span style="color: #D0D0D0">-o</span><span style="color: #666"> </span><span style="color: #D0D0D0">smtp_sasl_auth_enable=yes</span>
+<span style="color: #666">  </span><span style="color: #D0D0D0">-o</span><span style="color: #666"> </span><span style="color: #D0D0D0">smtp_sasl_password_maps=hash:/etc/</span><span style="color: #6EBF26; font-weight: bold">postfix</span><span style="color: #D0D0D0">/sasl_passwd</span>
+<span style="color: #666">  </span><span style="color: #D0D0D0">-o</span><span style="color: #666"> </span><span style="color: #D0D0D0">smtp_sasl_security_options=noanonymous</span>
 
-# main.cf
-sender_dependent_default_transport_maps = hash:/etc/postfix/sender_transport
+<span style="color: #A61717; background-color: #E3D2D2">#</span><span style="color: #666"> </span><span style="color: #D0D0D0">main.cf</span>
+<span style="color: #D0D0D0">sender_dependent_default_transport_maps</span><span style="color: #666"> </span><span style="color: #D0D0D0">=</span><span style="color: #666"> </span><span style="color: #D0D0D0">hash:/etc/</span><span style="color: #6EBF26; font-weight: bold">postfix</span><span style="color: #D0D0D0">/sender_transport</span>
 
-# /etc/postfix/sender_transport  (then: postmap it)
-@example.com   relay-cf:[smtp.relay.example]:465   # your cloudflare smtp relay host
-</code></pre>
+<span style="color: #A61717; background-color: #E3D2D2">#</span><span style="color: #666"> </span><span style="color: #D0D0D0">/etc/</span><span style="color: #6EBF26; font-weight: bold">postfix</span><span style="color: #D0D0D0">/sender_transport</span><span style="color: #666">  </span><span style="color: #D0D0D0">(</span><span style="color: #6EBF26; font-weight: bold">then</span><span style="color: #A61717; background-color: #E3D2D2">:</span><span style="color: #666"> </span><span style="color: #D0D0D0">postmap</span><span style="color: #666"> </span><span style="color: #D0D0D0">it)</span>
+<span style="color: #40FFFF">@example</span><span style="color: #D0D0D0">.com</span><span style="color: #666">   </span><span style="color: #D0D0D0">relay-cf:[smtp.relay.example]</span><span style="color: #A61717; background-color: #E3D2D2">:</span><span style="color: #51B2FD">465</span><span style="color: #666">   </span><span style="color: #A61717; background-color: #E3D2D2">#</span><span style="color: #666"> </span><span style="color: #D0D0D0">your</span><span style="color: #666"> </span><span style="color: #D0D0D0">cloudflare</span><span style="color: #666"> </span><span style="color: #D0D0D0">smtp</span><span style="color: #666"> </span><span style="color: #D0D0D0">relay</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">host</span>
+</code></pre></div>
 
 <p>a few gotchas, in the order they would have bitten me:</p>
 <p><strong>keep the relay in its own transport.</strong> port 465 is implicit tls, so it needs <code>smtp_tls_wrappermode = yes</code>. set that globally and every normal port-25 delivery to the rest of the internet breaks. a dedicated transport keeps the blast radius to one destination.</p>

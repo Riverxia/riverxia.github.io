@@ -22,12 +22,12 @@
 <p>the <a href="cadmium-mcp-server.html">python server</a> was built for an ai to read my lms. this one is for me: a terminal ui with a typed rust client library underneath, for the same lms. it's public and mit licensed: <a href="https://github.com/TogiFerretFerret/blackbaud-tui">blackbaud-tui</a>.</p>
 <h2>what it does</h2>
 <p>four views: <strong>assignments</strong> (grouped by due date, with status buttons and personal tasks: new, edit, link to an assignment, delete), <strong>classes</strong> (about, work, topics, news, files, grades, people), <strong>feed</strong>, and <strong>files</strong>. mouse and keyboard both work. flags: <code>--demo</code>, <code>--no-cache</code>, <code>--clear-cache</code>.</p>
-<pre class="codehilite"><code class="language-sh">git clone https://github.com/TogiFerretFerret/blackbaud-tui
-cd blackbaud-tui
-cargo install --path bromine-tui
-bromine-tui --demo   # fake data, no account
-bromine-tui          # prompts once for the school username, opens a browser to sign in
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code>git<span style="color: #666"> </span>clone<span style="color: #666"> </span>https://github.com/TogiFerretFerret/blackbaud-tui
+<span style="color: #2FBCCD">cd</span><span style="color: #666"> </span>blackbaud-tui
+cargo<span style="color: #666"> </span>install<span style="color: #666"> </span>--path<span style="color: #666"> </span>bromine-tui
+bromine-tui<span style="color: #666"> </span>--demo<span style="color: #666">   </span><span style="color: #ABABAB; font-style: italic"># fake data, no account</span>
+bromine-tui<span style="color: #666">          </span><span style="color: #ABABAB; font-style: italic"># prompts once for the school username, opens a browser to sign in</span>
+</code></pre></div>
 
 <p>press <code>4</code> for school files, <code>o</code> opens a file with the system opener, <code>d</code> saves it to downloads, and <code>P</code> prints a pdf double-sided after a confirm dialog. <code>r</code> refreshes the view you're on, <code>R</code> refreshes everything, and old data stays on screen while it does.</p>
 <h2>how it's put together</h2>
@@ -38,50 +38,50 @@ bromine-tui          # prompts once for the school username, opens a browser to 
 <li><strong>the ui never touches the network.</strong> <code>App</code> sends <code>Cmd</code>s over a channel and applies the <code>Event</code>s that come back.</li>
 </ul>
 <p>every kind of data gets its own freshness window:</p>
-<pre class="codehilite"><code class="language-rust">pub fn ttl(key: &amp;Key) -&gt; Duration {
-    Duration::seconds(match key {
-        Key::Center | Key::Feed =&gt; 60,
-        Key::Detail(_) | Key::ClassRows(_) | Key::News(_) =&gt; 300,
-        Key::Topics(_) | Key::TopicItems { .. } | Key::ClassFiles(_) | Key::Grades(_) =&gt; 600,
-        Key::Classes | Key::ClassInfo(_) | Key::People(_) | Key::UserFiles =&gt; 3600,
-    })
-}
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #6EBF26; font-weight: bold">pub</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">fn</span><span style="color: #666"> </span><span style="color: #71ADFF">ttl</span><span style="color: #D0D0D0">(key:</span><span style="color: #666"> </span><span style="color: #6EBF26">&amp;</span><span style="color: #71ADFF; text-decoration: underline">Key</span><span style="color: #D0D0D0">)</span><span style="color: #666"> </span><span style="color: #D0D0D0">-&gt;</span><span style="color: #666"> </span><span style="color: #71ADFF; text-decoration: underline">Duration</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">Duration::seconds(</span><span style="color: #6EBF26; font-weight: bold">match</span><span style="color: #666"> </span><span style="color: #D0D0D0">key</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">        </span><span style="color: #D0D0D0">Key::Center</span><span style="color: #666"> </span><span style="color: #D0D0D0">|</span><span style="color: #666"> </span><span style="color: #D0D0D0">Key::Feed</span><span style="color: #666"> </span><span style="color: #D0D0D0">=&gt;</span><span style="color: #666"> </span><span style="color: #51B2FD">60</span><span style="color: #D0D0D0">,</span>
+<span style="color: #666">        </span><span style="color: #D0D0D0">Key::Detail(_)</span><span style="color: #666"> </span><span style="color: #D0D0D0">|</span><span style="color: #666"> </span><span style="color: #D0D0D0">Key::ClassRows(_)</span><span style="color: #666"> </span><span style="color: #D0D0D0">|</span><span style="color: #666"> </span><span style="color: #D0D0D0">Key::News(_)</span><span style="color: #666"> </span><span style="color: #D0D0D0">=&gt;</span><span style="color: #666"> </span><span style="color: #51B2FD">300</span><span style="color: #D0D0D0">,</span>
+<span style="color: #666">        </span><span style="color: #D0D0D0">Key::Topics(_)</span><span style="color: #666"> </span><span style="color: #D0D0D0">|</span><span style="color: #666"> </span><span style="color: #D0D0D0">Key::TopicItems</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span><span style="color: #666"> </span><span style="color: #D0D0D0">..</span><span style="color: #666"> </span><span style="color: #D0D0D0">}</span><span style="color: #666"> </span><span style="color: #D0D0D0">|</span><span style="color: #666"> </span><span style="color: #D0D0D0">Key::ClassFiles(_)</span><span style="color: #666"> </span><span style="color: #D0D0D0">|</span><span style="color: #666"> </span><span style="color: #D0D0D0">Key::Grades(_)</span><span style="color: #666"> </span><span style="color: #D0D0D0">=&gt;</span><span style="color: #666"> </span><span style="color: #51B2FD">600</span><span style="color: #D0D0D0">,</span>
+<span style="color: #666">        </span><span style="color: #D0D0D0">Key::Classes</span><span style="color: #666"> </span><span style="color: #D0D0D0">|</span><span style="color: #666"> </span><span style="color: #D0D0D0">Key::ClassInfo(_)</span><span style="color: #666"> </span><span style="color: #D0D0D0">|</span><span style="color: #666"> </span><span style="color: #D0D0D0">Key::People(_)</span><span style="color: #666"> </span><span style="color: #D0D0D0">|</span><span style="color: #666"> </span><span style="color: #D0D0D0">Key::UserFiles</span><span style="color: #666"> </span><span style="color: #D0D0D0">=&gt;</span><span style="color: #666"> </span><span style="color: #51B2FD">3600</span><span style="color: #D0D0D0">,</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">})</span>
+<span style="color: #D0D0D0">}</span>
+</code></pre></div>
 
 <h2>the feed that wouldn't page</h2>
 <p>this was the best bug. the server returns only the newest 10 feed posts. the capture showed <code>ActivityFeedGet?lastDate=</code> and <code>ActivityFeedRefresh?firstDate=&lt;ticks&gt;</code>, so i tried <code>lastDate</code> as both tick fields, as date strings, as an old value, plus <code>pageSize</code>, <code>count</code> and <code>top</code>. every variant returned the identical newest 10.</p>
 <p>the endpoint just ignores paging parameters. so the fix isn't a request, it's a data structure: archive every post ever seen, and merge new ones in.</p>
-<pre class="codehilite"><code class="language-rust">fn merge_posts(&amp;mut self, fresh: &amp;[FeedItem], now: NaiveDateTime) {
-    let mut all = self.posts.take().map(|e| e.value).unwrap_or_default();
-    for entry in fresh.iter().map(FeedEntry::post) {
-        match all.iter_mut().find(|e| e.key == entry.key) {
-            Some(old) =&gt; *old = entry,
-            None =&gt; all.push(entry),
-        }
-    }
-    all.sort_by(|a, b| b.when.cmp(&amp;a.when).then_with(|| a.key.cmp(&amp;b.key)));
-    all.truncate(MAX_FEED);
-    self.posts = Some(Entry { value: all, fetched: now });
-}
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #6EBF26; font-weight: bold">fn</span><span style="color: #666"> </span><span style="color: #71ADFF">merge_posts</span><span style="color: #D0D0D0">(&amp;</span><span style="color: #6EBF26; font-weight: bold">mut</span><span style="color: #666"> </span><span style="color: #2FBCCD">self</span><span style="color: #D0D0D0">,</span><span style="color: #666"> </span><span style="color: #D0D0D0">fresh:</span><span style="color: #666"> </span><span style="color: #6EBF26">&amp;</span><span style="color: #D0D0D0">[FeedItem],</span><span style="color: #666"> </span><span style="color: #D0D0D0">now:</span><span style="color: #666"> </span><span style="color: #71ADFF; text-decoration: underline">NaiveDateTime</span><span style="color: #D0D0D0">)</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">let</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">mut</span><span style="color: #666"> </span><span style="color: #D0D0D0">all</span><span style="color: #666"> </span><span style="color: #D0D0D0">=</span><span style="color: #666"> </span><span style="color: #2FBCCD">self</span><span style="color: #D0D0D0">.posts.take().map(|e|</span><span style="color: #666"> </span><span style="color: #D0D0D0">e.value).unwrap_or_default();</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">for</span><span style="color: #666"> </span><span style="color: #D0D0D0">entry</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">in</span><span style="color: #666"> </span><span style="color: #D0D0D0">fresh.iter().map(FeedEntry::post)</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">        </span><span style="color: #6EBF26; font-weight: bold">match</span><span style="color: #666"> </span><span style="color: #D0D0D0">all.iter_mut().find(|e|</span><span style="color: #666"> </span><span style="color: #D0D0D0">e.key</span><span style="color: #666"> </span><span style="color: #D0D0D0">==</span><span style="color: #666"> </span><span style="color: #D0D0D0">entry.key)</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">            </span><span style="color: #2FBCCD">Some</span><span style="color: #D0D0D0">(old)</span><span style="color: #666"> </span><span style="color: #D0D0D0">=&gt;</span><span style="color: #666"> </span><span style="color: #D0D0D0">*old</span><span style="color: #666"> </span><span style="color: #D0D0D0">=</span><span style="color: #666"> </span><span style="color: #D0D0D0">entry,</span>
+<span style="color: #666">            </span><span style="color: #2FBCCD">None</span><span style="color: #666"> </span><span style="color: #D0D0D0">=&gt;</span><span style="color: #666"> </span><span style="color: #D0D0D0">all.push(entry),</span>
+<span style="color: #666">        </span><span style="color: #D0D0D0">}</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">}</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">all.sort_by(|a,</span><span style="color: #666"> </span><span style="color: #D0D0D0">b|</span><span style="color: #666"> </span><span style="color: #D0D0D0">b.when.cmp(&amp;a.when).then_with(||</span><span style="color: #666"> </span><span style="color: #D0D0D0">a.key.cmp(&amp;b.key)));</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">all.truncate(MAX_FEED);</span>
+<span style="color: #666">    </span><span style="color: #2FBCCD">self</span><span style="color: #D0D0D0">.posts</span><span style="color: #666"> </span><span style="color: #D0D0D0">=</span><span style="color: #666"> </span><span style="color: #2FBCCD">Some</span><span style="color: #D0D0D0">(Entry</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span><span style="color: #666"> </span><span style="color: #D0D0D0">value:</span><span style="color: #666"> </span><span style="color: #71ADFF; text-decoration: underline">all</span><span style="color: #D0D0D0">,</span><span style="color: #666"> </span><span style="color: #D0D0D0">fetched:</span><span style="color: #666"> </span><span style="color: #71ADFF; text-decoration: underline">now</span><span style="color: #666"> </span><span style="color: #D0D0D0">});</span>
+<span style="color: #D0D0D0">}</span>
+</code></pre></div>
 
 <p>on top of that, each class's announcements and topics (which <em>are</em> complete) get folded into the feed. on my account the header went from <code>Feed</code> with 10 items to <code>Feed (60)</code>. the limit: posts older than the first run's 10 can't be recovered. history starts the first time you run it.</p>
 <h2>one thread renews the session for everybody</h2>
 <p>with a pool of readers sharing one session, a lapsed session is a thundering herd: four threads all notice at once and all try to log in. so a single thread renews while the others reuse the result:</p>
-<pre class="codehilite"><code class="language-rust">fn renew(&amp;self, generation: u64) -&gt; Result&lt;(Arc&lt;Client&gt;, u64), Error&gt; {
-    let mut auth = lock(&amp;self.auth);
-    if auth.generation != generation
-        &amp;&amp; let Some(c) = &amp;auth.client
-    {
-        return Ok((c.clone(), auth.generation));
-    }
-    auth.client = None;
-    let client = self.sessions.renew(&amp;self.tx)?;
-    auth.client = Some(client.clone());
-    auth.generation += 1;
-    Ok((client, auth.generation))
-}
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #6EBF26; font-weight: bold">fn</span><span style="color: #666"> </span><span style="color: #71ADFF">renew</span><span style="color: #D0D0D0">(&amp;</span><span style="color: #2FBCCD">self</span><span style="color: #D0D0D0">,</span><span style="color: #666"> </span><span style="color: #D0D0D0">generation:</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">u64</span><span style="color: #D0D0D0">)</span><span style="color: #666"> </span><span style="color: #D0D0D0">-&gt;</span><span style="color: #666"> </span><span style="color: #2FBCCD">Result</span><span style="color: #D0D0D0">&lt;(Arc&lt;Client&gt;,</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">u64</span><span style="color: #D0D0D0">),</span><span style="color: #666"> </span><span style="color: #D0D0D0">Error&gt;</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">let</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">mut</span><span style="color: #666"> </span><span style="color: #D0D0D0">auth</span><span style="color: #666"> </span><span style="color: #D0D0D0">=</span><span style="color: #666"> </span><span style="color: #D0D0D0">lock(&amp;</span><span style="color: #2FBCCD">self</span><span style="color: #D0D0D0">.auth);</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">if</span><span style="color: #666"> </span><span style="color: #D0D0D0">auth.generation</span><span style="color: #666"> </span><span style="color: #D0D0D0">!=</span><span style="color: #666"> </span><span style="color: #D0D0D0">generation</span>
+<span style="color: #666">        </span><span style="color: #D0D0D0">&amp;&amp;</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">let</span><span style="color: #666"> </span><span style="color: #2FBCCD">Some</span><span style="color: #D0D0D0">(c)</span><span style="color: #666"> </span><span style="color: #D0D0D0">=</span><span style="color: #666"> </span><span style="color: #D0D0D0">&amp;auth.client</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">        </span><span style="color: #6EBF26; font-weight: bold">return</span><span style="color: #666"> </span><span style="color: #2FBCCD">Ok</span><span style="color: #D0D0D0">((c.clone(),</span><span style="color: #666"> </span><span style="color: #D0D0D0">auth.generation));</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">}</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">auth.client</span><span style="color: #666"> </span><span style="color: #D0D0D0">=</span><span style="color: #666"> </span><span style="color: #2FBCCD">None</span><span style="color: #D0D0D0">;</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">let</span><span style="color: #666"> </span><span style="color: #D0D0D0">client</span><span style="color: #666"> </span><span style="color: #D0D0D0">=</span><span style="color: #666"> </span><span style="color: #2FBCCD">self</span><span style="color: #D0D0D0">.sessions.renew(&amp;</span><span style="color: #2FBCCD">self</span><span style="color: #D0D0D0">.tx)?;</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">auth.client</span><span style="color: #666"> </span><span style="color: #D0D0D0">=</span><span style="color: #666"> </span><span style="color: #2FBCCD">Some</span><span style="color: #D0D0D0">(client.clone());</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">auth.generation</span><span style="color: #666"> </span><span style="color: #D0D0D0">+=</span><span style="color: #666"> </span><span style="color: #51B2FD">1</span><span style="color: #D0D0D0">;</span>
+<span style="color: #666">    </span><span style="color: #2FBCCD">Ok</span><span style="color: #D0D0D0">((client,</span><span style="color: #666"> </span><span style="color: #D0D0D0">auth.generation))</span>
+<span style="color: #D0D0D0">}</span>
+</code></pre></div>
 
 <p>the <code>generation</code> counter is the trick: if somebody renewed since you started your request, just take their client.</p>
 <h2>decisions</h2>

@@ -38,19 +38,19 @@
 <li><strong>parsing:</strong> a client-side library (<code>marked.js</code>) turns the raw markdown into html instantly.</li>
 </ol>
 <p>here's the core of the engine:</p>
-<pre class="codehilite"><code class="language-javascript">// fetch markdown files dynamically
-async function loadPosts() {
-    const fetchPromises = [];
-    for (let i = 1; i &lt;= CONFIG.postCount; i++) {
-        fetchPromises.push(
-            fetch(`${CONFIG.postsDir}post${i}.md`)
-                .then(response =&gt; response.text())
-                .then(text =&gt; parsePostMetadata(text, i))
-        );
-    }
-    // ... render logic
-}
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #ABABAB; font-style: italic">// fetch markdown files dynamically</span>
+<span style="color: #6EBF26; font-weight: bold">async</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">function</span><span style="color: #666"> </span><span style="color: #D0D0D0">loadPosts()</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">const</span><span style="color: #666"> </span><span style="color: #D0D0D0">fetchPromises</span><span style="color: #666"> </span><span style="color: #D0D0D0">=</span><span style="color: #666"> </span><span style="color: #D0D0D0">[];</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">for</span><span style="color: #666"> </span><span style="color: #D0D0D0">(</span><span style="color: #6EBF26; font-weight: bold">let</span><span style="color: #666"> </span><span style="color: #D0D0D0">i</span><span style="color: #666"> </span><span style="color: #D0D0D0">=</span><span style="color: #666"> </span><span style="color: #51B2FD">1</span><span style="color: #D0D0D0">;</span><span style="color: #666"> </span><span style="color: #D0D0D0">i</span><span style="color: #666"> </span><span style="color: #D0D0D0">&lt;=</span><span style="color: #666"> </span><span style="color: #D0D0D0">CONFIG.postCount;</span><span style="color: #666"> </span><span style="color: #D0D0D0">i++)</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">        </span><span style="color: #D0D0D0">fetchPromises.push(</span>
+<span style="color: #666">            </span><span style="color: #D0D0D0">fetch(</span><span style="color: #ED9D13">`${</span><span style="color: #D0D0D0">CONFIG.postsDir</span><span style="color: #ED9D13">}post${</span><span style="color: #D0D0D0">i</span><span style="color: #ED9D13">}.md`</span><span style="color: #D0D0D0">)</span>
+<span style="color: #666">                </span><span style="color: #D0D0D0">.then(response</span><span style="color: #666"> </span><span style="color: #D0D0D0">=&gt;</span><span style="color: #666"> </span><span style="color: #D0D0D0">response.text())</span>
+<span style="color: #666">                </span><span style="color: #D0D0D0">.then(text</span><span style="color: #666"> </span><span style="color: #D0D0D0">=&gt;</span><span style="color: #666"> </span><span style="color: #D0D0D0">parsePostMetadata(text,</span><span style="color: #666"> </span><span style="color: #D0D0D0">i))</span>
+<span style="color: #666">        </span><span style="color: #D0D0D0">);</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">}</span>
+<span style="color: #666">    </span><span style="color: #ABABAB; font-style: italic">// ... render logic</span>
+<span style="color: #D0D0D0">}</span>
+</code></pre></div>
 
 <p>this also makes the site incredibly lightweight. no routing library, no virtual dom, no hydration errors. just requests and text manipulation. and all the html/js is in one file too (for... reasons), so it's even more lightweight. (arguably.)</p>
 <h2>making it social (serverless comments)</h2>

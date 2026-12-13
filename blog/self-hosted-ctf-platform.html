@@ -33,14 +33,14 @@
 </ul>
 <p>all orchestrated with docker compose. starts with one command.</p>
 <h2>the architecture</h2>
-<pre class="codehilite"><code>Player's Browser
-  → Cloudflare (TLS termination, free wildcard cert)
-    → cloudflared tunnel
-      → nginx
-        ├── main site          → CTFd
-        ├── challenge instances → frps → per-player Docker containers
-        └── private registry   → Docker Registry v2
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #D0D0D0">Player's</span><span style="color: #666"> </span><span style="color: #D0D0D0">Browser</span>
+<span style="color: #666">  </span><span style="color: #A61717; background-color: #E3D2D2">→</span><span style="color: #666"> </span><span style="color: #D0D0D0">Cloudflare</span><span style="color: #666"> </span><span style="color: #D0D0D0">(TLS</span><span style="color: #666"> </span><span style="color: #D0D0D0">termination,</span><span style="color: #666"> </span><span style="color: #D0D0D0">free</span><span style="color: #666"> </span><span style="color: #D0D0D0">wildcard</span><span style="color: #666"> </span><span style="color: #D0D0D0">cert)</span>
+<span style="color: #666">    </span><span style="color: #A61717; background-color: #E3D2D2">→</span><span style="color: #666"> </span><span style="color: #D0D0D0">cloudflared</span><span style="color: #666"> </span><span style="color: #D0D0D0">tunnel</span>
+<span style="color: #666">      </span><span style="color: #A61717; background-color: #E3D2D2">→</span><span style="color: #666"> </span><span style="color: #D0D0D0">nginx</span>
+<span style="color: #666">        </span><span style="color: #A61717; background-color: #E3D2D2">├──</span><span style="color: #666"> </span><span style="color: #D0D0D0">main</span><span style="color: #666"> </span><span style="color: #D0D0D0">site</span><span style="color: #666">          </span><span style="color: #A61717; background-color: #E3D2D2">→</span><span style="color: #666"> </span><span style="color: #D0D0D0">CTFd</span>
+<span style="color: #666">        </span><span style="color: #A61717; background-color: #E3D2D2">├──</span><span style="color: #666"> </span><span style="color: #D0D0D0">challenge</span><span style="color: #666"> </span><span style="color: #D0D0D0">instances</span><span style="color: #666"> </span><span style="color: #A61717; background-color: #E3D2D2">→</span><span style="color: #666"> </span><span style="color: #D0D0D0">frps</span><span style="color: #666"> </span><span style="color: #A61717; background-color: #E3D2D2">→</span><span style="color: #666"> </span><span style="color: #D0D0D0">per-player</span><span style="color: #666"> </span><span style="color: #D0D0D0">Docker</span><span style="color: #666"> </span><span style="color: #D0D0D0">containers</span>
+<span style="color: #666">        </span><span style="color: #A61717; background-color: #E3D2D2">└──</span><span style="color: #666"> </span><span style="color: #D0D0D0">private</span><span style="color: #666"> </span><span style="color: #D0D0D0">registry</span><span style="color: #666">   </span><span style="color: #A61717; background-color: #E3D2D2">→</span><span style="color: #666"> </span><span style="color: #D0D0D0">Docker</span><span style="color: #666"> </span><span style="color: #D0D0D0">Registry</span><span style="color: #666"> </span><span style="color: #D0D0D0">v2</span>
+</code></pre></div>
 
 <p>every challenge instance gets a unique subdomain: <code>&lt;uuid&gt;-ctf.domain.tld</code>. wildcard SSL covers <code>*.domain.tld</code> — <code>abc123-ctf.domain.tld</code> just works. no per-challenge cert provisioning, no port forwarding.</p>
 <h2>the theme</h2>
@@ -79,10 +79,10 @@
 - <code>cloudflared access tcp</code> on client side → everyone installs a binary (bad)</p>
 <p>our solution: <strong>websocket bridge</strong>. challenge containers run a python WebSocket server on port 80 that spawns the challenge binary and bridges stdin/stdout over WebSocket. from the outside it's HTTP — goes through the tunnel like any web challenge.</p>
 <p>players connect with pwntools via a custom <code>connect.py</code> wrapper or websocat from the CLI. we built a base docker image (<code>base-nc</code>) with the bridge baked in. challenge authors extend it:</p>
-<pre class="codehilite"><code class="language-dockerfile">FROM base-nc
-COPY chall.py /app/chall.py
-ENV CHALL_CMD=&quot;python3 /app/chall.py&quot;
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #6EBF26; font-weight: bold">FROM</span><span style="color: #666"> </span><span style="color: #ED9D13">base-nc</span>
+<span style="color: #6EBF26; font-weight: bold">COPY</span><span style="color: #666"> </span>chall.py<span style="color: #666"> </span>/app/chall.py
+<span style="color: #6EBF26; font-weight: bold">ENV</span><span style="color: #666"> </span><span style="color: #40FFFF">CHALL_CMD</span><span style="color: #D0D0D0">=</span><span style="color: #ED9D13">"python3 /app/chall.py"</span>
+</code></pre></div>
 
 <p>we also registered a custom netcat challenge type in CTFd. when a player launches one, the UI shows connection instructions auto-filled with the instance URL.</p>
 <h2>the remote workflow</h2>
@@ -93,17 +93,17 @@ ENV CHALL_CMD=&quot;python3 /app/chall.py&quot;
 <h2>the cloudflare tunnel saga</h2>
 <p>dashboard-created tunnels override local config. we needed wildcard subdomain routing (<code>*.domain.tld</code>) but the dashboard UI doesn't accept <code>*</code>. and since dashboard tunnels push their config remotely, our local <code>config.yml</code> was being ignored.</p>
 <p>fix: create a <strong>CLI-managed tunnel</strong> instead. <code>cloudflared tunnel create</code> from the CLI produces a tunnel that reads local config and doesn't get overridden.</p>
-<pre class="codehilite"><code class="language-yaml"># cloudflared config.yml
-tunnel: &lt;tunnel-id&gt;
-credentials-file: /etc/cloudflared/credentials.json
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #ABABAB; font-style: italic"># cloudflared config.yml</span>
+<span style="color: #6EBF26; font-weight: bold">tunnel</span><span style="color: #D0D0D0">:</span><span style="color: #666"> </span><span style="color: #D0D0D0">&lt;tunnel-id&gt;</span>
+<span style="color: #6EBF26; font-weight: bold">credentials-file</span><span style="color: #D0D0D0">:</span><span style="color: #666"> </span><span style="color: #D0D0D0">/etc/cloudflared/credentials.json</span>
 
-ingress:
-  - hostname: &quot;*.domain.tld&quot;
-    service: http://nginx:80
-  - hostname: domain-ctf.domain.tld
-    service: http://nginx:80
-  - service: http_status:404
-</code></pre>
+<span style="color: #6EBF26; font-weight: bold">ingress</span><span style="color: #D0D0D0">:</span>
+<span style="color: #666">  </span><span style="color: #D0D0D0">-</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">hostname</span><span style="color: #D0D0D0">:</span><span style="color: #666"> </span><span style="color: #ED9D13">"*.domain.tld"</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">service</span><span style="color: #D0D0D0">:</span><span style="color: #666"> </span><span style="color: #D0D0D0">http://nginx:80</span>
+<span style="color: #666">  </span><span style="color: #D0D0D0">-</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">hostname</span><span style="color: #D0D0D0">:</span><span style="color: #666"> </span><span style="color: #D0D0D0">domain-ctf.domain.tld</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">service</span><span style="color: #D0D0D0">:</span><span style="color: #666"> </span><span style="color: #D0D0D0">http://nginx:80</span>
+<span style="color: #666">  </span><span style="color: #D0D0D0">-</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">service</span><span style="color: #D0D0D0">:</span><span style="color: #666"> </span><span style="color: #D0D0D0">http_status:404</span>
+</code></pre></div>
 
 <h2>lessons learned</h2>
 <ul>

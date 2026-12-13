@@ -37,11 +37,11 @@
 <p>the numbers today: <strong>365 <code>BUILD.bazel</code> files</strong>, using <code>rules_go</code>, <code>gazelle</code>, <code>rules_cc</code> and <code>rules_python</code>, plus a zig toolchain for cross-compiling.</p>
 <h2>the day i switched, in commit messages</h2>
 <p>the git history knows exactly when i committed to bazel: <strong>september 15, 2026</strong>. these four commits landed within a seven-minute window, and they read like a three-act play:</p>
-<pre class="codehilite"><code>update gitignore so bazel doesn't murder me
-Switch to bazel for the build system
-bazel has the worst toolchain setup i have ever seen ...
-we cool like bazel
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #D0D0D0">update</span><span style="color: #666"> </span><span style="color: #D0D0D0">gitignore</span><span style="color: #666"> </span><span style="color: #D0D0D0">so</span><span style="color: #666"> </span><span style="color: #D0D0D0">bazel</span><span style="color: #666"> </span><span style="color: #D0D0D0">doesn</span><span style="color: #ED9D13">'t murder me</span>
+<span style="color: #D0D0D0">Switch</span><span style="color: #666"> </span><span style="color: #D0D0D0">to</span><span style="color: #666"> </span><span style="color: #D0D0D0">bazel</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">for</span><span style="color: #666"> </span><span style="color: #D0D0D0">the</span><span style="color: #666"> </span><span style="color: #D0D0D0">build</span><span style="color: #666"> </span><span style="color: #D0D0D0">system</span>
+<span style="color: #D0D0D0">bazel</span><span style="color: #666"> </span><span style="color: #D0D0D0">has</span><span style="color: #666"> </span><span style="color: #D0D0D0">the</span><span style="color: #666"> </span><span style="color: #D0D0D0">worst</span><span style="color: #666"> </span><span style="color: #D0D0D0">toolchain</span><span style="color: #666"> </span><span style="color: #D0D0D0">setup</span><span style="color: #666"> </span><span style="color: #D0D0D0">i</span><span style="color: #666"> </span><span style="color: #D0D0D0">have</span><span style="color: #666"> </span><span style="color: #D0D0D0">ever</span><span style="color: #666"> </span><span style="color: #D0D0D0">seen</span><span style="color: #666"> </span><span style="color: #D0D0D0">...</span>
+<span style="color: #D0D0D0">we</span><span style="color: #666"> </span><span style="color: #D0D0D0">cool</span><span style="color: #666"> </span><span style="color: #D0D0D0">like</span><span style="color: #666"> </span><span style="color: #D0D0D0">bazel</span>
+</code></pre></div>
 
 <p>(the third one trails off into a plea i'll leave out.) the first three are all stamped 18:07. the last one, "we cool like bazel", is 18:14. that's anxiety, despair and acceptance in seven minutes. the phrase "switch to bazel" shows up again on september 24, which is the most honest summary of how any migration actually goes: you switch, and then you switch again.</p>
 <h2>the windows saga</h2>
@@ -83,44 +83,44 @@ we cool like bazel
 <p>and because both tools use it, the <em>shape</em> of a build file transfers. <code>cc_library</code> and <code>rust_library</code> look the same. learning one means you can already read the other.</p>
 <h3>real starlark from my repo</h3>
 <p>here's a rule from my project. it's a rule that makes a test pass <strong>only if a program crashes</strong>. (we have tests that confirm certain bad inputs kill the process on purpose.)</p>
-<pre class="codehilite"><code class="language-python">def _expected_failure_impl(ctx):
-    stamp = ctx.actions.declare_file(ctx.label.name + &quot;.stamp&quot;)
-    ctx.actions.run(
-        executable = ctx.executable._runner,
-        arguments = [ctx.executable.child.path, stamp.path],
-        tools = [ctx.attr.child[DefaultInfo].files_to_run],
-        outputs = [stamp],
-        mnemonic = &quot;ExpectedNativeFailure&quot;,
-        progress_message = &quot;Checking expected fatal outcome for %{label}&quot;,
-    )
-    return [DefaultInfo(files = depset([stamp]))]
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #6EBF26; font-weight: bold">def</span><span style="color: #666"> </span><span style="color: #71ADFF">_expected_failure_impl</span><span style="color: #D0D0D0">(ctx):</span>
+    <span style="color: #D0D0D0">stamp</span> <span style="color: #D0D0D0">=</span> <span style="color: #D0D0D0">ctx.actions.declare_file(ctx.label.name</span> <span style="color: #D0D0D0">+</span> <span style="color: #ED9D13">".stamp"</span><span style="color: #D0D0D0">)</span>
+    <span style="color: #D0D0D0">ctx.actions.run(</span>
+        <span style="color: #D0D0D0">executable</span> <span style="color: #D0D0D0">=</span> <span style="color: #D0D0D0">ctx.executable._runner,</span>
+        <span style="color: #D0D0D0">arguments</span> <span style="color: #D0D0D0">=</span> <span style="color: #D0D0D0">[ctx.executable.child.path,</span> <span style="color: #D0D0D0">stamp.path],</span>
+        <span style="color: #D0D0D0">tools</span> <span style="color: #D0D0D0">=</span> <span style="color: #D0D0D0">[ctx.attr.child[DefaultInfo].files_to_run],</span>
+        <span style="color: #D0D0D0">outputs</span> <span style="color: #D0D0D0">=</span> <span style="color: #D0D0D0">[stamp],</span>
+        <span style="color: #D0D0D0">mnemonic</span> <span style="color: #D0D0D0">=</span> <span style="color: #ED9D13">"ExpectedNativeFailure"</span><span style="color: #D0D0D0">,</span>
+        <span style="color: #D0D0D0">progress_message</span> <span style="color: #D0D0D0">=</span> <span style="color: #ED9D13">"Checking expected fatal outcome for %{label}"</span><span style="color: #D0D0D0">,</span>
+    <span style="color: #D0D0D0">)</span>
+    <span style="color: #6EBF26; font-weight: bold">return</span> <span style="color: #D0D0D0">[DefaultInfo(files</span> <span style="color: #D0D0D0">=</span> <span style="color: #D0D0D0">depset([stamp]))]</span>
 
-expected_failure = rule(
-    implementation = _expected_failure_impl,
-    attrs = {
-        &quot;child&quot;: attr.label(mandatory = True, executable = True, cfg = &quot;exec&quot;),
-        &quot;_runner&quot;: attr.label(
-            default = Label(&quot;//tools/check:expected_failure_runner&quot;),
-            executable = True,
-            cfg = &quot;exec&quot;,
-        ),
-    },
-)
-</code></pre>
+<span style="color: #D0D0D0">expected_failure</span> <span style="color: #D0D0D0">=</span> <span style="color: #D0D0D0">rule(</span>
+    <span style="color: #D0D0D0">implementation</span> <span style="color: #D0D0D0">=</span> <span style="color: #D0D0D0">_expected_failure_impl,</span>
+    <span style="color: #D0D0D0">attrs</span> <span style="color: #D0D0D0">=</span> <span style="color: #D0D0D0">{</span>
+        <span style="color: #ED9D13">"child"</span><span style="color: #D0D0D0">:</span> <span style="color: #D0D0D0">attr.label(mandatory</span> <span style="color: #D0D0D0">=</span> <span style="color: #6EBF26; font-weight: bold">True</span><span style="color: #D0D0D0">,</span> <span style="color: #D0D0D0">executable</span> <span style="color: #D0D0D0">=</span> <span style="color: #6EBF26; font-weight: bold">True</span><span style="color: #D0D0D0">,</span> <span style="color: #D0D0D0">cfg</span> <span style="color: #D0D0D0">=</span> <span style="color: #ED9D13">"exec"</span><span style="color: #D0D0D0">),</span>
+        <span style="color: #ED9D13">"_runner"</span><span style="color: #D0D0D0">:</span> <span style="color: #D0D0D0">attr.label(</span>
+            <span style="color: #D0D0D0">default</span> <span style="color: #D0D0D0">=</span> <span style="color: #D0D0D0">Label(</span><span style="color: #ED9D13">"//tools/check:expected_failure_runner"</span><span style="color: #D0D0D0">),</span>
+            <span style="color: #D0D0D0">executable</span> <span style="color: #D0D0D0">=</span> <span style="color: #6EBF26; font-weight: bold">True</span><span style="color: #D0D0D0">,</span>
+            <span style="color: #D0D0D0">cfg</span> <span style="color: #D0D0D0">=</span> <span style="color: #ED9D13">"exec"</span><span style="color: #D0D0D0">,</span>
+        <span style="color: #D0D0D0">),</span>
+    <span style="color: #D0D0D0">},</span>
+<span style="color: #D0D0D0">)</span>
+</code></pre></div>
 
 <p>about twenty lines, and now "this binary must fail" is a first-class thing the build understands, cached like everything else. try doing that in a makefile without crying.</p>
 <p>another one from the same repo is a <strong>configuration transition</strong>, which is one of bazel's superpowers. my go server needs to be built for linux/amd64 no matter what machine you're on, so there's a rule that tells bazel "build this dependency under a different platform than the rest of the build":</p>
-<pre class="codehilite"><code class="language-python">def _go_linux_amd64_transition_impl(settings, attr):
-    return {
-        &quot;linux_amd64&quot;: {&quot;//command_line_option:platforms&quot;: &quot;@rules_go//go/toolchain:linux_amd64&quot;}
-    }
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #6EBF26; font-weight: bold">def</span><span style="color: #666"> </span><span style="color: #71ADFF">_go_linux_amd64_transition_impl</span><span style="color: #D0D0D0">(settings,</span> <span style="color: #D0D0D0">attr):</span>
+    <span style="color: #6EBF26; font-weight: bold">return</span> <span style="color: #D0D0D0">{</span>
+        <span style="color: #ED9D13">"linux_amd64"</span><span style="color: #D0D0D0">:</span> <span style="color: #D0D0D0">{</span><span style="color: #ED9D13">"//command_line_option:platforms"</span><span style="color: #D0D0D0">:</span> <span style="color: #ED9D13">"@rules_go//go/toolchain:linux_amd64"</span><span style="color: #D0D0D0">}</span>
+    <span style="color: #D0D0D0">}</span>
 
-go_linux_amd64_transition = transition(
-    implementation = _go_linux_amd64_transition_impl,
-    inputs = [],
-    outputs = [&quot;//command_line_option:platforms&quot;],
-)
-</code></pre>
+<span style="color: #D0D0D0">go_linux_amd64_transition</span> <span style="color: #D0D0D0">=</span> <span style="color: #D0D0D0">transition(</span>
+    <span style="color: #D0D0D0">implementation</span> <span style="color: #D0D0D0">=</span> <span style="color: #D0D0D0">_go_linux_amd64_transition_impl,</span>
+    <span style="color: #D0D0D0">inputs</span> <span style="color: #D0D0D0">=</span> <span style="color: #D0D0D0">[],</span>
+    <span style="color: #D0D0D0">outputs</span> <span style="color: #D0D0D0">=</span> <span style="color: #D0D0D0">[</span><span style="color: #ED9D13">"//command_line_option:platforms"</span><span style="color: #D0D0D0">],</span>
+<span style="color: #D0D0D0">)</span>
+</code></pre></div>
 
 <p>that's one build graph that builds some things for your laptop and some things for a server, correctly, with caching. i'd have written a shell script for this in any other system, and it would have been wrong.</p>
 <h3>where bazel and buck2 differ in starlark</h3>

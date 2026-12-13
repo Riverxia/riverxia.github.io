@@ -800,15 +800,15 @@
 <h3>The mutable default argument</h3>
 <p>Python evaluates default argument expressions when the function is defined.</p>
 <p>A mutable default object can therefore persist across multiple calls.</p>
-<pre class="codehilite"><code class="language-pycon">&gt;&gt;&gt; def remember(item, history=[]):
-...     history.append(item)
-...     return history
-...
-&gt;&gt;&gt; remember(&quot;first&quot;)
-['first']
-&gt;&gt;&gt; remember(&quot;second&quot;)
-['first', 'second']
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #AAA">&gt;&gt;&gt; </span><span style="color: #6EBF26; font-weight: bold">def</span><span style="color: #666"> </span><span style="color: #71ADFF">remember</span><span style="color: #D0D0D0">(item,</span> <span style="color: #D0D0D0">history=[]):</span>
+<span style="color: #AAA">... </span>    <span style="color: #D0D0D0">history.append(item)</span>
+<span style="color: #AAA">... </span>    <span style="color: #6EBF26; font-weight: bold">return</span> <span style="color: #D0D0D0">history</span>
+<span style="color: #AAA">...</span>
+<span style="color: #AAA">&gt;&gt;&gt; </span><span style="color: #D0D0D0">remember(</span><span style="color: #ED9D13">"first"</span><span style="color: #D0D0D0">)</span>
+<span style="color: #CCC">['first']</span>
+<span style="color: #AAA">&gt;&gt;&gt; </span><span style="color: #D0D0D0">remember(</span><span style="color: #ED9D13">"second"</span><span style="color: #D0D0D0">)</span>
+<span style="color: #CCC">['first', 'second']</span>
+</code></pre></div>
 
 <p>The programmer expected a new list.</p>
 <p>The list remembers.</p>
@@ -1019,8 +1019,8 @@
 </tbody>
 </table>
 <h3>JavaScript arithmetic</h3>
-<pre class="codehilite"><code class="language-js">0.1 + 0.2; // 0.30000000000000004
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #51B2FD">0.1</span><span style="color: #666"> </span><span style="color: #D0D0D0">+</span><span style="color: #666"> </span><span style="color: #51B2FD">0.2</span><span style="color: #D0D0D0">;</span><span style="color: #666"> </span><span style="color: #ABABAB; font-style: italic">// 0.30000000000000004</span>
+</code></pre></div>
 
 <p>This is not uniquely JavaScript's fault.</p>
 <p>IEEE 754 has entered the conversation.</p>
@@ -2730,8 +2730,8 @@
 <p>We have developed type systems, ownership models, formal semantics, optimizing runtimes, and decades of software engineering methodology.</p>
 <p>And yet, somewhere, a USACO Platinum contestant has written an asymptotically optimal algorithm using a carefully constructed data structure, custom memory allocation, and several sophisticated mathematical observations.</p>
 <p>The submission receives:</p>
-<pre class="codehilite"><code class="language-text">Wrong Answer
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code>Wrong Answer
+</code></pre></div>
 
 <p>The loop should have started at one.</p>
 <p><em>Silicon. Instructed. Incorrectly.</em></p></article><section class='box' id='comments' data-post='programming-languages-but-personal'><noscript>comments need javascript.</noscript></section>

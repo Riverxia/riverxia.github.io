@@ -21,22 +21,22 @@
 <p><a href='/blog/'>&lt;&lt; back to blog</a></p><h1>crypto: white rabbit</h1><p class='dim'>2026-03-26 &middot; 2 min read <a class='tag' href='/blog/?tag=ctf'>ctf</a> <a class='tag' href='/blog/?tag=crypto'>crypto</a> <a class='tag' href='/blog/?tag=writeup'>writeup</a></p><article class='box'><h1>white rabbit</h1>
 <p>metactf. i get <code>whiterabbit.pdf</code> (418,224 bytes). doesn't open as a pdf.</p>
 <h2>not a pdf</h2>
-<pre class="codehilite"><code class="language-bash">$ file whiterabbit.pdf
-whiterabbit.pdf: data
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code>$<span style="color: #666"> </span>file<span style="color: #666"> </span>whiterabbit.pdf
+whiterabbit.pdf:<span style="color: #666"> </span>data
 
-$ xxd whiterabbit.pdf | head -3
-00000000: 4d64 272d 195d 4240 6216 4390 9abf e43a  Md'-.]B@b.C....:
-00000010: 5b3e 5361 5b0e 067e 540f 695d 2d09 4755  [&gt;Sa[..~T.i]-.GU
-00000020: 621b 200a 400d 001b 0f39 4c3c 181d 5243  b. .@....9L&lt;..RC
-</code></pre>
+$<span style="color: #666"> </span>xxd<span style="color: #666"> </span>whiterabbit.pdf<span style="color: #666"> </span><span style="color: #D0D0D0">|</span><span style="color: #666"> </span>head<span style="color: #666"> </span>-3
+<span style="color: #51B2FD">00000000</span>:<span style="color: #666"> </span>4d64<span style="color: #666"> </span>272d<span style="color: #666"> </span>195d<span style="color: #666"> </span><span style="color: #51B2FD">4240</span><span style="color: #666"> </span><span style="color: #51B2FD">6216</span><span style="color: #666"> </span><span style="color: #51B2FD">4390</span><span style="color: #666"> </span>9abf<span style="color: #666"> </span>e43a<span style="color: #666">  </span>Md<span style="color: #A61717; background-color: #E3D2D2">'</span>-.<span style="color: #D0D0D0">]</span>B@b.C....:
+<span style="color: #51B2FD">00000010</span>:<span style="color: #666"> </span>5b3e<span style="color: #666"> </span><span style="color: #51B2FD">5361</span><span style="color: #666"> </span>5b0e<span style="color: #666"> </span>067e<span style="color: #666"> </span>540f<span style="color: #666"> </span>695d<span style="color: #666"> </span>2d09<span style="color: #666"> </span><span style="color: #51B2FD">4755</span><span style="color: #666">  </span><span style="color: #D0D0D0">[</span>&gt;Sa<span style="color: #D0D0D0">[</span>..~T.i<span style="color: #D0D0D0">]</span>-.GU
+<span style="color: #51B2FD">00000020</span>:<span style="color: #666"> </span>621b<span style="color: #666"> </span>200a<span style="color: #666"> </span>400d<span style="color: #666"> </span>001b<span style="color: #666"> </span>0f39<span style="color: #666"> </span>4c3c<span style="color: #666"> </span>181d<span style="color: #666"> </span><span style="color: #51B2FD">5243</span><span style="color: #666">  </span>b.<span style="color: #666"> </span>.@....9L&lt;..RC
+</code></pre></div>
 
 <p>no <code>%PDF</code> magic bytes. encrypted with something.</p>
 <h2>known-plaintext xor crib</h2>
 <p>it's supposed to be a pdf, so the first 7 bytes are <code>%PDF-1.</code> (0x255044462d312e). xor ciphertext with that:</p>
-<pre class="codehilite"><code class="language-python">data = open('whiterabbit.pdf', 'rb').read()
-key_fragment = bytes(a ^ b for a, b in zip(data[:7], b'%PDF-1.'))
-print(key_fragment)  # b'h4ck4ll'
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #D0D0D0">data</span> <span style="color: #D0D0D0">=</span> <span style="color: #2FBCCD">open</span><span style="color: #D0D0D0">(</span><span style="color: #ED9D13">'whiterabbit.pdf'</span><span style="color: #D0D0D0">,</span> <span style="color: #ED9D13">'rb'</span><span style="color: #D0D0D0">).read()</span>
+<span style="color: #D0D0D0">key_fragment</span> <span style="color: #D0D0D0">=</span> <span style="color: #2FBCCD">bytes</span><span style="color: #D0D0D0">(a</span> <span style="color: #D0D0D0">^</span> <span style="color: #D0D0D0">b</span> <span style="color: #6EBF26; font-weight: bold">for</span> <span style="color: #D0D0D0">a,</span> <span style="color: #D0D0D0">b</span> <span style="color: #6EBF26; font-weight: bold">in</span> <span style="color: #2FBCCD">zip</span><span style="color: #D0D0D0">(data[:</span><span style="color: #51B2FD">7</span><span style="color: #D0D0D0">],</span> <span style="color: #ED9D13">b'%PDF-1.'</span><span style="color: #D0D0D0">))</span>
+<span style="color: #2FBCCD">print</span><span style="color: #D0D0D0">(key_fragment)</span>  <span style="color: #ABABAB; font-style: italic"># b'h4ck4ll'</span>
+</code></pre></div>
 
 <p>key starts with <code>h4ck4ll</code>. ok.</p>
 <h2>key length</h2>
@@ -98,33 +98,33 @@ print(key_fragment)  # b'h4ck4ll'
 </table>
 <p>consistent diffs across independent offsets → <code>key[10:13] = 'cry'</code></p>
 <p>at this point the key is <code>h4ck4llth3cry...</code> which is obviously "hack all the crypto" in leet. so <code>h4ck4llth3cryp70</code>:</p>
-<pre class="codehilite"><code class="language-python">key = b'h4ck4llth3cryp70'
-dec = bytes(data[i] ^ key[i % 16] for i in range(len(data)))
-print(dec.count(b'%%EOF'))   # 1
-print(dec.count(b'/Pages'))  # 2
-print(dec.count(b'endobj'))  # 33
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #D0D0D0">key</span> <span style="color: #D0D0D0">=</span> <span style="color: #ED9D13">b'h4ck4llth3cryp70'</span>
+<span style="color: #D0D0D0">dec</span> <span style="color: #D0D0D0">=</span> <span style="color: #2FBCCD">bytes</span><span style="color: #D0D0D0">(data[i]</span> <span style="color: #D0D0D0">^</span> <span style="color: #D0D0D0">key[i</span> <span style="color: #D0D0D0">%</span> <span style="color: #51B2FD">16</span><span style="color: #D0D0D0">]</span> <span style="color: #6EBF26; font-weight: bold">for</span> <span style="color: #D0D0D0">i</span> <span style="color: #6EBF26; font-weight: bold">in</span> <span style="color: #2FBCCD">range</span><span style="color: #D0D0D0">(</span><span style="color: #2FBCCD">len</span><span style="color: #D0D0D0">(data)))</span>
+<span style="color: #2FBCCD">print</span><span style="color: #D0D0D0">(dec.count(</span><span style="color: #ED9D13">b'%%EOF'</span><span style="color: #D0D0D0">))</span>   <span style="color: #ABABAB; font-style: italic"># 1</span>
+<span style="color: #2FBCCD">print</span><span style="color: #D0D0D0">(dec.count(</span><span style="color: #ED9D13">b'/Pages'</span><span style="color: #D0D0D0">))</span>  <span style="color: #ABABAB; font-style: italic"># 2</span>
+<span style="color: #2FBCCD">print</span><span style="color: #D0D0D0">(dec.count(</span><span style="color: #ED9D13">b'endobj'</span><span style="color: #D0D0D0">))</span>  <span style="color: #ABABAB; font-style: italic"># 33</span>
+</code></pre></div>
 
 <p>valid pdf. gg.</p>
 <h2>flag</h2>
-<pre class="codehilite"><code class="language-bash">$ pdftotext decrypted.pdf -
-Follow the White Rabbit
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code>$<span style="color: #666"> </span>pdftotext<span style="color: #666"> </span>decrypted.pdf<span style="color: #666"> </span>-
+Follow<span style="color: #666"> </span>the<span style="color: #666"> </span>White<span style="color: #666"> </span>Rabbit
 
-Hacker Afterparty
-Third door on your left using
-the west entrance.
-Bring drinks, snacks, your laptop.
-Knock twice and whisper
-MetaCTF{1n_th3_d00r_v1a_x0r}
-</code></pre>
+Hacker<span style="color: #666"> </span>Afterparty
+Third<span style="color: #666"> </span>door<span style="color: #666"> </span>on<span style="color: #666"> </span>your<span style="color: #666"> </span>left<span style="color: #666"> </span>using
+the<span style="color: #666"> </span>west<span style="color: #666"> </span>entrance.
+Bring<span style="color: #666"> </span>drinks,<span style="color: #666"> </span>snacks,<span style="color: #666"> </span>your<span style="color: #666"> </span>laptop.
+Knock<span style="color: #666"> </span>twice<span style="color: #666"> </span>and<span style="color: #666"> </span>whisper
+MetaCTF<span style="color: #D0D0D0">{</span>1n_th3_d00r_v1a_x0r<span style="color: #D0D0D0">}</span>
+</code></pre></div>
 
 <h2>solve script</h2>
-<pre class="codehilite"><code class="language-python">#!/usr/bin/env python3
-data = open('whiterabbit.pdf', 'rb').read()
-key = b'h4ck4llth3cryp70'
-dec = bytes(data[i] ^ key[i % 16] for i in range(len(data)))
-open('decrypted.pdf', 'wb').write(dec)
-</code></pre></article><section class='box' id='comments' data-post='6'><noscript>comments need javascript.</noscript></section>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #ABABAB; font-style: italic">#!/usr/bin/env python3</span>
+<span style="color: #D0D0D0">data</span> <span style="color: #D0D0D0">=</span> <span style="color: #2FBCCD">open</span><span style="color: #D0D0D0">(</span><span style="color: #ED9D13">'whiterabbit.pdf'</span><span style="color: #D0D0D0">,</span> <span style="color: #ED9D13">'rb'</span><span style="color: #D0D0D0">).read()</span>
+<span style="color: #D0D0D0">key</span> <span style="color: #D0D0D0">=</span> <span style="color: #ED9D13">b'h4ck4llth3cryp70'</span>
+<span style="color: #D0D0D0">dec</span> <span style="color: #D0D0D0">=</span> <span style="color: #2FBCCD">bytes</span><span style="color: #D0D0D0">(data[i]</span> <span style="color: #D0D0D0">^</span> <span style="color: #D0D0D0">key[i</span> <span style="color: #D0D0D0">%</span> <span style="color: #51B2FD">16</span><span style="color: #D0D0D0">]</span> <span style="color: #6EBF26; font-weight: bold">for</span> <span style="color: #D0D0D0">i</span> <span style="color: #6EBF26; font-weight: bold">in</span> <span style="color: #2FBCCD">range</span><span style="color: #D0D0D0">(</span><span style="color: #2FBCCD">len</span><span style="color: #D0D0D0">(data)))</span>
+<span style="color: #2FBCCD">open</span><span style="color: #D0D0D0">(</span><span style="color: #ED9D13">'decrypted.pdf'</span><span style="color: #D0D0D0">,</span> <span style="color: #ED9D13">'wb'</span><span style="color: #D0D0D0">).write(dec)</span>
+</code></pre></div></article><section class='box' id='comments' data-post='6'><noscript>comments need javascript.</noscript></section>
 <footer><hr>this page is best viewed in anything, at any resolution.<br>hand-made, no trackers. js only for the visitor counter and blog comments. &copy; 2026 riverxia &middot; <a href="https://github.com/TogiFerretFerret/Profile-Website">source</a></footer>
 </main>
 </div>

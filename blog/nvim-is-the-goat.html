@@ -32,34 +32,34 @@ installation: something?? i dont remember</p>
 <p>my config is about <strong>1,500 lines of lua</strong>, spread over 69 small files, managed by <code>lazy.nvim</code>, with a <code>lazy-lock.json</code> that pins every plugin to an exact commit. everything my editor does is a file i can open and read.</p>
 <p>that matters more than it sounds. nothing is hidden in a settings gui. when something is annoying, i can find the line responsible, because i probably wrote it.</p>
 <p>it's not tidy. a comment at the top of my keybinds file reads:</p>
-<pre class="codehilite"><code class="language-lua">-- TODO: Refactor keybinds to be more organized (date: never [will do never, probably])
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #ABABAB; font-style: italic">-- TODO: Refactor keybinds to be more organized (date: never [will do never, probably])</span>
+</code></pre></div>
 
 <p>and my git log has commit messages like <code>fix</code>, <code>some</code>, <code>something somewhere once</code>, <code>LYRICS</code>, and <code>wait i never fixed dat before?</code>. this is what 80 honest commits look like. (the config is older than the repo, as the readme admits: "i started pushing it to git only recently but its older trust".)</p>
 <h2>2. one editor, seventeen languages, sixty-four lines</h2>
 <p>my main project is a monorepo with go, c++ and python in it (zig as the toolchain, and rust in my other projects). in most editors that's a plugin and a settings screen per language, and a pile of things that break after an update.</p>
 <p>in mine, language servers are one list in one 64-line file:</p>
-<pre class="codehilite"><code class="language-lua">local servers = {
-  &quot;lua_ls&quot;, &quot;jsonls&quot;, &quot;html&quot;, &quot;cssls&quot;, &quot;yamlls&quot;, &quot;eslint&quot;, &quot;eslint_d&quot;,
-  &quot;pyright&quot;, &quot;rust_analyzer&quot;, &quot;ast_grep&quot;, &quot;zls&quot;, &quot;qmlls&quot;,
-  &quot;arduino_language_server&quot;, &quot;clangd&quot;, &quot;gopls&quot;, &quot;jdtls&quot;, &quot;gdscript&quot;,
-}
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #6EBF26; font-weight: bold">local</span><span style="color: #666"> </span><span style="color: #40FFFF">servers</span><span style="color: #666"> </span><span style="color: #D0D0D0">=</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">  </span><span style="color: #ED9D13">"lua_ls"</span><span style="color: #D0D0D0">,</span><span style="color: #666"> </span><span style="color: #ED9D13">"jsonls"</span><span style="color: #D0D0D0">,</span><span style="color: #666"> </span><span style="color: #ED9D13">"html"</span><span style="color: #D0D0D0">,</span><span style="color: #666"> </span><span style="color: #ED9D13">"cssls"</span><span style="color: #D0D0D0">,</span><span style="color: #666"> </span><span style="color: #ED9D13">"yamlls"</span><span style="color: #D0D0D0">,</span><span style="color: #666"> </span><span style="color: #ED9D13">"eslint"</span><span style="color: #D0D0D0">,</span><span style="color: #666"> </span><span style="color: #ED9D13">"eslint_d"</span><span style="color: #D0D0D0">,</span>
+<span style="color: #666">  </span><span style="color: #ED9D13">"pyright"</span><span style="color: #D0D0D0">,</span><span style="color: #666"> </span><span style="color: #ED9D13">"rust_analyzer"</span><span style="color: #D0D0D0">,</span><span style="color: #666"> </span><span style="color: #ED9D13">"ast_grep"</span><span style="color: #D0D0D0">,</span><span style="color: #666"> </span><span style="color: #ED9D13">"zls"</span><span style="color: #D0D0D0">,</span><span style="color: #666"> </span><span style="color: #ED9D13">"qmlls"</span><span style="color: #D0D0D0">,</span>
+<span style="color: #666">  </span><span style="color: #ED9D13">"arduino_language_server"</span><span style="color: #D0D0D0">,</span><span style="color: #666"> </span><span style="color: #ED9D13">"clangd"</span><span style="color: #D0D0D0">,</span><span style="color: #666"> </span><span style="color: #ED9D13">"gopls"</span><span style="color: #D0D0D0">,</span><span style="color: #666"> </span><span style="color: #ED9D13">"jdtls"</span><span style="color: #D0D0D0">,</span><span style="color: #666"> </span><span style="color: #ED9D13">"gdscript"</span><span style="color: #D0D0D0">,</span>
+<span style="color: #D0D0D0">}</span>
 
-for _, server_name in ipairs(servers) do
-  local opts = { autostart = true }
-  -- ...a couple of per-server tweaks...
-  vim.lsp.config(server_name, opts)
-  vim.lsp.enable(server_name)
-end
-</code></pre>
+<span style="color: #6EBF26; font-weight: bold">for</span><span style="color: #666"> </span><span style="color: #40FFFF">_</span><span style="color: #D0D0D0">,</span><span style="color: #666"> </span><span style="color: #40FFFF">server_name</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">in</span><span style="color: #666"> </span><span style="color: #2FBCCD">ipairs</span><span style="color: #D0D0D0">(</span><span style="color: #40FFFF">servers</span><span style="color: #D0D0D0">)</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">do</span>
+<span style="color: #666">  </span><span style="color: #6EBF26; font-weight: bold">local</span><span style="color: #666"> </span><span style="color: #40FFFF">opts</span><span style="color: #666"> </span><span style="color: #D0D0D0">=</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span><span style="color: #666"> </span><span style="color: #40FFFF">autostart</span><span style="color: #666"> </span><span style="color: #D0D0D0">=</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">true</span><span style="color: #666"> </span><span style="color: #D0D0D0">}</span>
+<span style="color: #666">  </span><span style="color: #ABABAB; font-style: italic">-- ...a couple of per-server tweaks...</span>
+<span style="color: #666">  </span><span style="color: #40FFFF">vim</span><span style="color: #D0D0D0">.lsp.</span><span style="color: #71ADFF">config</span><span style="color: #D0D0D0">(</span><span style="color: #40FFFF">server_name</span><span style="color: #D0D0D0">,</span><span style="color: #666"> </span><span style="color: #40FFFF">opts</span><span style="color: #D0D0D0">)</span>
+<span style="color: #666">  </span><span style="color: #40FFFF">vim</span><span style="color: #D0D0D0">.lsp.</span><span style="color: #71ADFF">enable</span><span style="color: #D0D0D0">(</span><span style="color: #40FFFF">server_name</span><span style="color: #D0D0D0">)</span>
+<span style="color: #6EBF26; font-weight: bold">end</span>
+</code></pre></div>
 
 <p>17 servers, plus <code>ts_ls</code> and <code>astro</code> set up separately with a fallback that looks for the typescript library in <code>frontend/node_modules</code> when it's not at the root (monorepos!). the important part is <code>vim.lsp.config</code> and <code>vim.lsp.enable</code>: that's neovim's <strong>built-in</strong> lsp api. no framework in between. clangd for the engine, gopls for the server, <code>zls</code> for zig, <code>rust_analyzer</code> for the rust things. one setup, every language.</p>
 <p>snippets are native too. i use <code>vim.snippet</code>, neovim's own snippet engine, with <code>ctrl-n</code> and <code>ctrl-p</code> to jump between placeholders. (the snippet plugin i used to have, luasnip, got removed in a memory-trimming pass. more on that below.)</p>
 <h2>3. competitive programming on two keys</h2>
 <p>this is the part i'm proudest of. (i do competitive programming. it's on the front page of this site.)</p>
-<pre class="codehilite"><code class="language-lua">vim.keymap.set(&quot;n&quot;, &quot;&lt;M-p&gt;&quot;, function() vim.cmd[[CompetiTest receive problem]] end)
-vim.keymap.set({&quot;n&quot;,&quot;v&quot;,&quot;i&quot;}, &quot;&lt;M-r&gt;&quot;, function() vim.cmd[[CompetiTest run]] end)
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #40FFFF">vim</span><span style="color: #D0D0D0">.keymap.</span><span style="color: #71ADFF">set</span><span style="color: #D0D0D0">(</span><span style="color: #ED9D13">"n"</span><span style="color: #D0D0D0">,</span><span style="color: #666"> </span><span style="color: #ED9D13">"&lt;M-p&gt;"</span><span style="color: #D0D0D0">,</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">function</span><span style="color: #D0D0D0">()</span><span style="color: #666"> </span><span style="color: #40FFFF">vim</span><span style="color: #D0D0D0">.cmd</span><span style="color: #ED9D13">[[CompetiTest receive problem]]</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">end</span><span style="color: #D0D0D0">)</span>
+<span style="color: #40FFFF">vim</span><span style="color: #D0D0D0">.keymap.</span><span style="color: #71ADFF">set</span><span style="color: #D0D0D0">({</span><span style="color: #ED9D13">"n"</span><span style="color: #D0D0D0">,</span><span style="color: #ED9D13">"v"</span><span style="color: #D0D0D0">,</span><span style="color: #ED9D13">"i"</span><span style="color: #D0D0D0">},</span><span style="color: #666"> </span><span style="color: #ED9D13">"&lt;M-r&gt;"</span><span style="color: #D0D0D0">,</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">function</span><span style="color: #D0D0D0">()</span><span style="color: #666"> </span><span style="color: #40FFFF">vim</span><span style="color: #D0D0D0">.cmd</span><span style="color: #ED9D13">[[CompetiTest run]]</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">end</span><span style="color: #D0D0D0">)</span>
+</code></pre></div>
 
 <ul>
 <li><strong>alt+p</strong> waits for a problem from the browser and creates the sample test cases automatically. i click the extension on a codeforces page and the tests show up in my editor.</li>
@@ -70,13 +70,13 @@ vim.keymap.set({&quot;n&quot;,&quot;v&quot;,&quot;i&quot;}, &quot;&lt;M-r&gt;&qu
 <p>this one is dumb, and i love it.</p>
 <p>vim command abbreviations are case-sensitive. i type fast and my pinky is sometimes late on shift, so <code>:Crun</code> or <code>:cRun</code> or <code>:CRUN</code> gives me "not an editor command". that's annoying when you're trying to run a test case.</p>
 <p>so i wrote a script, <code>rns.py</code>, that reads a list of command pairs and generates <strong>every possible capitalization</strong> of each one as a vim abbreviation. <code>pairs.txt</code> has 16 entries (like <code>crun</code> becoming <code>CompetiTest run</code>, plus <code>ct</code>, <code>q</code>, <code>qa</code> and <code>wq</code>), and the script spits out a file with 108 abbreviation lines:</p>
-<pre class="codehilite"><code class="language-vim">ca crun CompetiTest run
-ca Crun CompetiTest run
-ca cRun CompetiTest run
-ca CRun CompetiTest run
-ca crUn CompetiTest run
-&quot; ...and so on, for every casing
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #6EBF26; font-weight: bold">ca</span> crun CompetiTest run
+<span style="color: #6EBF26; font-weight: bold">ca</span> Crun CompetiTest run
+<span style="color: #6EBF26; font-weight: bold">ca</span> cRun CompetiTest run
+<span style="color: #6EBF26; font-weight: bold">ca</span> CRun CompetiTest run
+<span style="color: #6EBF26; font-weight: bold">ca</span> crUn CompetiTest run
+<span style="color: #ABABAB; font-style: italic">" ...and so on, for every casing</span>
+</code></pre></div>
 
 <p>so <code>crun</code>, <code>Crun</code>, <code>cRuN</code> and <code>CRUN</code> all do the same thing. i have a generator script whose job is forgiving my typing. best use of python all year.</p>
 <h2>5. my editor has games in it</h2>
@@ -92,15 +92,15 @@ ca crUn CompetiTest run
 <p>i'm not claiming a text editor <em>should</em> have tetris. i'm saying that when the whole editor is a pile of lua you can read, adding tetris takes about a minute, and that's a good sign about the architecture.</p>
 <h2>6. my commits tell you what i was listening to</h2>
 <p>my commit workflow is a fish function. i type <code>gitsic</code> and it does three things:</p>
-<pre class="codehilite"><code class="language-fish">git add .
-git commit -m &quot;(acm) Currently Listening To: $(playerctl metadata title) - $(playerctl metadata artist)&quot;
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code>git add .
+git commit -m <span style="color: #ED9D13">"(acm) Currently Listening To: </span><span style="color: #40FFFF">$(</span><span style="color: #ED9D13">playerctl metadata title) - </span><span style="color: #40FFFF">$(</span><span style="color: #ED9D13">playerctl metadata artist)"</span>
 git push
-</code></pre>
+</code></pre></div>
 
 <p>so a lot of my commits in my git history look like this:</p>
-<pre class="codehilite"><code>(acm) Currently Listening To: We are - ONE OK ROCK
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code>(acm) Currently Listening To: We are - ONE OK ROCK
 (acm) Currently Listening To: Walk This Way! - Kano
-</code></pre>
+</code></pre></div>
 
 <p>there's a second function, <code>gitsick</code>, for when the song title is in japanese: it pipes the title and artist through <code>kakasi</code> to romanize them first, and tags the commit <code>(acm-kakasi)</code>. this has nothing to do with neovim. it just lives in the same terminal-shaped corner of my life, and it makes my history a playlist.</p>
 <h2>7. the costs, honestly</h2>

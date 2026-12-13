@@ -24,8 +24,8 @@
 <p>not a skid's first malware project. full-featured cheat client (20+ modules, custom render pipeline, 45 mixin hooks) with a dual-channel C2 RAT, all compiled through a custom Java-to-native transpiler called JNT3. every string encrypted. every class name obfuscated. entire codebase AOT-compiled into platform-specific native libraries using zig.</p>
 <p>and then they left the license key in a plaintext file.</p>
 <h2>initial triage</h2>
-<pre class="codehilite"><code class="language-bash">$ unzip -l KryptonPlus-windows-x86-imattas.jar | head -20
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code>$<span style="color: #666"> </span>unzip<span style="color: #666"> </span>-l<span style="color: #666"> </span>KryptonPlus-windows-x86-imattas.jar<span style="color: #666"> </span><span style="color: #D0D0D0">|</span><span style="color: #666"> </span>head<span style="color: #666"> </span>-20
+</code></pre></div>
 
 <p>the jar has:
 - ~300 obfuscated java classes with 2-3 letter names (<code>wl</code>, <code>bn</code>, <code>cx</code>, <code>kq</code>...)
@@ -66,9 +66,9 @@
 </table>
 <p>the <code>fabric.mod.json</code> claims to be BetterF3 by cominixo, but the entrypoint is <code>dev.krypton.Main</code>. nobody checking their mod list would think twice about a debug HUD mod.</p>
 <p>and sitting in the jar root:</p>
-<pre class="codehilite"><code>$ cat licenseKey
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code>$<span style="color: #666"> </span>cat<span style="color: #666"> </span>licenseKey
 1PQZQ7MZRZNTJB3WTW2EMPYGXJDY8
-</code></pre>
+</code></pre></div>
 
 <h2>the JNT3 framework</h2>
 <p><code>Loader.class</code> has three key components:
@@ -77,39 +77,39 @@
 3. <code>native void init(Class&lt;?&gt;)</code> — bootstraps the JNI runtime
 4. <code>native void guard()</code> — anti-tamper checks</p>
 <p>flow:</p>
-<pre class="codehilite"><code>minecraft launches
-  → fabric loads &quot;BetterF3&quot; (actually KryptonPlus)
-    → Main.&lt;clinit&gt;() calls Loader.init(Main.class)
-      → Loader extracts gzipped native lib to temp file
-        → System.load()
-          → JNI registers 146 native methods across 19 classes
-            → Main.onInitialize() runs (native) — RAT begins
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #D0D0D0">minecraft</span><span style="color: #666"> </span><span style="color: #D0D0D0">launches</span>
+<span style="color: #666">  </span><span style="color: #A61717; background-color: #E3D2D2">→</span><span style="color: #666"> </span><span style="color: #D0D0D0">fabric</span><span style="color: #666"> </span><span style="color: #D0D0D0">loads</span><span style="color: #666"> </span><span style="color: #ED9D13">"BetterF3"</span><span style="color: #666"> </span><span style="color: #D0D0D0">(actually</span><span style="color: #666"> </span><span style="color: #D0D0D0">KryptonPlus)</span>
+<span style="color: #666">    </span><span style="color: #A61717; background-color: #E3D2D2">→</span><span style="color: #666"> </span><span style="color: #D0D0D0">Main.&lt;clinit&gt;()</span><span style="color: #666"> </span><span style="color: #D0D0D0">calls</span><span style="color: #666"> </span><span style="color: #D0D0D0">Loader.init(Main.</span><span style="color: #6EBF26; font-weight: bold">class</span><span style="color: #D0D0D0">)</span>
+<span style="color: #666">      </span><span style="color: #A61717; background-color: #E3D2D2">→</span><span style="color: #666"> </span><span style="color: #D0D0D0">Loader</span><span style="color: #666"> </span><span style="color: #D0D0D0">extracts</span><span style="color: #666"> </span><span style="color: #D0D0D0">gzipped</span><span style="color: #666"> </span><span style="color: #D0D0D0">native</span><span style="color: #666"> </span><span style="color: #D0D0D0">lib</span><span style="color: #666"> </span><span style="color: #D0D0D0">to</span><span style="color: #666"> </span><span style="color: #D0D0D0">temp</span><span style="color: #666"> </span><span style="color: #D0D0D0">file</span>
+<span style="color: #666">        </span><span style="color: #A61717; background-color: #E3D2D2">→</span><span style="color: #666"> </span><span style="color: #D0D0D0">System.load()</span>
+<span style="color: #666">          </span><span style="color: #A61717; background-color: #E3D2D2">→</span><span style="color: #666"> </span><span style="color: #D0D0D0">JNI</span><span style="color: #666"> </span><span style="color: #D0D0D0">registers</span><span style="color: #666"> </span><span style="color: #51B2FD">146</span><span style="color: #666"> </span><span style="color: #D0D0D0">native</span><span style="color: #666"> </span><span style="color: #D0D0D0">methods</span><span style="color: #666"> </span><span style="color: #D0D0D0">across</span><span style="color: #666"> </span><span style="color: #51B2FD">19</span><span style="color: #666"> </span><span style="color: #D0D0D0">classes</span>
+<span style="color: #666">            </span><span style="color: #A61717; background-color: #E3D2D2">→</span><span style="color: #666"> </span><span style="color: #D0D0D0">Main.onInitialize()</span><span style="color: #666"> </span><span style="color: #D0D0D0">runs</span><span style="color: #666"> </span><span style="color: #D0D0D0">(native)</span><span style="color: #666"> </span><span style="color: #A61717; background-color: #E3D2D2">—</span><span style="color: #666"> </span><span style="color: #D0D0D0">RAT</span><span style="color: #666"> </span><span style="color: #D0D0D0">begins</span>
+</code></pre></div>
 
 <p>every significant method is <code>native</code>. the java classes are empty shells.</p>
 <h2>analyzing the native binary</h2>
-<pre class="codehilite"><code class="language-bash">$ readelf --dyn-syms x86_64-linux-gnu | grep &quot;FUNC.*GLOBAL&quot; | wc -l
-180
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code>$<span style="color: #666"> </span>readelf<span style="color: #666"> </span>--dyn-syms<span style="color: #666"> </span>x86_64-linux-gnu<span style="color: #666"> </span><span style="color: #D0D0D0">|</span><span style="color: #666"> </span>grep<span style="color: #666"> </span><span style="color: #ED9D13">"FUNC.*GLOBAL"</span><span style="color: #666"> </span><span style="color: #D0D0D0">|</span><span style="color: #666"> </span>wc<span style="color: #666"> </span>-l
+<span style="color: #51B2FD">180</span>
 
-$ readelf -d x86_64-linux-gnu
-  NEEDED: libm.so.6
-  NEEDED: libc.so.6
-</code></pre>
+$<span style="color: #666"> </span>readelf<span style="color: #666"> </span>-d<span style="color: #666"> </span>x86_64-linux-gnu
+<span style="color: #666">  </span>NEEDED:<span style="color: #666"> </span>libm.so.6
+<span style="color: #666">  </span>NEEDED:<span style="color: #666"> </span>libc.so.6
+</code></pre></div>
 
 <p>18MB DLL that imports less than a hello world.</p>
 <p>the binary exports 146 <code>JNT_*</code> functions (mapped to java classes), plus a full JNI reflection runtime. the <code>JNT_*</code> functions map to the obfuscated classes:</p>
-<pre class="codehilite"><code>JNT_cx_*  → ConfigManager     (14 funcs, 2.8 MB total)
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code>JNT_cx_*  → ConfigManager     (14 funcs, 2.8 MB total)
 JNT_iw_*  → RestApiClient     (8 funcs, 2.2 MB)
 JNT_wl_*  → KryptonClient     (15 funcs, 1.0 MB)
 JNT_lj_*  → Cipher engine     (10 funcs, 976 KB)
 JNT_kj_*  → Key schedule      (5 funcs, 785 KB)
-</code></pre>
+</code></pre></div>
 
 <p>the single largest function (<code>JNT_iw_ewj</code>) is 1.03MB of compiled code. it's an async HTTP GET handler. a typical compiled function is a few KB.</p>
 <h2>zero strings</h2>
-<pre class="codehilite"><code class="language-bash">$ strings x86_64-linux-gnu | grep -iE &quot;discord|token|http|api&quot;
-(nothing)
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code>$<span style="color: #666"> </span>strings<span style="color: #666"> </span>x86_64-linux-gnu<span style="color: #666"> </span><span style="color: #D0D0D0">|</span><span style="color: #666"> </span>grep<span style="color: #666"> </span>-iE<span style="color: #666"> </span><span style="color: #ED9D13">"discord|token|http|api"</span>
+<span style="color: #D0D0D0">(</span>nothing<span style="color: #D0D0D0">)</span>
+</code></pre></div>
 
 <p>all 51,000 strings encrypted. only readable strings are zig runtime errors and linker identification. every URL, class name, method name, API endpoint — encrypted through <code>jnt_decode_string</code> at runtime.</p>
 <h2>mapping the architecture</h2>
@@ -158,27 +158,27 @@ JNT_kj_*  → Key schedule      (5 funcs, 785 KB)
 <p>the main challenge. without decrypting strings i can't find the C2 URLs, what data the RAT steals, command protocol, API endpoints.</p>
 <h3>the native decoder</h3>
 <p>the binary exports <code>jnt_decode_string</code> — a 5,454-byte function:</p>
-<pre class="codehilite"><code class="language-c">void jnt_decode_string(uint16_t* buffer, int length, int key);
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #6EBF26; font-weight: bold">void</span><span style="color: #666"> </span><span style="color: #71ADFF">jnt_decode_string</span><span style="color: #D0D0D0">(</span><span style="color: #6EBF26; font-weight: bold">uint16_t</span><span style="color: #D0D0D0">*</span><span style="color: #666"> </span><span style="color: #D0D0D0">buffer,</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">length,</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">int</span><span style="color: #666"> </span><span style="color: #D0D0D0">key);</span>
+</code></pre></div>
 
 <p>operates in-place on UTF-16. <code>key</code> (0-16) selects one of 17 transformation chains via a jump table. each chain applies reversible bit operations — shifts, masks, XOR with constants, addition, and IEEE 754 float-component packing with masks like <code>0x7fff00000000</code>. the <code>pow()</code> glibc import exists literally for the string decryptor. they encode character values as IEEE 754 double-precision float components.</p>
 <h3>unicorn verification</h3>
 <p>i used unicorn CPU emulator to run the native x86_64 code on my aarch64 machine:</p>
-<pre class="codehilite"><code class="language-python">from unicorn import *
-from unicorn.x86_const import *
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #6EBF26; font-weight: bold">from</span><span style="color: #666"> </span><span style="color: #71ADFF; text-decoration: underline">unicorn</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">import</span> <span style="color: #D0D0D0">*</span>
+<span style="color: #6EBF26; font-weight: bold">from</span><span style="color: #666"> </span><span style="color: #71ADFF; text-decoration: underline">unicorn.x86_const</span><span style="color: #666"> </span><span style="color: #6EBF26; font-weight: bold">import</span> <span style="color: #D0D0D0">*</span>
 
-mu = Uc(UC_ARCH_X86, UC_MODE_64)
-# map ELF segments...
+<span style="color: #D0D0D0">mu</span> <span style="color: #D0D0D0">=</span> <span style="color: #D0D0D0">Uc(UC_ARCH_X86,</span> <span style="color: #D0D0D0">UC_MODE_64)</span>
+<span style="color: #ABABAB; font-style: italic"># map ELF segments...</span>
 
-test_chars = [0x905a, 0x50a1, 0x90a3, 0x90a3, 0xd0a2]
-result = decode_string(mu, test_chars, 16)
-# result: &quot;Hello&quot; ✓
-</code></pre>
+<span style="color: #D0D0D0">test_chars</span> <span style="color: #D0D0D0">=</span> <span style="color: #D0D0D0">[</span><span style="color: #51B2FD">0x905a</span><span style="color: #D0D0D0">,</span> <span style="color: #51B2FD">0x50a1</span><span style="color: #D0D0D0">,</span> <span style="color: #51B2FD">0x90a3</span><span style="color: #D0D0D0">,</span> <span style="color: #51B2FD">0x90a3</span><span style="color: #D0D0D0">,</span> <span style="color: #51B2FD">0xd0a2</span><span style="color: #D0D0D0">]</span>
+<span style="color: #D0D0D0">result</span> <span style="color: #D0D0D0">=</span> <span style="color: #D0D0D0">decode_string(mu,</span> <span style="color: #D0D0D0">test_chars,</span> <span style="color: #51B2FD">16</span><span style="color: #D0D0D0">)</span>
+<span style="color: #ABABAB; font-style: italic"># result: "Hello" ✓</span>
+</code></pre></div>
 
 <h3>the java bootstrap decoder</h3>
 <p>most strings are decoded by java bootstrap methods, not the native function. each class has a bootstrap method named <code>"0"</code> or <code>"1"</code> handling <code>InvokeDynamic</code> resolution:</p>
-<pre class="codehilite"><code>InvokeDynamic #0:JNT:()Ljava/lang/Object;
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #6EBF26; font-weight: bold">InvokeDynamic</span><span style="color: #666"> </span><span style="color: #D0D0D0">#</span><span style="color: #71ADFF; text-decoration: underline">0</span><span style="color: #D0D0D0">:</span><span style="color: #FFA500">JNT</span><span style="color: #D0D0D0">:()</span><span style="color: #6EBF26; font-weight: bold">Ljava</span><span style="color: #D0D0D0">/</span><span style="color: #6EBF26; font-weight: bold">lang</span><span style="color: #D0D0D0">/</span><span style="color: #6EBF26; font-weight: bold">Object</span><span style="color: #D0D0D0">;</span>
+</code></pre></div>
 
 <p>bootstrap args: <code>[int, encrypted_class, encrypted_method, encrypted_descriptor, int]</code></p>
 <p>the bootstrap decrypts the three strings then calls <code>MethodHandles.Lookup.findStatic/findVirtual/findConstructor</code> with the decrypted names.</p>
@@ -192,18 +192,18 @@ result = decode_string(mu, test_chars, 16)
 <li>intercepts <code>MethodHandles.Lookup.findStatic/findVirtual</code> calls to capture decoded class/method/descriptor names</li>
 <li>runs against all 979 bootstrap entries across 338 class files</li>
 </ol>
-<pre class="codehilite"><code class="language-python">while pc &lt; len(code) and steps &lt; MAX_STEPS:
-    op = code[pc]
-    if op == 0xA7:    # goto
-        offset = int.from_bytes(code[pc+1:pc+3], 'big', signed=True)
-        pc += offset
-    elif op == 0x82:  # ixor
-        b, a = stack.pop(), stack.pop()
-        stack.append((a ^ b) &amp; 0xFFFFFFFF)
-    elif op == 0x92:  # i2c
-        stack.append(stack.pop() &amp; 0xFFFF)
-    # ... 50+ more opcodes ...
-</code></pre>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #6EBF26; font-weight: bold">while</span> <span style="color: #D0D0D0">pc</span> <span style="color: #D0D0D0">&lt;</span> <span style="color: #2FBCCD">len</span><span style="color: #D0D0D0">(code)</span> <span style="color: #6EBF26; font-weight: bold">and</span> <span style="color: #D0D0D0">steps</span> <span style="color: #D0D0D0">&lt;</span> <span style="color: #D0D0D0">MAX_STEPS:</span>
+    <span style="color: #D0D0D0">op</span> <span style="color: #D0D0D0">=</span> <span style="color: #D0D0D0">code[pc]</span>
+    <span style="color: #6EBF26; font-weight: bold">if</span> <span style="color: #D0D0D0">op</span> <span style="color: #D0D0D0">==</span> <span style="color: #51B2FD">0xA7</span><span style="color: #D0D0D0">:</span>    <span style="color: #ABABAB; font-style: italic"># goto</span>
+        <span style="color: #D0D0D0">offset</span> <span style="color: #D0D0D0">=</span> <span style="color: #2FBCCD">int</span><span style="color: #D0D0D0">.from_bytes(code[pc+</span><span style="color: #51B2FD">1</span><span style="color: #D0D0D0">:pc+</span><span style="color: #51B2FD">3</span><span style="color: #D0D0D0">],</span> <span style="color: #ED9D13">'big'</span><span style="color: #D0D0D0">,</span> <span style="color: #D0D0D0">signed=</span><span style="color: #6EBF26; font-weight: bold">True</span><span style="color: #D0D0D0">)</span>
+        <span style="color: #D0D0D0">pc</span> <span style="color: #D0D0D0">+=</span> <span style="color: #D0D0D0">offset</span>
+    <span style="color: #6EBF26; font-weight: bold">elif</span> <span style="color: #D0D0D0">op</span> <span style="color: #D0D0D0">==</span> <span style="color: #51B2FD">0x82</span><span style="color: #D0D0D0">:</span>  <span style="color: #ABABAB; font-style: italic"># ixor</span>
+        <span style="color: #D0D0D0">b,</span> <span style="color: #D0D0D0">a</span> <span style="color: #D0D0D0">=</span> <span style="color: #D0D0D0">stack.pop(),</span> <span style="color: #D0D0D0">stack.pop()</span>
+        <span style="color: #D0D0D0">stack.append((a</span> <span style="color: #D0D0D0">^</span> <span style="color: #D0D0D0">b)</span> <span style="color: #D0D0D0">&amp;</span> <span style="color: #51B2FD">0xFFFFFFFF</span><span style="color: #D0D0D0">)</span>
+    <span style="color: #6EBF26; font-weight: bold">elif</span> <span style="color: #D0D0D0">op</span> <span style="color: #D0D0D0">==</span> <span style="color: #51B2FD">0x92</span><span style="color: #D0D0D0">:</span>  <span style="color: #ABABAB; font-style: italic"># i2c</span>
+        <span style="color: #D0D0D0">stack.append(stack.pop()</span> <span style="color: #D0D0D0">&amp;</span> <span style="color: #51B2FD">0xFFFF</span><span style="color: #D0D0D0">)</span>
+    <span style="color: #ABABAB; font-style: italic"># ... 50+ more opcodes ...</span>
+</code></pre></div>
 
 <p>~1,700 lines of python. ran against all classes, produced decoded strings for every encrypted reference.</p>
 <h2>the deobfuscated architecture</h2>
