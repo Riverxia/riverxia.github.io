@@ -1,0 +1,3286 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Data Structures, but Dysfunctional - riverxia</title>
+<meta name="description" content="An unnecessarily disrespectful investigation into the organizational habits of information.">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon.png">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="katex/katex.min.css">
+</head><body>
+<div class="top"><div class="logo"><a href="/">riverxia<span>.sh</span></a></div>
+<div class="marq"><span>welcome to riverxia.sh &#9733; CTF player &#9733; competitive programmer &#9733; osu! enjoyer &#9733; rust haver &#9733; thanks for visiting &#9733; welcome to riverxia.sh &#9733; CTF player &#9733; competitive programmer &#9733; osu! enjoyer &#9733; rust haver &#9733; thanks for visiting</span></div></div>
+<div class="frame">
+<aside>
+<div class="box"><h3>~ menu ~</h3><ul class="menu"><li><a class="" href="/">home</a></li><li><a class="on" href="/blog/">blog</a></li><li><a class="" href="/projects/">projects</a></li><li><a class="" href="/uses/">uses</a></li><li><a class="" href="/dots/">dots</a></li><li><a class="" href="/guestbook/">guestbook</a></li></ul></div>
+<div class="box"><h3>email me</h3><p class="mailme"><a href="mailto:river&#64;riverxia.sh">river&#64;riverxia.sh</a></p></div>
+<div class="box"><h3>elsewhere</h3><div class="btns"><a class="b88" style="background:#000;color:#fff" href="https://github.com/TogiFerretFerret">GitHub</a><a class="b88" style="background:#900;color:#fff" href="https://ctftime.org/user/249194">CTFtime</a><a class="b88" style="background:#e4a;color:#fff" href="https://osu.ppy.sh/users/34415790">osu!</a><a class="b88" style="background:#900;color:#fc9" href="https://archiveofourown.org/users/Riverxia">AO3</a></div></div>
+<div class="box mybtn"><h3>link to me</h3><p><picture><source media="(prefers-reduced-motion: reduce)" srcset="/riverxia.png"><img src="/riverxia.gif" width="88" height="31" alt="riverxia.sh"></picture></p>
+<details><summary class="dim">copy the html</summary><textarea readonly rows="5" onfocus="this.select()">&lt;a href=&quot;https://riverxia.sh/&quot;&gt;&lt;img src=&quot;https://riverxia.sh/riverxia.gif&quot; width=&quot;88&quot; height=&quot;31&quot; alt=&quot;riverxia.sh&quot;&gt;&lt;/a&gt;</textarea></details></div>
+<div class="box"><h3>stats</h3><p class="cnt">you are visitor<br><b id="hits">???????</b></p></div>
+</aside>
+<main>
+<p><a href='/blog/'>&lt;&lt; back to blog</a></p><h1>Data Structures, but Dysfunctional</h1><p class='dim'>2026-12-06 &middot; 52 min read <a class='tag' href='/blog/?tag=data structures'>data structures</a> <a class='tag' href='/blog/?tag=competitive programming'>competitive programming</a> <a class='tag' href='/blog/?tag=humor'>humor</a></p><nav class="box" aria-label="Series"><p><a href="series-computing-but-disrespectful.html">Computing, but Disrespectful</a> <span class="dim">(9 of 9)</span></p><ul><li>Previous: <a href="algorithms-but-overengineered.html">Algorithms, but Overengineered</a></li></ul></nav><article class='box'><p><em>An unnecessarily disrespectful investigation into the organizational habits of information.</em></p>
+<p>A data structure is a method of organizing information to facilitate particular operations.</p>
+<p>Different organizations provide different performance characteristics.</p>
+<p>Some provide efficient insertion.</p>
+<p>Some provide efficient retrieval.</p>
+<p>Some provide efficient modification.</p>
+<p>Some provide all three, provided the programmer is willing to implement an obscure mathematical invariant discovered in 1985.</p>
+<p>The programmer would like to store several integers.</p>
+<p>The integers have acquired an administrative hierarchy.</p>
+<h2>I. The Major Organizational Institutions</h2>
+<table>
+<thead>
+<tr>
+<th>Data structure</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Array</td>
+<td>Contiguous territory. Know your boundaries.</td>
+</tr>
+<tr>
+<td>Dynamic array</td>
+<td>Your initial estimate of the required accommodation was incorrect.</td>
+</tr>
+<tr>
+<td>Linked list</td>
+<td>Cache misses with interpersonal relationships.</td>
+</tr>
+<tr>
+<td>Doubly linked list</td>
+<td>Cache misses with reciprocal interpersonal relationships.</td>
+</tr>
+<tr>
+<td>Circular linked list</td>
+<td>Nobody has accepted responsibility for being the last element.</td>
+</tr>
+<tr>
+<td>Stack</td>
+<td>The most recent problem must be resolved first.</td>
+</tr>
+<tr>
+<td>Queue</td>
+<td>Your problems will be addressed in the order received.</td>
+</tr>
+<tr>
+<td>Deque</td>
+<td>Management has opened a second entrance.</td>
+</tr>
+<tr>
+<td>Priority queue</td>
+<td>Some problems are administratively more important than others.</td>
+</tr>
+<tr>
+<td>Hash table</td>
+<td>Your identity has been reduced to a numerical approximation.</td>
+</tr>
+<tr>
+<td>Binary search tree</td>
+<td>Every employee has an opinion about where you belong.</td>
+</tr>
+<tr>
+<td>Balanced BST</td>
+<td>Management has introduced organizational stability requirements.</td>
+</tr>
+<tr>
+<td>Trie</td>
+<td>Your identity has been investigated one character at a time.</td>
+</tr>
+<tr>
+<td>Fenwick tree</td>
+<td>Binary representation has acquired accounting responsibilities.</td>
+</tr>
+<tr>
+<td>Segment tree</td>
+<td>Divide and conquer has become a permanent institution.</td>
+</tr>
+<tr>
+<td>Sparse table</td>
+<td>We have exchanged memory for the privilege of never updating anything.</td>
+</tr>
+<tr>
+<td>Disjoint sparse table</td>
+<td>Associativity is sufficient. Idempotence has been dismissed.</td>
+</tr>
+<tr>
+<td>Treap</td>
+<td>Management positions have been assigned randomly.</td>
+</tr>
+<tr>
+<td>Splay tree</td>
+<td>Frequently visited employees have been promoted.</td>
+</tr>
+<tr>
+<td>Wavelet tree</td>
+<td>Your array has acquired a hierarchy of numerical jurisdictions.</td>
+</tr>
+<tr>
+<td>Li Chao tree</td>
+<td>Lines are competing for regional authority.</td>
+</tr>
+<tr>
+<td>Link-cut tree</td>
+<td>Your forest has acquired dynamic organizational restructuring.</td>
+</tr>
+<tr>
+<td>Persistent tree</td>
+<td>Every historical administration remains accessible.</td>
+</tr>
+<tr>
+<td>Bloom filter</td>
+<td>Probably yes. Definitely no.</td>
+</tr>
+<tr>
+<td>HyperLogLog</td>
+<td>We don't remember who attended, but we have a respectable estimate of attendance.</td>
+</tr>
+</tbody>
+</table>
+<p>The ideal data structure provides constant-time operations, minimal memory consumption, excellent cache locality, and a simple implementation.</p>
+<p>The ideal data structure is frequently an array.</p>
+<p>Unfortunately, the problem requires something else.</p>
+<h2>II. Arrays: Property Ownership with Integer Addresses</h2>
+<p>An array stores elements in contiguous memory.</p>
+<p>Given an appropriate base address and element size, accessing an element requires relatively straightforward address arithmetic.</p>
+<p>This is one of the most successful arrangements in computing.</p>
+<table>
+<thead>
+<tr>
+<th>Concept</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Index</td>
+<td>Your element has acquired a numerical address.</td>
+</tr>
+<tr>
+<td>Zero indexing</td>
+<td>The first element is number zero. This is not negotiable.</td>
+</tr>
+<tr>
+<td>One indexing</td>
+<td>The first element is number one. Fenwick tree users have opinions.</td>
+</tr>
+<tr>
+<td>Bounds checking</td>
+<td>Your address must belong to the applicable territory.</td>
+</tr>
+<tr>
+<td>Static array</td>
+<td>Accommodation was established in advance.</td>
+</tr>
+<tr>
+<td>Dynamic array</td>
+<td>Accommodation may be renegotiated.</td>
+</tr>
+<tr>
+<td>Multidimensional array</td>
+<td>Your numerical addresses have acquired additional dimensions.</td>
+</tr>
+<tr>
+<td>Row-major order</td>
+<td>Rows have priority in the physical accommodation arrangement.</td>
+</tr>
+<tr>
+<td>Column-major order</td>
+<td>Fortran has entered the conversation.</td>
+</tr>
+<tr>
+<td>Stride</td>
+<td>Consecutive logical elements need not be physical neighbors.</td>
+</tr>
+<tr>
+<td>Slice</td>
+<td>You have been granted access to a portion of someone else's territory.</td>
+</tr>
+<tr>
+<td>Span</td>
+<td>A non-owning view with explicit geographical boundaries.</td>
+</tr>
+</tbody>
+</table>
+<h3>Flattening a matrix</h3>
+<pre class="codehilite"><code class="language-cpp">vector&lt;int&gt; a(n*m);
+
+auto at = [&amp;](int i,int j)-&gt;int&amp; {
+    return a[i*m+j];
+};
+</code></pre>
+
+<p>One allocation.</p>
+<p>Predictable memory layout.</p>
+<p>No collection of separately allocated rows.</p>
+<p>The cache is experiencing an unusually productive afternoon.</p>
+<h3>The multidimensional vector</h3>
+<pre class="codehilite"><code class="language-cpp">vector&lt;vector&lt;vector&lt;int&gt;&gt;&gt; dp;
+</code></pre>
+
+<p>The programmer has described a three-dimensional mathematical object.</p>
+<p>The allocator has received a substantial collection of independent administrative requests.</p>
+<p>These are not necessarily the same thing.</p>
+<h2>III. Dynamic Arrays: The Accommodation Crisis</h2>
+<p><code>std::vector</code> provides contiguous storage with dynamic capacity.</p>
+<p>When the current capacity becomes insufficient, the vector may allocate new storage and relocate its elements.</p>
+<table>
+<thead>
+<tr>
+<th>Operation</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>push_back</code></td>
+<td>Another resident has arrived.</td>
+</tr>
+<tr>
+<td><code>emplace_back</code></td>
+<td>Construct the resident directly in the available accommodation.</td>
+</tr>
+<tr>
+<td><code>pop_back</code></td>
+<td>The most recent resident has been dismissed.</td>
+</tr>
+<tr>
+<td><code>reserve</code></td>
+<td>We anticipate additional residents. Prepare accommodation.</td>
+</tr>
+<tr>
+<td><code>resize</code></td>
+<td>The official population has changed.</td>
+</tr>
+<tr>
+<td><code>size</code></td>
+<td>Current population.</td>
+</tr>
+<tr>
+<td><code>capacity</code></td>
+<td>Current accommodation allowance.</td>
+</tr>
+<tr>
+<td><code>shrink_to_fit</code></td>
+<td>We would like to surrender some unused accommodation, if convenient.</td>
+</tr>
+<tr>
+<td>Reallocation</td>
+<td>Everyone has moved. Previous addresses may be invalid.</td>
+</tr>
+<tr>
+<td>Iterator invalidation</td>
+<td>Your directions describe a historical arrangement.</td>
+</tr>
+</tbody>
+</table>
+<h3>Amortized insertion</h3>
+<p>A geometrically growing dynamic array occasionally performs a linear-time relocation.</p>
+<p>Over a sequence of insertions, the total relocation work remains linear.</p>
+<p>The expensive operation has been financed by the preceding inexpensive operations.</p>
+<p>This is amortized analysis.</p>
+<p>The individual insertion that triggers reallocation is not particularly comforted by the proof.</p>
+<h3>The classic invalidation problem</h3>
+<pre class="codehilite"><code class="language-cpp">vector&lt;int&gt; v={1,2,3};
+int* p=&amp;v[0];
+
+v.push_back(4);
+
+// p may no longer be valid.
+</code></pre>
+
+<p>The pointer remembers where the element lived.</p>
+<p>The element may have moved.</p>
+<p>The pointer was not invited to the relocation meeting.</p>
+<h3><code>vector&lt;bool&gt;</code></h3>
+<pre class="codehilite"><code class="language-cpp">vector&lt;bool&gt; v(100);
+</code></pre>
+
+<p>The programmer requested a vector of Boolean values.</p>
+<p>The standard library supplied a specialized bit-packed container whose element access uses proxy objects rather than ordinary <code>bool&amp;</code> references.</p>
+<p>Memory efficiency has been achieved.</p>
+<p>Generic programming has acquired additional paperwork.</p>
+<h2>IV. Linked Lists: Distributed Residential Infrastructure</h2>
+<table>
+<thead>
+<tr>
+<th>Structure</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Singly linked list</td>
+<td>Everyone knows who comes next.</td>
+</tr>
+<tr>
+<td>Doubly linked list</td>
+<td>Everyone also knows who came before.</td>
+</tr>
+<tr>
+<td>Circular list</td>
+<td>The organizational chart has no terminal department.</td>
+</tr>
+<tr>
+<td>Intrusive list</td>
+<td>The employees contain their own organizational paperwork.</td>
+</tr>
+<tr>
+<td>XOR linked list</td>
+<td>Two relationships have been compressed into one numerical arrangement, at considerable portability expense.</td>
+</tr>
+<tr>
+<td>Skip list</td>
+<td>Certain employees have been granted express transportation privileges.</td>
+</tr>
+<tr>
+<td>Unrolled linked list</td>
+<td>Linked lists have acknowledged the existence of cache lines.</td>
+</tr>
+</tbody>
+</table>
+<h3>The theoretical argument</h3>
+<p>Insertion into a linked list is constant time when the relevant position is already known.</p>
+<p>Finding that position may require linear time.</p>
+<p>Each traversal may involve unpredictable memory accesses.</p>
+<p>The nodes may require separate allocations.</p>
+<p>The array moves several hundred integers using optimized contiguous memory operations.</p>
+<p>The linked list loses.</p>
+<p>The asymptotic analysis was not incorrect.</p>
+<p>It was answering a different question.</p>
+<h3>Array-backed linked list</h3>
+<pre class="codehilite"><code class="language-cpp">vector&lt;int&gt; prv(n),nxt(n);
+
+void erase(int x) {
+    if (prv[x]!=-1) nxt[prv[x]]=nxt[x];
+    if (nxt[x]!=-1) prv[nxt[x]]=prv[x];
+}
+</code></pre>
+
+<p>Initialize the neighbor indices and maintain any required head and tail separately.</p>
+<p>The linked list has retained its organizational flexibility while surrendering its allocation ambitions.</p>
+<p>Competitive programmers approve.</p>
+<h2>V. Stacks, Queues, and Deques: Administrative Scheduling</h2>
+<table>
+<thead>
+<tr>
+<th>Structure</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Stack</td>
+<td>Last in, first out. Your oldest problems remain underneath the new ones.</td>
+</tr>
+<tr>
+<td>Queue</td>
+<td>First in, first out. Bureaucratically fair.</td>
+</tr>
+<tr>
+<td>Deque</td>
+<td>Both ends have accepted responsibility.</td>
+</tr>
+<tr>
+<td>Circular buffer</td>
+<td>The storage has become reusable through modular arithmetic.</td>
+</tr>
+<tr>
+<td>Monotonic stack</td>
+<td>Inferior historical candidates have been dismissed.</td>
+</tr>
+<tr>
+<td>Monotonic deque</td>
+<td>Inferior candidates and expired candidates have both been dismissed.</td>
+</tr>
+<tr>
+<td>Priority queue</td>
+<td>Arrival order has been overruled by importance.</td>
+</tr>
+</tbody>
+</table>
+<h3>Sliding-window maximum</h3>
+<pre class="codehilite"><code class="language-cpp">deque&lt;int&gt; q;
+
+for (int i=0;i&lt;n;++i) {
+    while (!q.empty() &amp;&amp; q.front()&lt;=i-k)
+        q.pop_front();
+
+    while (!q.empty() &amp;&amp; a[q.back()]&lt;=a[i])
+        q.pop_back();
+
+    q.push_back(i);
+
+    if (i&gt;=k-1)
+        ans[i-k+1]=a[q.front()];
+}
+</code></pre>
+
+<p>Assumes <code>1 &lt;= k &lt;= n</code>.</p>
+<p>Every index enters once and leaves at most once.</p>
+<p>The nested loops have once again been acquitted of quadratic complexity.</p>
+<h3>Stack versus recursion</h3>
+<p>A recursive algorithm uses an implicit call stack.</p>
+<p>An iterative algorithm may use an explicit stack.</p>
+<p>The operating system has assigned the implicit stack a particular resource allowance.</p>
+<p>The competitive programmer has discovered that a tree can contain 200,000 vertices arranged in a straight line.</p>
+<p>The tree has become a stack-overflow generator.</p>
+<h2>VI. Heaps: Management by Numerical Importance</h2>
+<table>
+<thead>
+<tr>
+<th>Heap</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Binary heap</td>
+<td>Management occupies the root of a nearly complete binary hierarchy.</td>
+</tr>
+<tr>
+<td>d-ary heap</td>
+<td>Management has acquired additional direct reports.</td>
+</tr>
+<tr>
+<td>Binomial heap</td>
+<td>Several organizational hierarchies have agreed to merge according to binary arithmetic.</td>
+</tr>
+<tr>
+<td>Fibonacci heap</td>
+<td>Expensive responsibilities have been deferred with sophisticated amortized guarantees.</td>
+</tr>
+<tr>
+<td>Pairing heap</td>
+<td>A comparatively straightforward hierarchy with substantial theoretical intrigue.</td>
+</tr>
+<tr>
+<td>Leftist heap</td>
+<td>One side of the organization has been deliberately kept short.</td>
+</tr>
+<tr>
+<td>Skew heap</td>
+<td>The organization restructures itself without maintaining explicit balance paperwork.</td>
+</tr>
+<tr>
+<td>Radix heap</td>
+<td>Integer priorities have satisfied additional monotonicity requirements.</td>
+</tr>
+</tbody>
+</table>
+<h3>The standard priority queue</h3>
+<pre class="codehilite"><code class="language-cpp">priority_queue&lt;int&gt; mx;
+
+priority_queue&lt;int,
+    vector&lt;int&gt;,
+    greater&lt;int&gt;&gt; mn;
+</code></pre>
+
+<p>The default priority queue returns the largest element.</p>
+<p>Dijkstra would like the smallest element.</p>
+<p>The programmer has submitted the wrong comparator.</p>
+<p>The graph has been investigated in an unfortunate order.</p>
+<h3>Binary min-heap insertion</h3>
+<pre class="codehilite"><code class="language-cpp">vector&lt;int&gt; h;
+
+void push(int x) {
+    h.push_back(x);
+    int i=h.size()-1;
+
+    while (i &amp;&amp; h[(i-1)/2]&gt;h[i]) {
+        swap(h[i],h[(i-1)/2]);
+        i=(i-1)/2;
+    }
+}
+</code></pre>
+
+<p>The new employee is promoted until the organizational hierarchy becomes acceptable.</p>
+<h3>Heap construction</h3>
+<p>Repeated insertion constructs a heap in O(n log n).</p>
+<p>Bottom-up heap construction takes O(n).</p>
+<p>Most vertices are near the bottom and have very little distance to travel.</p>
+<p>The proof is an exercise in remembering that not everyone occupies the worst possible position.</p>
+<h3>The Fibonacci heap experience</h3>
+<p>Theoretical decrease-key: amortized O(1).</p>
+<p>Theoretical delete-min: amortized O(log n).</p>
+<p>Practical implementation: substantial.</p>
+<p>The programmer uses <code>priority_queue</code> with stale entries.</p>
+<p>Accepted.</p>
+<h2>VII. Hash Tables: Identity Through Numerical Approximation</h2>
+<p>A hash table maps keys to positions using a hash function and a collision-resolution strategy.</p>
+<p>Under appropriate assumptions, operations can take expected constant time.</p>
+<p>Those assumptions are doing considerable work.</p>
+<table>
+<thead>
+<tr>
+<th>Concept</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hash function</td>
+<td>Your identity has been converted into a number.</td>
+</tr>
+<tr>
+<td>Collision</td>
+<td>Two distinct individuals have received the same administrative identifier.</td>
+</tr>
+<tr>
+<td>Bucket</td>
+<td>Several individuals may share accommodation.</td>
+</tr>
+<tr>
+<td>Separate chaining</td>
+<td>Collisions have been organized into secondary collections.</td>
+</tr>
+<tr>
+<td>Open addressing</td>
+<td>Your intended accommodation is occupied. Find another.</td>
+</tr>
+<tr>
+<td>Linear probing</td>
+<td>Investigate the neighboring accommodation.</td>
+</tr>
+<tr>
+<td>Quadratic probing</td>
+<td>Investigate neighbors according to a more ambitious mathematical schedule.</td>
+</tr>
+<tr>
+<td>Double hashing</td>
+<td>Your relocation strategy has acquired another hash function.</td>
+</tr>
+<tr>
+<td>Robin Hood hashing</td>
+<td>Entries with long probe distances may displace more fortunate entries.</td>
+</tr>
+<tr>
+<td>Cuckoo hashing</td>
+<td>An existing resident may be relocated to accommodate a new arrival.</td>
+</tr>
+<tr>
+<td>Swiss table</td>
+<td>Metadata has been organized for efficient group-based inspection.</td>
+</tr>
+<tr>
+<td>Load factor</td>
+<td>How crowded has the institution become?</td>
+</tr>
+<tr>
+<td>Rehashing</td>
+<td>Everyone has received a new address.</td>
+</tr>
+<tr>
+<td>Tombstone</td>
+<td>A former resident must remain administratively visible.</td>
+</tr>
+</tbody>
+</table>
+<h3>Competitive programming hashing</h3>
+<pre class="codehilite"><code class="language-cpp">struct chash {
+    static ull mix(ull x) {
+        x+=0x9e3779b97f4a7c15ULL;
+        x=(x^(x&gt;&gt;30))*0xbf58476d1ce4e5b9ULL;
+        x=(x^(x&gt;&gt;27))*0x94d049bb133111ebULL;
+        return x^(x&gt;&gt;31);
+    }
+
+    size_t operator()(ull x) const {
+        static const ull seed=
+            chrono::steady_clock::now()
+                .time_since_epoch().count();
+
+        return mix(x+seed);
+    }
+};
+
+unordered_map&lt;ll,int,chash&gt; mp;
+</code></pre>
+
+<p>A randomized SplitMix64-style hash makes many predictable collision patterns less effective.</p>
+<p>It does not provide cryptographic security or an unconditional worst-case constant-time guarantee.</p>
+<p>The hash table has acquired a modest amount of defensive uncertainty.</p>
+<h3>The map dispute</h3>
+<p><strong><code>std::map</code>:</strong> O(log n) operations with ordered keys.</p>
+<p><strong><code>std::unordered_map</code>:</strong> Expected O(1) operations without ordered keys.</p>
+<p><strong>Flat hash table:</strong> Have you considered storing the data somewhere the processor can actually reach efficiently?</p>
+<p><strong>Coordinate compression:</strong> Have you considered not using a map?</p>
+<h2>VIII. Balanced Binary Search Trees: Organizational Stability</h2>
+<p>A binary search tree maintains an ordering invariant.</p>
+<p>Without balancing, it can become a linked list with additional pointers.</p>
+<p>Balanced trees prevent this organizational collapse through structural constraints or adaptive restructuring.</p>
+<table>
+<thead>
+<tr>
+<th>Tree</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ordinary BST</td>
+<td>The organization depends heavily on historical hiring order.</td>
+</tr>
+<tr>
+<td>AVL tree</td>
+<td>Height differences have been placed under strict regulation.</td>
+</tr>
+<tr>
+<td>Red-black tree</td>
+<td>Organizational stability has been encoded using two colors.</td>
+</tr>
+<tr>
+<td>AA tree</td>
+<td>Red-black balancing has undergone simplification.</td>
+</tr>
+<tr>
+<td>Treap</td>
+<td>The organization has delegated management selection to probability.</td>
+</tr>
+<tr>
+<td>Splay tree</td>
+<td>Frequently accessed employees are repeatedly promoted.</td>
+</tr>
+<tr>
+<td>Scapegoat tree</td>
+<td>An imbalanced subtree has been identified as responsible for organizational failure.</td>
+</tr>
+<tr>
+<td>Weight-balanced tree</td>
+<td>Subtree populations determine acceptable structural arrangements.</td>
+</tr>
+<tr>
+<td>B-tree</td>
+<td>Management has acquired many direct reports to reduce expensive storage accesses.</td>
+</tr>
+<tr>
+<td>B+ tree</td>
+<td>Actual records have largely been relocated to the leaves.</td>
+</tr>
+</tbody>
+</table>
+<h3>Rotations</h3>
+<p>A rotation changes the local shape of a binary search tree without changing its inorder traversal.</p>
+<p>The organization has been restructured.</p>
+<p>The ordering of the employees remains unchanged.</p>
+<p>This is the central diplomatic achievement of balanced search trees.</p>
+<h3>The standard library</h3>
+<p><code>std::map</code> and <code>std::set</code> are commonly implemented using red-black trees.</p>
+<p>The standard requires relevant complexity and behavioral guarantees, not that particular internal implementation.</p>
+<p>The programmer is guaranteed logarithmic lookup.</p>
+<p>The programmer is not guaranteed a particular color scheme.</p>
+<h2>IX. Treaps: Randomized Management</h2>
+<p>A treap simultaneously satisfies:</p>
+<ul>
+<li>The binary search tree invariant over keys.</li>
+<li>The heap invariant over priorities.</li>
+</ul>
+<p>Random independent priorities produce an expected logarithmic-height structure.</p>
+<p>The employees have been ordered by competence.</p>
+<p>Management positions have been assigned by lottery.</p>
+<h3>Split and merge</h3>
+<pre class="codehilite"><code class="language-cpp">mt19937_64 rng(
+    chrono::steady_clock::now()
+        .time_since_epoch().count());
+
+struct Node {
+    int key,sz=1;
+    ull p=rng();
+    Node *l=nullptr,*r=nullptr;
+
+    Node(int x):key(x) {}
+};
+
+using T=Node*;
+
+int sz(T t) {
+    return t?t-&gt;sz:0;
+}
+
+void pull(T t) {
+    if (t) t-&gt;sz=1+sz(t-&gt;l)+sz(t-&gt;r);
+}
+
+void split(T t,int x,T&amp; a,T&amp; b) {
+    if (!t) {
+        a=b=nullptr;
+    } else if (t-&gt;key&lt;x) {
+        split(t-&gt;r,x,t-&gt;r,b);
+        a=t;
+    } else {
+        split(t-&gt;l,x,a,t-&gt;l);
+        b=t;
+    }
+    pull(t);
+}
+
+T merge(T a,T b) {
+    if (!a || !b) return a?a:b;
+
+    if (a-&gt;p&gt;b-&gt;p) {
+        a-&gt;r=merge(a-&gt;r,b);
+        pull(a);
+        return a;
+    }
+
+    b-&gt;l=merge(a,b-&gt;l);
+    pull(b);
+    return b;
+}
+</code></pre>
+
+<p><code>split(t,x,a,b)</code> places keys less than x in a and the remaining keys in b.</p>
+<p><code>merge(a,b)</code> requires appropriately ordered key ranges.</p>
+<h3>Insertion</h3>
+<pre class="codehilite"><code class="language-cpp">T insert(T t,int x) {
+    T a,b;
+    split(t,x,a,b);
+    return merge(merge(a,new Node(x)),b);
+}
+</code></pre>
+
+<p>The implementation permits duplicate keys.</p>
+<p>Memory reclamation has been omitted because the competitive programming process has a conveniently short lifespan.</p>
+<h3>The treap's central advantage</h3>
+<p>Insertion, deletion, range isolation, and several other operations can be expressed through split and merge.</p>
+<p>Instead of implementing numerous specialized balancing procedures, the programmer has implemented two structural operations.</p>
+<p>This is elegant.</p>
+<p>The recursive pointer manipulation is still capable of destroying an afternoon.</p>
+<h2>X. Implicit Treaps: The Array Has Become a Tree</h2>
+<p>An implicit treap uses subtree sizes to determine logical positions instead of storing explicit search keys.</p>
+<p>It supports sequence operations that ordinary arrays perform inefficiently.</p>
+<table>
+<thead>
+<tr>
+<th>Operation</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Insert at position</td>
+<td>A new resident may arrive anywhere.</td>
+</tr>
+<tr>
+<td>Erase range</td>
+<td>A portion of the population has been dismissed.</td>
+</tr>
+<tr>
+<td>Split by rank</td>
+<td>Divide the sequence according to numerical position.</td>
+</tr>
+<tr>
+<td>Concatenate</td>
+<td>Two sequences have established a joint administration.</td>
+</tr>
+<tr>
+<td>Range reversal</td>
+<td>The local organizational hierarchy has been reflected.</td>
+</tr>
+<tr>
+<td>Range aggregate</td>
+<td>The subtree maintains statistical records.</td>
+</tr>
+<tr>
+<td>Cut and paste</td>
+<td>A contiguous region has been relocated without moving every element individually.</td>
+</tr>
+</tbody>
+</table>
+<h3>Implicit split</h3>
+<p>Using the preceding treap's node structure:</p>
+<pre class="codehilite"><code class="language-cpp">void splitk(T t,int k,T&amp; a,T&amp; b) {
+    if (!t) {
+        a=b=nullptr;
+    } else if (sz(t-&gt;l)&gt;=k) {
+        splitk(t-&gt;l,k,a,t-&gt;l);
+        b=t;
+    } else {
+        splitk(t-&gt;r,k-sz(t-&gt;l)-1,t-&gt;r,b);
+        a=t;
+    }
+    pull(t);
+}
+</code></pre>
+
+<p>This separates the first k elements from the remainder.</p>
+<p>The same structural <code>merge</code> operation can concatenate sequences, without requiring numerical key ordering in the implicit interpretation.</p>
+<h3>Range reversal</h3>
+<p>Add a Boolean reversal flag to each node.</p>
+<pre class="codehilite"><code class="language-cpp">void reverse_node(T t) {
+    if (!t) return;
+    swap(t-&gt;l,t-&gt;r);
+    t-&gt;rev^=1;
+}
+
+void push(T t) {
+    if (t &amp;&amp; t-&gt;rev) {
+        reverse_node(t-&gt;l);
+        reverse_node(t-&gt;r);
+        t-&gt;rev=false;
+    }
+}
+</code></pre>
+
+<p>Call <code>push</code> before descending through a node in split or merge.</p>
+<p>For an order-sensitive aggregate, maintain the appropriate forward and reversed summaries as well.</p>
+<p>To reverse <code>[l,r)</code>, isolate the interval using two splits, apply its reversal flag, and merge the pieces.</p>
+<p>The array has acquired efficient geographical rearrangement.</p>
+<p>The segment tree is reconsidering its career.</p>
+<h2>XI. Policy-Based Data Structures: The GNU Expansion Pack</h2>
+<p>The GNU C++ library provides policy-based data structures beyond the ordinary standard containers.</p>
+<p>Competitive programmers are particularly interested in order-statistics trees.</p>
+<pre class="codehilite"><code class="language-cpp">#include &lt;ext/pb_ds/assoc_container.hpp&gt;
+#include &lt;ext/pb_ds/tree_policy.hpp&gt;
+
+using namespace __gnu_pbds;
+
+template&lt;class T&gt;
+using ordered_set=tree&lt;
+    T,null_type,less&lt;T&gt;,
+    rb_tree_tag,
+    tree_order_statistics_node_update&gt;;
+</code></pre>
+
+<h3>Operations</h3>
+<pre class="codehilite"><code class="language-cpp">ordered_set&lt;int&gt; s;
+
+s.insert(10);
+s.insert(30);
+s.insert(20);
+
+int x=*s.find_by_order(1); // 20
+int k=s.order_of_key(25);  // 2
+</code></pre>
+
+<table>
+<thead>
+<tr>
+<th>Operation</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>find_by_order(k)</code></td>
+<td>Locate the employee with zero-indexed rank k.</td>
+</tr>
+<tr>
+<td><code>order_of_key(x)</code></td>
+<td>Count the employees strictly below x.</td>
+</tr>
+<tr>
+<td><code>insert</code></td>
+<td>Introduce a new employee.</td>
+</tr>
+<tr>
+<td><code>erase</code></td>
+<td>Dismiss an existing employee.</td>
+</tr>
+</tbody>
+</table>
+<p>Check the rank before dereferencing <code>find_by_order</code>.</p>
+<h3>Duplicate values</h3>
+<pre class="codehilite"><code class="language-cpp">ordered_set&lt;pair&lt;int,int&gt;&gt; s;
+</code></pre>
+
+<p>Store each value alongside a unique identifier.</p>
+<p>The duplicates have been granted separate administrative identities.</p>
+<h3>The <code>less_equal</code> incident</h3>
+<p>The programmer wants an ordered multiset.</p>
+<p>The programmer replaces <code>less&lt;T&gt;</code> with <code>less_equal&lt;T&gt;</code>.</p>
+<p>The comparator no longer satisfies strict weak ordering.</p>
+<p>The data structure has been given an invalid organizational constitution.</p>
+<p>Its subsequent behavior is not a supported multiset implementation.</p>
+<h2>XII. Fenwick Trees: Binary Accounting</h2>
+<p>A Fenwick tree maintains partial aggregates associated with binary-indexed intervals.</p>
+<p>For sums, it supports point updates and prefix queries in O(log n) using O(n) memory.</p>
+<p>It is approximately the smallest implementation capable of making a competitive programmer feel disproportionately clever.</p>
+<h3>Standard implementation</h3>
+<pre class="codehilite"><code class="language-cpp">struct BIT {
+    int n;
+    vector&lt;ll&gt; t;
+
+    BIT(int n):n(n),t(n+1) {}
+
+    void add(int i,ll x) {
+        for (++i;i&lt;=n;i+=i&amp;-i)
+            t[i]+=x;
+    }
+
+    ll sum(int r) {
+        ll ans=0;
+        for (;r;r-=r&amp;-r)
+            ans+=t[r];
+        return ans;
+    }
+
+    ll sum(int l,int r) {
+        return sum(r)-sum(l);
+    }
+};
+</code></pre>
+
+<p>Zero-indexed external updates.</p>
+<p>Half-open external queries.</p>
+<p>One-indexed internal representation.</p>
+<p>The public interface has been protected from the internal accounting system.</p>
+<h3><code>i &amp; -i</code></h3>
+<p>This expression isolates the least significant set bit.</p>
+<p>It determines the size of the relevant Fenwick interval and guides traversal through the implicit hierarchy.</p>
+<p>The tree has no explicit pointers.</p>
+<p>The tree has no explicit nodes beyond the array entries.</p>
+<p>The tree is largely an arithmetic agreement.</p>
+<h3>Finding the kth element</h3>
+<p>For nonnegative frequencies, find the smallest zero-indexed position whose inclusive prefix sum is at least k:</p>
+<pre class="codehilite"><code class="language-cpp">int kth(ll k) {
+    int p=0,step=1;
+
+    while (step&lt;=n/2) step&lt;&lt;=1;
+
+    for (;step;step&gt;&gt;=1) {
+        int q=p+step;
+        if (q&lt;=n &amp;&amp; t[q]&lt;k) {
+            p=q;
+            k-=t[q];
+        }
+    }
+
+    return p;
+}
+</code></pre>
+
+<p>Requires <code>1 &lt;= k &lt;= sum(n)</code> and monotone prefix sums.</p>
+<p>This performs a direct O(log n) search.</p>
+<p>The alternative of binary-searching over Fenwick queries takes O(log² n).</p>
+<p>The extra logarithm has been dismissed through knowledge of the internal representation.</p>
+<h3>Two-dimensional Fenwick trees</h3>
+<pre class="codehilite"><code class="language-cpp">void add(int x,int y,ll v) {
+    for (int i=x+1;i&lt;=n;i+=i&amp;-i)
+        for (int j=y+1;j&lt;=m;j+=j&amp;-j)
+            t[i][j]+=v;
+}
+</code></pre>
+
+<p>The accounting department has acquired another dimension.</p>
+<p>Memory usage remains a separate concern.</p>
+<h2>XIII. Segment Trees: Divide and Conquer with Tenure</h2>
+<p>A segment tree recursively partitions an interval and maintains information about each partition.</p>
+<p>Unlike ordinary divide and conquer, the decomposition remains available for future operations.</p>
+<p>The temporary organizational hierarchy has become a permanent institution.</p>
+<h3>Iterative segment tree</h3>
+<pre class="codehilite"><code class="language-cpp">struct Seg {
+    int n;
+    vector&lt;ll&gt; t;
+
+    Seg(int n):n(n),t(2*n) {}
+
+    void set(int p,ll x) {
+        t[p+=n]=x;
+        while (p&gt;1) {
+            p&gt;&gt;=1;
+            t[p]=t[p&lt;&lt;1]+t[p&lt;&lt;1|1];
+        }
+    }
+
+    ll query(int l,int r) {
+        ll ans=0;
+
+        for (l+=n,r+=n;l&lt;r;l&gt;&gt;=1,r&gt;&gt;=1) {
+            if (l&amp;1) ans+=t[l++];
+            if (r&amp;1) ans+=t[--r];
+        }
+
+        return ans;
+    }
+};
+</code></pre>
+
+<p>Point assignment and half-open range sum queries.</p>
+<p>Both operations take O(log n).</p>
+<p>The recursive segment tree has been compressed into an array and several bitwise expressions.</p>
+<h3>The monoid</h3>
+<p>A generic segment tree requires an associative combining operation and an identity element.</p>
+<table>
+<thead>
+<tr>
+<th>Operation</th>
+<th>Identity</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sum</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Product</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Minimum</td>
+<td>Positive infinity</td>
+</tr>
+<tr>
+<td>Maximum</td>
+<td>Negative infinity</td>
+</tr>
+<tr>
+<td>XOR</td>
+<td>0</td>
+</tr>
+<tr>
+<td>GCD</td>
+<td>0</td>
+</tr>
+<tr>
+<td>String concatenation</td>
+<td>Empty string</td>
+</tr>
+<tr>
+<td>Matrix multiplication</td>
+<td>Identity matrix</td>
+</tr>
+<tr>
+<td>Function composition</td>
+<td>Identity function</td>
+</tr>
+</tbody>
+</table>
+<p>The segment tree does not require commutativity.</p>
+<p>For noncommutative operations, maintain separate left and right accumulators:</p>
+<pre class="codehilite"><code class="language-cpp">S query(int l,int r) {
+    S a=e(),b=e();
+
+    for (l+=n,r+=n;l&lt;r;l&gt;&gt;=1,r&gt;&gt;=1) {
+        if (l&amp;1) a=op(a,t[l++]);
+        if (r&amp;1) b=op(t[--r],b);
+    }
+
+    return op(a,b);
+}
+</code></pre>
+
+<p>Order matters.</p>
+<p>The sum segment tree concealed this requirement through the diplomatic convenience of addition.</p>
+<h3>Maximum subarray sum</h3>
+<p>A segment tree node can maintain more than one quantity.</p>
+<pre class="codehilite"><code class="language-cpp">struct S {
+    ll sum,pre,suf,best;
+};
+
+S op(S a,S b) {
+    return {
+        a.sum+b.sum,
+        max(a.pre,a.sum+b.pre),
+        max(b.suf,b.sum+a.suf),
+        max({a.best,b.best,a.suf+b.pre})
+    };
+}
+</code></pre>
+
+<p>For the version allowing empty subarrays, initialize a leaf with:</p>
+<pre class="codehilite"><code class="language-cpp">{x,max(0LL,x),max(0LL,x),max(0LL,x)}
+</code></pre>
+
+<p>The identity is <code>{0,0,0,0}</code>.</p>
+<p>Kadane's algorithm has acquired compositional responsibilities.</p>
+<h2>XIV. Lazy Propagation: Institutional Procrastination</h2>
+<p>Ordinary segment trees efficiently update individual positions.</p>
+<p>Lazy propagation permits certain range updates by recording their effects at internal nodes and postponing work on descendants.</p>
+<p>The institution has acknowledged that not every instruction needs immediate distribution.</p>
+<h3>Range addition and range sum</h3>
+<pre class="codehilite"><code class="language-cpp">struct Lazy {
+    int n;
+    vector&lt;ll&gt; t,lz;
+
+    Lazy(int n):n(n),t(4*n),lz(4*n) {}
+
+    void apply(int p,int l,int r,ll x) {
+        t[p]+=x*(r-l);
+        lz[p]+=x;
+    }
+
+    void push(int p,int l,int r) {
+        if (!lz[p] || r-l==1) return;
+
+        int m=(l+r)/2;
+        apply(p*2,l,m,lz[p]);
+        apply(p*2+1,m,r,lz[p]);
+        lz[p]=0;
+    }
+
+    void add(int p,int l,int r,
+             int a,int b,ll x) {
+        if (b&lt;=l || r&lt;=a) return;
+
+        if (a&lt;=l &amp;&amp; r&lt;=b) {
+            apply(p,l,r,x);
+            return;
+        }
+
+        push(p,l,r);
+        int m=(l+r)/2;
+
+        add(p*2,l,m,a,b,x);
+        add(p*2+1,m,r,a,b,x);
+
+        t[p]=t[p*2]+t[p*2+1];
+    }
+
+    ll query(int p,int l,int r,int a,int b) {
+        if (b&lt;=l || r&lt;=a) return 0;
+        if (a&lt;=l &amp;&amp; r&lt;=b) return t[p];
+
+        push(p,l,r);
+        int m=(l+r)/2;
+
+        return query(p*2,l,m,a,b)
+             + query(p*2+1,m,r,a,b);
+    }
+};
+</code></pre>
+
+<p>Initialize an all-zero array of positive length.</p>
+<p>Call the recursive operations with root arguments <code>(1,0,n,...)</code>.</p>
+<p>All intervals are half-open.</p>
+<p>The aggregate reflects the update immediately.</p>
+<p>The descendants receive their instructions only when required.</p>
+<h3>The lazy propagation vocabulary</h3>
+<table>
+<thead>
+<tr>
+<th>Concept</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>apply</code></td>
+<td>Record the consequences of an instruction.</td>
+</tr>
+<tr>
+<td><code>push</code></td>
+<td>Inform the subordinates about previously deferred instructions.</td>
+</tr>
+<tr>
+<td><code>pull</code></td>
+<td>Recalculate management's statistics from subordinate reports.</td>
+</tr>
+<tr>
+<td>Lazy tag</td>
+<td>Outstanding administrative obligations.</td>
+</tr>
+<tr>
+<td>Tag composition</td>
+<td>Several outstanding obligations have been consolidated.</td>
+</tr>
+<tr>
+<td>Identity tag</td>
+<td>No outstanding obligations.</td>
+</tr>
+<tr>
+<td>Segment length</td>
+<td>The number of residents affected by the instruction.</td>
+</tr>
+</tbody>
+</table>
+<h3>The generic lazy segment tree</h3>
+<p>A generic lazy segment tree involves a monoid of aggregates and a compatible action of update functions.</p>
+<p>The update functions must compose correctly.</p>
+<p>Their action must respect the aggregate operation.</p>
+<p>This is substantially more precise than saying that a segment tree supports arbitrary range updates.</p>
+<p>It does not.</p>
+<h3>Affine updates</h3>
+<p>Consider the transformation:</p>
+<div class="math-display"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>x</mi><mo>↦</mo><mi>a</mi><mi>x</mi><mo>+</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">x \mapsto ax+b</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.522em;vertical-align:-0.011em;"></span><span class="mord mathnormal">x</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">↦</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6667em;vertical-align:-0.0833em;"></span><span class="mord mathnormal">a</span><span class="mord mathnormal">x</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord mathnormal">b</span></span></span></span></span></div>
+<p>For a segment containing k elements with sum s:</p>
+<div class="math-display"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>s</mi><mo>↦</mo><mi>a</mi><mi>s</mi><mo>+</mo><mi>b</mi><mi>k</mi></mrow><annotation encoding="application/x-tex">s \mapsto as+bk</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.522em;vertical-align:-0.011em;"></span><span class="mord mathnormal">s</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">↦</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6667em;vertical-align:-0.0833em;"></span><span class="mord mathnormal">a</span><span class="mord mathnormal">s</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord mathnormal" style="margin-right:0.0315em;">bk</span></span></span></span></span></div>
+<p>If f is applied after g:</p>
+<pre class="codehilite"><code class="language-cpp">struct F {
+    ll a,b;
+};
+
+F compose(F f,F g) {
+    return {
+        f.a*g.a,
+        f.a*g.b+f.b
+    };
+}
+</code></pre>
+
+<p>Apply modular reduction where required.</p>
+<p>The order of composition is important.</p>
+<p>The programmer has reversed it.</p>
+<p>The sample contains only additions.</p>
+<p>The sample passes.</p>
+<h2>XV. Segment Tree Beats: Management Investigates the Population</h2>
+<p>Ordinary lazy propagation requires a convenient way to apply an update to a segment's stored aggregate.</p>
+<p>Consider:</p>
+<p><code>a[i] = min(a[i], x)</code></p>
+<p>A segment's sum alone does not reveal how many elements exceed x or by how much.</p>
+<p>The update cannot generally be handled using an ordinary sum and a simple lazy tag.</p>
+<p>Segment tree beats maintains additional information to identify circumstances in which the operation becomes cheap.</p>
+<p>For range chmin, maintain:</p>
+<ul>
+<li>Maximum value.</li>
+<li>Strict second maximum.</li>
+<li>Number of occurrences of the maximum.</li>
+<li>Segment sum.</li>
+</ul>
+<p>If x lies strictly between the second maximum and the maximum, only the maximum-valued elements change.</p>
+<p>The sum can therefore be updated without visiting individual leaves.</p>
+<h3>Node information</h3>
+<pre class="codehilite"><code class="language-cpp">struct S {
+    ll sum,mx,mx2;
+    int cnt;
+};
+
+const ll NEG=LLONG_MIN;
+</code></pre>
+
+<p>Use <code>NEG</code> as the absent-second-maximum sentinel, outside the supported value domain.</p>
+<h3>Combining nodes</h3>
+<pre class="codehilite"><code class="language-cpp">S op(S a,S b) {
+    S c;
+    c.sum=a.sum+b.sum;
+
+    if (a.mx==b.mx) {
+        c.mx=a.mx;
+        c.mx2=max(a.mx2,b.mx2);
+        c.cnt=a.cnt+b.cnt;
+    } else {
+        if (a.mx&lt;b.mx) swap(a,b);
+
+        c.mx=a.mx;
+        c.mx2=max(a.mx2,b.mx);
+        c.cnt=a.cnt;
+    }
+
+    return c;
+}
+</code></pre>
+
+<p>A leaf containing x is represented as:</p>
+<pre class="codehilite"><code class="language-cpp">{x,x,NEG,1}
+</code></pre>
+
+<h3>Applying chmin</h3>
+<pre class="codehilite"><code class="language-cpp">void apply(int p,ll x) {
+    if (x&gt;=t[p].mx) return;
+
+    t[p].sum-=(t[p].mx-x)*t[p].cnt;
+    t[p].mx=x;
+}
+</code></pre>
+
+<p>This helper requires <code>x &gt; t[p].mx2</code> when a change occurs.</p>
+<h3>Propagation</h3>
+<pre class="codehilite"><code class="language-cpp">void push(int p) {
+    apply(p*2,t[p].mx);
+    apply(p*2+1,t[p].mx);
+}
+</code></pre>
+
+<p>Under the maintained invariants, any child requiring a reduction satisfies the helper's precondition.</p>
+<h3>Range chmin</h3>
+<pre class="codehilite"><code class="language-cpp">void chmin(int p,int l,int r,
+           int a,int b,ll x) {
+    if (b&lt;=l || r&lt;=a || x&gt;=t[p].mx)
+        return;
+
+    if (a&lt;=l &amp;&amp; r&lt;=b &amp;&amp; x&gt;t[p].mx2) {
+        apply(p,x);
+        return;
+    }
+
+    push(p);
+    int m=(l+r)/2;
+
+    chmin(p*2,l,m,a,b,x);
+    chmin(p*2+1,m,r,a,b,x);
+
+    t[p]=op(t[p*2],t[p*2+1]);
+}
+</code></pre>
+
+<p>Build the tree using the leaf representation and <code>op</code>. Range sum queries use the ordinary recursive structure with propagation before descending.</p>
+<p>This is the core of a chmin-only beats implementation, assuming representable arithmetic and values strictly above the sentinel.</p>
+<p>The complete chmin/chmax/add variant additionally maintains corresponding minimum information and additive tags.</p>
+<h3>Why it works</h3>
+<p>An unsuccessful attempt to apply a beats update at an internal node is not necessarily wasted work.</p>
+<p>The resulting descent can reduce the complexity of the value distribution.</p>
+<p>Amortized analysis accounts for these structural changes.</p>
+<p>The exact bound depends on the supported operation set. The basic range-chmin structure has an O((n+q) log n) total bound for the usual update and query sequence.</p>
+<p>The important distinction:</p>
+<p>An ordinary lazy segment tree asks whether an operation can be applied to the aggregate.</p>
+<p>Segment tree beats asks whether the current distribution of values makes the operation applicable.</p>
+<p>The data structure has stopped merely recording information.</p>
+<p>It has started investigating its own population.</p>
+<h2>XVI. Sparse Tables: Memory in Exchange for Permanence</h2>
+<p>A sparse table precomputes information for power-of-two intervals.</p>
+<p>For an idempotent operation such as minimum, overlapping intervals can be combined without changing the result.</p>
+<p>This permits O(1) static range queries after O(n log n) preprocessing.</p>
+<h3>Range minimum query</h3>
+<pre class="codehilite"><code class="language-cpp">int K=__lg(n)+1;
+vector&lt;vector&lt;int&gt;&gt; st(K,vector&lt;int&gt;(n));
+
+st[0]=a;
+
+for (int k=1;k&lt;K;++k)
+    for (int i=0;i+(1&lt;&lt;k)&lt;=n;++i)
+        st[k][i]=min(st[k-1][i],
+                     st[k-1][i+(1&lt;&lt;(k-1))]);
+
+auto query=[&amp;](int l,int r) {
+    int k=__lg(r-l);
+    return min(st[k][l],st[k][r-(1&lt;&lt;k)]);
+};
+</code></pre>
+
+<p>Requires positive n and nonempty half-open query intervals.</p>
+<p><code>__lg</code> is a GNU extension.</p>
+<p>The query combines two intervals that may overlap.</p>
+<p>Minimum does not care.</p>
+<p>Sum cares considerably.</p>
+<h3>Idempotence</h3>
+<p>An operation is idempotent when:</p>
+<p><code>op(x,x)=x</code></p>
+<p>Minimum, maximum, GCD, bitwise AND, and bitwise OR satisfy this property.</p>
+<p>Addition does not.</p>
+<p>The sparse table has admitted certain operations into its constant-time program.</p>
+<p>Addition has been directed to another department.</p>
+<h2>XVII. Disjoint Sparse Tables: Addition Would Like a Word</h2>
+<p>A disjoint sparse table supports static O(1) range queries for arbitrary associative operations, with O(n log n) preprocessing and memory.</p>
+<p>Instead of combining overlapping intervals, it constructs appropriate suffix and prefix aggregates around binary partition boundaries.</p>
+<h3>Construction</h3>
+<p>Assume an associative operation <code>op</code> over type <code>S</code>:</p>
+<pre class="codehilite"><code class="language-cpp">int K=n&gt;1?__lg(n-1)+1:0;
+vector&lt;vector&lt;S&gt;&gt; t(K,vector&lt;S&gt;(n));
+
+for (int k=0;k&lt;K;++k) {
+    int h=1&lt;&lt;k;
+
+    for (int l=0;l&lt;n;l+=2*h) {
+        int m=min(l+h,n);
+        int r=min(l+2*h,n);
+
+        t[k][m-1]=a[m-1];
+
+        for (int i=m-2;i&gt;=l;--i)
+            t[k][i]=op(a[i],t[k][i+1]);
+
+        if (m==r) continue;
+
+        t[k][m]=a[m];
+
+        for (int i=m+1;i&lt;r;++i)
+            t[k][i]=op(t[k][i-1],a[i]);
+    }
+}
+</code></pre>
+
+<h3>Query</h3>
+<pre class="codehilite"><code class="language-cpp">S query(int l,int r) {
+    --r;
+    if (l==r) return a[l];
+
+    int k=__lg(l^r);
+    return op(t[k][l],t[k][r]);
+}
+</code></pre>
+
+<p>Requires a nonempty half-open interval.</p>
+<p>The highest differing bit identifies the relevant partition.</p>
+<p>The two pieces are disjoint.</p>
+<p>Associativity is sufficient.</p>
+<p>Idempotence has been dismissed.</p>
+<h3>The static sum question</h3>
+<p>Could you use a disjoint sparse table for range sums?</p>
+<p>Yes.</p>
+<p>Could you use prefix sums with O(n) preprocessing and memory?</p>
+<p>Also yes.</p>
+<p>The existence of a more sophisticated data structure is not an obligation to use it.</p>
+<h2>XVIII. Square-Root Decomposition: The Negotiated Middle Ground</h2>
+<p>Square-root decomposition partitions an array into blocks of approximately √n elements.</p>
+<p>Many operations can then process complete blocks efficiently while handling boundary elements individually.</p>
+<table>
+<thead>
+<tr>
+<th>Concept</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Block</td>
+<td>A geographically manageable portion of the population.</td>
+</tr>
+<tr>
+<td>Block aggregate</td>
+<td>Statistical information about the population.</td>
+</tr>
+<tr>
+<td>Boundary block</td>
+<td>Unfortunately, individual inspection is required.</td>
+</tr>
+<tr>
+<td>Block lazy tag</td>
+<td>An instruction applies to everyone in this neighborhood.</td>
+</tr>
+<tr>
+<td>Rebuild</td>
+<td>The neighborhood's records have become outdated.</td>
+</tr>
+<tr>
+<td>Tuned block size</td>
+<td>The theoretical optimum has encountered actual hardware.</td>
+</tr>
+</tbody>
+</table>
+<h3>Range sum with point assignment</h3>
+<pre class="codehilite"><code class="language-cpp">int B=max(1,(int)sqrt(n));
+vector&lt;ll&gt; b((n+B-1)/B);
+
+for (int i=0;i&lt;n;++i)
+    b[i/B]+=a[i];
+
+void set(int i,ll x) {
+    b[i/B]+=x-a[i];
+    a[i]=x;
+}
+
+ll query(int l,int r) {
+    ll ans=0;
+
+    while (l&lt;r &amp;&amp; l%B)
+        ans+=a[l++];
+
+    while (l+B&lt;=r) {
+        ans+=b[l/B];
+        l+=B;
+    }
+
+    while (l&lt;r)
+        ans+=a[l++];
+
+    return ans;
+}
+</code></pre>
+
+<p>Point updates take O(1).</p>
+<p>Range queries take O(√n) with the conventional block size.</p>
+<p>The segment tree provides a better asymptotic query bound.</p>
+<p>The square-root solution has excellent locality, a small implementation, and an absence of recursive administrative procedures.</p>
+<p>The benchmark may have opinions.</p>
+<h2>XIX. Persistent Data Structures: The Past Has Not Been Deleted</h2>
+<p>Persistence allows access to historical versions of a data structure after modifications.</p>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Partial persistence</td>
+<td>Read the past. Modify only the present.</td>
+</tr>
+<tr>
+<td>Full persistence</td>
+<td>Modify the past and establish alternate timelines.</td>
+</tr>
+<tr>
+<td>Confluent persistence</td>
+<td>Historical timelines may be combined under supported operations.</td>
+</tr>
+<tr>
+<td>Path copying</td>
+<td>Duplicate only the organizational records affected by a change.</td>
+</tr>
+<tr>
+<td>Structural sharing</td>
+<td>Unchanged historical material remains shared.</td>
+</tr>
+<tr>
+<td>Fat nodes</td>
+<td>A node retains several historical values.</td>
+</tr>
+<tr>
+<td>Version root</td>
+<td>An entire historical arrangement has acquired a handle.</td>
+</tr>
+</tbody>
+</table>
+<p>The programmer updates one element.</p>
+<p>The data structure remembers the previous universe.</p>
+<h3>Persistent segment tree</h3>
+<pre class="codehilite"><code class="language-cpp">struct Node {
+    int l=0,r=0;
+    ll sum=0;
+};
+
+vector&lt;Node&gt; t(1);
+
+int update(int p,int l,int r,int i,ll x) {
+    int q=t.size();
+    t.push_back(t[p]);
+    t[q].sum+=x;
+
+    if (r-l==1) return q;
+
+    int m=(l+r)/2;
+
+    if (i&lt;m) {
+        int c=update(t[q].l,l,m,i,x);
+        t[q].l=c;
+    } else {
+        int c=update(t[q].r,m,r,i,x);
+        t[q].r=c;
+    }
+
+    return q;
+}
+
+ll query(int p,int l,int r,int a,int b) {
+    if (!p || b&lt;=l || r&lt;=a) return 0;
+    if (a&lt;=l &amp;&amp; r&lt;=b) return t[p].sum;
+
+    int m=(l+r)/2;
+
+    return query(t[p].l,l,m,a,b)
+         + query(t[p].r,m,r,a,b);
+}
+</code></pre>
+
+<p>Node zero represents an empty subtree.</p>
+<p>Each point addition creates O(log n) new nodes.</p>
+<p>The previous root remains valid.</p>
+<pre class="codehilite"><code class="language-cpp">root[0]=0;
+
+for (int i=0;i&lt;n;++i)
+    root[i+1]=update(root[i],0,V,a[i],1);
+</code></pre>
+
+<p>Here the value domain is <code>[0,V)</code>, and each root represents the frequency distribution of an array prefix.</p>
+<h3>Range kth-smallest</h3>
+<pre class="codehilite"><code class="language-cpp">int kth(int a,int b,int l,int r,ll k) {
+    if (r-l==1) return l;
+
+    int m=(l+r)/2;
+    ll cnt=t[t[b].l].sum-t[t[a].l].sum;
+
+    if (k&lt;=cnt)
+        return kth(t[a].l,t[b].l,l,m,k);
+
+    return kth(t[a].r,t[b].r,m,r,k-cnt);
+}
+</code></pre>
+
+<p>Given roots <code>root[L]</code> and <code>root[R]</code>, this returns the kth-smallest value in <code>[L,R)</code>, with one-indexed k.</p>
+<p>Requires valid frequency differences and a valid rank.</p>
+<p>The array interval has become the difference between two historical statistical universes.</p>
+<p>The <a href="filesystems-but-existential.html">filesystem installment</a> would like to discuss snapshots again.</p>
+<h2>XX. Rollback DSU: Reversible Corporate Mergers</h2>
+<p>Ordinary disjoint set union uses path compression and union by size or rank.</p>
+<p>Path compression modifies potentially many parent pointers during a find operation.</p>
+<p>This makes straightforward rollback inconvenient.</p>
+<p>A rollback DSU typically uses union by size without path compression and records successful modifications.</p>
+<h3>Implementation</h3>
+<pre class="codehilite"><code class="language-cpp">struct DSU {
+    vector&lt;int&gt; p;
+    vector&lt;pair&lt;int,int&gt;&gt; hist;
+    int comps;
+
+    DSU(int n):p(n,-1),comps(n) {}
+
+    int find(int x) {
+        while (p[x]&gt;=0) x=p[x];
+        return x;
+    }
+
+    int snap() {
+        return hist.size();
+    }
+
+    bool unite(int a,int b) {
+        a=find(a);
+        b=find(b);
+
+        if (a==b) return false;
+        if (p[a]&gt;p[b]) swap(a,b);
+
+        hist.emplace_back(a,p[a]);
+        hist.emplace_back(b,p[b]);
+
+        p[a]+=p[b];
+        p[b]=a;
+        --comps;
+
+        return true;
+    }
+
+    void rollback(int s) {
+        while ((int)hist.size()&gt;s) {
+            auto [b,pb]=hist.back();
+            hist.pop_back();
+
+            auto [a,pa]=hist.back();
+            hist.pop_back();
+
+            p[a]=pa;
+            p[b]=pb;
+            ++comps;
+        }
+    }
+};
+</code></pre>
+
+<p>Snapshots must come from <code>snap()</code> and belong to the current rollback history.</p>
+<p>Find and union take O(log n) worst-case time.</p>
+<p>Undoing one successful union takes O(1).</p>
+<p>Management has retained the paperwork necessary to reverse its mergers.</p>
+<h3>Offline dynamic connectivity</h3>
+<p>Suppose edges are added and removed over time.</p>
+<p>Ordinary DSU cannot efficiently delete arbitrary edges.</p>
+<p>Instead:</p>
+<ol>
+<li>Determine the time intervals during which each edge exists.</li>
+<li>Insert each interval into a segment tree over time.</li>
+<li>Traverse the time segment tree.</li>
+<li>Apply the edges associated with the current node.</li>
+<li>Answer queries at leaves.</li>
+<li>Roll back when leaving the node.</li>
+</ol>
+<pre class="codehilite"><code class="language-cpp">void dfs(int p,int l,int r) {
+    int s=uf.snap();
+
+    for (auto [u,v]:edges[p])
+        uf.unite(u,v);
+
+    if (r-l==1) {
+        answer(l);
+    } else {
+        int m=(l+r)/2;
+        dfs(p*2,l,m);
+        dfs(p*2+1,m,r);
+    }
+
+    uf.rollback(s);
+}
+</code></pre>
+
+<p>An edge deletion problem has become an insertion-only problem through a reinterpretation of time.</p>
+<p>The segment tree is no longer storing array statistics.</p>
+<p>It is managing historical reality.</p>
+<h2>XXI. Wavelet Trees: Numerical Jurisdictions</h2>
+<p>A wavelet tree recursively partitions elements according to their values while preserving enough information about their original positions to answer range queries.</p>
+<p>It supports operations such as:</p>
+<table>
+<thead>
+<tr>
+<th>Operation</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Range kth</td>
+<td>Identify the employee with a particular numerical rank inside a neighborhood.</td>
+</tr>
+<tr>
+<td>Range count</td>
+<td>Count residents satisfying a value restriction.</td>
+</tr>
+<tr>
+<td>Rank</td>
+<td>How many occurrences of this value precede this position?</td>
+</tr>
+<tr>
+<td>Quantile</td>
+<td>Determine the relevant statistical boundary.</td>
+</tr>
+<tr>
+<td>Range frequency</td>
+<td>How often does this value appear in this geographical interval?</td>
+</tr>
+</tbody>
+</table>
+<p>The segment tree ordinarily partitions positions.</p>
+<p>The wavelet tree partitions values while retaining positional information.</p>
+<p>This distinction is the entire architectural idea.</p>
+<h3>Compact wavelet tree</h3>
+<pre class="codehilite"><code class="language-cpp">struct WT {
+    int lo,hi;
+    vector&lt;int&gt; p;
+    WT *l=nullptr,*r=nullptr;
+
+    WT(vector&lt;int&gt; a,int lo,int hi)
+        :lo(lo),hi(hi) {
+
+        if (lo==hi || a.empty()) return;
+
+        int m=lo+(hi-lo)/2;
+        vector&lt;int&gt; x,y;
+
+        p.push_back(0);
+
+        for (int v:a) {
+            p.push_back(p.back()+(v&lt;=m));
+
+            if (v&lt;=m) x.push_back(v);
+            else y.push_back(v);
+        }
+
+        if (!x.empty()) l=new WT(move(x),lo,m);
+        if (!y.empty()) r=new WT(move(y),m+1,hi);
+    }
+
+    int kth(int a,int b,int k) {
+        if (lo==hi) return lo;
+
+        int x=p[a],y=p[b];
+        int cnt=y-x;
+
+        if (k&lt;=cnt)
+            return l-&gt;kth(x,y,k);
+
+        return r-&gt;kth(a-x,b-y,k-cnt);
+    }
+};
+</code></pre>
+
+<p>Assumes a valid integer value domain and representable midpoint arithmetic.</p>
+<p>Queries use half-open intervals and one-indexed ranks.</p>
+<p>Coordinate compression is useful for reducing the value domain.</p>
+<p>Construction and query complexity are O(n log V) and O(log V), respectively, for domain size V.</p>
+<h3>Wavelet matrix</h3>
+<p>A wavelet matrix reorganizes related partition information into level-wise structures.</p>
+<p>It avoids the ordinary pointer-based tree layout and is particularly attractive for succinct representations and practical memory locality.</p>
+<p>The wavelet tree has reconsidered its physical accommodation.</p>
+<h3>Persistent segment tree versus wavelet tree</h3>
+<table>
+<thead>
+<tr>
+<th>Concern</th>
+<th>Persistent segment tree</th>
+<th>Wavelet tree/matrix</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Primary organization</td>
+<td>Historical frequency distributions</td>
+<td>Hierarchical value partitions</td>
+</tr>
+<tr>
+<td>Static range kth</td>
+<td>Supported</td>
+<td>Supported</td>
+</tr>
+<tr>
+<td>Versioned updates</td>
+<td>Natural with path copying</td>
+<td>Requires more specialized machinery</td>
+</tr>
+<tr>
+<td>Compact static representation</td>
+<td>Often relatively node-heavy</td>
+<td>Can be highly compact</td>
+</tr>
+<tr>
+<td>Conceptual appeal</td>
+<td>Alternate timelines</td>
+<td>Numerical geography</td>
+</tr>
+</tbody>
+</table>
+<p>Both can solve the same familiar static range-order-statistics problem.</p>
+<p>The competitive programmer chooses whichever implementation they can remember under pressure.</p>
+<h2>XXII. Li Chao Trees: Territorial Disputes Between Lines</h2>
+<p>A Li Chao tree maintains a collection of functions, commonly lines, and answers minimum or maximum queries at specified coordinates.</p>
+<p>Two distinct lines intersect at most once.</p>
+<p>This property permits the tree to retain a suitable line at each node and recursively handle the region where another line may be preferable.</p>
+<h3>Minimum Li Chao tree</h3>
+<pre class="codehilite"><code class="language-cpp">struct Line {
+    ll m,b;
+
+    __int128 eval(ll x) const {
+        return (__int128)m*x+b;
+    }
+};
+
+struct LC {
+    Line f;
+    LC *l=nullptr,*r=nullptr;
+
+    LC(Line f):f(f) {}
+};
+
+void add(LC*&amp; t,ll l,ll r,Line f) {
+    if (!t) {
+        t=new LC(f);
+        return;
+    }
+
+    ll m=l+(r-l)/2;
+
+    bool a=f.eval(l)&lt;t-&gt;f.eval(l);
+    bool b=f.eval(m)&lt;t-&gt;f.eval(m);
+
+    if (b) swap(f,t-&gt;f);
+    if (l==r) return;
+
+    if (a!=b)
+        add(t-&gt;l,l,m,f);
+    else
+        add(t-&gt;r,m+1,r,f);
+}
+</code></pre>
+
+<p>This implementation uses an inclusive integer coordinate domain <code>[l,r]</code>.</p>
+<p>Assume the domain width fits in <code>ll</code>.</p>
+<h3>Query</h3>
+<pre class="codehilite"><code class="language-cpp">const __int128 INF128=(__int128)1&lt;&lt;126;
+
+__int128 query(LC* t,ll l,ll r,ll x) {
+    if (!t) return INF128;
+
+    __int128 ans=t-&gt;f.eval(x);
+    if (l==r) return ans;
+
+    ll m=l+(r-l)/2;
+
+    if (x&lt;=m)
+        return min(ans,query(t-&gt;l,l,m,x));
+
+    return min(ans,query(t-&gt;r,m+1,r,x));
+}
+</code></pre>
+
+<p>Queries must lie within the declared domain, and valid evaluations must remain below the chosen infinity sentinel.</p>
+<p>Insertion and query take O(log V) over an integer domain of width V.</p>
+<p>The tree does not explicitly maintain the entire geometric envelope.</p>
+<p>It maintains sufficient local information to determine the best line at a requested coordinate.</p>
+<p>The geometry has been subjected to territorial administration.</p>
+<h2>XXIII. Convex Hull Trick: The DP Has Become a Geometry Problem</h2>
+<p>Consider a recurrence:</p>
+<div class="math-display"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mrow><mi mathvariant="normal">d</mi><mi mathvariant="normal">p</mi></mrow><mo stretchy="false">[</mo><mi>i</mi><mo stretchy="false">]</mo><mo>=</mo><munder><mrow><mi>min</mi><mo>⁡</mo></mrow><mi>j</mi></munder><mo fence="true" stretchy="true" minsize="1.2em" maxsize="1.2em">(</mo><mrow><mi mathvariant="normal">d</mi><mi mathvariant="normal">p</mi></mrow><mo stretchy="false">[</mo><mi>j</mi><mo stretchy="false">]</mo><mo>+</mo><mi>b</mi><mo stretchy="false">[</mo><mi>j</mi><mo stretchy="false">]</mo><mtext> </mtext><mi>a</mi><mo stretchy="false">[</mo><mi>i</mi><mo stretchy="false">]</mo><mo fence="true" stretchy="true" minsize="1.2em" maxsize="1.2em">)</mo></mrow><annotation encoding="application/x-tex">\mathrm{dp}[i] = \min_j \bigl(\mathrm{dp}[j] + b[j]\,a[i]\bigr)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord"><span class="mord mathrm">dp</span></span><span class="mopen">[</span><span class="mord mathnormal">i</span><span class="mclose">]</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1.7138em;vertical-align:-0.8638em;"></span><span class="mop op-limits"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.6679em;"><span style="top:-2.3723em;margin-left:0em;"><span class="pstrut" style="height:3em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0572em;">j</span></span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span><span class="mop">min</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.8638em;"><span></span></span></span></span></span><span class="mopen"><span class="delimsizing size1">(</span></span><span class="mord"><span class="mord mathrm">dp</span></span><span class="mopen">[</span><span class="mord mathnormal" style="margin-right:0.0572em;">j</span><span class="mclose">]</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1.2em;vertical-align:-0.35em;"></span><span class="mord mathnormal">b</span><span class="mopen">[</span><span class="mord mathnormal" style="margin-right:0.0572em;">j</span><span class="mclose">]</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">a</span><span class="mopen">[</span><span class="mord mathnormal">i</span><span class="mclose">]</span><span class="mclose"><span class="delimsizing size1">)</span></span></span></span></span></span></div>
+<p>For each j, define a line:</p>
+<p><code>y = b[j]*x + dp[j]</code></p>
+<p>Then computing <code>dp[i]</code> becomes a minimum-line query at <code>x=a[i]</code>.</p>
+<p>The dynamic programming recurrence has become a geometric lower envelope.</p>
+<h3>Monotone hull</h3>
+<p>For minimum queries with strictly decreasing slopes and nondecreasing query coordinates:</p>
+<pre class="codehilite"><code class="language-cpp">deque&lt;Line&gt; h;
+
+bool bad(Line a,Line b,Line c) {
+    return ((__int128)b.b-a.b)*
+           ((__int128)b.m-c.m)
+        &gt;= ((__int128)c.b-b.b)*
+           ((__int128)a.m-b.m);
+}
+
+void add(Line x) {
+    while (h.size()&gt;=2 &amp;&amp;
+           bad(h[h.size()-2],h.back(),x))
+        h.pop_back();
+
+    h.push_back(x);
+}
+
+__int128 query(ll x) {
+    while (h.size()&gt;=2 &amp;&amp;
+           h[0].eval(x)&gt;=h[1].eval(x))
+        h.pop_front();
+
+    return h.front().eval(x);
+}
+</code></pre>
+
+<p>Requires a nonempty hull, the stated monotonicity, distinct slopes, and representable cross-product arithmetic.</p>
+<p>Handle equal slopes separately by retaining the smaller intercept.</p>
+<p>Under these assumptions, operations take amortized O(1).</p>
+<h3>The alternatives</h3>
+<table>
+<thead>
+<tr>
+<th>Situation</th>
+<th>Suitable approach</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Monotone slopes and queries</td>
+<td>Deque hull</td>
+</tr>
+<tr>
+<td>Monotone slopes, arbitrary queries</td>
+<td>Hull with binary search</td>
+</tr>
+<tr>
+<td>Arbitrary insertion order</td>
+<td>Dynamic line container or Li Chao tree</td>
+</tr>
+<tr>
+<td>Known discrete query coordinates</td>
+<td>Coordinate-compressed Li Chao tree</td>
+</tr>
+<tr>
+<td>Segment-restricted lines</td>
+<td>Li Chao tree with interval insertion</td>
+</tr>
+</tbody>
+</table>
+<p>The programmer has discovered a quadratic recurrence.</p>
+<p>The editorial has discovered geometry.</p>
+<p>The programmer is experiencing the consequences.</p>
+<h2>XXIV. Tries: Identity Through Prefix Investigation</h2>
+<p>A trie organizes strings according to their prefixes.</p>
+<p>Each transition consumes a symbol.</p>
+<p>Common prefixes share structural representation.</p>
+<table>
+<thead>
+<tr>
+<th>Structure</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ordinary trie</td>
+<td>Your identity has been investigated one character at a time.</td>
+</tr>
+<tr>
+<td>Binary trie</td>
+<td>Your identity has been investigated one bit at a time.</td>
+</tr>
+<tr>
+<td>Radix tree</td>
+<td>Several consecutive administrative transitions have been consolidated.</td>
+</tr>
+<tr>
+<td>Patricia trie</td>
+<td>The organization has eliminated unnecessary branching paperwork.</td>
+</tr>
+<tr>
+<td>Ternary search trie</td>
+<td>Character transitions have acquired comparison-based alternatives.</td>
+</tr>
+<tr>
+<td>Aho–Corasick automaton</td>
+<td>The trie has learned where to continue after disappointment.</td>
+</tr>
+</tbody>
+</table>
+<h3>Binary XOR trie</h3>
+<pre class="codehilite"><code class="language-cpp">struct Trie {
+    vector&lt;array&lt;int,2&gt;&gt; t={{-1,-1}};
+
+    void add(ull x) {
+        int p=0;
+
+        for (int b=63;b&gt;=0;--b) {
+            int k=x&gt;&gt;b&amp;1;
+
+            if (t[p][k]==-1) {
+                t[p][k]=t.size();
+                t.push_back({-1,-1});
+            }
+
+            p=t[p][k];
+        }
+    }
+
+    ull maxxor(ull x) {
+        int p=0;
+        ull ans=0;
+
+        for (int b=63;b&gt;=0;--b) {
+            int k=x&gt;&gt;b&amp;1;
+
+            if (t[p][k^1]!=-1) {
+                ans|=1ULL&lt;&lt;b;
+                k^=1;
+            }
+
+            p=t[p][k];
+        }
+
+        return ans;
+    }
+};
+</code></pre>
+
+<p>Requires at least one inserted value before querying.</p>
+<p>Assumes 64-bit unsigned integers.</p>
+<p>The trie chooses the opposite bit whenever possible, beginning with the most significant bit.</p>
+<p>Greedy has acquired a physical organizational structure.</p>
+<h3>Trie memory consumption</h3>
+<p>An alphabet of size 26 and one million nodes requires approximately 104 MB for dense 32-bit transition arrays alone.</p>
+<p>The strings were relatively small.</p>
+<p>Their organizational paperwork was not.</p>
+<h2>XXV. Suffix Structures: Text with Excessive Historical Documentation</h2>
+<table>
+<thead>
+<tr>
+<th>Structure</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Suffix array</td>
+<td>Every suffix has received a lexicographic rank.</td>
+</tr>
+<tr>
+<td>LCP array</td>
+<td>Adjacent suffixes have documented their shared history.</td>
+</tr>
+<tr>
+<td>Suffix tree</td>
+<td>All suffixes have been compressed into a branching institution.</td>
+</tr>
+<tr>
+<td>Suffix automaton</td>
+<td>Substrings with equivalent ending-position behavior have been grouped.</td>
+</tr>
+<tr>
+<td>Eertree</td>
+<td>Palindromes have established an independent administrative graph.</td>
+</tr>
+<tr>
+<td>FM-index</td>
+<td>Your text has been compressed without surrendering all search capabilities.</td>
+</tr>
+<tr>
+<td>Burrows–Wheeler transform</td>
+<td>Text has been rearranged to make its redundancies more administratively convenient.</td>
+</tr>
+</tbody>
+</table>
+<h3>Suffix automaton extension</h3>
+<pre class="codehilite"><code class="language-cpp">struct State {
+    int len=0,link=-1;
+    map&lt;char,int&gt; go;
+};
+
+vector&lt;State&gt; st(1);
+int last=0;
+
+void extend(char c) {
+    int cur=st.size();
+    st.push_back(State{});
+    st[cur].len=st[last].len+1;
+
+    int p=last;
+
+    while (p!=-1 &amp;&amp; !st[p].go.count(c)) {
+        st[p].go[c]=cur;
+        p=st[p].link;
+    }
+
+    if (p==-1) {
+        st[cur].link=0;
+    } else {
+        int q=st[p].go[c];
+
+        if (st[p].len+1==st[q].len) {
+            st[cur].link=q;
+        } else {
+            int cl=st.size();
+            st.push_back(st[q]);
+            st[cl].len=st[p].len+1;
+
+            while (p!=-1 &amp;&amp;
+                   st[p].go.count(c) &amp;&amp;
+                   st[p].go[c]==q) {
+                st[p].go[c]=cl;
+                p=st[p].link;
+            }
+
+            st[q].link=st[cur].link=cl;
+        }
+    }
+
+    last=cur;
+}
+</code></pre>
+
+<p>Call <code>extend</code> for each character of the input.</p>
+<p>For a nonempty string of length n, the automaton has O(n) states, at most <code>2n−1</code> when n is at least two.</p>
+<h3>Counting distinct substrings</h3>
+<pre class="codehilite"><code class="language-cpp">ll ans=0;
+
+for (int i=1;i&lt;(int)st.size();++i)
+    ans+=st[i].len-st[st[i].link].len;
+</code></pre>
+
+<p>Each state represents an interval of substring lengths sharing the relevant ending-position behavior.</p>
+<p>The total number of distinct substrings follows from summing those interval sizes.</p>
+<p>The quadratic collection of substrings has been compressed into linear structural information.</p>
+<p>The string has become an equivalence relation.</p>
+<h2>XXVI. Heavy-Light Decomposition: Trees with Preferred Career Paths</h2>
+<p>Heavy-light decomposition partitions a rooted tree into chains.</p>
+<p>Each vertex selects a child with maximum subtree size as its heavy child.</p>
+<p>All remaining child edges are light.</p>
+<p>Every root-to-vertex path crosses O(log n) light edges.</p>
+<h3>Preprocessing</h3>
+<pre class="codehilite"><code class="language-cpp">void dfs(int u,int p) {
+    par[u]=p;
+    sz[u]=1;
+    heavy[u]=-1;
+
+    for (int v:g[u]) {
+        if (v==p) continue;
+
+        dep[v]=dep[u]+1;
+        dfs(v,u);
+        sz[u]+=sz[v];
+
+        if (heavy[u]==-1 ||
+            sz[v]&gt;sz[heavy[u]])
+            heavy[u]=v;
+    }
+}
+
+void decomp(int u,int h) {
+    head[u]=h;
+    pos[u]=timer++;
+
+    if (heavy[u]!=-1)
+        decomp(heavy[u],h);
+
+    for (int v:g[u])
+        if (v!=par[u] &amp;&amp; v!=heavy[u])
+            decomp(v,v);
+}
+</code></pre>
+
+<p>Initialize the timer to zero, the root depth appropriately, and call <code>dfs(root,-1)</code> followed by <code>decomp(root,root)</code>.</p>
+<h3>Path sum</h3>
+<pre class="codehilite"><code class="language-cpp">ll path(int u,int v) {
+    ll ans=0;
+
+    while (head[u]!=head[v]) {
+        if (dep[head[u]]&lt;dep[head[v]])
+            swap(u,v);
+
+        ans+=seg.query(pos[head[u]],pos[u]+1);
+        u=par[head[u]];
+    }
+
+    if (dep[u]&gt;dep[v]) swap(u,v);
+
+    return ans+seg.query(pos[u],pos[v]+1);
+}
+</code></pre>
+
+<p>Assumes a segment tree storing vertex values in decomposition order.</p>
+<p>The path is divided into O(log n) contiguous intervals.</p>
+<p>Each interval query takes O(log n).</p>
+<p>The tree query takes O(log² n).</p>
+<p>For noncommutative aggregates, preserve traversal direction and the order of the pieces.</p>
+<h3>The HLD experience</h3>
+<p>The problem contains a tree.</p>
+<p>The tree has been flattened.</p>
+<p>The path has become several array intervals.</p>
+<p>The array intervals have been delegated to a segment tree.</p>
+<p>The segment tree has been given lazy propagation.</p>
+<p>The original tree has been subjected to considerable administrative transformation.</p>
+<p>The answer is still a sum.</p>
+<h2>XXVII. Splay Trees: Frequently Visited Employees Get Promoted</h2>
+<p>A splay tree moves an accessed node toward the root through rotations.</p>
+<p>It does not maintain an explicit AVL-style height invariant or red-black color invariant.</p>
+<p>Instead, its amortized analysis establishes logarithmic operation costs over sequences of operations.</p>
+<table>
+<thead>
+<tr>
+<th>Rotation</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Zig</td>
+<td>The employee's manager is already the root. Promote once.</td>
+</tr>
+<tr>
+<td>Zig-zig</td>
+<td>Employee and manager occupy corresponding sides of the hierarchy. Restructure twice.</td>
+</tr>
+<tr>
+<td>Zig-zag</td>
+<td>Employee and manager occupy opposing sides. Restructure accordingly.</td>
+</tr>
+</tbody>
+</table>
+<h3>The central idea</h3>
+<p>Frequently accessed elements tend to remain near the root.</p>
+<p>A particular operation may take linear time.</p>
+<p>The sequence receives an amortized logarithmic guarantee.</p>
+<p>The tree's physical organization adapts to its workload.</p>
+<p>Management has implemented an access-frequency-sensitive promotion policy.</p>
+<h3>Why competitive programmers care</h3>
+<p>Splay trees support split and join operations and form the basis of common link-cut tree implementations.</p>
+<p>The ordinary splay tree reorganizes one search tree.</p>
+<p>The link-cut tree reorganizes representations of paths inside a dynamic forest.</p>
+<p>The organizational restructuring has acquired another level of abstraction.</p>
+<h2>XXVIII. Link-Cut Trees: The Forest Has Acquired Dynamic Management</h2>
+<p>A link-cut tree maintains a forest under operations such as linking two trees, cutting an edge, and querying information along paths.</p>
+<p>A common implementation represents preferred paths using auxiliary splay trees.</p>
+<p>The represented forest and the auxiliary trees are different organizational structures.</p>
+<p>This is an important distinction.</p>
+<p>It is also the source of considerable suffering.</p>
+<table>
+<thead>
+<tr>
+<th>Operation</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>access(x)</code></td>
+<td>Rearrange preferred paths so the represented root-to-x path becomes accessible.</td>
+</tr>
+<tr>
+<td><code>makeroot(x)</code></td>
+<td>The organization has appointed a new root.</td>
+</tr>
+<tr>
+<td><code>findroot(x)</code></td>
+<td>Identify the current ultimate administrative superior.</td>
+</tr>
+<tr>
+<td><code>link(x,y)</code></td>
+<td>Establish a relationship between separate organizations.</td>
+</tr>
+<tr>
+<td><code>cut(x,y)</code></td>
+<td>Dissolve an existing direct relationship.</td>
+</tr>
+<tr>
+<td><code>split(x,y)</code></td>
+<td>Expose the represented path between two employees.</td>
+</tr>
+<tr>
+<td>Auxiliary root</td>
+<td>A root in the splay representation, not necessarily the represented forest.</td>
+</tr>
+<tr>
+<td>Preferred edge</td>
+<td>A relationship currently selected for special representation.</td>
+</tr>
+<tr>
+<td>Virtual child</td>
+<td>A represented-tree child outside the current preferred path.</td>
+</tr>
+</tbody>
+</table>
+<h3>Core representation</h3>
+<p>Use vertex indices beginning at one, with zero representing the null node.</p>
+<pre class="codehilite"><code class="language-cpp">struct N {
+    int ch[2]={};
+    int p=0;
+    bool rev=false;
+    ll val=0,sum=0;
+};
+
+vector&lt;N&gt; t;
+</code></pre>
+
+<p>Initialize <code>t</code> with n+1 nodes, including the all-zero sentinel.</p>
+<h3>Auxiliary root detection</h3>
+<pre class="codehilite"><code class="language-cpp">bool isroot(int x) {
+    int p=t[x].p;
+
+    return !p ||
+        (t[p].ch[0]!=x &amp;&amp; t[p].ch[1]!=x);
+}
+</code></pre>
+
+<p>The parent pointer can represent an auxiliary-tree parent or a path-parent relationship.</p>
+<p>The same field has acquired two related administrative responsibilities.</p>
+<h3>Aggregate and reversal</h3>
+<pre class="codehilite"><code class="language-cpp">void pull(int x) {
+    t[x].sum=t[x].val
+        +t[t[x].ch[0]].sum
+        +t[t[x].ch[1]].sum;
+}
+
+void flip(int x) {
+    if (!x) return;
+
+    swap(t[x].ch[0],t[x].ch[1]);
+    t[x].rev^=1;
+}
+
+void push(int x) {
+    if (!t[x].rev) return;
+
+    flip(t[x].ch[0]);
+    flip(t[x].ch[1]);
+    t[x].rev=false;
+}
+</code></pre>
+
+<h3>Rotation</h3>
+<pre class="codehilite"><code class="language-cpp">void rotate(int x) {
+    int y=t[x].p,z=t[y].p;
+    int k=t[y].ch[1]==x;
+    int w=t[x].ch[k^1];
+
+    if (!isroot(y))
+        t[z].ch[t[z].ch[1]==y]=x;
+
+    t[x].p=z;
+    t[x].ch[k^1]=y;
+    t[y].p=x;
+
+    t[y].ch[k]=w;
+    if (w) t[w].p=y;
+
+    pull(y);
+    pull(x);
+}
+</code></pre>
+
+<h3>Splaying</h3>
+<pre class="codehilite"><code class="language-cpp">void splay(int x) {
+    vector&lt;int&gt; st={x};
+
+    for (int y=x;!isroot(y);)
+        st.push_back(y=t[y].p);
+
+    while (!st.empty()) {
+        push(st.back());
+        st.pop_back();
+    }
+
+    while (!isroot(x)) {
+        int y=t[x].p,z=t[y].p;
+
+        if (!isroot(y)) {
+            bool a=t[y].ch[1]==x;
+            bool b=t[z].ch[1]==y;
+
+            rotate(a==b?y:x);
+        }
+
+        rotate(x);
+    }
+}
+</code></pre>
+
+<p>Propagate reversal flags before rotations.</p>
+<p>Otherwise, the physical child arrangement may not correspond to the logical orientation assumed by the rotation.</p>
+<p>The data structure has become incorrect in two different coordinate systems.</p>
+<h3>Access</h3>
+<pre class="codehilite"><code class="language-cpp">void access(int x) {
+    int last=0;
+
+    for (int y=x;y;y=t[y].p) {
+        splay(y);
+        t[y].ch[1]=last;
+
+        if (last) t[last].p=y;
+
+        pull(y);
+        last=y;
+    }
+
+    splay(x);
+}
+</code></pre>
+
+<p>The detached former right child's parent pointer intentionally remains a path-parent relationship.</p>
+<p>This is not an ordinary binary search tree.</p>
+<h3>Rerooting and connectivity</h3>
+<pre class="codehilite"><code class="language-cpp">void makeroot(int x) {
+    access(x);
+    flip(x);
+}
+
+int findroot(int x) {
+    access(x);
+    push(x);
+
+    while (t[x].ch[0]) {
+        x=t[x].ch[0];
+        push(x);
+    }
+
+    splay(x);
+    return x;
+}
+</code></pre>
+
+<h3>Linking and cutting</h3>
+<pre class="codehilite"><code class="language-cpp">bool link(int x,int y) {
+    makeroot(x);
+
+    if (findroot(y)==x)
+        return false;
+
+    t[x].p=y;
+    return true;
+}
+
+bool cut(int x,int y) {
+    makeroot(x);
+    access(y);
+
+    if (t[y].ch[0]!=x || t[x].ch[1])
+        return false;
+
+    t[y].ch[0]=0;
+    t[x].p=0;
+    pull(y);
+
+    return true;
+}
+</code></pre>
+
+<h3>Path aggregate</h3>
+<pre class="codehilite"><code class="language-cpp">ll pathsum(int x,int y) {
+    makeroot(x);
+    access(y);
+    return t[y].sum;
+}
+</code></pre>
+
+<p>Requires x and y to be connected.</p>
+<p>For point assignment:</p>
+<pre class="codehilite"><code class="language-cpp">void setval(int x,ll v) {
+    access(x);
+    t[x].val=v;
+    pull(x);
+}
+</code></pre>
+
+<p>These operations have amortized O(log n) complexity under the standard link-cut tree analysis.</p>
+<p>This compact implementation maintains vertex path sums, not arbitrary represented-subtree aggregates.</p>
+<h3>The link-cut tree experience</h3>
+<p>The programmer has implemented a dynamic forest.</p>
+<p>The forest contains trees.</p>
+<p>The trees are represented through paths.</p>
+<p>The paths are represented through splay trees.</p>
+<p>The splay trees change shape during queries.</p>
+<p>The parent pointer does not always represent the same kind of parent.</p>
+<p>The root is not necessarily the root.</p>
+<p>The child is not necessarily the child.</p>
+<p>The query modifies the data structure.</p>
+<p>The result is a number.</p>
+<p>The number is incorrect.</p>
+<p>The programmer has no idea which tree to inspect.</p>
+<h2>XXIX. Euler Tour Trees and Top Trees: Alternative Forest Bureaucracies</h2>
+<table>
+<thead>
+<tr>
+<th>Structure</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Euler tour tree</td>
+<td>Represent a dynamic tree through a dynamically maintained traversal sequence.</td>
+</tr>
+<tr>
+<td>Link-cut tree</td>
+<td>Represent preferred paths through auxiliary search trees.</td>
+</tr>
+<tr>
+<td>Top tree</td>
+<td>Represent a dynamic tree through hierarchically combined clusters with small boundaries.</td>
+</tr>
+<tr>
+<td>Dynamic connectivity structure</td>
+<td>Maintain connectivity despite the general graph's unwillingness to remain a forest.</td>
+</tr>
+</tbody>
+</table>
+<p>Euler tour trees are particularly natural for certain component and rooted-subtree aggregate problems.</p>
+<p>Link-cut trees are particularly natural for path aggregates.</p>
+<p>Top trees provide a powerful cluster-based abstraction for sophisticated dynamic tree information.</p>
+<p>None is a universal replacement for the others.</p>
+<p>The programmer has read the words "dynamic tree."</p>
+<p>The programmer has selected a link-cut tree before reading the actual operations.</p>
+<p>This is an architectural decision with consequences.</p>
+<h2>XXX. B-Trees: Storage Has Become Expensive to Visit</h2>
+<p>Ordinary binary search trees minimize the number of comparisons through logarithmic depth.</p>
+<p>For databases and storage systems, the cost of retrieving a node can dominate the cost of comparisons inside it.</p>
+<p>B-trees address this through high branching factors and nodes containing many keys.</p>
+<table>
+<thead>
+<tr>
+<th>Concept</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Fanout</td>
+<td>Management has acquired many direct reports.</td>
+</tr>
+<tr>
+<td>Page</td>
+<td>A physically meaningful unit of accommodation.</td>
+</tr>
+<tr>
+<td>Node split</td>
+<td>The department has exceeded its occupancy allowance.</td>
+</tr>
+<tr>
+<td>Node merge</td>
+<td>Two insufficiently populated departments have been consolidated.</td>
+</tr>
+<tr>
+<td>Redistribution</td>
+<td>Neighboring departments have exchanged employees.</td>
+</tr>
+<tr>
+<td>B+ tree leaf</td>
+<td>Actual records have been concentrated at the bottom of the hierarchy.</td>
+</tr>
+<tr>
+<td>Leaf links</td>
+<td>Adjacent leaf pages have established direct communication.</td>
+</tr>
+<tr>
+<td>Range scan</td>
+<td>Begin at the appropriate location and visit neighboring records.</td>
+</tr>
+</tbody>
+</table>
+<p>A B-tree with a branching factor of hundreds can represent enormous collections with very few levels.</p>
+<p>The CPU performs several additional comparisons.</p>
+<p>The storage system avoids additional expensive visits.</p>
+<p>This is an excellent trade.</p>
+<h3>The cache-aware perspective</h3>
+<p>B-trees are not exclusively useful on disks.</p>
+<p>Similar high-fanout arrangements can improve in-memory locality by reducing pointer chasing and organizing more useful information into nearby memory.</p>
+<p>The processor has been requesting this consideration since the linked list section.</p>
+<h2>XXXI. LSM Trees: Write Now, Organize Later</h2>
+<p>A log-structured merge tree buffers writes and periodically merges sorted collections.</p>
+<p>It is particularly useful for workloads requiring high write throughput.</p>
+<table>
+<thead>
+<tr>
+<th>Concept</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Memtable</td>
+<td>Recent changes have been retained in memory.</td>
+</tr>
+<tr>
+<td>Write-ahead log</td>
+<td>Recent changes have acquired durability paperwork.</td>
+</tr>
+<tr>
+<td>SSTable</td>
+<td>A sorted collection has been granted immutable storage.</td>
+</tr>
+<tr>
+<td>Flush</td>
+<td>Memory-resident records have been transferred to persistent accommodation.</td>
+</tr>
+<tr>
+<td>Compaction</td>
+<td>Several historical collections have been consolidated.</td>
+</tr>
+<tr>
+<td>Tombstone</td>
+<td>A deleted record remains administratively visible until appropriate cleanup.</td>
+</tr>
+<tr>
+<td>Bloom filter</td>
+<td>This collection probably does not require investigation.</td>
+</tr>
+<tr>
+<td>Write amplification</td>
+<td>One logical write has generated several physical writes.</td>
+</tr>
+<tr>
+<td>Read amplification</td>
+<td>One logical lookup has required several physical investigations.</td>
+</tr>
+<tr>
+<td>Space amplification</td>
+<td>The stored representation has exceeded the logical population.</td>
+</tr>
+</tbody>
+</table>
+<p>The B-tree maintains an organized hierarchy during modifications.</p>
+<p>The LSM tree accepts changes rapidly and schedules substantial reorganization afterward.</p>
+<p>The data structure has formalized procrastination.</p>
+<p>The background compaction process would like additional I/O bandwidth.</p>
+<h2>XXXII. Probabilistic Data Structures: We Have an Estimate</h2>
+<p>Not every application requires exact information.</p>
+<p>Approximate data structures can exchange a controlled degree of uncertainty for substantially reduced memory usage or computational cost.</p>
+<table>
+<thead>
+<tr>
+<th>Structure</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Bloom filter</td>
+<td>Probably present. Definitely absent.</td>
+</tr>
+<tr>
+<td>Counting Bloom filter</td>
+<td>Approximate membership with additional deletion paperwork.</td>
+</tr>
+<tr>
+<td>Cuckoo filter</td>
+<td>Approximate membership through compact fingerprints and relocation.</td>
+</tr>
+<tr>
+<td>Quotient filter</td>
+<td>Hash information has been divided into compact organizational components.</td>
+</tr>
+<tr>
+<td>Count-Min Sketch</td>
+<td>We have an approximate count, usually with an upward bias.</td>
+</tr>
+<tr>
+<td>Count Sketch</td>
+<td>Frequency estimation has acquired signed contributions.</td>
+</tr>
+<tr>
+<td>HyperLogLog</td>
+<td>Attendance has been estimated through unusual hash patterns.</td>
+</tr>
+<tr>
+<td>MinHash</td>
+<td>Set similarity has been approximated through representative hash values.</td>
+</tr>
+<tr>
+<td>SimHash</td>
+<td>Similar objects have been assigned approximately similar fingerprints.</td>
+</tr>
+<tr>
+<td>KLL sketch</td>
+<td>Quantiles have been estimated through compacted statistical records.</td>
+</tr>
+<tr>
+<td>t-digest</td>
+<td>Quantile estimation has developed particular interest in distribution tails.</td>
+</tr>
+</tbody>
+</table>
+<h3>Bloom filter</h3>
+<p>A Bloom filter uses a bit array and several hash-derived positions.</p>
+<p>Insertion sets the relevant bits.</p>
+<p>A membership query checks whether all relevant bits are set.</p>
+<p>If any required bit is zero, the element is absent.</p>
+<p>If all are one, the element may be present.</p>
+<h3>Compact illustration</h3>
+<pre class="codehilite"><code class="language-cpp">struct Bloom {
+    static constexpr int M=1&lt;&lt;20;
+    bitset&lt;M&gt; b;
+
+    void add(ull x) {
+        ull h1=chash::mix(x);
+        ull h2=chash::mix(x^0x9e3779b97f4a7c15ULL)|1;
+
+        for (int i=0;i&lt;7;++i)
+            b[(h1+i*h2)&amp;(M-1)]=1;
+    }
+
+    bool contains(ull x) {
+        ull h1=chash::mix(x);
+        ull h2=chash::mix(x^0x9e3779b97f4a7c15ULL)|1;
+
+        for (int i=0;i&lt;7;++i)
+            if (!b[(h1+i*h2)&amp;(M-1)])
+                return false;
+
+        return true;
+    }
+};
+</code></pre>
+
+<p>Uses the earlier mixing function and double-hashing-style position generation.</p>
+<p>This is an illustrative implementation, not a security-oriented membership mechanism.</p>
+<p>With m bits, n inserted elements, and k suitable hash positions, the approximate false-positive probability is:</p>
+<div class="math-display"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>p</mi><mo>≈</mo><msup><mrow><mo fence="true">(</mo><mn>1</mn><mo>−</mo><msup><mi>e</mi><mrow><mo>−</mo><mi>k</mi><mi>n</mi><mi mathvariant="normal">/</mi><mi>m</mi></mrow></msup><mo fence="true">)</mo></mrow><mi>k</mi></msup></mrow><annotation encoding="application/x-tex">p \approx \left(1-e^{-kn/m}\right)^k</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6776em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">p</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≈</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:2.039em;vertical-align:-0.65em;"></span><span class="minner"><span class="minner"><span class="mopen delimcenter" style="top:0em;"><span class="delimsizing size2">(</span></span><span class="mord">1</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord"><span class="mord mathnormal">e</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.938em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">−</span><span class="mord mathnormal mtight" style="margin-right:0.0315em;">k</span><span class="mord mathnormal mtight">n</span><span class="mord mtight">/</span><span class="mord mathnormal mtight">m</span></span></span></span></span></span></span></span></span><span class="mclose delimcenter" style="top:0em;"><span class="delimsizing size2">)</span></span></span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:1.389em;"><span style="top:-3.6029em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0315em;">k</span></span></span></span></span></span></span></span></span></span></span></span></div>
+<p>The ordinary insertion-only Bloom filter has no false negatives.</p>
+<p>It does have occasional false positives.</p>
+<p>The data structure is confidently capable of saying no.</p>
+<p>Its yes requires further investigation.</p>
+<h2>XXXIII. Succinct Data Structures: The Paperwork Has Been Compressed</h2>
+<p>A succinct data structure aims to use space close to the information-theoretic minimum while supporting useful operations.</p>
+<p>This is not merely ordinary compression.</p>
+<p>The compressed representation must remain computationally useful.</p>
+<table>
+<thead>
+<tr>
+<th>Concept</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Bitvector</td>
+<td>Boolean information has been granted one bit per position.</td>
+</tr>
+<tr>
+<td>Rank</td>
+<td>Count set bits preceding a position.</td>
+</tr>
+<tr>
+<td>Select</td>
+<td>Locate the kth set bit.</td>
+</tr>
+<tr>
+<td>Succinct tree</td>
+<td>Tree topology has been compressed while retaining navigational capabilities.</td>
+</tr>
+<tr>
+<td>Balanced parentheses</td>
+<td>A rooted ordered tree has become punctuation.</td>
+</tr>
+<tr>
+<td>LOUDS</td>
+<td>Tree structure has been represented through level-order unary degree information.</td>
+</tr>
+<tr>
+<td>Elias–Fano</td>
+<td>Monotone integers have acquired a compact searchable representation.</td>
+</tr>
+<tr>
+<td>RRR</td>
+<td>Bitvectors have been compressed according to their combinatorial possibilities.</td>
+</tr>
+<tr>
+<td>Compressed suffix array</td>
+<td>Text indexing has been placed under strict space regulations.</td>
+</tr>
+</tbody>
+</table>
+<h3>Rank over packed bits</h3>
+<pre class="codehilite"><code class="language-cpp">vector&lt;ull&gt; w;
+vector&lt;int&gt; pref;
+
+int rank1(int i) {
+    int q=i&gt;&gt;6,r=i&amp;63;
+
+    int ans=pref[q];
+
+    if (r)
+        ans+=__builtin_popcountll(
+            w[q]&amp;((1ULL&lt;&lt;r)-1));
+
+    return ans;
+}
+</code></pre>
+
+<p>Initialize <code>pref[q]</code> to the total number of set bits in words preceding q.</p>
+<p>The function counts ones in <code>[0,i)</code>.</p>
+<p>Allocate the prefix array with an extra terminal entry and ensure valid query bounds.</p>
+<p>This simple implementation uses more auxiliary space than sophisticated succinct rank structures, but illustrates the central operation.</p>
+<p>The Boolean array has been compressed.</p>
+<p>The processor has been asked to count the remaining information directly.</p>
+<h2>XXXIV. Bitsets: The Machine Word Has Become a Committee</h2>
+<p>A bitset stores Boolean values compactly and supports bitwise operations over groups of positions.</p>
+<p>This can accelerate algorithms that would otherwise process individual Boolean states.</p>
+<h3>Subset sum</h3>
+<pre class="codehilite"><code class="language-cpp">bitset&lt;MAX_SUM+1&gt; dp;
+dp[0]=1;
+
+for (int x:a)
+    dp|=dp&lt;&lt;x;
+</code></pre>
+
+<p>Every possible sum is represented by a bit.</p>
+<p>The transition is performed through shifts and bitwise OR.</p>
+<p>A large collection of individual Boolean operations has been consolidated into machine-word operations.</p>
+<h3>Graph intersections</h3>
+<pre class="codehilite"><code class="language-cpp">vector&lt;bitset&lt;MAXN&gt;&gt; g(n);
+
+int common(int u,int v) {
+    return (g[u]&amp;g[v]).count();
+}
+</code></pre>
+
+<p>This counts common neighbors.</p>
+<p>For dense graphs, bitset-based operations can be remarkably effective.</p>
+<p>The adjacency matrix has been compressed into a form the hardware finds agreeable.</p>
+<h3>The complexity distinction</h3>
+<p>An algorithm performing O(n²) individual Boolean operations may be implemented using approximately O(n²/w) word operations, where w is the machine-word width.</p>
+<p>The word-RAM model has entered the conversation.</p>
+<p>The CPU would like recognition for its contribution.</p>
+<h2>XXXV. Memory Pools: The Allocator Has Been Dismissed</h2>
+<p>Pointer-based data structures often create many small nodes.</p>
+<p>Individual heap allocations introduce allocator overhead, metadata, and potentially poor locality.</p>
+<p>Competitive programmers frequently replace general-purpose allocation with a preallocated node pool.</p>
+<h3>Index-based pool</h3>
+<pre class="codehilite"><code class="language-cpp">struct Node {
+    int l=0,r=0;
+    ll val=0;
+};
+
+vector&lt;Node&gt; pool(1);
+
+int make_node() {
+    pool.push_back(Node{});
+    return pool.size()-1;
+}
+</code></pre>
+
+<p>Node zero serves as a sentinel.</p>
+<p>Integer indices remain valid when the vector reallocates.</p>
+<p>Pointers and references into the vector may not.</p>
+<h3>The persistent-tree trap</h3>
+<pre class="codehilite"><code class="language-cpp">Node&amp; x=pool[p];
+pool.push_back(Node{});
+
+// x may now be invalid.
+</code></pre>
+
+<p>The programmer chose integer indices to avoid pointer invalidation.</p>
+<p>The programmer then retained a reference across allocation.</p>
+<p>The allocator has returned to the discussion.</p>
+<h3>Fixed-capacity pool</h3>
+<pre class="codehilite"><code class="language-cpp">Node pool[MAX_NODES];
+int ptr=1;
+
+int make_node() {
+    assert(ptr&lt;MAX_NODES);
+    return ptr++;
+}
+</code></pre>
+
+<p>This exchanges dynamic growth for a fixed resource budget.</p>
+<p>Estimate the maximum number of nodes carefully.</p>
+<p>The data structure has achieved efficient allocation.</p>
+<p>It has also acquired the ability to exceed a statically declared accommodation limit.</p>
+<h2>XXXVI. The Algebra of Range Queries</h2>
+<p>A substantial collection of data structures can be understood through the algebraic properties of their operations.</p>
+<table>
+<thead>
+<tr>
+<th>Property</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Associativity</td>
+<td>Parenthesization does not change the result.</td>
+</tr>
+<tr>
+<td>Commutativity</td>
+<td>Order does not change the result.</td>
+</tr>
+<tr>
+<td>Identity</td>
+<td>An element leaves other elements unchanged under the operation.</td>
+</tr>
+<tr>
+<td>Inverse</td>
+<td>An element can be algebraically undone.</td>
+</tr>
+<tr>
+<td>Idempotence</td>
+<td>Combining an element with itself changes nothing.</td>
+</tr>
+<tr>
+<td>Distributivity</td>
+<td>One operation interacts with another through a particular algebraic law.</td>
+</tr>
+<tr>
+<td>Monoid</td>
+<td>An associative operation with an identity.</td>
+</tr>
+<tr>
+<td>Group</td>
+<td>A monoid in which every element has an inverse.</td>
+</tr>
+<tr>
+<td>Abelian group</td>
+<td>A group whose operation is also commutative.</td>
+</tr>
+<tr>
+<td>Monoid action</td>
+<td>Updates act compatibly on another algebraic structure.</td>
+</tr>
+</tbody>
+</table>
+<h3>The range-query implications</h3>
+<p>Prefix sums exploit inverses.</p>
+<p>A standard Fenwick sum tree exploits additive structure.</p>
+<p>A generic segment tree exploits associativity and an identity.</p>
+<p>An overlapping sparse table exploits idempotence in addition to associativity.</p>
+<p>A disjoint sparse table requires associativity for nonempty queries.</p>
+<p>A generic lazy segment tree requires compatible update composition and aggregate transformations.</p>
+<p>Segment tree beats exploits additional properties of the actual stored values.</p>
+<p>The data structures have been unified through abstract algebra.</p>
+<p>The competitive programmer has learned why several superficially similar templates are not interchangeable.</p>
+<h2>XXXVII. Data Structure Selection: An Administrative Decision Matrix</h2>
+<table>
+<thead>
+<tr>
+<th>Problem</th>
+<th>Recurring suspicion</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Static range sum</td>
+<td>Prefix sums</td>
+</tr>
+<tr>
+<td>Static range minimum</td>
+<td>Sparse table</td>
+</tr>
+<tr>
+<td>Static associative range aggregate</td>
+<td>Disjoint sparse table</td>
+</tr>
+<tr>
+<td>Point addition, range sum</td>
+<td>Fenwick tree</td>
+</tr>
+<tr>
+<td>Point assignment, general range aggregate</td>
+<td>Segment tree</td>
+</tr>
+<tr>
+<td>Compatible range updates and queries</td>
+<td>Lazy segment tree</td>
+</tr>
+<tr>
+<td>Range chmin/chmax with sums</td>
+<td>Segment tree beats</td>
+</tr>
+<tr>
+<td>Static range kth</td>
+<td>Wavelet matrix or persistent segment tree</td>
+</tr>
+<tr>
+<td>Historical point updates and queries</td>
+<td>Persistent segment tree</td>
+</tr>
+<tr>
+<td>Ordered dynamic set with ranks</td>
+<td>Treap or order-statistics tree</td>
+</tr>
+<tr>
+<td>Dynamic sequence reversal and insertion</td>
+<td>Implicit treap</td>
+</tr>
+<tr>
+<td>Insertion-only connectivity</td>
+<td>DSU</td>
+</tr>
+<tr>
+<td>Offline connectivity with deletions</td>
+<td>Rollback DSU and segment tree over time</td>
+</tr>
+<tr>
+<td>Static tree path queries with updates</td>
+<td>Heavy-light decomposition</td>
+</tr>
+<tr>
+<td>Dynamic forest path queries</td>
+<td>Link-cut tree</td>
+</tr>
+<tr>
+<td>Dynamic forest component information</td>
+<td>Euler tour tree</td>
+</tr>
+<tr>
+<td>Dynamic line insertion and point minimum</td>
+<td>Li Chao tree</td>
+</tr>
+<tr>
+<td>Monotone line insertion and queries</td>
+<td>Deque convex hull</td>
+</tr>
+<tr>
+<td>Prefix search</td>
+<td>Trie</td>
+</tr>
+<tr>
+<td>Approximate membership</td>
+<td>Bloom filter</td>
+</tr>
+<tr>
+<td>Approximate distinct count</td>
+<td>HyperLogLog</td>
+</tr>
+</tbody>
+</table>
+<h3>The dangerous question</h3>
+<p>Which data structure is best?</p>
+<p>For which operations?</p>
+<p>With which constraints?</p>
+<p>With which memory budget?</p>
+<p>Under which computational model?</p>
+<p>Online or offline?</p>
+<p>Static or dynamic?</p>
+<p>Exact or approximate?</p>
+<p>The question has acquired prerequisites.</p>
+<h2>XXXVIII. Practical Complexity: The Processor Has Opinions</h2>
+<table>
+<thead>
+<tr>
+<th>Implementation property</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cache locality</td>
+<td>Related records should live near one another.</td>
+</tr>
+<tr>
+<td>Pointer chasing</td>
+<td>The next memory address cannot be determined until the previous access completes.</td>
+</tr>
+<tr>
+<td>Branch prediction</td>
+<td>The processor has developed statistical expectations about your control flow.</td>
+</tr>
+<tr>
+<td>Allocation overhead</td>
+<td>Creating organizational records has its own cost.</td>
+</tr>
+<tr>
+<td>False sharing</td>
+<td>Independent threads have acquired conflicting responsibilities within one cache line.</td>
+</tr>
+<tr>
+<td>Alignment</td>
+<td>Memory objects have been placed according to hardware accommodation requirements.</td>
+</tr>
+<tr>
+<td>Padding</td>
+<td>The compiler has reserved additional space between fields.</td>
+</tr>
+<tr>
+<td>Memory bandwidth</td>
+<td>The rate of physical data movement is limiting the computation.</td>
+</tr>
+<tr>
+<td>TLB pressure</td>
+<td>Virtual address translation has exceeded its comfortable working set.</td>
+</tr>
+<tr>
+<td>SIMD</td>
+<td>Several operations have been consolidated into one instruction-level arrangement.</td>
+</tr>
+</tbody>
+</table>
+<h3>The node-size incident</h3>
+<pre class="codehilite"><code class="language-cpp">struct Node {
+    bool flag;
+    ll value;
+    int child;
+};
+</code></pre>
+
+<p>The programmer calculates:</p>
+<p>1 + 8 + 4 = 13 bytes.</p>
+<p>The ABI introduces alignment and padding.</p>
+<p>On a typical 64-bit arrangement, the structure may occupy 24 bytes.</p>
+<pre class="codehilite"><code class="language-cpp">struct Node {
+    ll value;
+    int child;
+    bool flag;
+};
+</code></pre>
+
+<p>A reordered arrangement may occupy 16 bytes.</p>
+<p>The abstract data structure is unchanged.</p>
+<p>The physical memory requirements have decreased substantially.</p>
+<p>The <a href="compilers-but-judgmental.html">compiler installment</a> would like credit.</p>
+<h2>XXXIX. Data Structure Failure Modes</h2>
+<table>
+<thead>
+<tr>
+<th>Failure</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Invalid iterator</td>
+<td>Your directions describe a previous organizational arrangement.</td>
+</tr>
+<tr>
+<td>Dangling pointer</td>
+<td>The resident has left, but their address remains in circulation.</td>
+</tr>
+<tr>
+<td>Incorrect identity element</td>
+<td>The supposedly neutral participant has influenced the result.</td>
+</tr>
+<tr>
+<td>Nonassociative combine</td>
+<td>The answer depends on how management divides the work.</td>
+</tr>
+<tr>
+<td>Incorrect tag composition</td>
+<td>Administrative instructions have been applied in the wrong historical order.</td>
+</tr>
+<tr>
+<td>Missing push</td>
+<td>Subordinates have not received their outstanding instructions.</td>
+</tr>
+<tr>
+<td>Missing pull</td>
+<td>Management's statistics are outdated.</td>
+</tr>
+<tr>
+<td>Invalid treap merge</td>
+<td>The two populations do not satisfy the required ordering arrangement.</td>
+</tr>
+<tr>
+<td>Incorrect subtree size</td>
+<td>Rank calculations have become geographically inaccurate.</td>
+</tr>
+<tr>
+<td>Forgotten sentinel</td>
+<td>A nonexistent employee has acquired computational responsibilities.</td>
+</tr>
+<tr>
+<td>Path compression in rollback DSU</td>
+<td>Historical modifications were made without retaining sufficient paperwork.</td>
+</tr>
+<tr>
+<td>Invalid PBDS comparator</td>
+<td>The organization has adopted an inconsistent ordering constitution.</td>
+</tr>
+<tr>
+<td>Incorrect persistent update</td>
+<td>A historical universe has been modified accidentally.</td>
+</tr>
+<tr>
+<td>Memory pool overflow</td>
+<td>The institution has exceeded its declared capacity.</td>
+</tr>
+<tr>
+<td>Incorrect LCT root test</td>
+<td>The auxiliary hierarchy has been mistaken for the represented hierarchy.</td>
+</tr>
+<tr>
+<td>Incorrect lazy reversal</td>
+<td>The organizational orientation is historically inaccurate.</td>
+</tr>
+<tr>
+<td>Invalid beats condition</td>
+<td>The update has been applied to a population whose distribution was insufficiently understood.</td>
+</tr>
+<tr>
+<td>Overflow in line evaluation</td>
+<td>Geometry has exceeded its numerical accommodation.</td>
+</tr>
+</tbody>
+</table>
+<h3>Debugging by invariants</h3>
+<p>A sophisticated data structure maintains several relationships that must remain true after every operation.</p>
+<p>When debugging, explicitly check those relationships on small instances.</p>
+<p>For example:</p>
+<ul>
+<li>Treap subtree sizes.</li>
+<li>Heap ordering.</li>
+<li>BST ordering.</li>
+<li>Segment tree aggregate consistency.</li>
+<li>DSU component sizes.</li>
+<li>Persistent version independence.</li>
+<li>Link-cut auxiliary parent-child relationships.</li>
+</ul>
+<p>Compare against a simple brute-force implementation.</p>
+<p>The advanced data structure exists to avoid doing unnecessary work on large inputs.</p>
+<p>During testing, unnecessary work is frequently useful.</p>
+<h2>XL. The Fundamental Laws of Data Structures</h2>
+<p><strong>First law:</strong> A data structure is an agreement between its supported operations and its maintained invariants.</p>
+<p><strong>Second law:</strong> No data structure is universally optimal.</p>
+<p><strong>Third law:</strong> The array is more powerful than its implementation suggests.</p>
+<p><strong>Fourth law:</strong> The linked list is frequently less practical than its complexity table suggests.</p>
+<p><strong>Fifth law:</strong> Expected constant time is not unconditional constant time.</p>
+<p><strong>Sixth law:</strong> Amortized constant time does not guarantee that the next operation will be cheap.</p>
+<p><strong>Seventh law:</strong> A pointer remembers an address, not a lifetime.</p>
+<p><strong>Eighth law:</strong> Every sufficiently ambitious tree eventually acquires subtree statistics.</p>
+<p><strong>Ninth law:</strong> Every sufficiently ambitious segment tree eventually acquires lazy propagation.</p>
+<p><strong>Tenth law:</strong> Every sufficiently ambitious lazy propagation implementation eventually develops a bug involving composition order.</p>
+<p><strong>Eleventh law:</strong> Associativity is not commutativity.</p>
+<p><strong>Twelfth law:</strong> Idempotence is not invertibility.</p>
+<p><strong>Thirteenth law:</strong> A range update is not automatically compatible with a range aggregate.</p>
+<p><strong>Fourteenth law:</strong> The correct identity element is part of the algorithm.</p>
+<p><strong>Fifteenth law:</strong> Every sufficiently sophisticated persistent data structure eventually becomes a memory-budget problem.</p>
+<p><strong>Sixteenth law:</strong> The fastest allocation is frequently the allocation that was already performed.</p>
+<p><strong>Seventeenth law:</strong> Coordinate compression preserves order, not arithmetic distance.</p>
+<p><strong>Eighteenth law:</strong> Every sufficiently difficult static range-query problem eventually attracts a wavelet tree.</p>
+<p><strong>Nineteenth law:</strong> Every sufficiently structured quadratic recurrence eventually attracts a line container.</p>
+<p><strong>Twentieth law:</strong> Every sufficiently difficult offline connectivity problem eventually attracts a segment tree over time.</p>
+<p><strong>Twenty-first law:</strong> Rollback requires remembering what changed.</p>
+<p><strong>Twenty-second law:</strong> Persistence requires preserving what did not change.</p>
+<p><strong>Twenty-third law:</strong> Lazy propagation requires remembering what has not yet changed locally.</p>
+<p><strong>Twenty-fourth law:</strong> These are three different interpretations of historical information.</p>
+<p><strong>Twenty-fifth law:</strong> Every sufficiently advanced dynamic tree contains another interpretation of the word "tree."</p>
+<p><strong>Twenty-sixth law:</strong> The root of an auxiliary tree is not necessarily the root of anything the user originally requested.</p>
+<p><strong>Twenty-seventh law:</strong> A probabilistic data structure must be understood through its error guarantees.</p>
+<p><strong>Twenty-eighth law:</strong> The processor does not execute asymptotic notation.</p>
+<p><strong>Twenty-ninth law:</strong> The allocator is part of the performance model.</p>
+<p><strong>Thirtieth law:</strong> A data structure with a smaller theoretical operation count may perform more physical memory accesses.</p>
+<p><strong>Thirty-first law:</strong> A successful sample test establishes that the sample test succeeded.</p>
+<p><strong>Thirty-second law:</strong> A correct invariant with an incorrect implementation remains an incorrect program.</p>
+<p><strong>Thirty-third law:</strong> The most sophisticated available data structure is not necessarily the intended data structure.</p>
+<p><strong>Thirty-fourth law:</strong> Sometimes the intended solution is a Fenwick tree.</p>
+<p><strong>Thirty-fifth law:</strong> Sometimes the intended solution is a prefix sum.</p>
+<p><strong>Thirty-sixth law:</strong> Sometimes the intended solution is literally an array.</p>
+<hr />
+<p>Humanity has developed data structures capable of maintaining alternate historical versions of information, reorganizing dynamic forests, answering statistical queries over compressed representations, and supporting operations whose complexity involves the inverse Ackermann function.</p>
+<p>We have balanced search trees, probabilistic membership structures, succinct indexes, amortized organizational hierarchies, persistent memory arrangements, and sophisticated algebraic abstractions.</p>
+<p>We have segment trees that inspect their own value distributions.</p>
+<p>We have trees that represent other trees.</p>
+<p>We have trees that represent paths inside trees using trees that reorganize themselves during queries.</p>
+<p>And yet, somewhere, a competitive programmer is staring at a terminal.</p>
+<p>They have implemented a persistent implicit treap.</p>
+<p>It supports insertion, deletion, reversal, range aggregation, and historical versions.</p>
+<p>The implementation uses a custom allocator.</p>
+<p>The priorities are randomized.</p>
+<p>The lazy tags compose correctly.</p>
+<p>The memory usage is acceptable.</p>
+<p>The solution has passed the stress tester.</p>
+<p>The submission receives:</p>
+<pre class="codehilite"><code class="language-text">Wrong Answer
+</code></pre>
+
+<p>The programmer investigates the persistent representation.</p>
+<p>They investigate the lazy propagation.</p>
+<p>They investigate the random priorities.</p>
+<p>They investigate the split and merge operations.</p>
+<p>They investigate the allocator.</p>
+<p>They reread the statement.</p>
+<p>The input is one-indexed.</p>
+<p><em>Structure. Maintained.</em></p>
+<p><em>Invariant. Preserved.</em></p>
+<p><em>Index. Incorrect.</em></p></article><section class='box' id='comments' data-post='data-structures-but-dysfunctional'><noscript>comments need javascript.</noscript></section>
+<footer><hr>this page is best viewed in anything, at any resolution.<br>hand-made, no trackers. js only for the visitor counter and blog comments. &copy; 2026 riverxia &middot; <a href="https://github.com/TogiFerretFerret/Profile-Website">source</a></footer>
+</main>
+</div>
+<script>(function(){var P="riverxia-dev-portfolio",K="AIzaSyC1dC4f5h8_WeOQnvrblH3VJ8pdeU4Iey4",
+D="projects/"+P+"/databases/(default)/documents",U="https://firestore.googleapis.com/v1/",el=document.getElementById("hits");
+function show(n){el.textContent=String(n).padStart(7,"0")}
+function seen(){try{return sessionStorage.getItem("hit")}catch(x){return 1}}
+function mark(){try{sessionStorage.setItem("hit","1")}catch(x){}}
+if(seen()){fetch(U+D+"/counters/visits?key="+K).then(function(r){return r.json()}).then(function(d){show(d.fields.count.integerValue)}).catch(function(){})}
+else{fetch(U+D+":commit?key="+K,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({writes:[{transform:{document:D+"/counters/visits",fieldTransforms:[{fieldPath:"count",increment:{integerValue:"1"}}]}}]})})
+.then(function(r){return r.json()}).then(function(d){show(d.writeResults[0].transformResults[0].integerValue);mark()}).catch(function(){})}})();</script>
+<script type="module" src="comments.js"></script>
+</body></html>
