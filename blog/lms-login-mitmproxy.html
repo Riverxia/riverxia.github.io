@@ -6,13 +6,14 @@
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon.png">
 <link rel="stylesheet" href="/style.css">
 </head><body>
+<a class="skip-link" href="#main-content">Skip to content</a>
 <div class="top"><div class="logo"><a href="/">river<span>xia</span></a></div>
 <div class="marq"><span>welcome to my site &#9733; CTF player &#9733; competitive programmer &#9733; osu! enjoyer &#9733; rust haver &#9733; thanks for visiting &#9733; welcome to my site &#9733; CTF player &#9733; competitive programmer &#9733; osu! enjoyer &#9733; rust haver &#9733; thanks for visiting</span></div></div>
 <div class="frame site-frame">
 <nav class="site-nav" aria-label="Main navigation">
 <div class="box"><h3>~ menu ~</h3><ul class="menu"><li><a href="/">home</a></li><li><a class="on" aria-current="page" href="/blog/">blog</a></li><li><a href="/projects/">projects</a></li><li><a href="/uses/">uses</a></li><li><a href="/dots/">dots</a></li><li><a href="/guestbook/">guestbook</a></li></ul></div>
 </nav>
-<main>
+<main id="main-content" tabindex="-1">
 <p><a href='/blog/'>&lt;&lt; back to blog</a></p><h1>reversing my school&#x27;s lms login with mitmproxy</h1><p class='dim'>2026-09-30 &middot; 6 min read <a class='tag' href='/blog/?tag=reversing'>reversing</a> <a class='tag' href='/blog/?tag=mitmproxy'>mitmproxy</a> <a class='tag' href='/blog/?tag=python'>python</a> <a class='tag' href='/blog/?tag=writeup'>writeup</a></p><article class='box'><h1>reversing my school's lms login</h1>
 <p>my school's lms (a blackbaud k-12 deployment) changed its sign-in endpoints one day, and my hand-written client for it just... died. the old endpoints <code>azureadb2c/state</code> and <code>azureadb2c/callback/bbid/B2C_1A_OIDC</code> started returning 404.</p>
 <p>so i did what you do when someone changes an api on you without telling you: i recorded a real browser session and read the dump.</p>

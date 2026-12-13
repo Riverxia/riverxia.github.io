@@ -6,13 +6,14 @@
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon.png">
 <link rel="stylesheet" href="/style.css">
 </head><body>
+<a class="skip-link" href="#main-content">Skip to content</a>
 <div class="top"><div class="logo"><a href="/">river<span>xia</span></a></div>
 <div class="marq"><span>welcome to my site &#9733; CTF player &#9733; competitive programmer &#9733; osu! enjoyer &#9733; rust haver &#9733; thanks for visiting &#9733; welcome to my site &#9733; CTF player &#9733; competitive programmer &#9733; osu! enjoyer &#9733; rust haver &#9733; thanks for visiting</span></div></div>
 <div class="frame site-frame">
 <nav class="site-nav" aria-label="Main navigation">
 <div class="box"><h3>~ menu ~</h3><ul class="menu"><li><a href="/">home</a></li><li><a class="on" aria-current="page" href="/blog/">blog</a></li><li><a href="/projects/">projects</a></li><li><a href="/uses/">uses</a></li><li><a href="/dots/">dots</a></li><li><a href="/guestbook/">guestbook</a></li></ul></div>
 </nav>
-<main>
+<main id="main-content" tabindex="-1">
 <p><a href='/blog/'>&lt;&lt; back to blog</a></p><h1>cadmium — an mcp server so an ai can read my school&#x27;s lms</h1><p class='dim'>2026-09-30 &middot; 6 min read <a class='tag' href='/blog/?tag=python'>python</a> <a class='tag' href='/blog/?tag=mcp'>mcp</a> <a class='tag' href='/blog/?tag=ai'>ai</a> <a class='tag' href='/blog/?tag=writeup'>writeup</a></p><article class='box'><h1>cadmium</h1>
 <p>after the <a href="lms-login-mitmproxy.html">login reverse-engineering</a>, i had a working client for my school's lms. the next obvious question: what if an ai assistant could use it?</p>
 <p>so i built cadmium, a local mcp server (stdio, single user, runs on my machine) that exposes my school's lms to an ai: classes, assignments, grades, the activity feed, files. and a few write actions.</p>

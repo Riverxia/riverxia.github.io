@@ -6,13 +6,14 @@
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon.png">
 <link rel="stylesheet" href="/style.css">
 </head><body>
+<a class="skip-link" href="#main-content">Skip to content</a>
 <div class="top"><div class="logo"><a href="/">river<span>xia</span></a></div>
 <div class="marq"><span>welcome to my site &#9733; CTF player &#9733; competitive programmer &#9733; osu! enjoyer &#9733; rust haver &#9733; thanks for visiting &#9733; welcome to my site &#9733; CTF player &#9733; competitive programmer &#9733; osu! enjoyer &#9733; rust haver &#9733; thanks for visiting</span></div></div>
 <div class="frame site-frame">
 <nav class="site-nav" aria-label="Main navigation">
 <div class="box"><h3>~ menu ~</h3><ul class="menu"><li><a href="/">home</a></li><li><a class="on" aria-current="page" href="/blog/">blog</a></li><li><a href="/projects/">projects</a></li><li><a href="/uses/">uses</a></li><li><a href="/dots/">dots</a></li><li><a href="/guestbook/">guestbook</a></li></ul></div>
 </nav>
-<main>
+<main id="main-content" tabindex="-1">
 <p><a href='/blog/'>&lt;&lt; back to blog</a></p><h1>my email went out unsigned for 14 hours and nothing complained</h1><p class='dim'>2026-10-24 &middot; 4 min read <a class='tag' href='/blog/?tag=email'>email</a> <a class='tag' href='/blog/?tag=postfix'>postfix</a> <a class='tag' href='/blog/?tag=dkim'>dkim</a> <a class='tag' href='/blog/?tag=debugging'>debugging</a> <a class='tag' href='/blog/?tag=devops'>devops</a></p><article class='box'><h1>my email went out unsigned for 14 hours and nothing complained</h1>
 <p>a quick refresher on the setup, because the bug only makes sense with it: my mail server is postfix, dovecot, opendkim for signing and (new that day) rspamd for spam filtering, and everything below uses <code>example.com</code> as a placeholder.</p>
 <p>i added rspamd. i tested it. spam got rejected, normal mail got through, mail sent from the server itself still came out signed. i wrote "done" in my notes and went to bed.</p>

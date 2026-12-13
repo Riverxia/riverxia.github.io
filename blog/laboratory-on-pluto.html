@@ -7,13 +7,14 @@
 <link rel="stylesheet" href="/style.css">
 <link rel="stylesheet" href="katex/katex.min.css">
 </head><body>
+<a class="skip-link" href="#main-content">Skip to content</a>
 <div class="top"><div class="logo"><a href="/">river<span>xia</span></a></div>
 <div class="marq"><span>welcome to my site &#9733; CTF player &#9733; competitive programmer &#9733; osu! enjoyer &#9733; rust haver &#9733; thanks for visiting &#9733; welcome to my site &#9733; CTF player &#9733; competitive programmer &#9733; osu! enjoyer &#9733; rust haver &#9733; thanks for visiting</span></div></div>
 <div class="frame site-frame">
 <nav class="site-nav" aria-label="Main navigation">
 <div class="box"><h3>~ menu ~</h3><ul class="menu"><li><a href="/">home</a></li><li><a class="on" aria-current="page" href="/blog/">blog</a></li><li><a href="/projects/">projects</a></li><li><a href="/uses/">uses</a></li><li><a href="/dots/">dots</a></li><li><a href="/guestbook/">guestbook</a></li></ul></div>
 </nav>
-<main>
+<main id="main-content" tabindex="-1">
 <p><a href='/blog/'>&lt;&lt; back to blog</a></p><h1>cf: laboratory on pluto</h1><p class='dim'>2026-10-24 &middot; 2 min read <a class='tag' href='/blog/?tag=competitive programming'>competitive programming</a> <a class='tag' href='/blog/?tag=combinatorics'>combinatorics</a> <a class='tag' href='/blog/?tag=dp'>dp</a> <a class='tag' href='/blog/?tag=editorial'>editorial</a></p><article class='box'><h1>laboratory on pluto</h1>
 <p>building a rectangle is easy. counting all the things that are almost rectangles is where the problem starts being rude.</p>
 <p>an optimal lab is connected: otherwise, slide components together until they share a wall and reduce the perimeter. if its bounding rectangle is <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>×</mo><mi>w</mi></mrow><annotation encoding="application/x-tex">h\times w</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7778em;vertical-align:-0.0833em;"></span><span class="mord mathnormal">h</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal" style="margin-right:0.0269em;">w</span></span></span></span>, each occupied row contributes at least two vertical walls and each column at least two horizontal walls. so</p>

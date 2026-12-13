@@ -7,13 +7,14 @@
 <link rel="stylesheet" href="/style.css">
 <link rel="stylesheet" href="katex/katex.min.css">
 </head><body>
+<a class="skip-link" href="#main-content">Skip to content</a>
 <div class="top"><div class="logo"><a href="/">river<span>xia</span></a></div>
 <div class="marq"><span>welcome to my site &#9733; CTF player &#9733; competitive programmer &#9733; osu! enjoyer &#9733; rust haver &#9733; thanks for visiting &#9733; welcome to my site &#9733; CTF player &#9733; competitive programmer &#9733; osu! enjoyer &#9733; rust haver &#9733; thanks for visiting</span></div></div>
 <div class="frame site-frame">
 <nav class="site-nav" aria-label="Main navigation">
 <div class="box"><h3>~ menu ~</h3><ul class="menu"><li><a href="/">home</a></li><li><a class="on" aria-current="page" href="/blog/">blog</a></li><li><a href="/projects/">projects</a></li><li><a href="/uses/">uses</a></li><li><a href="/dots/">dots</a></li><li><a href="/guestbook/">guestbook</a></li></ul></div>
 </nav>
-<main>
+<main id="main-content" tabindex="-1">
 <p><a href='/blog/'>&lt;&lt; back to blog</a></p><h1>web: paper 2</h1><p class='dim'>2026-03-22 &middot; 4 min read <a class='tag' href='/blog/?tag=ctf'>ctf</a> <a class='tag' href='/blog/?tag=web'>web</a> <a class='tag' href='/blog/?tag=writeup'>writeup</a></p><article class='box'><h1>paper 2</h1>
 <p>500 points, @ehhthing. web app where you upload files and have a headless chrome bot visit them. bot sets a 32-char hex secret as an attribute on <code>&lt;body&gt;</code> and i need to steal it to get the flag from <code>/flag</code>. catch: <code>script-src 'none'</code> CSP, URLBlocklist blocks everything except the challenge origin. no js, no exfil to external servers. pure css side-channel.</p>
 <p>also this challenge made me realize i'm pansexual. anyways.</p>
