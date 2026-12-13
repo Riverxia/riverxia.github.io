@@ -1,0 +1,3260 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cryptography, but Paranoid - riverxia</title>
+<meta name="description" content="An unnecessarily disrespectful investigation into the mathematics of mutual distrust.">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon.png">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="katex/katex.min.css">
+</head><body>
+<div class="top"><div class="logo"><a href="/">riverxia<span>.sh</span></a></div>
+<div class="marq"><span>welcome to riverxia.sh &#9733; CTF player &#9733; competitive programmer &#9733; osu! enjoyer &#9733; rust haver &#9733; thanks for visiting &#9733; welcome to riverxia.sh &#9733; CTF player &#9733; competitive programmer &#9733; osu! enjoyer &#9733; rust haver &#9733; thanks for visiting</span></div></div>
+<div class="frame">
+<aside>
+<div class="box"><h3>~ menu ~</h3><ul class="menu"><li><a class="" href="/">home</a></li><li><a class="on" href="/blog/">blog</a></li><li><a class="" href="/projects/">projects</a></li><li><a class="" href="/uses/">uses</a></li><li><a class="" href="/dots/">dots</a></li><li><a class="" href="/guestbook/">guestbook</a></li></ul></div>
+<div class="box"><h3>email me</h3><p class="mailme"><a href="mailto:river&#64;riverxia.sh">river&#64;riverxia.sh</a></p></div>
+<div class="box"><h3>elsewhere</h3><div class="btns"><a class="b88" style="background:#000;color:#fff" href="https://github.com/TogiFerretFerret">GitHub</a><a class="b88" style="background:#900;color:#fff" href="https://ctftime.org/user/249194">CTFtime</a><a class="b88" style="background:#e4a;color:#fff" href="https://osu.ppy.sh/users/34415790">osu!</a><a class="b88" style="background:#900;color:#fc9" href="https://archiveofourown.org/users/Riverxia">AO3</a></div></div>
+<div class="box mybtn"><h3>link to me</h3><p><picture><source media="(prefers-reduced-motion: reduce)" srcset="/riverxia.png"><img src="/riverxia.gif" width="88" height="31" alt="riverxia.sh"></picture></p>
+<details><summary class="dim">copy the html</summary><textarea readonly rows="5" onfocus="this.select()">&lt;a href=&quot;https://riverxia.sh/&quot;&gt;&lt;img src=&quot;https://riverxia.sh/riverxia.gif&quot; width=&quot;88&quot; height=&quot;31&quot; alt=&quot;riverxia.sh&quot;&gt;&lt;/a&gt;</textarea></details></div>
+<div class="box"><h3>stats</h3><p class="cnt">you are visitor<br><b id="hits">???????</b></p></div>
+</aside>
+<main>
+<p><a href='/blog/'>&lt;&lt; back to blog</a></p><h1>Cryptography, but Paranoid</h1><p class='dim'>2026-12-07 &middot; 47 min read <a class='tag' href='/blog/?tag=cryptography'>cryptography</a> <a class='tag' href='/blog/?tag=security'>security</a> <a class='tag' href='/blog/?tag=humor'>humor</a></p><nav class="box" aria-label="Series"><p><a href="series-computing-but-disrespectful.html">Computing, but Disrespectful</a> <span class="dim">(10 of 10)</span></p><ul><li>Previous: <a href="data-structures-but-dysfunctional.html">Data Structures, but Dysfunctional</a></li></ul></nav><article class='box'><p><em>An unnecessarily disrespectful investigation into the mathematics of mutual distrust.</em></p>
+<p>Cryptography is the science of protecting information in the presence of adversaries.</p>
+<p>Alice wants to communicate with Bob.</p>
+<p>Eve wants to listen.</p>
+<p>Mallory wants to interfere.</p>
+<p>Trent is allegedly trustworthy.</p>
+<p>Oscar has been introduced because the previous four individuals were insufficient to describe the threat model.</p>
+<p>Nobody knows why Alice and Bob continue communicating over this particular channel.</p>
+<p>The mathematics department has received funding.</p>
+<h2>I. The Major Cryptographic Institutions</h2>
+<table>
+<thead>
+<tr>
+<th>Primitive</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Symmetric encryption</td>
+<td>We both know something that everyone else must not know.</td>
+</tr>
+<tr>
+<td>Asymmetric encryption</td>
+<td>You may send me secrets without knowing my secrets.</td>
+</tr>
+<tr>
+<td>Hash function</td>
+<td>Your information has acquired a practically irreversible fingerprint.</td>
+</tr>
+<tr>
+<td>MAC</td>
+<td>Your fingerprint has acquired authorization requirements.</td>
+</tr>
+<tr>
+<td>Digital signature</td>
+<td>I can prove that I approved this particular collection of bytes.</td>
+</tr>
+<tr>
+<td>Key exchange</td>
+<td>We establish a secret while discussing the matter publicly.</td>
+</tr>
+<tr>
+<td>KDF</td>
+<td>One secret has acquired several specialized descendants.</td>
+</tr>
+<tr>
+<td>Password hashing</td>
+<td>Guessing has been placed under computational budget constraints.</td>
+</tr>
+<tr>
+<td>AEAD</td>
+<td>Your message is private, and unauthorized modifications are detectable.</td>
+</tr>
+<tr>
+<td>Commitment scheme</td>
+<td>I have made a decision. You may verify it later.</td>
+</tr>
+<tr>
+<td>Zero-knowledge proof</td>
+<td>I know something. You will become convinced without learning what it is.</td>
+</tr>
+<tr>
+<td>Secret sharing</td>
+<td>Nobody has been trusted with the entire secret.</td>
+</tr>
+<tr>
+<td>Homomorphic encryption</td>
+<td>Perform arithmetic on information you are not authorized to understand.</td>
+</tr>
+<tr>
+<td>Multiparty computation</td>
+<td>Several mutually suspicious individuals would like to calculate something together.</td>
+</tr>
+<tr>
+<td>Oblivious transfer</td>
+<td>I will give you something without knowing which thing you received.</td>
+</tr>
+<tr>
+<td>Post-quantum cryptography</td>
+<td>The mathematics department has been informed about a potential future computer.</td>
+</tr>
+</tbody>
+</table>
+<p>Cryptography is not a single solution.</p>
+<p>It is a collection of extremely specialized solutions to extremely specific manifestations of distrust.</p>
+<h2>II. Classical Cryptography: Security Through Historical Optimism</h2>
+<table>
+<thead>
+<tr>
+<th>Cipher</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Caesar</td>
+<td>Your security parameter is approximately the alphabet.</td>
+</tr>
+<tr>
+<td>ROT13</td>
+<td>Encryption for individuals who would prefer not to manage keys.</td>
+</tr>
+<tr>
+<td>Atbash</td>
+<td>The alphabet has been instructed to face the opposite direction.</td>
+</tr>
+<tr>
+<td>Affine cipher</td>
+<td>Caesar has discovered multiplication.</td>
+</tr>
+<tr>
+<td>Substitution cipher</td>
+<td>Every letter has received an alternate identity.</td>
+</tr>
+<tr>
+<td>Vigenère</td>
+<td>Caesar has acquired a scheduling system.</td>
+</tr>
+<tr>
+<td>Beaufort</td>
+<td>Vigenère has developed subtraction-related opinions.</td>
+</tr>
+<tr>
+<td>Playfair</td>
+<td>Letters have been placed into administrative partnerships.</td>
+</tr>
+<tr>
+<td>Hill cipher</td>
+<td>Linear algebra has been granted security responsibilities.</td>
+</tr>
+<tr>
+<td>Rail fence</td>
+<td>Your message has been arranged into decorative railway infrastructure.</td>
+</tr>
+<tr>
+<td>Columnar transposition</td>
+<td>The letters are unchanged. Their seating arrangement is confidential.</td>
+</tr>
+<tr>
+<td>Enigma</td>
+<td>Substitution has acquired mechanical infrastructure.</td>
+</tr>
+<tr>
+<td>One-time pad</td>
+<td>Mathematically excellent. Logistically inconvenient.</td>
+</tr>
+</tbody>
+</table>
+<h3>Caesar cipher</h3>
+<p>The encryption function:</p>
+<div class="math-display"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>E</mi><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo><mo>=</mo><mo stretchy="false">(</mo><mi>x</mi><mo>+</mo><mi>k</mi><mo stretchy="false">)</mo><mtext> </mtext><mo lspace="0.22em" rspace="0.22em"><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">d</mi></mrow></mo><mtext> </mtext><mn>26</mn></mrow><annotation encoding="application/x-tex">E(x) = (x+k)\bmod 26</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0576em;">E</span><span class="mopen">(</span><span class="mord mathnormal">x</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord mathnormal">x</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0315em;">k</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.0556em;"></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin"><span class="mord"><span class="mord mathrm">mod</span></span></span><span class="mspace" style="margin-right:0.0556em;"></span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">26</span></span></span></span></span></div>
+<p>The decryption function:</p>
+<div class="math-display"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>D</mi><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo><mo>=</mo><mo stretchy="false">(</mo><mi>x</mi><mo>−</mo><mi>k</mi><mo stretchy="false">)</mo><mtext> </mtext><mo lspace="0.22em" rspace="0.22em"><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">d</mi></mrow></mo><mtext> </mtext><mn>26</mn></mrow><annotation encoding="application/x-tex">D(x) = (x-k)\bmod 26</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">D</span><span class="mopen">(</span><span class="mord mathnormal">x</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord mathnormal">x</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0315em;">k</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.0556em;"></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin"><span class="mord"><span class="mord mathrm">mod</span></span></span><span class="mspace" style="margin-right:0.0556em;"></span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">26</span></span></span></span></span></div>
+<p>The security parameter is k.</p>
+<p>There are 26 possibilities.</p>
+<p>One of them is doing nothing.</p>
+<p>The cryptographic infrastructure has a rather limited computational horizon.</p>
+<h3>The one-time pad</h3>
+<p>For a uniformly random, independent, secret key of the same length as the message:</p>
+<div class="math-display"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>C</mi><mo>=</mo><mi>M</mi><mo>⊕</mo><mi>K</mi></mrow><annotation encoding="application/x-tex">C = M \oplus K</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0715em;">C</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.7667em;vertical-align:-0.0833em;"></span><span class="mord mathnormal" style="margin-right:0.109em;">M</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⊕</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0715em;">K</span></span></span></span></span></div>
+<div class="math-display"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>M</mi><mo>=</mo><mi>C</mi><mo>⊕</mo><mi>K</mi></mrow><annotation encoding="application/x-tex">M = C \oplus K</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.109em;">M</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.7667em;vertical-align:-0.0833em;"></span><span class="mord mathnormal" style="margin-right:0.0715em;">C</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⊕</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0715em;">K</span></span></span></span></span></div>
+<p>Under the required assumptions, the ciphertext reveals no information about the plaintext.</p>
+<p>Perfect secrecy.</p>
+<p>Not computational secrecy.</p>
+<p>Not secrecy until a sufficiently ambitious computer arrives.</p>
+<p>Perfect secrecy.</p>
+<p>Unfortunately, the key must be as long as the message, securely distributed, and never reused.</p>
+<p>The mathematics department has solved the problem.</p>
+<p>The logistics department has resigned.</p>
+<h2>III. Number Theory: Integers Have Acquired Security Clearance</h2>
+<p>Modern cryptography relies heavily on mathematical structures whose operations exhibit useful computational asymmetries.</p>
+<p>Some operations are easy.</p>
+<p>Related inverse problems are believed to be difficult.</p>
+<p>Entire industries have been constructed around this distinction.</p>
+<table>
+<thead>
+<tr>
+<th>Concept</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Prime number</td>
+<td>An integer that has declined further organizational decomposition.</td>
+</tr>
+<tr>
+<td>Composite number</td>
+<td>An integer with undisclosed corporate subsidiaries.</td>
+</tr>
+<tr>
+<td>GCD</td>
+<td>The largest shared mathematical affiliation.</td>
+</tr>
+<tr>
+<td>Modular arithmetic</td>
+<td>Integers have been placed inside a circular jurisdiction.</td>
+</tr>
+<tr>
+<td>Modular inverse</td>
+<td>Your multiplication has been administratively reversed.</td>
+</tr>
+<tr>
+<td>Euler's totient</td>
+<td>Count the integers with no nontrivial shared factors.</td>
+</tr>
+<tr>
+<td>Fermat's little theorem</td>
+<td>Prime numbers have predictable administrative behavior.</td>
+</tr>
+<tr>
+<td>Euler's theorem</td>
+<td>Fermat's observation has acquired broader jurisdiction.</td>
+</tr>
+<tr>
+<td>Chinese remainder theorem</td>
+<td>Several local numerical statements establish a global statement.</td>
+</tr>
+<tr>
+<td>Quadratic residue</td>
+<td>An integer has admitted to being somebody's square.</td>
+</tr>
+<tr>
+<td>Legendre symbol</td>
+<td>A compact statement concerning quadratic affiliation.</td>
+</tr>
+<tr>
+<td>Jacobi symbol</td>
+<td>The Legendre symbol has acquired composite organizational responsibilities.</td>
+</tr>
+<tr>
+<td>Primitive root</td>
+<td>One element can generate the entire relevant multiplicative group.</td>
+</tr>
+<tr>
+<td>Discrete logarithm</td>
+<td>Exponentiation has declined to provide convenient reverse directions.</td>
+</tr>
+</tbody>
+</table>
+<h3>Modular exponentiation</h3>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #D0D0D0">ll</span><span style="color: #666"> </span><span style="color: #71ADFF">modpow</span><span style="color: #D0D0D0">(ll</span><span style="color: #666"> </span><span style="color: #D0D0D0">a,ll</span><span style="color: #666"> </span><span style="color: #D0D0D0">e,ll</span><span style="color: #666"> </span><span style="color: #D0D0D0">m)</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">ll</span><span style="color: #666"> </span><span style="color: #D0D0D0">r=</span><span style="color: #51B2FD">1</span><span style="color: #D0D0D0">%m;</span>
+
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">while</span><span style="color: #666"> </span><span style="color: #D0D0D0">(e)</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">        </span><span style="color: #6EBF26; font-weight: bold">if</span><span style="color: #666"> </span><span style="color: #D0D0D0">(e&amp;</span><span style="color: #51B2FD">1</span><span style="color: #D0D0D0">)</span>
+<span style="color: #666">            </span><span style="color: #D0D0D0">r=(</span><span style="color: #6EBF26; font-weight: bold">__int128</span><span style="color: #D0D0D0">)r*a%m;</span>
+
+<span style="color: #666">        </span><span style="color: #D0D0D0">a=(</span><span style="color: #6EBF26; font-weight: bold">__int128</span><span style="color: #D0D0D0">)a*a%m;</span>
+<span style="color: #666">        </span><span style="color: #D0D0D0">e&gt;&gt;=</span><span style="color: #51B2FD">1</span><span style="color: #D0D0D0">;</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">}</span>
+
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">return</span><span style="color: #666"> </span><span style="color: #D0D0D0">r;</span>
+<span style="color: #D0D0D0">}</span>
+</code></pre></div>
+
+<p>Assumes nonnegative a and e and positive m.</p>
+<p>Exponentiation by squaring takes O(log e) modular multiplications.</p>
+<p>The exponent may be enormous.</p>
+<p>The number of required operations is comparatively modest.</p>
+<p>The discrete logarithm problem asks for the exponent given the result and the appropriate group elements.</p>
+<p>The mathematical convenience has become directionally asymmetric.</p>
+<p>This is educational arithmetic code, not a constant-time cryptographic implementation.</p>
+<h3>Extended Euclidean algorithm</h3>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #D0D0D0">ll</span><span style="color: #666"> </span><span style="color: #71ADFF">egcd</span><span style="color: #D0D0D0">(ll</span><span style="color: #666"> </span><span style="color: #D0D0D0">a,ll</span><span style="color: #666"> </span><span style="color: #D0D0D0">b,ll&amp;</span><span style="color: #666"> </span><span style="color: #D0D0D0">x,ll&amp;</span><span style="color: #666"> </span><span style="color: #D0D0D0">y)</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">if</span><span style="color: #666"> </span><span style="color: #D0D0D0">(!b)</span><span style="color: #666"> </span><span style="color: #D0D0D0">{</span>
+<span style="color: #666">        </span><span style="color: #D0D0D0">x=</span><span style="color: #51B2FD">1</span><span style="color: #D0D0D0">;</span>
+<span style="color: #666">        </span><span style="color: #D0D0D0">y=</span><span style="color: #51B2FD">0</span><span style="color: #D0D0D0">;</span>
+<span style="color: #666">        </span><span style="color: #6EBF26; font-weight: bold">return</span><span style="color: #666"> </span><span style="color: #D0D0D0">a;</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">}</span>
+
+<span style="color: #666">    </span><span style="color: #D0D0D0">ll</span><span style="color: #666"> </span><span style="color: #D0D0D0">u,v;</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">ll</span><span style="color: #666"> </span><span style="color: #D0D0D0">g=egcd(b,a%b,u,v);</span>
+
+<span style="color: #666">    </span><span style="color: #D0D0D0">x=v;</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">y=u-(a/b)*v;</span>
+
+<span style="color: #666">    </span><span style="color: #6EBF26; font-weight: bold">return</span><span style="color: #666"> </span><span style="color: #D0D0D0">g;</span>
+<span style="color: #D0D0D0">}</span>
+</code></pre></div>
+
+<p>For positive inputs and representable intermediate arithmetic, this computes coefficients satisfying:</p>
+<div class="math-display"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>a</mi><mi>x</mi><mo>+</mo><mi>b</mi><mi>y</mi><mo>=</mo><mi>gcd</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi>a</mi><mo separator="true">,</mo><mi>b</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">ax+by=\gcd(a,b)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6667em;vertical-align:-0.0833em;"></span><span class="mord mathnormal">a</span><span class="mord mathnormal">x</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">b</span><span class="mord mathnormal" style="margin-right:0.0359em;">y</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mop"><span style="margin-right:0.0139em;">g</span>cd</span><span class="mopen">(</span><span class="mord mathnormal">a</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">b</span><span class="mclose">)</span></span></span></span></span></div>
+<p>When the GCD is one, x provides a modular inverse of a modulo b.</p>
+<p>Division has been reconstructed through integer negotiation.</p>
+<h2>IV. Abstract Algebra: Distrust Has Been Formalized</h2>
+<table>
+<thead>
+<tr>
+<th>Structure</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Semigroup</td>
+<td>Operations associate. Management can divide the work.</td>
+</tr>
+<tr>
+<td>Monoid</td>
+<td>The organization has acquired a neutral participant.</td>
+</tr>
+<tr>
+<td>Group</td>
+<td>Every operation has an appropriate reversal.</td>
+</tr>
+<tr>
+<td>Abelian group</td>
+<td>The participants have agreed that order does not matter.</td>
+</tr>
+<tr>
+<td>Ring</td>
+<td>Addition and multiplication have established a joint administration.</td>
+</tr>
+<tr>
+<td>Field</td>
+<td>Nonzero elements have acquired multiplicative inverses.</td>
+</tr>
+<tr>
+<td>Finite field</td>
+<td>The entire mathematical population is finite.</td>
+</tr>
+<tr>
+<td>Extension field</td>
+<td>The field has expanded its territory using polynomials.</td>
+</tr>
+<tr>
+<td>Cyclic group</td>
+<td>One individual can generate the entire population.</td>
+</tr>
+<tr>
+<td>Subgroup</td>
+<td>A smaller organization obeys the same internal rules.</td>
+</tr>
+<tr>
+<td>Group order</td>
+<td>Official population.</td>
+</tr>
+<tr>
+<td>Element order</td>
+<td>How long until repeated application returns to the beginning?</td>
+</tr>
+<tr>
+<td>Homomorphism</td>
+<td>Two mathematical organizations preserve compatible operations.</td>
+</tr>
+<tr>
+<td>Isomorphism</td>
+<td>The organizations are structurally equivalent despite different paperwork.</td>
+</tr>
+</tbody>
+</table>
+<h3>Finite fields</h3>
+<p>In GF(p), where p is prime, arithmetic is performed modulo p.</p>
+<p>Every nonzero element has a multiplicative inverse.</p>
+<p>In GF(2⁸), elements can be represented as binary polynomials reduced modulo an appropriate irreducible polynomial.</p>
+<p>There are 256 elements.</p>
+<p>This is not the same mathematical structure as integers modulo 256.</p>
+<p>The notation looked similar.</p>
+<p>The algebra did not consent to the equivalence.</p>
+<p>AES uses GF(2⁸).</p>
+<p>The byte has acquired a mathematical identity beyond its numerical value.</p>
+<h2>V. Security Definitions: What Exactly Are We Worried About?</h2>
+<p>Saying that an encryption algorithm is secure is insufficient.</p>
+<p>Secure against whom?</p>
+<p>With access to what?</p>
+<p>Under which computational assumptions?</p>
+<p>With what probability of success?</p>
+<p>The word "secure" has acquired several pages of prerequisites.</p>
+<table>
+<thead>
+<tr>
+<th>Definition</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Information-theoretic security</td>
+<td>Unlimited computation does not resolve the uncertainty.</td>
+</tr>
+<tr>
+<td>Computational security</td>
+<td>Resolution is believed to require infeasible computational resources.</td>
+</tr>
+<tr>
+<td>Semantic security</td>
+<td>The ciphertext should not reveal useful additional information about the message.</td>
+</tr>
+<tr>
+<td>IND-CPA</td>
+<td>Chosen plaintexts should not make challenge ciphertexts distinguishable.</td>
+</tr>
+<tr>
+<td>IND-CCA</td>
+<td>Even controlled access to decryption should not resolve the challenge.</td>
+</tr>
+<tr>
+<td>EUF-CMA</td>
+<td>Obtaining signatures on chosen messages should not enable a new valid forgery.</td>
+</tr>
+<tr>
+<td>SUF-CMA</td>
+<td>Even producing a different valid signature for an already signed message is restricted.</td>
+</tr>
+<tr>
+<td>Forward secrecy</td>
+<td>Future long-term key compromise should not expose appropriately protected past sessions.</td>
+</tr>
+<tr>
+<td>Post-compromise security</td>
+<td>A protocol can recover security after certain compromise conditions cease.</td>
+</tr>
+<tr>
+<td>Non-malleability</td>
+<td>Unauthorized transformations should not produce meaningfully related protected messages.</td>
+</tr>
+<tr>
+<td>Authentication</td>
+<td>Establish the relevant identity or message origin.</td>
+</tr>
+<tr>
+<td>Integrity</td>
+<td>Establish that the relevant information has not been altered improperly.</td>
+</tr>
+<tr>
+<td>Confidentiality</td>
+<td>Keep the information private.</td>
+</tr>
+</tbody>
+</table>
+<h3>The security game</h3>
+<p>A cryptographic security definition frequently describes an experiment involving an adversary and a challenger.</p>
+<p>The adversary receives certain capabilities.</p>
+<p>The challenger establishes a particular condition.</p>
+<p>The adversary attempts to distinguish, predict, or construct something.</p>
+<p>Security is defined by bounding the adversary's advantage.</p>
+<p>The mathematics department has turned distrust into a competitive programming problem with probabilistic scoring.</p>
+<h3>Negligible probability</h3>
+<p>A negligible function decreases faster than the reciprocal of every positive polynomial in the security parameter.</p>
+<p>"Probably fine" is not a formal security definition.</p>
+<p>The mathematics department would like a bound.</p>
+<h2>VI. Symmetric Encryption: Shared Secrets, Shared Responsibilities</h2>
+<table>
+<thead>
+<tr>
+<th>Algorithm</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>DES</td>
+<td>Fifty-six bits of historical optimism.</td>
+</tr>
+<tr>
+<td>Triple DES</td>
+<td>DES has been asked to compensate for its age through repetition.</td>
+</tr>
+<tr>
+<td>AES</td>
+<td>Your bytes have been subjected to several rounds of administrative confusion.</td>
+</tr>
+<tr>
+<td>Blowfish</td>
+<td>The key schedule has considerable startup responsibilities.</td>
+</tr>
+<tr>
+<td>Twofish</td>
+<td>Blowfish's successor has entered the standards competition.</td>
+</tr>
+<tr>
+<td>Serpent</td>
+<td>Security margins have been given substantial consideration.</td>
+</tr>
+<tr>
+<td>Camellia</td>
+<td>AES has an internationally standardized colleague.</td>
+</tr>
+<tr>
+<td>IDEA</td>
+<td>Several algebraic operations have been instructed to cooperate.</td>
+</tr>
+<tr>
+<td>RC4</td>
+<td>A historically popular stream cipher with historically unfortunate statistical behavior.</td>
+</tr>
+<tr>
+<td>Salsa20</td>
+<td>Addition, rotation, XOR.</td>
+</tr>
+<tr>
+<td>ChaCha20</td>
+<td>Addition, rotation, XOR, but with revised organizational choreography.</td>
+</tr>
+<tr>
+<td>XChaCha20</td>
+<td>ChaCha20 has acquired considerably more nonce accommodation.</td>
+</tr>
+</tbody>
+</table>
+<h3>Block cipher versus stream cipher</h3>
+<p>A block cipher transforms fixed-size blocks under a key.</p>
+<p>A stream cipher generates a pseudorandom keystream that is combined with the message.</p>
+<p>A block cipher can be used in constructions that behave like stream encryption.</p>
+<p>The distinction is architectural, not merely a question of whether the input arrives continuously.</p>
+<h3>AES</h3>
+<p>AES operates on 128-bit blocks.</p>
+<p>The standardized key lengths are 128, 192, and 256 bits.</p>
+<p>The corresponding round counts are 10, 12, and 14.</p>
+<table>
+<thead>
+<tr>
+<th>Operation</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SubBytes</td>
+<td>Each byte has been assigned a nonlinear alternate identity.</td>
+</tr>
+<tr>
+<td>ShiftRows</td>
+<td>The employees have changed seating arrangements.</td>
+</tr>
+<tr>
+<td>MixColumns</td>
+<td>Entire departments have been subjected to finite-field mixing.</td>
+</tr>
+<tr>
+<td>AddRoundKey</td>
+<td>The secret key has intervened in the proceedings.</td>
+</tr>
+<tr>
+<td>Key expansion</td>
+<td>The original secret has generated round-specific paperwork.</td>
+</tr>
+</tbody>
+</table>
+<p>The final round omits MixColumns.</p>
+<p>The administrative procedure has a slightly different closing ceremony.</p>
+<p>AES is not simply a collection of arbitrary transformations.</p>
+<p>Its components are designed to provide nonlinear substitution and diffusion with carefully analyzed security properties.</p>
+<h3>ChaCha20</h3>
+<p>ChaCha20 uses addition modulo 2³², bitwise rotation, and XOR.</p>
+<p>This family of operations is commonly abbreviated ARX.</p>
+<p>The algorithm does not require a large substitution table.</p>
+<p>It is particularly attractive for efficient software implementations.</p>
+<p>AES has acquired dedicated hardware instructions on many processors.</p>
+<p>ChaCha20 has acquired an enthusiastic software implementation community.</p>
+<p>The benchmark depends on the processor.</p>
+<h2>VII. Modes of Operation: The Block Cipher Was Not the Entire Solution</h2>
+<p>A block cipher transforms one fixed-size block.</p>
+<p>The programmer would like to encrypt a document.</p>
+<p>An additional construction is required.</p>
+<table>
+<thead>
+<tr>
+<th>Mode</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ECB</td>
+<td>Every identical block has received an identical encrypted identity.</td>
+</tr>
+<tr>
+<td>CBC</td>
+<td>Each block has acquired historical dependencies.</td>
+</tr>
+<tr>
+<td>CFB</td>
+<td>A block cipher has been recruited into stream-like responsibilities.</td>
+</tr>
+<tr>
+<td>OFB</td>
+<td>The cipher repeatedly generates material for a separate keystream.</td>
+</tr>
+<tr>
+<td>CTR</td>
+<td>A counter has been granted pseudorandom transformation responsibilities.</td>
+</tr>
+<tr>
+<td>GCM</td>
+<td>Counter-mode encryption has acquired authentication through finite-field arithmetic.</td>
+</tr>
+<tr>
+<td>CCM</td>
+<td>Counter mode and CBC-MAC have established a joint administration.</td>
+</tr>
+<tr>
+<td>XTS</td>
+<td>Storage sectors have acquired position-dependent encryption.</td>
+</tr>
+<tr>
+<td>SIV</td>
+<td>Nonce misuse resistance has received additional architectural consideration.</td>
+</tr>
+<tr>
+<td>OCB</td>
+<td>Encryption and authentication have negotiated an efficient combined arrangement.</td>
+</tr>
+</tbody>
+</table>
+<h3>ECB</h3>
+<p>Identical plaintext blocks encrypted under the same key produce identical ciphertext blocks.</p>
+<p>The individual blocks may be cryptographically transformed.</p>
+<p>The structural patterns remain visible.</p>
+<p>The penguin is still recognizable.</p>
+<p>The penguin has become the unofficial mascot of inappropriate mode selection.</p>
+<h3>CBC</h3>
+<p>Cipher block chaining incorporates the previous ciphertext block into the encryption of the next block.</p>
+<p>The first block uses an initialization vector.</p>
+<p>CBC alone does not provide message authentication.</p>
+<p>Its IV and padding requirements must be handled correctly.</p>
+<p>The block cipher is secure.</p>
+<p>The surrounding construction may still be inappropriate.</p>
+<h3>CTR</h3>
+<p>Counter mode transforms successive counter values into keystream blocks.</p>
+<p>Encryption and decryption combine that keystream with the corresponding message bytes.</p>
+<p>Counter inputs must not repeat under the same key.</p>
+<p>CTR is parallelizable and supports convenient random access.</p>
+<p>CTR alone does not authenticate the message.</p>
+<p>The programmer has achieved confidentiality.</p>
+<p>Integrity has not been included in the purchase.</p>
+<h3>GCM</h3>
+<p>Galois/Counter Mode combines counter-mode encryption with an authentication mechanism based on GHASH.</p>
+<p>It provides authenticated encryption when used correctly.</p>
+<p>Its nonce requirements are consequential.</p>
+<p>The authentication tag must be verified before unauthenticated plaintext is trusted.</p>
+<p>The programmer has selected a modern construction.</p>
+<p>The construction still expects the programmer to read its documentation.</p>
+<h2>VIII. Authenticated Encryption: Privacy Is Not Integrity</h2>
+<p>Encryption answers:</p>
+<p>"Can unauthorized individuals read this?"</p>
+<p>Authentication answers:</p>
+<p>"Can unauthorized individuals modify this without detection?"</p>
+<p>These are different questions.</p>
+<table>
+<thead>
+<tr>
+<th>Construction</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Encrypt-only</td>
+<td>Your message is confidential. Its integrity has not been established.</td>
+</tr>
+<tr>
+<td>MAC-only</td>
+<td>Your message is authenticated. Everyone may still be able to read it.</td>
+</tr>
+<tr>
+<td>Encrypt-then-MAC</td>
+<td>Encrypt the message, then authenticate the appropriate encrypted representation.</td>
+</tr>
+<tr>
+<td>MAC-then-encrypt</td>
+<td>Authentication has been placed inside the encryption arrangement.</td>
+</tr>
+<tr>
+<td>Encrypt-and-MAC</td>
+<td>Both operations occur, but the composition requires careful analysis.</td>
+</tr>
+<tr>
+<td>AEAD</td>
+<td>Confidentiality and authentication have been supplied through one defined interface.</td>
+</tr>
+<tr>
+<td>Associated data</td>
+<td>Information that remains visible but must not be modified undetectably.</td>
+</tr>
+<tr>
+<td>Authentication tag</td>
+<td>Cryptographic evidence of the message's integrity and authenticity under the key.</td>
+</tr>
+</tbody>
+</table>
+<h3>AEAD's interface</h3>
+<p>Conceptually:</p>
+<p><code>seal(key, nonce, plaintext, associated_data)</code></p>
+<p>returns a ciphertext and authentication tag.</p>
+<p><code>open(key, nonce, ciphertext, associated_data, tag)</code></p>
+<p>returns the authenticated plaintext or failure.</p>
+<p>The associated data is authenticated but not encrypted.</p>
+<p>The authentication tag is not an optional decorative checksum.</p>
+<p>Failure means failure.</p>
+<h3>Modern choices</h3>
+<table>
+<thead>
+<tr>
+<th>Construction</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AES-GCM</td>
+<td>Excellent when the hardware and nonce management cooperate.</td>
+</tr>
+<tr>
+<td>ChaCha20-Poly1305</td>
+<td>ARX encryption has established a partnership with polynomial authentication.</td>
+</tr>
+<tr>
+<td>XChaCha20-Poly1305</td>
+<td>The nonce has acquired enough space to make random generation practical under appropriate limits.</td>
+</tr>
+<tr>
+<td>AES-GCM-SIV</td>
+<td>The architecture has acknowledged that nonce-management mistakes occur.</td>
+</tr>
+</tbody>
+</table>
+<p>The preferred construction depends on the protocol, library, interoperability requirements, and threat model.</p>
+<p>The preferred implementation is generally not the one written during lunch.</p>
+<h2>IX. Hash Functions: Irreversible Administrative Fingerprints</h2>
+<p>A cryptographic hash function maps arbitrary-length input to a fixed-length output.</p>
+<p>It is not encryption.</p>
+<p>There is no decryption key.</p>
+<p>Information has been compressed into a digest, not placed into reversible confidential accommodation.</p>
+<table>
+<thead>
+<tr>
+<th>Algorithm</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>MD4</td>
+<td>Historical infrastructure.</td>
+</tr>
+<tr>
+<td>MD5</td>
+<td>Your fingerprint has lost its collision-resistance credentials.</td>
+</tr>
+<tr>
+<td>SHA-1</td>
+<td>The fingerprint has experienced a similar professional setback.</td>
+</tr>
+<tr>
+<td>SHA-224</td>
+<td>SHA-2 with a shorter standardized digest.</td>
+</tr>
+<tr>
+<td>SHA-256</td>
+<td>Your information has acquired a 256-bit fingerprint.</td>
+</tr>
+<tr>
+<td>SHA-512</td>
+<td>The fingerprint has acquired additional accommodation.</td>
+</tr>
+<tr>
+<td>SHA-3</td>
+<td>Hashing has become a sponge.</td>
+</tr>
+<tr>
+<td>SHAKE128</td>
+<td>The sponge will produce as much output as requested.</td>
+</tr>
+<tr>
+<td>SHAKE256</td>
+<td>The sponge has acquired a larger security target.</td>
+</tr>
+<tr>
+<td>BLAKE2</td>
+<td>Cryptographic hashing with substantial performance ambitions.</td>
+</tr>
+<tr>
+<td>BLAKE3</td>
+<td>Hashing has discovered parallel organizational infrastructure.</td>
+</tr>
+<tr>
+<td>RIPEMD-160</td>
+<td>A historically important fingerprint with a comparatively small modern output size.</td>
+</tr>
+<tr>
+<td>Whirlpool</td>
+<td>Hashing has adopted block-cipher-inspired architecture.</td>
+</tr>
+</tbody>
+</table>
+<h3>The three major resistance properties</h3>
+<table>
+<thead>
+<tr>
+<th>Property</th>
+<th>Question</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Preimage resistance</td>
+<td>Given a digest, can you find an input producing it?</td>
+</tr>
+<tr>
+<td>Second-preimage resistance</td>
+<td>Given an input, can you find another input producing the same digest?</td>
+</tr>
+<tr>
+<td>Collision resistance</td>
+<td>Can you find any two distinct inputs producing the same digest?</td>
+</tr>
+</tbody>
+</table>
+<p>These are related but distinct properties.</p>
+<p>A collision does not automatically provide a practical preimage.</p>
+<p>A hash function can lose collision resistance without every conceivable application failing identically.</p>
+<p>The security assessment requires more than announcing that the algorithm has been broken.</p>
+<h3>The birthday bound</h3>
+<p>For an ideal n-bit hash, generic collision search requires approximately <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>2</mn><mrow><mi>n</mi><mi mathvariant="normal">/</mi><mn>2</mn></mrow></msup></mrow><annotation encoding="application/x-tex">2^{n/2}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.888em;"></span><span class="mord"><span class="mord">2</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.888em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">n</span><span class="mord mtight">/2</span></span></span></span></span></span></span></span></span></span></span></span> evaluations for a substantial probability of success.</p>
+<p>Generic preimage search requires approximately <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>2</mn><mi>n</mi></msup></mrow><annotation encoding="application/x-tex">2^n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6644em;"></span><span class="mord"><span class="mord">2</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6644em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">n</span></span></span></span></span></span></span></span></span></span></span> evaluations.</p>
+<p>A 256-bit digest therefore provides approximately 128 bits of generic collision resistance.</p>
+<p>The birthday paradox has acquired security-budget responsibilities.</p>
+<h3>The hash function's internal architecture</h3>
+<table>
+<thead>
+<tr>
+<th>Construction</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Merkle–Damgård</td>
+<td>Process blocks through a chained compression function.</td>
+</tr>
+<tr>
+<td>Davies–Meyer</td>
+<td>A block cipher has been recruited into compression responsibilities.</td>
+</tr>
+<tr>
+<td>Sponge</td>
+<td>Absorb information, permute internal state, squeeze output.</td>
+</tr>
+<tr>
+<td>Tree hashing</td>
+<td>Independent portions of the message have received parallel processing responsibilities.</td>
+</tr>
+<tr>
+<td>XOF</td>
+<td>The output length has become negotiable.</td>
+</tr>
+<tr>
+<td>Domain separation</td>
+<td>Different applications have been given distinguishable mathematical jurisdictions.</td>
+</tr>
+</tbody>
+</table>
+<p>SHA-3's sponge construction has a rate and a capacity.</p>
+<p>The rate governs how much information is processed per permutation invocation.</p>
+<p>The capacity contributes to its security bounds.</p>
+<p>Performance and security have negotiated the allocation of internal state.</p>
+<h2>X. Checksums: Cryptography's Misidentified Relatives</h2>
+<table>
+<thead>
+<tr>
+<th>Function</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Parity</td>
+<td>One bit has been assigned responsibility for noticing certain errors.</td>
+</tr>
+<tr>
+<td>CRC32</td>
+<td>Accidental transmission errors have been given a polynomial investigation.</td>
+</tr>
+<tr>
+<td>Adler-32</td>
+<td>Arithmetic has been recruited into lightweight error detection.</td>
+</tr>
+<tr>
+<td>xxHash</td>
+<td>Your data has been identified rapidly, without cryptographic ambitions.</td>
+</tr>
+<tr>
+<td>MurmurHash</td>
+<td>Hash-table distribution has received practical consideration.</td>
+</tr>
+<tr>
+<td>SplitMix64</td>
+<td>Integer mixing with no claim to cryptographic security.</td>
+</tr>
+<tr>
+<td>SipHash</td>
+<td>Hash-table-oriented keyed hashing with defensive security objectives.</td>
+</tr>
+<tr>
+<td>SHA-256</td>
+<td>An actual cryptographic hash function has arrived.</td>
+</tr>
+</tbody>
+</table>
+<p>A checksum is not a digital signature.</p>
+<p>A hash table hash is not necessarily a cryptographic hash.</p>
+<p>A cryptographic hash is not necessarily a MAC.</p>
+<p>A MAC is not a public-key signature.</p>
+<p>The programmer has encountered four different things called "hashing."</p>
+<p>The documentation has become essential.</p>
+<h2>XI. MACs: The Fingerprint Has Acquired Authorization</h2>
+<p>A message authentication code uses a secret key to authenticate a message.</p>
+<p>Anyone possessing the appropriate key can generate and verify the authentication code.</p>
+<table>
+<thead>
+<tr>
+<th>Construction</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>HMAC</td>
+<td>Hashing has been surrounded by carefully designed keyed structure.</td>
+</tr>
+<tr>
+<td>CMAC</td>
+<td>A block cipher has acquired authentication responsibilities.</td>
+</tr>
+<tr>
+<td>Poly1305</td>
+<td>Polynomial arithmetic has been recruited into message authentication.</td>
+</tr>
+<tr>
+<td>GMAC</td>
+<td>GCM's authentication mechanism has arrived without message encryption.</td>
+</tr>
+<tr>
+<td>KMAC</td>
+<td>Keccak has acquired keyed authentication responsibilities.</td>
+</tr>
+<tr>
+<td>CBC-MAC</td>
+<td>Block chaining has acquired authentication duties under specific message-domain requirements.</td>
+</tr>
+</tbody>
+</table>
+<h3>HMAC</h3>
+<p>Conceptually:</p>
+<div class="math-display"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mrow><mi mathvariant="normal">H</mi><mi mathvariant="normal">M</mi><mi mathvariant="normal">A</mi><mi mathvariant="normal">C</mi></mrow><mo stretchy="false">(</mo><mi>K</mi><mo separator="true">,</mo><mi>M</mi><mo stretchy="false">)</mo><mo>=</mo><mi>H</mi><mo fence="true" stretchy="true" minsize="1.2em" maxsize="1.2em">(</mo><mo stretchy="false">(</mo><msup><mi>K</mi><mo mathvariant="normal" lspace="0em" rspace="0em">′</mo></msup><mo>⊕</mo><mrow><mi mathvariant="normal">o</mi><mi mathvariant="normal">p</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">d</mi></mrow><mo stretchy="false">)</mo><mo mathvariant="normal" lspace="0.22em" rspace="0.22em">∥</mo><mi>H</mi><mo stretchy="false">(</mo><mo stretchy="false">(</mo><msup><mi>K</mi><mo mathvariant="normal" lspace="0em" rspace="0em">′</mo></msup><mo>⊕</mo><mrow><mi mathvariant="normal">i</mi><mi mathvariant="normal">p</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">d</mi></mrow><mo stretchy="false">)</mo><mo mathvariant="normal" lspace="0.22em" rspace="0.22em">∥</mo><mi>M</mi><mo stretchy="false">)</mo><mo fence="true" stretchy="true" minsize="1.2em" maxsize="1.2em">)</mo></mrow><annotation encoding="application/x-tex">\mathrm{HMAC}(K,M)=H\bigl((K&#x27;\oplus\mathrm{opad})\mathbin{\|}H((K&#x27;\oplus\mathrm{ipad})\mathbin{\|}M)\bigr)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord"><span class="mord mathrm">HMAC</span></span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.0715em;">K</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.109em;">M</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1.2em;vertical-align:-0.35em;"></span><span class="mord mathnormal" style="margin-right:0.0813em;">H</span><span class="mopen"><span class="delimsizing size1">(</span></span><span class="mopen">(</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0715em;">K</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8019em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">′</span></span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⊕</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord"><span class="mord mathrm">opad</span></span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin"><span class="mord">∥</span></span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1.0519em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0813em;">H</span><span class="mopen">((</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0715em;">K</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8019em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">′</span></span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⊕</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord"><span class="mord mathrm">ipad</span></span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin"><span class="mord">∥</span></span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1.2em;vertical-align:-0.35em;"></span><span class="mord mathnormal" style="margin-right:0.109em;">M</span><span class="mclose">)</span><span class="mclose"><span class="delimsizing size1">)</span></span></span></span></span></span></div>
+<p>The normalized key is combined with distinct inner and outer padding constants.</p>
+<p>The message is processed through the inner hash.</p>
+<p>The result is processed through the outer hash.</p>
+<p>This is not equivalent to merely concatenating a secret key with a message and hashing the result.</p>
+<p>The standardized construction exists for reasons.</p>
+<p>The programmer would benefit from respecting those reasons.</p>
+<h3>MAC versus signature</h3>
+<p>A MAC establishes authenticity among parties possessing the shared secret.</p>
+<p>A digital signature can be verified using public information without granting signing authority.</p>
+<p>Bob can verify Alice's MAC.</p>
+<p>Bob may also be able to generate Alice's MAC.</p>
+<p>The legal department has identified a distinction.</p>
+<h2>XII. RSA: Multiplication Has Become a Security Assumption</h2>
+<p>RSA uses modular exponentiation over a modulus constructed from large primes.</p>
+<p>Its historical appeal is substantial.</p>
+<p>Its mathematical presentation is comparatively compact.</p>
+<p>Its secure implementation is considerably less compact.</p>
+<h3>The textbook construction</h3>
+<p>Choose distinct primes p and q.</p>
+<p>Compute:</p>
+<p><code>n = pq</code></p>
+<p><code>φ(n) = (p−1)(q−1)</code></p>
+<p>Choose a public exponent e coprime to φ(n).</p>
+<p>Compute a private exponent d satisfying:</p>
+<div class="math-display"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>e</mi><mi>d</mi><mo>≡</mo><mn>1</mn><mspace></mspace><mspace width="1em"/><mo stretchy="false">(</mo><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">d</mi></mrow><mspace width="0.3333em"/><mi>φ</mi><mo stretchy="false">(</mo><mi>n</mi><mo stretchy="false">)</mo><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">ed\equiv 1\pmod{\varphi(n)}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord mathnormal">e</span><span class="mord mathnormal">d</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≡</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">1</span><span class="mspace allowbreak"></span><span class="mspace" style="margin-right:1em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord"><span class="mord"><span class="mord mathrm">mod</span></span></span><span class="mspace" style="margin-right:0.3333em;"></span><span class="mord mathnormal">φ</span><span class="mopen">(</span><span class="mord mathnormal">n</span><span class="mclose">))</span></span></span></span></span></div>
+<p>The basic mathematical transformations are:</p>
+<div class="math-display"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>c</mi><mo>=</mo><msup><mi>m</mi><mi>e</mi></msup><mtext> </mtext><mo lspace="0.22em" rspace="0.22em"><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">d</mi></mrow></mo><mtext> </mtext><mi>n</mi></mrow><annotation encoding="application/x-tex">c=m^e\bmod n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal">c</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.7144em;"></span><span class="mord"><span class="mord mathnormal">m</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.7144em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">e</span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.0556em;"></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin"><span class="mord"><span class="mord mathrm">mod</span></span></span><span class="mspace" style="margin-right:0.0556em;"></span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal">n</span></span></span></span></span></div>
+<div class="math-display"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>m</mi><mo>=</mo><msup><mi>c</mi><mi>d</mi></msup><mtext> </mtext><mo lspace="0.22em" rspace="0.22em"><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">d</mi></mrow></mo><mtext> </mtext><mi>n</mi></mrow><annotation encoding="application/x-tex">m=c^d\bmod n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal">m</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8991em;"></span><span class="mord"><span class="mord mathnormal">c</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8991em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">d</span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.0556em;"></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin"><span class="mord"><span class="mord mathrm">mod</span></span></span><span class="mspace" style="margin-right:0.0556em;"></span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal">n</span></span></span></span></span></div>
+<p>This describes textbook RSA arithmetic, not a secure standalone encryption scheme.</p>
+<h3>The security distinction</h3>
+<p>Factoring the modulus is sufficient to recover the conventional private-key information.</p>
+<p>The general RSA inversion problem is not known to be equivalent to factoring in all relevant settings.</p>
+<p>The mathematical assumption is more nuanced than:</p>
+<p>"Multiplication is easy, division is hard."</p>
+<p>Ordinary division is doing perfectly well.</p>
+<table>
+<thead>
+<tr>
+<th>Component</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>p and q</td>
+<td>Two integers with confidential organizational identities.</td>
+</tr>
+<tr>
+<td>n</td>
+<td>Their publicly announced corporate merger.</td>
+</tr>
+<tr>
+<td>e</td>
+<td>The public exponent. Frequently 65537.</td>
+</tr>
+<tr>
+<td>d</td>
+<td>The confidential exponent.</td>
+</tr>
+<tr>
+<td>φ(n)</td>
+<td>Administrative information derived from the factorization.</td>
+</tr>
+<tr>
+<td>CRT</td>
+<td>Private operations have been divided into smaller mathematical jurisdictions.</td>
+</tr>
+<tr>
+<td>OAEP</td>
+<td>RSA encryption has acquired a standardized encoding construction.</td>
+</tr>
+<tr>
+<td>PSS</td>
+<td>RSA signatures have acquired a probabilistic encoding construction.</td>
+</tr>
+</tbody>
+</table>
+<h3>The padding problem</h3>
+<p>Raw RSA is a deterministic algebraic transformation.</p>
+<p>Secure encryption requires an appropriate construction around it.</p>
+<p>Secure signatures require an appropriate signature encoding.</p>
+<p>The mathematics is a primitive.</p>
+<p>The application requires a scheme.</p>
+<p>The programmer has mistaken a modular exponentiation function for a complete cryptographic system.</p>
+<p>The standards committee would like a word.</p>
+<h2>XIII. Diffie–Hellman: Public Negotiation of Private Information</h2>
+<p>Alice and Bob agree on suitable public group parameters.</p>
+<p>Alice chooses a private exponent a.</p>
+<p>Bob chooses a private exponent b.</p>
+<p>They exchange public values:</p>
+<p><code>A = g^a</code></p>
+<p><code>B = g^b</code></p>
+<p>Each computes the same group element:</p>
+<div class="math-display"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msup><mi>B</mi><mi>a</mi></msup><mo>=</mo><msup><mi>A</mi><mi>b</mi></msup><mo>=</mo><msup><mi>g</mi><mrow><mi>a</mi><mi>b</mi></mrow></msup></mrow><annotation encoding="application/x-tex">B^a=A^b=g^{ab}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7144em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0502em;">B</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.7144em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">a</span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8991em;"></span><span class="mord"><span class="mord mathnormal">A</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8991em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">b</span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1.0935em;vertical-align:-0.1944em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0359em;">g</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8991em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">ab</span></span></span></span></span></span></span></span></span></span></span></span></span></div>
+<p>The equality follows from the group structure.</p>
+<p>The security depends on the chosen group, appropriate hardness assumptions, and the surrounding protocol.</p>
+<h3>The authentication problem</h3>
+<p>Basic Diffie–Hellman does not establish who supplied the public values.</p>
+<p>A shared secret can be established without establishing the other party's identity.</p>
+<p>The mathematical agreement has succeeded.</p>
+<p>The social agreement has not been verified.</p>
+<h3>The assumption department</h3>
+<table>
+<thead>
+<tr>
+<th>Assumption</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>DLP</td>
+<td>Recover the exponent from the appropriate public group elements.</td>
+</tr>
+<tr>
+<td>CDH</td>
+<td>Compute the shared group element from the public contributions.</td>
+</tr>
+<tr>
+<td>DDH</td>
+<td>Distinguish the genuine shared group element from an appropriate random alternative.</td>
+</tr>
+<tr>
+<td>Ephemeral DH</td>
+<td>Temporary private contributions have been introduced for session-specific secrecy.</td>
+</tr>
+<tr>
+<td>Authenticated DH</td>
+<td>The public contributions have acquired identity verification.</td>
+</tr>
+</tbody>
+</table>
+<p>These assumptions are not interchangeable in every group.</p>
+<p>The group selection matters.</p>
+<p>The mathematics department has issued additional paperwork.</p>
+<h2>XIV. Elliptic Curves: Geometry That Does Not Look Particularly Elliptical</h2>
+<p>Elliptic-curve cryptography uses algebraic groups associated with elliptic curves.</p>
+<p>A familiar short Weierstrass form is:</p>
+<div class="math-display"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msup><mi>y</mi><mn>2</mn></msup><mo>=</mo><msup><mi>x</mi><mn>3</mn></msup><mo>+</mo><mi>a</mi><mi>x</mi><mo>+</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">y^2=x^3+ax+b</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1.0585em;vertical-align:-0.1944em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0359em;">y</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8641em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.9474em;vertical-align:-0.0833em;"></span><span class="mord"><span class="mord mathnormal">x</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8641em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">3</span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6667em;vertical-align:-0.0833em;"></span><span class="mord mathnormal">a</span><span class="mord mathnormal">x</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord mathnormal">b</span></span></span></span></span></div>
+<p>Over an appropriate field, with a nonsingularity condition.</p>
+<p>The points, together with a distinguished identity element, form an abelian group under the relevant addition law.</p>
+<p>The curve is not an ellipse.</p>
+<p>The naming department has historical reasons.</p>
+<table>
+<thead>
+<tr>
+<th>Concept</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Point at infinity</td>
+<td>The group has acquired an identity element with unconventional accommodation.</td>
+</tr>
+<tr>
+<td>Point addition</td>
+<td>Two geometric participants establish a third participant.</td>
+</tr>
+<tr>
+<td>Point doubling</td>
+<td>A participant has been added to itself.</td>
+</tr>
+<tr>
+<td>Scalar multiplication</td>
+<td>Repeated group addition has acquired efficient algorithms.</td>
+</tr>
+<tr>
+<td>ECDLP</td>
+<td>Scalar multiplication has declined to provide convenient reverse directions.</td>
+</tr>
+<tr>
+<td>Generator</td>
+<td>The designated starting point for the relevant subgroup.</td>
+</tr>
+<tr>
+<td>Cofactor</td>
+<td>The full group and selected subgroup have different population sizes.</td>
+</tr>
+<tr>
+<td>Curve order</td>
+<td>Official mathematical population.</td>
+</tr>
+<tr>
+<td>Projective coordinates</td>
+<td>Expensive field inversions have been exchanged for additional coordinate paperwork.</td>
+</tr>
+<tr>
+<td>Montgomery ladder</td>
+<td>Scalar multiplication has acquired a regular computational schedule.</td>
+</tr>
+</tbody>
+</table>
+<h3>The computational asymmetry</h3>
+<p>Given a suitable point P and a scalar k, computing:</p>
+<p><code>Q = kP</code></p>
+<p>is efficient.</p>
+<p>Recovering k from P and Q is believed to be computationally difficult for appropriately selected groups.</p>
+<p>The multiplication is not ordinary multiplication of coordinates.</p>
+<p>It is repeated application of the elliptic-curve group operation.</p>
+<p>The notation has concealed an entire mathematical institution.</p>
+<h3>Major curves and systems</h3>
+<table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>P-256</td>
+<td>A widely standardized curve with substantial existing infrastructure.</td>
+</tr>
+<tr>
+<td>P-384</td>
+<td>The security target has acquired additional coordinate space.</td>
+</tr>
+<tr>
+<td>P-521</td>
+<td>The bit length has declined to be a conventional power of two.</td>
+</tr>
+<tr>
+<td>secp256k1</td>
+<td>Cryptocurrency has adopted a curve with relatively simple parameters.</td>
+</tr>
+<tr>
+<td>Curve25519</td>
+<td>Curve design has emphasized efficient and robust implementation.</td>
+</tr>
+<tr>
+<td>X25519</td>
+<td>Curve25519 has been assigned key-agreement responsibilities.</td>
+</tr>
+<tr>
+<td>Ed25519</td>
+<td>Edwards-curve arithmetic has acquired signature responsibilities.</td>
+</tr>
+<tr>
+<td>X448</td>
+<td>The Montgomery-curve family has acquired a larger security target.</td>
+</tr>
+<tr>
+<td>Ed448</td>
+<td>The Edwards-curve signature family has done likewise.</td>
+</tr>
+<tr>
+<td>BLS12-381</td>
+<td>Pairing-friendly geometry has arrived with substantial mathematical paperwork.</td>
+</tr>
+</tbody>
+</table>
+<h3>The naming problem</h3>
+<p>Curve25519 is a curve.</p>
+<p>X25519 is a specified scalar-multiplication function used for key agreement.</p>
+<p>Ed25519 is a signature scheme using a related Edwards-curve representation.</p>
+<p>They are not three interchangeable names for one algorithm.</p>
+<p>The number 25519 has acquired a surprisingly large professional network.</p>
+<h2>XV. Digital Signatures: Mathematical Approval</h2>
+<table>
+<thead>
+<tr>
+<th>Scheme</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>RSA-PSS</td>
+<td>Modular exponentiation has acquired standardized signature encoding.</td>
+</tr>
+<tr>
+<td>DSA</td>
+<td>Discrete logarithms have been recruited into signature responsibilities.</td>
+</tr>
+<tr>
+<td>ECDSA</td>
+<td>DSA has relocated to elliptic-curve groups.</td>
+</tr>
+<tr>
+<td>EdDSA</td>
+<td>Edwards curves have acquired a modern signature construction.</td>
+</tr>
+<tr>
+<td>Schnorr</td>
+<td>A comparatively elegant discrete-logarithm signature architecture.</td>
+</tr>
+<tr>
+<td>BLS</td>
+<td>Pairings have enabled compact signatures and useful aggregation properties.</td>
+</tr>
+<tr>
+<td>ML-DSA</td>
+<td>Lattice mathematics has acquired standardized signature responsibilities.</td>
+</tr>
+<tr>
+<td>SLH-DSA</td>
+<td>Hash-based signatures have accepted substantial size and performance tradeoffs.</td>
+</tr>
+</tbody>
+</table>
+<h3>Signing is not encryption with the private key</h3>
+<p>This description is sometimes used as a historical simplification of RSA.</p>
+<p>It is not a correct general explanation of digital signatures.</p>
+<p>ECDSA does not encrypt a message with a private key.</p>
+<p>Ed25519 does not encrypt a message with a private key.</p>
+<p>A signature scheme has its own signing and verification algorithms.</p>
+<p>The conceptual model has outlived its educational usefulness.</p>
+<h3>Signature nonces</h3>
+<p>Some signature schemes require a per-signature secret scalar with strict generation requirements.</p>
+<p>Poor randomness or inappropriate reuse can invalidate the intended security guarantees.</p>
+<p>Deterministic signature constructions can reduce dependence on fresh signing randomness.</p>
+<p>They do not eliminate every implementation concern.</p>
+<p>The private key was securely generated.</p>
+<p>The signing process still has responsibilities.</p>
+<h3>Signature encoding</h3>
+<table>
+<thead>
+<tr>
+<th>Format</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>DER</td>
+<td>ASN.1 has supplied a structured binary representation.</td>
+</tr>
+<tr>
+<td>Raw r and s</td>
+<td>Two mathematical values have been concatenated according to an agreed format.</td>
+</tr>
+<tr>
+<td>Compact signature</td>
+<td>The representation has acquired size-related priorities.</td>
+</tr>
+<tr>
+<td>Recoverable signature</td>
+<td>Additional information supports public-key recovery in applicable schemes.</td>
+</tr>
+</tbody>
+</table>
+<p>The signature is mathematically valid.</p>
+<p>The verifier expects a different encoding.</p>
+<p>The signature is administratively invalid.</p>
+<h2>XVI. Randomness: The Universe Must Cooperate</h2>
+<p>Cryptography requires unpredictable values for numerous purposes.</p>
+<p>Ordinary pseudorandom number generators are frequently designed for simulation, statistical quality, or speed.</p>
+<p>Cryptographic generators have additional unpredictability requirements.</p>
+<table>
+<thead>
+<tr>
+<th>Generator or concept</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>rand()</code></td>
+<td>The C standard library has provided historical entertainment.</td>
+</tr>
+<tr>
+<td>Mersenne Twister</td>
+<td>Excellent statistical ambitions. No cryptographic unpredictability guarantee.</td>
+</tr>
+<tr>
+<td>SplitMix64</td>
+<td>Efficient mixing. Not a cryptographic generator.</td>
+</tr>
+<tr>
+<td>PCG</td>
+<td>General-purpose randomness with carefully considered statistical properties.</td>
+</tr>
+<tr>
+<td>CSPRNG</td>
+<td>Future outputs should remain computationally unpredictable under the relevant assumptions.</td>
+</tr>
+<tr>
+<td>TRNG</td>
+<td>Physical phenomena have been recruited into randomness generation.</td>
+</tr>
+<tr>
+<td>Entropy</td>
+<td>Quantified uncertainty, not merely visual disorder.</td>
+</tr>
+<tr>
+<td>DRBG</td>
+<td>Deterministic generation with cryptographic security objectives.</td>
+</tr>
+<tr>
+<td>Seed</td>
+<td>The generator's initial confidential administrative condition.</td>
+</tr>
+<tr>
+<td>Reseeding</td>
+<td>Additional entropy has entered the institution.</td>
+</tr>
+<tr>
+<td><code>getrandom()</code></td>
+<td>Linux has been asked to supply cryptographically suitable randomness.</td>
+</tr>
+<tr>
+<td><code>std::random_device</code></td>
+<td>The C++ implementation has been asked about its randomness facilities. Results depend on the implementation.</td>
+</tr>
+</tbody>
+</table>
+<h3>Competitive programming versus cryptography</h3>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code><span style="color: #D0D0D0">mt19937_64</span><span style="color: #666"> </span><span style="color: #71ADFF">rng</span><span style="color: #D0D0D0">(</span>
+<span style="color: #666">    </span><span style="color: #D0D0D0">chrono::steady_clock::now()</span>
+<span style="color: #666">        </span><span style="color: #D0D0D0">.time_since_epoch().count());</span>
+</code></pre></div>
+
+<p>For randomized treap priorities, this may be entirely reasonable.</p>
+<p>For generating cryptographic private keys, it is not an appropriate construction.</p>
+<p>The clock is not a cryptographic entropy source.</p>
+<p>Mersenne Twister is not a CSPRNG.</p>
+<p>The programmer has reused their competitive programming template.</p>
+<p>The cryptography department has objected.</p>
+<h3>The distinction</h3>
+<p>Statistical randomness asks whether outputs exhibit suitable statistical properties.</p>
+<p>Cryptographic unpredictability asks whether an adversary can feasibly predict information about outputs under the relevant model.</p>
+<p>A sequence may appear random.</p>
+<p>Its future values may still be predictable to someone with sufficient knowledge of its state.</p>
+<p>Looking random is not a security proof.</p>
+<h2>XVII. Nonces, IVs, and Salts: Three Different Administrative Identifiers</h2>
+<table>
+<thead>
+<tr>
+<th>Value</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Nonce</td>
+<td>A value satisfying the uniqueness or other requirements of its construction.</td>
+</tr>
+<tr>
+<td>IV</td>
+<td>An initialization value whose required properties depend on the encryption mode.</td>
+</tr>
+<tr>
+<td>Salt</td>
+<td>A value that distinguishes password-hashing or related derivation instances.</td>
+</tr>
+<tr>
+<td>Pepper</td>
+<td>An additional secret used in certain password-storage designs.</td>
+</tr>
+<tr>
+<td>Counter</td>
+<td>A numerical sequence used to distinguish successive operations.</td>
+</tr>
+<tr>
+<td>Challenge</td>
+<td>A protocol value used to establish freshness or other verification properties.</td>
+</tr>
+<tr>
+<td>Context</td>
+<td>Information that distinguishes applications, sessions, or purposes.</td>
+</tr>
+</tbody>
+</table>
+<p>These values are not automatically interchangeable.</p>
+<p>A nonce does not universally need to be secret.</p>
+<p>A nonce does not universally need to be random.</p>
+<p>An IV's requirements depend on the construction.</p>
+<p>A password salt is normally stored alongside the resulting hash.</p>
+<p>A pepper is intended to remain secret.</p>
+<p>The programmer has declared all five variables as <code>random_string</code>.</p>
+<p>The type system has failed to express their semantic differences.</p>
+<h3>Nonce management</h3>
+<p>Some schemes require uniqueness under a particular key.</p>
+<p>Some have additional unpredictability requirements.</p>
+<p>Some tolerate certain misuse conditions better than others.</p>
+<p>The correct approach depends on the scheme.</p>
+<p>The word "nonce" does not constitute an implementation specification.</p>
+<h2>XVIII. Key Derivation: One Secret, Several Departments</h2>
+<p>A key derivation function produces suitable key material from input secrets and relevant context.</p>
+<p>Different cryptographic applications frequently require distinct keys.</p>
+<table>
+<thead>
+<tr>
+<th>Function</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>HKDF</td>
+<td>Extract uncertainty into suitable key material, then expand it into specialized descendants.</td>
+</tr>
+<tr>
+<td>PBKDF2</td>
+<td>Password processing has acquired configurable computational repetition.</td>
+</tr>
+<tr>
+<td>bcrypt</td>
+<td>Password guessing has been subjected to an expensive key schedule.</td>
+</tr>
+<tr>
+<td>scrypt</td>
+<td>Password guessing has acquired memory responsibilities.</td>
+</tr>
+<tr>
+<td>Argon2</td>
+<td>Password guessing has been placed under memory, time, and parallelism constraints.</td>
+</tr>
+<tr>
+<td>SP 800-108 KDF</td>
+<td>Key derivation has acquired extensive standards paperwork.</td>
+</tr>
+</tbody>
+</table>
+<h3>HKDF</h3>
+<p>HKDF has two conceptual stages.</p>
+<p><strong>Extract:</strong> Process the input keying material and salt into a pseudorandom key.</p>
+<p><strong>Expand:</strong> Derive output key material using context information and the desired output length.</p>
+<p>The same input secret can produce separate keys for separate purposes through appropriate context labels.</p>
+<p>For example:</p>
+<ul>
+<li>Client-to-server encryption.</li>
+<li>Server-to-client encryption.</li>
+<li>Session authentication.</li>
+<li>Exported application key material.</li>
+</ul>
+<p>The original secret has acquired an organizational chart.</p>
+<h3>Passwords are not ordinary keys</h3>
+<p>Human-generated passwords generally contain much less unpredictability than uniformly generated cryptographic keys.</p>
+<p>A fast hash function does not make a weak password strong.</p>
+<p>Password hashing intentionally increases the cost of testing guesses.</p>
+<p>The programmer has selected SHA-256 because it is secure.</p>
+<p>SHA-256 is also very fast.</p>
+<p>In this particular application, speed is not the desired feature.</p>
+<h2>XIX. Password Storage: Authentication Without Remembering the Password</h2>
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Plaintext</td>
+<td>The database contains the answer to the authentication question.</td>
+</tr>
+<tr>
+<td>Reversible encryption</td>
+<td>The database contains recoverable answers and requires separate key protection.</td>
+</tr>
+<tr>
+<td>Unsalted fast hash</td>
+<td>Passwords have fingerprints, but identical passwords remain administratively related.</td>
+</tr>
+<tr>
+<td>Salted fast hash</td>
+<td>Identical passwords receive different representations, but guessing remains inexpensive.</td>
+</tr>
+<tr>
+<td>PBKDF2</td>
+<td>Guessing has acquired repeated computational work.</td>
+</tr>
+<tr>
+<td>bcrypt</td>
+<td>Guessing has acquired a deliberately expensive initialization procedure.</td>
+</tr>
+<tr>
+<td>scrypt</td>
+<td>Guessing has acquired substantial memory obligations.</td>
+</tr>
+<tr>
+<td>Argon2id</td>
+<td>Guessing has acquired configurable resource obligations and a hybrid memory-access design.</td>
+</tr>
+</tbody>
+</table>
+<h3>The salt</h3>
+<p>A salt distinguishes password-hashing instances.</p>
+<p>Two users with the same password should ordinarily receive different stored representations.</p>
+<p>The salt does not need to be confidential.</p>
+<p>Its purpose is not to increase the password's inherent entropy.</p>
+<p>Its purpose is to prevent inappropriate sharing of computational work across independently salted instances.</p>
+<h3>Argon2's resource parameters</h3>
+<table>
+<thead>
+<tr>
+<th>Parameter</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Memory cost</td>
+<td>How much working accommodation does one computation require?</td>
+</tr>
+<tr>
+<td>Time cost</td>
+<td>How much repeated processing is required?</td>
+</tr>
+<tr>
+<td>Parallelism</td>
+<td>How has the work been divided among computational lanes?</td>
+</tr>
+<tr>
+<td>Output length</td>
+<td>How much derived material is produced?</td>
+</tr>
+</tbody>
+</table>
+<p>Parameter selection must consider the deployment's hardware, authentication workload, and applicable guidance.</p>
+<p>The authentication server would like to make guessing expensive.</p>
+<p>The authentication server would also like to remain operational.</p>
+<p>The resource budget has become a negotiation.</p>
+<h2>XX. Cryptographic Protocols: Distrust Across a Network</h2>
+<p>The <a href="protocols-but-passive-aggressive.html">protocols installment</a> established that networking involves computers attempting to communicate.</p>
+<p>Cryptographic protocols involve computers attempting to communicate while assuming that the communication infrastructure may be actively hostile.</p>
+<table>
+<thead>
+<tr>
+<th>Protocol</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>TLS</td>
+<td>Establish an authenticated, confidential communication channel under the relevant configuration.</td>
+</tr>
+<tr>
+<td>SSH</td>
+<td>Establish a protected channel and acquire responsibility for remote administration.</td>
+</tr>
+<tr>
+<td>IPsec</td>
+<td>Network-layer communication has acquired cryptographic policy infrastructure.</td>
+</tr>
+<tr>
+<td>WireGuard</td>
+<td>A VPN has been constructed around a comparatively focused cryptographic design.</td>
+</tr>
+<tr>
+<td>Noise</td>
+<td>Secure channel establishment has acquired composable handshake patterns.</td>
+</tr>
+<tr>
+<td>Signal Protocol</td>
+<td>Messaging has acquired asynchronous key establishment and evolving session keys.</td>
+</tr>
+<tr>
+<td>Kerberos</td>
+<td>Identity has acquired tickets, and tickets have acquired additional tickets.</td>
+</tr>
+<tr>
+<td>PAKE</td>
+<td>Establish authenticated key material using a shared password without simply transmitting the password.</td>
+</tr>
+<tr>
+<td>OPAQUE</td>
+<td>Password authentication has acquired an augmented oblivious construction.</td>
+</tr>
+<tr>
+<td>WebAuthn</td>
+<td>Website authentication has acquired origin-bound public-key credentials.</td>
+</tr>
+</tbody>
+</table>
+<h3>TLS 1.3</h3>
+<p>TLS 1.3 combines several distinct responsibilities:</p>
+<ul>
+<li>Negotiation of protocol parameters.</li>
+<li>Key establishment.</li>
+<li>Authentication where applicable.</li>
+<li>Transcript integrity.</li>
+<li>Key derivation.</li>
+<li>Authenticated record protection.</li>
+</ul>
+<p>The protocol is not merely AES applied to HTTP.</p>
+<p>It is an organized collection of cryptographic constructions with carefully specified interactions.</p>
+<h3>Forward secrecy</h3>
+<p>When a suitable ephemeral key exchange is used and temporary secrets are appropriately erased, compromise of a long-term authentication key should not automatically reveal previously established session keys.</p>
+<p>The past has been granted limited independence from the present.</p>
+<p>The <a href="filesystems-but-existential.html">filesystem installment</a> has discovered a cryptographic interpretation of historical isolation.</p>
+<h3>Ratcheting</h3>
+<p>A ratcheting protocol evolves key material as communication progresses.</p>
+<p>Different constructions can provide forward secrecy and, under appropriate conditions, recovery from certain compromises.</p>
+<p>The session has acquired a cryptographic concept of time.</p>
+<p>Previous keys are no longer necessarily available.</p>
+<p>Future keys may depend on fresh contributions.</p>
+<p>The secret has become a moving administrative target.</p>
+<h2>XXI. Public Key Infrastructure: Trust Has Been Outsourced</h2>
+<p>Public-key cryptography allows verification using public information.</p>
+<p>It does not automatically establish that the public information belongs to the intended party.</p>
+<p>The public key must acquire an identity.</p>
+<p>PKI addresses this through certificates, trust anchors, and validation procedures.</p>
+<table>
+<thead>
+<tr>
+<th>Component</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Certificate</td>
+<td>A signed statement associating a public key with specified information.</td>
+</tr>
+<tr>
+<td>Certificate authority</td>
+<td>An organization trusted to make certain identity-related statements.</td>
+</tr>
+<tr>
+<td>Root CA</td>
+<td>A trust anchor whose authority is established externally.</td>
+</tr>
+<tr>
+<td>Intermediate CA</td>
+<td>Trust has been delegated to another department.</td>
+</tr>
+<tr>
+<td>Certificate chain</td>
+<td>Several signed statements have established a path to a trust anchor.</td>
+</tr>
+<tr>
+<td>CSR</td>
+<td>A public key has applied for administrative recognition.</td>
+</tr>
+<tr>
+<td>SAN</td>
+<td>The certificate has listed relevant identities.</td>
+</tr>
+<tr>
+<td>Expiration</td>
+<td>Trust has been granted a scheduled administrative endpoint.</td>
+</tr>
+<tr>
+<td>CRL</td>
+<td>A list of credentials whose approval has been withdrawn.</td>
+</tr>
+<tr>
+<td>OCSP</td>
+<td>Ask about the current revocation status of a particular certificate.</td>
+</tr>
+<tr>
+<td>Certificate Transparency</td>
+<td>Certificate issuance has acquired publicly auditable records.</td>
+</tr>
+<tr>
+<td>ACME</td>
+<td>Certificate issuance and renewal have been subjected to automation.</td>
+</tr>
+</tbody>
+</table>
+<h3>The root certificate</h3>
+<p>A root certificate is commonly self-signed.</p>
+<p>Its self-signature does not independently establish that the root is trustworthy.</p>
+<p>Trust comes from its designation as a trust anchor.</p>
+<p>The signature establishes a mathematical relationship.</p>
+<p>The trust store establishes the administrative relationship.</p>
+<h3>Certificate validation</h3>
+<p>A valid signature is only one component of certificate validation.</p>
+<p>Identity matching, validity periods, chain constraints, key usage, and applicable policy also matter.</p>
+<p>The certificate is mathematically valid.</p>
+<p>It belongs to somebody else.</p>
+<p>The browser has declined the introduction.</p>
+<h2>XXII. Encoding: The Information Is Wearing Different Clothes</h2>
+<table>
+<thead>
+<tr>
+<th>Encoding</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hexadecimal</td>
+<td>Each byte has acquired two printable characters.</td>
+</tr>
+<tr>
+<td>Base32</td>
+<td>Binary information has been granted a relatively transcription-friendly alphabet.</td>
+</tr>
+<tr>
+<td>Base64</td>
+<td>Binary information has acquired approximately 33% additional printable accommodation.</td>
+</tr>
+<tr>
+<td>Base64url</td>
+<td>Base64 has negotiated compatibility with URLs.</td>
+</tr>
+<tr>
+<td>Base58</td>
+<td>Several visually ambiguous characters have been dismissed.</td>
+</tr>
+<tr>
+<td>ASCII armor</td>
+<td>Binary cryptographic material has acquired a textual uniform.</td>
+</tr>
+<tr>
+<td>PEM</td>
+<td>Base64 has acquired ceremonial header and footer lines.</td>
+</tr>
+<tr>
+<td>DER</td>
+<td>ASN.1 has selected a canonical binary encoding arrangement.</td>
+</tr>
+<tr>
+<td>BER</td>
+<td>ASN.1 has retained additional representational flexibility.</td>
+</tr>
+<tr>
+<td>JWK</td>
+<td>Cryptographic keys have acquired JSON paperwork.</td>
+</tr>
+<tr>
+<td>CBOR</td>
+<td>Structured information has acquired compact binary accommodation.</td>
+</tr>
+</tbody>
+</table>
+<h3>Base64</h3>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code>SGVsbG8=
+</code></pre></div>
+
+<p>decodes to:</p>
+<div class="codehilite" style="background: #202020"><pre style="line-height: 125%;"><span></span><code>Hello
+</code></pre></div>
+
+<p>There is no secret key.</p>
+<p>There is no cryptographic security assumption.</p>
+<p>There is no meaningful computational barrier.</p>
+<p>The message has changed clothes.</p>
+<p>It has not entered witness protection.</p>
+<h3>JWT</h3>
+<p>A JSON Web Token is a token format.</p>
+<p>A signed JWT commonly contains encoded headers and claims that remain readable.</p>
+<p>A token can also use encryption through an appropriate construction.</p>
+<p>The presence of three dot-separated strings does not establish confidentiality.</p>
+<p>The programmer has placed confidential information into a signed token.</p>
+<p>The signature is functioning exactly as designed.</p>
+<p>The programmer misunderstood what was purchased.</p>
+<h2>XXIII. Side Channels: The Implementation Has Been Gossiping</h2>
+<p>A cryptographic algorithm is often analyzed through its mathematical inputs and outputs.</p>
+<p>A physical implementation has additional observable behavior.</p>
+<p>Execution time.</p>
+<p>Memory access patterns.</p>
+<p>Power consumption.</p>
+<p>Electromagnetic emissions.</p>
+<p>The mathematical model has acquired a physical body of evidence.</p>
+<table>
+<thead>
+<tr>
+<th>Channel</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Timing</td>
+<td>Execution duration has disclosed additional information.</td>
+</tr>
+<tr>
+<td>Cache</td>
+<td>Memory-access behavior has acquired observable consequences.</td>
+</tr>
+<tr>
+<td>Branch prediction</td>
+<td>The processor's expectations have become relevant to confidentiality.</td>
+</tr>
+<tr>
+<td>Power analysis</td>
+<td>Electrical consumption has acquired statistical significance.</td>
+</tr>
+<tr>
+<td>Electromagnetic analysis</td>
+<td>Computation has acquired unintended broadcast characteristics.</td>
+</tr>
+<tr>
+<td>Fault analysis</td>
+<td>Abnormal computation has revealed information beyond the intended interface.</td>
+</tr>
+<tr>
+<td>Error messages</td>
+<td>Failure conditions have become excessively informative.</td>
+</tr>
+<tr>
+<td>Compression side channels</td>
+<td>Output length has disclosed relationships between inputs.</td>
+</tr>
+</tbody>
+</table>
+<h3>Constant-time implementation</h3>
+<p>Constant-time cryptographic programming aims to prevent relevant execution behavior from depending on secret information.</p>
+<p>This commonly involves avoiding secret-dependent branches and secret-dependent memory accesses.</p>
+<p>It does not mean that every operation on every machine literally takes identical wall-clock time.</p>
+<p>The security property concerns observable dependencies under the applicable model.</p>
+<h3>The compiler problem</h3>
+<p>The programmer writes code intended to avoid secret-dependent behavior.</p>
+<p>The compiler transforms the code.</p>
+<p>The processor executes the transformed instructions using complex microarchitectural machinery.</p>
+<p>The source-level intention does not automatically establish the final security property.</p>
+<p>The <a href="compilers-but-judgmental.html">compiler installment</a> has been summoned as a witness.</p>
+<h3>Countermeasures</h3>
+<table>
+<thead>
+<tr>
+<th>Technique</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Constant-time arithmetic</td>
+<td>Secret values should not determine relevant execution behavior.</td>
+</tr>
+<tr>
+<td>Blinding</td>
+<td>Intermediate computations have acquired randomized protection.</td>
+</tr>
+<tr>
+<td>Masking</td>
+<td>Sensitive values have been represented through multiple randomized components.</td>
+</tr>
+<tr>
+<td>Hardware instructions</td>
+<td>Specialized processor facilities have assumed cryptographic responsibilities.</td>
+</tr>
+<tr>
+<td>Fault detection</td>
+<td>Computation must demonstrate appropriate internal consistency.</td>
+</tr>
+<tr>
+<td>Uniform failure handling</td>
+<td>Different confidential failure conditions should not disclose unnecessary distinctions.</td>
+</tr>
+</tbody>
+</table>
+<p>Side-channel resistance is an implementation property.</p>
+<p>A security proof for the abstract primitive does not automatically provide it.</p>
+<h2>XXIV. Zero-Knowledge Proofs: I Know Something. No, You May Not See It.</h2>
+<p>A zero-knowledge proof allows a prover to convince a verifier that a statement is true without revealing additional information beyond what the relevant security definition permits.</p>
+<p>Three central properties are:</p>
+<table>
+<thead>
+<tr>
+<th>Property</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Completeness</td>
+<td>An honest prover with a valid witness should convince the honest verifier.</td>
+</tr>
+<tr>
+<td>Soundness</td>
+<td>A dishonest prover should not feasibly establish a false statement.</td>
+</tr>
+<tr>
+<td>Zero knowledge</td>
+<td>The verifier should not learn additional information beyond the intended statement.</td>
+</tr>
+</tbody>
+</table>
+<h3>The vocabulary</h3>
+<table>
+<thead>
+<tr>
+<th>Concept</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Statement</td>
+<td>The claim under investigation.</td>
+</tr>
+<tr>
+<td>Witness</td>
+<td>Information establishing the claim.</td>
+</tr>
+<tr>
+<td>Prover</td>
+<td>The individual possessing the relevant evidence.</td>
+</tr>
+<tr>
+<td>Verifier</td>
+<td>The individual requesting mathematical reassurance.</td>
+</tr>
+<tr>
+<td>Commitment</td>
+<td>Evidence has been fixed without necessarily being revealed.</td>
+</tr>
+<tr>
+<td>Challenge</td>
+<td>The verifier has issued a mathematical question.</td>
+</tr>
+<tr>
+<td>Response</td>
+<td>The prover has supplied the corresponding evidence.</td>
+</tr>
+<tr>
+<td>Simulator</td>
+<td>The proof transcript can be reproduced under the relevant zero-knowledge definition without the confidential witness.</td>
+</tr>
+<tr>
+<td>Extractor</td>
+<td>A theoretical mechanism used in certain proofs of knowledge.</td>
+</tr>
+</tbody>
+</table>
+<h3>Major proof systems</h3>
+<table>
+<thead>
+<tr>
+<th>System</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sigma protocol</td>
+<td>Commitment, challenge, response. Distrust in three acts.</td>
+</tr>
+<tr>
+<td>Fiat–Shamir</td>
+<td>The interactive challenge has been replaced through a hash-based transformation under appropriate assumptions.</td>
+</tr>
+<tr>
+<td>zk-SNARK</td>
+<td>The proof has become succinct and noninteractive under its construction's assumptions.</td>
+</tr>
+<tr>
+<td>zk-STARK</td>
+<td>Transparent proof infrastructure has acquired scalability ambitions.</td>
+</tr>
+<tr>
+<td>Bulletproofs</td>
+<td>Short proofs without a conventional trusted setup, with particular efficiency tradeoffs.</td>
+</tr>
+<tr>
+<td>Groth16</td>
+<td>Extremely compact proofs have acquired setup requirements.</td>
+</tr>
+<tr>
+<td>PLONK</td>
+<td>Arithmetic circuits have acquired flexible constraint-system infrastructure.</td>
+</tr>
+<tr>
+<td>Halo</td>
+<td>Recursive proof composition has acquired substantial engineering attention.</td>
+</tr>
+<tr>
+<td>FRI</td>
+<td>Polynomial proximity testing has acquired proof-system responsibilities.</td>
+</tr>
+</tbody>
+</table>
+<h3>Arithmetic circuits</h3>
+<p>A computation can be represented as constraints over field elements.</p>
+<p>The prover establishes that the relevant constraints are satisfied.</p>
+<p>The verifier checks the resulting proof rather than necessarily repeating the entire computation.</p>
+<p>The program has become algebra.</p>
+<p>The algebra has become a proof.</p>
+<p>The proof has become a protocol.</p>
+<p>The original program would like to know why its compilation pipeline now requires a mathematics PhD.</p>
+<h2>XXV. Commitments and Secret Sharing: Trust Has Been Partitioned</h2>
+<h3>Commitment schemes</h3>
+<p>A commitment scheme allows a party to commit to a value and reveal it later.</p>
+<p>Two central properties are:</p>
+<p><strong>Hiding:</strong> The commitment should not reveal the value prematurely.</p>
+<p><strong>Binding:</strong> The committing party should not be able to change the committed value improperly.</p>
+<table>
+<thead>
+<tr>
+<th>Scheme</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hash-based commitment</td>
+<td>A value and suitable randomness have acquired a cryptographic fingerprint.</td>
+</tr>
+<tr>
+<td>Pedersen commitment</td>
+<td>Group arithmetic has negotiated hiding and binding properties.</td>
+</tr>
+<tr>
+<td>Polynomial commitment</td>
+<td>An entire polynomial has acquired a compact commitment with evaluation-verification capabilities.</td>
+</tr>
+<tr>
+<td>Merkle commitment</td>
+<td>A collection of values has acquired a hierarchical fingerprint.</td>
+</tr>
+</tbody>
+</table>
+<h3>Shamir secret sharing</h3>
+<p>A secret can be represented as the constant coefficient of a random polynomial over a suitable finite field.</p>
+<p>Participants receive evaluations of that polynomial at distinct nonzero points.</p>
+<p>A sufficient number of evaluations allows reconstruction through interpolation.</p>
+<p>Fewer than the threshold reveal no information about the secret under the standard construction's assumptions.</p>
+<p>The secret has been placed under collective administrative control.</p>
+<h3>The terminology</h3>
+<table>
+<thead>
+<tr>
+<th>Concept</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Threshold</td>
+<td>The minimum required number of cooperating participants.</td>
+</tr>
+<tr>
+<td>Share</td>
+<td>A participant's portion of the mathematical arrangement.</td>
+</tr>
+<tr>
+<td>Reconstruction</td>
+<td>Sufficient participants have attended the meeting.</td>
+</tr>
+<tr>
+<td>Verifiable secret sharing</td>
+<td>Participants would like evidence that the distributed shares are consistent.</td>
+</tr>
+<tr>
+<td>Distributed key generation</td>
+<td>The secret key has been established without necessarily granting one participant possession of the entire key.</td>
+</tr>
+<tr>
+<td>Threshold signature</td>
+<td>Signing authority has been distributed among multiple participants.</td>
+</tr>
+</tbody>
+</table>
+<p>Nobody has been trusted with everything.</p>
+<p>Several people must now coordinate.</p>
+<p>Security has acquired a scheduling problem.</p>
+<h2>XXVI. Merkle Trees: Data Structures Have Entered Cryptography</h2>
+<p>A Merkle tree organizes cryptographic hashes hierarchically.</p>
+<p>Leaves represent data or appropriately encoded data hashes.</p>
+<p>Internal nodes represent hashes of their children.</p>
+<p>The root commits to the organized collection.</p>
+<table>
+<thead>
+<tr>
+<th>Component</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Leaf</td>
+<td>An individual record has acquired a fingerprint.</td>
+</tr>
+<tr>
+<td>Internal node</td>
+<td>Two subordinate fingerprints have acquired a joint fingerprint.</td>
+</tr>
+<tr>
+<td>Root</td>
+<td>The entire organization has acquired a single commitment.</td>
+</tr>
+<tr>
+<td>Inclusion proof</td>
+<td>Establish that a particular record belongs to the committed arrangement.</td>
+</tr>
+<tr>
+<td>Consistency proof</td>
+<td>Establish an appropriate relationship between historical committed arrangements.</td>
+</tr>
+<tr>
+<td>Sparse Merkle tree</td>
+<td>The possible address space has become considerably larger than the occupied population.</td>
+</tr>
+<tr>
+<td>Merkle DAG</td>
+<td>Shared content has been organized through hash-addressed relationships.</td>
+</tr>
+</tbody>
+</table>
+<p>For a balanced binary Merkle tree, an ordinary inclusion proof contains O(log n) sibling hashes.</p>
+<p>The verifier does not need every record.</p>
+<p>The verifier needs the record, the relevant authentication path, and an appropriately trusted root.</p>
+<h3>Domain separation</h3>
+<p>A construction may distinguish leaf hashing from internal-node hashing through separate prefixes or another unambiguous encoding.</p>
+<p>The same hash function has been assigned two responsibilities.</p>
+<p>Those responsibilities should not be confused.</p>
+<p>The <a href="data-structures-but-dysfunctional.html">data structures installment</a> has acquired a cryptographic invariant.</p>
+<h2>XXVII. Homomorphic Encryption: Arithmetic Without Authorization</h2>
+<p>Ordinary encryption protects information from unauthorized interpretation.</p>
+<p>Homomorphic encryption permits certain computations over encrypted information.</p>
+<p>Conceptually:</p>
+<div class="math-display"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi mathvariant="normal">Decrypt</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi mathvariant="normal">Evaluate</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi>f</mi><mo separator="true">,</mo><mi mathvariant="normal">Encrypt</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo><mo stretchy="false">)</mo><mo stretchy="false">)</mo><mo>=</mo><mi>f</mi><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\operatorname{Decrypt}(\operatorname{Evaluate}(f,\operatorname{Encrypt}(x)))=f(x)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mop"><span class="mord mathrm">Decrypt</span></span><span class="mopen">(</span><span class="mop"><span class="mord mathrm">Evaluate</span></span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.1076em;">f</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mop"><span class="mord mathrm">Encrypt</span></span><span class="mopen">(</span><span class="mord mathnormal">x</span><span class="mclose">)))</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.1076em;">f</span><span class="mopen">(</span><span class="mord mathnormal">x</span><span class="mclose">)</span></span></span></span></span></div>
+<p>The evaluator can compute an encrypted result without necessarily learning the underlying inputs.</p>
+<table>
+<thead>
+<tr>
+<th>Scheme or category</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Partially homomorphic encryption</td>
+<td>One family of operations has received confidential computational authorization.</td>
+</tr>
+<tr>
+<td>Somewhat homomorphic encryption</td>
+<td>Several operations are permitted within a limited computational budget.</td>
+</tr>
+<tr>
+<td>Leveled homomorphic encryption</td>
+<td>A predetermined circuit depth has been accommodated.</td>
+</tr>
+<tr>
+<td>Fully homomorphic encryption</td>
+<td>Arbitrary supported circuits can be evaluated through the appropriate construction.</td>
+</tr>
+<tr>
+<td>Paillier</td>
+<td>Additive homomorphism has acquired public-key encryption responsibilities.</td>
+</tr>
+<tr>
+<td>BFV</td>
+<td>Exact modular arithmetic has acquired encrypted computational infrastructure.</td>
+</tr>
+<tr>
+<td>BGV</td>
+<td>Leveled encrypted arithmetic has acquired sophisticated noise management.</td>
+</tr>
+<tr>
+<td>CKKS</td>
+<td>Approximate numerical computation has acquired encrypted representation.</td>
+</tr>
+<tr>
+<td>TFHE</td>
+<td>Encrypted Boolean and related computations have acquired specialized bootstrapping machinery.</td>
+</tr>
+</tbody>
+</table>
+<h3>Noise</h3>
+<p>Many lattice-based homomorphic constructions contain controlled mathematical noise.</p>
+<p>Operations can increase the noise.</p>
+<p>Excessive noise can interfere with correct decryption.</p>
+<table>
+<thead>
+<tr>
+<th>Technique</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Relinearization</td>
+<td>Multiplication has increased ciphertext complexity. Restore a more manageable representation.</td>
+</tr>
+<tr>
+<td>Modulus switching</td>
+<td>The ciphertext has moved to a different numerical jurisdiction.</td>
+</tr>
+<tr>
+<td>Rescaling</td>
+<td>Approximate arithmetic has acquired scale-management responsibilities.</td>
+</tr>
+<tr>
+<td>Bootstrapping</td>
+<td>The ciphertext has undergone an encrypted refresh procedure.</td>
+</tr>
+<tr>
+<td>Multiplicative depth</td>
+<td>How many dependent multiplication layers must the construction accommodate?</td>
+</tr>
+</tbody>
+</table>
+<p>The programmer would like to add two numbers privately.</p>
+<p>The mathematics department has introduced a noise budget.</p>
+<p>The hardware department has requested additional memory.</p>
+<p>The cloud provider has submitted an invoice.</p>
+<h2>XXVIII. Secure Multiparty Computation: Group Projects with Formal Distrust</h2>
+<p>Secure multiparty computation allows participants to jointly compute a function of their private inputs while limiting what is revealed according to the protocol's security model.</p>
+<table>
+<thead>
+<tr>
+<th>Concept</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Secret sharing</td>
+<td>The input has been divided into individually insufficient components.</td>
+</tr>
+<tr>
+<td>Garbled circuit</td>
+<td>Boolean computation has acquired encrypted evaluation machinery.</td>
+</tr>
+<tr>
+<td>Oblivious transfer</td>
+<td>Information selection has acquired privacy requirements on both sides.</td>
+</tr>
+<tr>
+<td>Beaver triple</td>
+<td>Multiplication has acquired preprocessed correlated randomness.</td>
+</tr>
+<tr>
+<td>Honest-but-curious adversary</td>
+<td>Participants follow the protocol while investigating everything they are permitted to observe.</td>
+</tr>
+<tr>
+<td>Malicious adversary</td>
+<td>Participants may deviate from the protocol.</td>
+</tr>
+<tr>
+<td>Honest majority</td>
+<td>The security model assumes sufficient participants behave honestly.</td>
+</tr>
+<tr>
+<td>Dishonest majority</td>
+<td>The protocol has accepted a more difficult organizational environment.</td>
+</tr>
+<tr>
+<td>Communication complexity</td>
+<td>The network has received substantial computational responsibilities.</td>
+</tr>
+</tbody>
+</table>
+<p>The participants would like to calculate a shared statistic.</p>
+<p>They do not want to reveal their individual contributions.</p>
+<p>The protocol can provide the intended privacy properties.</p>
+<p>The participants still need to consider what the final statistic itself reveals.</p>
+<p>Cryptography can protect the computation.</p>
+<p>It cannot make an inherently revealing output uninformative.</p>
+<h2>XXIX. Post-Quantum Cryptography: A Future Computer Has Caused Present Paperwork</h2>
+<p>A sufficiently capable fault-tolerant quantum computer could threaten widely deployed public-key systems based on factoring and discrete logarithms.</p>
+<p>Such a computer is not equivalent to the quantum devices currently available for ordinary experimentation.</p>
+<p>Nevertheless, migration planning is important because cryptographic infrastructure changes slowly.</p>
+<table>
+<thead>
+<tr>
+<th>Algorithm or concept</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Shor's algorithm</td>
+<td>Factoring and discrete logarithms have received an unfortunate quantum complexity assessment.</td>
+</tr>
+<tr>
+<td>Grover's algorithm</td>
+<td>Generic search has acquired a quadratic quantum speedup under the relevant model.</td>
+</tr>
+<tr>
+<td>Lattice cryptography</td>
+<td>High-dimensional geometry has acquired security responsibilities.</td>
+</tr>
+<tr>
+<td>Code-based cryptography</td>
+<td>Error-correcting codes have acquired confidential organizational properties.</td>
+</tr>
+<tr>
+<td>Hash-based signatures</td>
+<td>Hash functions have accepted public-key signature responsibilities.</td>
+</tr>
+<tr>
+<td>Multivariate cryptography</td>
+<td>Polynomial systems have been recruited into security assumptions.</td>
+</tr>
+<tr>
+<td>Isogeny-based cryptography</td>
+<td>Relationships between elliptic curves have acquired cryptographic ambitions and substantial research uncertainty.</td>
+</tr>
+<tr>
+<td>Hybrid key establishment</td>
+<td>Classical and post-quantum mechanisms have been combined during the migration period.</td>
+</tr>
+<tr>
+<td>Crypto agility</td>
+<td>The infrastructure has acknowledged that algorithms may eventually require replacement.</td>
+</tr>
+</tbody>
+</table>
+<h3>Standardized post-quantum algorithms</h3>
+<table>
+<thead>
+<tr>
+<th>Standard</th>
+<th>Algorithm</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>FIPS 203</td>
+<td>ML-KEM</td>
+<td>Module-lattice-based key encapsulation. Derived from Kyber.</td>
+</tr>
+<tr>
+<td>FIPS 204</td>
+<td>ML-DSA</td>
+<td>Module-lattice-based digital signatures. Derived from Dilithium.</td>
+</tr>
+<tr>
+<td>FIPS 205</td>
+<td>SLH-DSA</td>
+<td>Stateless hash-based digital signatures. Derived from SPHINCS+.</td>
+</tr>
+</tbody>
+</table>
+<p>These constructions solve different cryptographic problems.</p>
+<p>ML-KEM establishes shared key material.</p>
+<p>ML-DSA and SLH-DSA provide digital signatures.</p>
+<p>The acronym department has produced three similarly named standards.</p>
+<p>The programmer must still select the correct one.</p>
+<h3>KEMs</h3>
+<p>A key encapsulation mechanism provides operations conceptually resembling:</p>
+<p><code>KeyGen() → (pk, sk)</code></p>
+<p><code>Encaps(pk) → (ciphertext, shared_secret)</code></p>
+<p><code>Decaps(sk, ciphertext) → shared_secret</code></p>
+<p>The shared secret is subsequently used through an appropriate key-derivation and encryption arrangement.</p>
+<p>The public-key mechanism has not been asked to encrypt the entire 4 GB video file.</p>
+<p>Symmetric cryptography remains employed.</p>
+<h2>XXX. Lattice Cryptography: Geometry with Too Many Dimensions</h2>
+<p>A lattice consists of integer linear combinations of basis vectors.</p>
+<p>Different bases can describe the same lattice.</p>
+<p>Some bases are geometrically convenient.</p>
+<p>Others are considerably less convenient.</p>
+<p>High-dimensional lattice problems provide the foundations for several modern cryptographic constructions.</p>
+<table>
+<thead>
+<tr>
+<th>Concept</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Lattice basis</td>
+<td>A set of vectors has established a discrete mathematical territory.</td>
+</tr>
+<tr>
+<td>Determinant</td>
+<td>The fundamental region has acquired a volume measurement.</td>
+</tr>
+<tr>
+<td>Shortest vector problem</td>
+<td>Locate a shortest nonzero lattice vector.</td>
+</tr>
+<tr>
+<td>Closest vector problem</td>
+<td>Find a lattice point closest to a specified target.</td>
+</tr>
+<tr>
+<td>LWE</td>
+<td>Linear equations have acquired deliberately introduced uncertainty.</td>
+</tr>
+<tr>
+<td>Ring-LWE</td>
+<td>Learning with Errors has acquired polynomial-ring structure.</td>
+</tr>
+<tr>
+<td>Module-LWE</td>
+<td>The construction has acquired module structure and associated efficiency tradeoffs.</td>
+</tr>
+<tr>
+<td>SIS</td>
+<td>Find a suitably short integer relation satisfying modular constraints.</td>
+</tr>
+<tr>
+<td>LLL</td>
+<td>A lattice basis has been subjected to polynomial-time organizational improvement.</td>
+</tr>
+<tr>
+<td>BKZ</td>
+<td>Basis reduction has acquired block-wise computational ambitions.</td>
+</tr>
+<tr>
+<td>NTT</td>
+<td>Polynomial multiplication has received fast transform infrastructure.</td>
+</tr>
+</tbody>
+</table>
+<h3>Learning with Errors</h3>
+<p>A simplified conceptual relation is:</p>
+<div class="math-display"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>b</mi><mo>=</mo><mi>A</mi><mi>s</mi><mo>+</mo><mi>e</mi><mspace></mspace><mspace width="1em"/><mo stretchy="false">(</mo><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">d</mi></mrow><mspace width="0.3333em"/><mi>q</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">b=As+e\pmod q</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord mathnormal">b</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.7667em;vertical-align:-0.0833em;"></span><span class="mord mathnormal">A</span><span class="mord mathnormal">s</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal">e</span><span class="mspace allowbreak"></span><span class="mspace" style="margin-right:1em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord"><span class="mord"><span class="mord mathrm">mod</span></span></span><span class="mspace" style="margin-right:0.3333em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">q</span><span class="mclose">)</span></span></span></span></span></div>
+<p>A is public mathematical information.</p>
+<p>s is a secret.</p>
+<p>e is a suitably distributed error term.</p>
+<p>Without the error term, the system resembles ordinary modular linear algebra.</p>
+<p>With the error term, appropriately parameterized instances give rise to the relevant computational hardness assumptions.</p>
+<p>The linear algebra department has introduced uncertainty deliberately.</p>
+<h3>Number-theoretic transform</h3>
+<p>The NTT is a finite-field relative of the discrete Fourier transform.</p>
+<p>It can accelerate polynomial multiplication in suitable algebraic settings.</p>
+<p>The competitive programming community already knows this machinery.</p>
+<p>The cryptography community has given it security-sensitive implementation requirements.</p>
+<p>The butterfly operation has acquired a threat model.</p>
+<h2>XXXI. Cryptanalysis: Mathematics Investigates Mathematics</h2>
+<p>Cryptanalysis studies the security of cryptographic systems.</p>
+<p>It examines whether the stated security objectives hold under the relevant assumptions and available adversarial capabilities.</p>
+<table>
+<thead>
+<tr>
+<th>Technique</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Exhaustive search</td>
+<td>Investigate the entire relevant possibility space.</td>
+</tr>
+<tr>
+<td>Frequency analysis</td>
+<td>Statistical structure has survived the transformation.</td>
+</tr>
+<tr>
+<td>Differential cryptanalysis</td>
+<td>Study how input differences propagate through a construction.</td>
+</tr>
+<tr>
+<td>Linear cryptanalysis</td>
+<td>Investigate useful approximate linear relationships.</td>
+</tr>
+<tr>
+<td>Integral cryptanalysis</td>
+<td>Collections of related inputs have acquired aggregate statistical significance.</td>
+</tr>
+<tr>
+<td>Algebraic cryptanalysis</td>
+<td>The construction has been represented as mathematical constraints.</td>
+</tr>
+<tr>
+<td>Meet-in-the-middle</td>
+<td>A computational problem has been reorganized around intermediate values.</td>
+</tr>
+<tr>
+<td>Time-memory tradeoff</td>
+<td>Computational work and storage have negotiated responsibilities.</td>
+</tr>
+<tr>
+<td>Generic group algorithms</td>
+<td>Investigate hardness without relying on special group representations.</td>
+</tr>
+<tr>
+<td>Index calculus</td>
+<td>Certain algebraic structures permit specialized discrete-logarithm techniques.</td>
+</tr>
+<tr>
+<td>Lattice reduction</td>
+<td>A geometrically inconvenient basis has been reorganized.</td>
+</tr>
+<tr>
+<td>Statistical distinguishers</td>
+<td>The output has failed to behave sufficiently like the intended idealization.</td>
+</tr>
+</tbody>
+</table>
+<h3>What does "broken" mean?</h3>
+<table>
+<thead>
+<tr>
+<th>Result</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Theoretical weakness</td>
+<td>A security property has been weakened under some model or assumptions.</td>
+</tr>
+<tr>
+<td>Reduced-round result</td>
+<td>A simplified version of the construction has been analyzed.</td>
+</tr>
+<tr>
+<td>Better-than-generic result</td>
+<td>The relevant task can be performed more efficiently than the generic baseline.</td>
+</tr>
+<tr>
+<td>Practical break</td>
+<td>The security objective can be violated with realistically available resources under the stated conditions.</td>
+</tr>
+<tr>
+<td>Implementation vulnerability</td>
+<td>A particular realization fails despite the underlying construction potentially remaining secure.</td>
+</tr>
+<tr>
+<td>Protocol vulnerability</td>
+<td>Secure primitives have been combined into an insecure overall arrangement.</td>
+</tr>
+</tbody>
+</table>
+<p>These are not equivalent announcements.</p>
+<p>A reduced-round result is not automatically a practical break of the full standardized algorithm.</p>
+<p>An implementation vulnerability is not automatically a mathematical failure of the primitive.</p>
+<p>The research paper has established a precise result.</p>
+<p>The headline has established a considerably broader result.</p>
+<h2>XXXII. Historical Cryptographic Failures: The Mathematics Was Not Always Responsible</h2>
+<table>
+<thead>
+<tr>
+<th>Incident or system</th>
+<th>General lesson</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>WEP</td>
+<td>Secure wireless networking requires sound protocol design, not merely an encryption primitive.</td>
+</tr>
+<tr>
+<td>MD5 collision failures</td>
+<td>Collision resistance can deteriorate as cryptanalytic techniques improve.</td>
+</tr>
+<tr>
+<td>SHA-1 collision failures</td>
+<td>Long-deployed hash functions eventually require migration.</td>
+</tr>
+<tr>
+<td>Debian OpenSSL randomness incident</td>
+<td>Small implementation changes can catastrophically reduce key-generation uncertainty.</td>
+</tr>
+<tr>
+<td>Historical ECDSA nonce failures</td>
+<td>Signature generation requires more than a correctly generated private key.</td>
+</tr>
+<tr>
+<td>Heartbleed</td>
+<td>Memory-safety failures can expose secrets without defeating the underlying cryptography.</td>
+</tr>
+<tr>
+<td>POODLE</td>
+<td>Legacy protocol behavior and downgrade compatibility can undermine modern security expectations.</td>
+</tr>
+<tr>
+<td>ROCA</td>
+<td>Structured key-generation methods can introduce unexpected mathematical weaknesses.</td>
+</tr>
+<tr>
+<td>Dual_EC_DRBG controversy</td>
+<td>Parameter provenance and trust assumptions deserve scrutiny.</td>
+</tr>
+<tr>
+<td>SIKE cryptanalysis</td>
+<td>Promising mathematical assumptions remain subject to further research.</td>
+</tr>
+</tbody>
+</table>
+<h3>The recurring pattern</h3>
+<p>The encryption algorithm was strong.</p>
+<p>The signature algorithm was standardized.</p>
+<p>The key length was sufficient.</p>
+<p>The implementation mishandled memory.</p>
+<p>Or the random generator was defective.</p>
+<p>Or the protocol permitted obsolete behavior.</p>
+<p>Or the identity verification was incomplete.</p>
+<p>The cryptographic primitive has been acquitted.</p>
+<p>The system has not.</p>
+<h2>XXXIII. Cryptographic Libraries: Please Do Not Reinvent the Institution</h2>
+<table>
+<thead>
+<tr>
+<th>Library</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>OpenSSL</td>
+<td>Cryptographic infrastructure with an extensive historical and compatibility surface.</td>
+</tr>
+<tr>
+<td>LibreSSL</td>
+<td>OpenSSL's historical complexity has been subjected to an alternative development direction.</td>
+</tr>
+<tr>
+<td>BoringSSL</td>
+<td>A particular deployment ecosystem has selected its own cryptographic infrastructure.</td>
+</tr>
+<tr>
+<td>libsodium</td>
+<td>The interface would prefer that you make fewer dangerous architectural decisions.</td>
+</tr>
+<tr>
+<td>Botan</td>
+<td>C++ has acquired substantial cryptographic facilities.</td>
+</tr>
+<tr>
+<td>Crypto++</td>
+<td>C++ has acquired an extensive collection of cryptographic primitives and constructions.</td>
+</tr>
+<tr>
+<td>RustCrypto</td>
+<td>Cryptographic components have acquired Rust implementations and type-system ambitions.</td>
+</tr>
+<tr>
+<td>ring</td>
+<td>A focused cryptographic API with particular implementation and platform choices.</td>
+</tr>
+<tr>
+<td>mbed TLS</td>
+<td>Embedded systems have acquired cryptographic infrastructure.</td>
+</tr>
+<tr>
+<td>wolfSSL</td>
+<td>Resource-conscious deployments have acquired another TLS implementation ecosystem.</td>
+</tr>
+<tr>
+<td>liboqs</td>
+<td>Post-quantum experimentation and integration have acquired common library infrastructure.</td>
+</tr>
+<tr>
+<td>GMP</td>
+<td>Large integers have acquired efficient arithmetic. Not automatically secure cryptographic behavior.</td>
+</tr>
+</tbody>
+</table>
+<h3>The low-level API problem</h3>
+<p>A low-level cryptographic API may require the programmer to select:</p>
+<ul>
+<li>A primitive.</li>
+<li>A mode.</li>
+<li>A key size.</li>
+<li>A nonce strategy.</li>
+<li>An authentication mechanism.</li>
+<li>An encoding.</li>
+<li>A key derivation procedure.</li>
+<li>A verification procedure.</li>
+<li>A failure-handling policy.</li>
+</ul>
+<p>Each decision may have security consequences.</p>
+<p>A high-level API can constrain some of those decisions through a carefully designed interface.</p>
+<p>The programmer has requested flexibility.</p>
+<p>The security engineer has requested fewer opportunities for accidental protocol design.</p>
+<h3>Big integers</h3>
+<p>The C++ standard library does not provide a general arbitrary-precision integer type.</p>
+<p>Boost.Multiprecision, GMP, and other libraries can provide large-integer arithmetic.</p>
+<p>Large-integer support does not automatically provide constant-time behavior, secure memory handling, or suitable randomness.</p>
+<p>The arithmetic library has fulfilled its arithmetic responsibilities.</p>
+<p>The programmer has assigned it additional responsibilities without consulting its documentation.</p>
+<h2>XXXIV. Key Management: The Secret Has Acquired a Lifecycle</h2>
+<p>Generating a strong cryptographic key is one operation.</p>
+<p>Managing that key securely throughout its lifetime is a considerably larger undertaking.</p>
+<table>
+<thead>
+<tr>
+<th>Concept</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Key generation</td>
+<td>Establish the secret using an appropriate process.</td>
+</tr>
+<tr>
+<td>Key storage</td>
+<td>Give the secret suitable confidential accommodation.</td>
+</tr>
+<tr>
+<td>Key distribution</td>
+<td>Deliver the secret or public information to the appropriate parties.</td>
+</tr>
+<tr>
+<td>Key rotation</td>
+<td>Establish a replacement according to the applicable lifecycle policy.</td>
+</tr>
+<tr>
+<td>Key revocation</td>
+<td>Withdraw authorization associated with a credential.</td>
+</tr>
+<tr>
+<td>Key destruction</td>
+<td>Remove access to key material where the system permits reliable destruction.</td>
+</tr>
+<tr>
+<td>HSM</td>
+<td>Cryptographic keys have been placed inside specialized hardware infrastructure.</td>
+</tr>
+<tr>
+<td>TPM</td>
+<td>Platform security has acquired hardware-backed facilities.</td>
+</tr>
+<tr>
+<td>Secure enclave</td>
+<td>Sensitive operations have been granted isolated execution infrastructure.</td>
+</tr>
+<tr>
+<td>KMS</td>
+<td>Key management has become a centralized service.</td>
+</tr>
+<tr>
+<td>Envelope encryption</td>
+<td>A data-encryption key has been protected by another key.</td>
+</tr>
+<tr>
+<td>Key wrapping</td>
+<td>Key material has acquired a dedicated protection construction.</td>
+</tr>
+<tr>
+<td>Key escrow</td>
+<td>A recovery authority has been granted carefully considered access.</td>
+</tr>
+</tbody>
+</table>
+<h3>Envelope encryption</h3>
+<p>Rather than encrypting every large object directly under a long-term master key, systems can use separate data-encryption keys.</p>
+<p>Those keys are protected under an appropriate key-encryption key.</p>
+<p>The architecture supports more manageable key hierarchies and lifecycle operations.</p>
+<p>The secret has acquired another secret responsible for protecting it.</p>
+<p>The organization has established middle management.</p>
+<h3>The environment variable</h3>
+<p>The application reads a cryptographic secret from an environment variable.</p>
+<p>This may be an appropriate delivery mechanism in some deployment arrangements.</p>
+<p>It is not inherently a complete key-management system.</p>
+<p>Process access, diagnostics, logging, deployment configuration, and secret rotation still require consideration.</p>
+<p>The variable is named <code>SECRET_KEY</code>.</p>
+<p>The operating system has not inferred a special confidentiality policy from its name.</p>
+<h2>XXXV. Disk Encryption: The Filesystem Has Become Confidential</h2>
+<table>
+<thead>
+<tr>
+<th>Technology</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>LUKS</td>
+<td>Linux storage encryption has acquired standardized container metadata and key-management infrastructure.</td>
+</tr>
+<tr>
+<td>dm-crypt</td>
+<td>The block-device layer has acquired encryption responsibilities.</td>
+</tr>
+<tr>
+<td>BitLocker</td>
+<td>Windows storage encryption has acquired platform-integrated management.</td>
+</tr>
+<tr>
+<td>FileVault</td>
+<td>macOS storage encryption has acquired system-integrated management.</td>
+</tr>
+<tr>
+<td>fscrypt</td>
+<td>Filesystem-level encryption has acquired directory and file-related policy infrastructure.</td>
+</tr>
+<tr>
+<td>XTS-AES</td>
+<td>Storage encryption has acquired sector-dependent transformations.</td>
+</tr>
+<tr>
+<td>TPM-backed unlocking</td>
+<td>Storage access has acquired platform-state-related authorization mechanisms.</td>
+</tr>
+<tr>
+<td>Recovery key</td>
+<td>The secret has acquired an alternative administrative access procedure.</td>
+</tr>
+</tbody>
+</table>
+<h3>The unlocked-system distinction</h3>
+<p>Disk encryption protects stored information against relevant offline access scenarios.</p>
+<p>Once the system is unlocked, authorized software can access decrypted information.</p>
+<p>A compromised running system presents a different threat model.</p>
+<p>The SSD is encrypted.</p>
+<p>The operating system is currently using it.</p>
+<p>These statements are entirely compatible.</p>
+<h3>Encryption and backups</h3>
+<p>An encrypted backup protects confidentiality when appropriately configured.</p>
+<p>It also introduces a key-recovery requirement.</p>
+<p>The backup exists.</p>
+<p>The backup is intact.</p>
+<p>The decryption key has been lost.</p>
+<p>The backup is now a mathematically protected historical artifact.</p>
+<h2>XXXVI. Cryptocurrency: Distributed Distrust with Financial Consequences</h2>
+<table>
+<thead>
+<tr>
+<th>Concept</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Blockchain</td>
+<td>Historical records have acquired hash-linked organizational structure.</td>
+</tr>
+<tr>
+<td>Proof of work</td>
+<td>Consensus participation has acquired computational resource requirements.</td>
+</tr>
+<tr>
+<td>Proof of stake</td>
+<td>Consensus participation has acquired economic commitments.</td>
+</tr>
+<tr>
+<td>Wallet</td>
+<td>Cryptographic key management with a financial user interface.</td>
+</tr>
+<tr>
+<td>Seed phrase</td>
+<td>Key recovery information has acquired a human-transcribable representation.</td>
+</tr>
+<tr>
+<td>Merkle root</td>
+<td>A collection of transactions has acquired a compact commitment.</td>
+</tr>
+<tr>
+<td>Smart contract</td>
+<td>Program execution has acquired distributed verification and persistent consequences.</td>
+</tr>
+<tr>
+<td>Multisignature</td>
+<td>Authorization requires multiple cryptographic approvals.</td>
+</tr>
+<tr>
+<td>Threshold signature</td>
+<td>Multiple participants jointly establish signing authority.</td>
+</tr>
+<tr>
+<td>Zero-knowledge rollup</td>
+<td>Transaction processing has acquired succinct validity-verification infrastructure.</td>
+</tr>
+<tr>
+<td>Consensus</td>
+<td>Participants would like to agree on the relevant state despite distributed uncertainty.</td>
+</tr>
+</tbody>
+</table>
+<p>A blockchain does not make every associated claim true.</p>
+<p>It can establish that certain information was accepted according to the system's rules.</p>
+<p>The information supplied to the system may still be inaccurate.</p>
+<p>The consensus mechanism has agreed on the data.</p>
+<p>The consensus mechanism has not independently investigated the universe.</p>
+<h3>The wallet</h3>
+<p>A cryptocurrency wallet primarily manages the credentials and information required to interact with the relevant system.</p>
+<p>The assets are represented by the system's state.</p>
+<p>They are not ordinarily little encrypted coins stored inside the application.</p>
+<p>The user has installed a wallet.</p>
+<p>The terminology has concealed a distributed state-management problem.</p>
+<h2>XXXVII. Cryptographic Engineering: Security Has Acquired Dependencies</h2>
+<table>
+<thead>
+<tr>
+<th>Failure mode</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Weak randomness</td>
+<td>The secret was insufficiently unpredictable.</td>
+</tr>
+<tr>
+<td>Nonce misuse</td>
+<td>An administrative identifier did not satisfy its required properties.</td>
+</tr>
+<tr>
+<td>Missing authentication</td>
+<td>Confidentiality was purchased without integrity.</td>
+</tr>
+<tr>
+<td>Incorrect verification</td>
+<td>Mathematical evidence was received but not properly evaluated.</td>
+</tr>
+<tr>
+<td>Key reuse across purposes</td>
+<td>Several departments have been given the same confidential credentials.</td>
+</tr>
+<tr>
+<td>Missing domain separation</td>
+<td>Different protocol contexts have become mathematically ambiguous.</td>
+</tr>
+<tr>
+<td>Secret-dependent behavior</td>
+<td>The implementation has disclosed information through unintended observations.</td>
+</tr>
+<tr>
+<td>Integer overflow</td>
+<td>The mathematical field has been replaced by the machine's arithmetic without authorization.</td>
+</tr>
+<tr>
+<td>Invalid input handling</td>
+<td>The implementation has accepted an object outside the intended mathematical domain.</td>
+</tr>
+<tr>
+<td>Unsafe serialization</td>
+<td>Different messages have acquired indistinguishable or inconsistently interpreted representations.</td>
+</tr>
+<tr>
+<td>Downgrade</td>
+<td>The protocol has negotiated itself into an obsolete security arrangement.</td>
+</tr>
+<tr>
+<td>Replay</td>
+<td>Historical valid information has been accepted in an inappropriate present context.</td>
+</tr>
+<tr>
+<td>Logging secrets</td>
+<td>Confidential information has been transferred to the observability department.</td>
+</tr>
+<tr>
+<td>Hardcoded keys</td>
+<td>The secret has been included in the architectural plans.</td>
+</tr>
+<tr>
+<td>Missing key rotation</td>
+<td>The temporary security arrangement has become permanent infrastructure.</td>
+</tr>
+</tbody>
+</table>
+<h3>Testing cryptographic software</h3>
+<table>
+<thead>
+<tr>
+<th>Test</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Known-answer test</td>
+<td>Verify that the implementation agrees with established reference results.</td>
+</tr>
+<tr>
+<td>Round-trip test</td>
+<td>Verify that corresponding operations reverse one another where intended.</td>
+</tr>
+<tr>
+<td>Differential test</td>
+<td>Compare against an independent implementation.</td>
+</tr>
+<tr>
+<td>Negative test</td>
+<td>Verify that invalid inputs and invalid authentication evidence are rejected.</td>
+</tr>
+<tr>
+<td>Property-based test</td>
+<td>Investigate mathematical and behavioral invariants over many generated inputs.</td>
+</tr>
+<tr>
+<td>Fuzzing</td>
+<td>Investigate the implementation's behavior under varied and unexpected inputs.</td>
+</tr>
+<tr>
+<td>Timing analysis</td>
+<td>Investigate whether secret-dependent behavior is observable.</td>
+</tr>
+<tr>
+<td>Interoperability test</td>
+<td>Establish that independently implemented institutions interpret the same paperwork consistently.</td>
+</tr>
+</tbody>
+</table>
+<p>A successful round-trip test does not establish cryptographic security.</p>
+<p>An encryption function and decryption function can agree perfectly while providing no confidentiality whatsoever.</p>
+<p>The test suite has established correctness of a particular relationship.</p>
+<p>The security proof has not been replaced.</p>
+<h2>XXXVIII. Security Levels: The Numbers Require Context</h2>
+<table>
+<thead>
+<tr>
+<th>Primitive</th>
+<th>Relevant interpretation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AES-128</td>
+<td>Approximately 128-bit classical exhaustive-key-search security in the idealized interpretation.</td>
+</tr>
+<tr>
+<td>AES-256</td>
+<td>Approximately 256-bit classical exhaustive-key-search security in the idealized interpretation.</td>
+</tr>
+<tr>
+<td>SHA-256</td>
+<td>Approximately 128-bit generic collision resistance and 256-bit generic preimage resistance.</td>
+</tr>
+<tr>
+<td>RSA-2048</td>
+<td>Commonly associated with approximately 112-bit classical security estimates.</td>
+</tr>
+<tr>
+<td>RSA-3072</td>
+<td>Commonly associated with approximately 128-bit classical security estimates.</td>
+</tr>
+<tr>
+<td>P-256</td>
+<td>Commonly associated with approximately 128-bit classical security estimates.</td>
+</tr>
+<tr>
+<td>P-384</td>
+<td>Commonly associated with approximately 192-bit classical security estimates.</td>
+</tr>
+<tr>
+<td>P-521</td>
+<td>Commonly associated with approximately 256-bit classical security estimates.</td>
+</tr>
+</tbody>
+</table>
+<p>These are conventional approximate security-strength comparisons, not guarantees against every conceivable attack.</p>
+<p>A 256-bit elliptic-curve key and a 256-bit RSA modulus do not provide comparable security.</p>
+<p>The number of bits is not a universal unit of cryptographic strength unless its interpretation is specified.</p>
+<h3>The weakest component</h3>
+<p>A system uses:</p>
+<ul>
+<li>AES-256.</li>
+<li>A strong cryptographic hash.</li>
+<li>A modern authenticated encryption construction.</li>
+<li>A password with very little unpredictability.</li>
+</ul>
+<p>The system's security cannot be inferred from the largest number in its marketing material.</p>
+<p>The weakest relevant assumption has requested recognition.</p>
+<h2>XXXIX. The Cryptographic Decision Matrix</h2>
+<table>
+<thead>
+<tr>
+<th>Requirement</th>
+<th>Appropriate category</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Protect application messages</td>
+<td>Authenticated encryption</td>
+</tr>
+<tr>
+<td>Verify accidental corruption</td>
+<td>Appropriate checksum</td>
+</tr>
+<tr>
+<td>Verify content against a trusted digest</td>
+<td>Cryptographic hash</td>
+</tr>
+<tr>
+<td>Authenticate messages using a shared secret</td>
+<td>MAC</td>
+</tr>
+<tr>
+<td>Provide publicly verifiable authenticity</td>
+<td>Digital signature</td>
+</tr>
+<tr>
+<td>Establish shared session keys</td>
+<td>Authenticated key exchange or appropriate KEM-based protocol</td>
+</tr>
+<tr>
+<td>Store password verifiers</td>
+<td>Dedicated password-hashing construction</td>
+</tr>
+<tr>
+<td>Derive separate session keys</td>
+<td>Appropriate KDF</td>
+</tr>
+<tr>
+<td>Establish a commitment to data</td>
+<td>Commitment scheme</td>
+</tr>
+<tr>
+<td>Verify membership in committed data</td>
+<td>Merkle proof or another suitable authenticated structure</td>
+</tr>
+<tr>
+<td>Distribute authority over a secret</td>
+<td>Secret sharing or threshold cryptography</td>
+</tr>
+<tr>
+<td>Prove a statement without revealing its witness</td>
+<td>Zero-knowledge proof</td>
+</tr>
+<tr>
+<td>Compute over encrypted inputs</td>
+<td>Homomorphic encryption</td>
+</tr>
+<tr>
+<td>Jointly compute over private inputs</td>
+<td>Secure multiparty computation</td>
+</tr>
+<tr>
+<td>Protect data at rest</td>
+<td>Appropriate storage-encryption architecture</td>
+</tr>
+<tr>
+<td>Protect transport</td>
+<td>Established secure-channel protocol</td>
+</tr>
+<tr>
+<td>Prepare for quantum-related public-key risks</td>
+<td>Appropriate standardized post-quantum migration strategy</td>
+</tr>
+</tbody>
+</table>
+<p>The first question is not:</p>
+<p>"Which encryption algorithm should I use?"</p>
+<p>The first question is:</p>
+<p>"What security property does this system actually require?"</p>
+<p>The answer may not involve encryption.</p>
+<h2>XL. The Fundamental Laws of Cryptography</h2>
+<p><strong>First law:</strong> Encoding is not encryption.</p>
+<p><strong>Second law:</strong> Hashing is not encryption.</p>
+<p><strong>Third law:</strong> Encryption is not authentication.</p>
+<p><strong>Fourth law:</strong> Authentication is not authorization.</p>
+<p><strong>Fifth law:</strong> A valid signature does not establish that the signed statement is true.</p>
+<p><strong>Sixth law:</strong> A public key does not establish its owner's identity without an appropriate trust mechanism.</p>
+<p><strong>Seventh law:</strong> A security parameter must be interpreted in the context of its construction.</p>
+<p><strong>Eighth law:</strong> Statistical randomness is not cryptographic unpredictability.</p>
+<p><strong>Ninth law:</strong> The clock is not a cryptographic entropy source.</p>
+<p><strong>Tenth law:</strong> A secret key should not be derived from optimism.</p>
+<p><strong>Eleventh law:</strong> A nonce is not necessarily secret, but its construction-specific requirements are not optional.</p>
+<p><strong>Twelfth law:</strong> A salt does not make a weak password strong.</p>
+<p><strong>Thirteenth law:</strong> A fast hash is not necessarily an appropriate password hash.</p>
+<p><strong>Fourteenth law:</strong> A secure primitive is not automatically a secure scheme.</p>
+<p><strong>Fifteenth law:</strong> A secure scheme is not automatically a secure protocol.</p>
+<p><strong>Sixteenth law:</strong> A secure protocol is not automatically a secure implementation.</p>
+<p><strong>Seventeenth law:</strong> A secure implementation is not automatically a secure deployment.</p>
+<p><strong>Eighteenth law:</strong> The security proof applies to its stated assumptions.</p>
+<p><strong>Nineteenth law:</strong> The threat model is part of the specification.</p>
+<p><strong>Twentieth law:</strong> The error message is part of the observable interface.</p>
+<p><strong>Twenty-first law:</strong> The compiler is part of the implementation.</p>
+<p><strong>Twenty-second law:</strong> The processor is part of the threat model.</p>
+<p><strong>Twenty-third law:</strong> The random number generator is part of the security architecture.</p>
+<p><strong>Twenty-fourth law:</strong> The key-management system is part of the security architecture.</p>
+<p><strong>Twenty-fifth law:</strong> The human operator is also part of the security architecture.</p>
+<p><strong>Twenty-sixth law:</strong> Mathematical elegance does not imply implementation simplicity.</p>
+<p><strong>Twenty-seventh law:</strong> A larger key does not compensate for an unrelated protocol defect.</p>
+<p><strong>Twenty-eighth law:</strong> Historical popularity does not establish present suitability.</p>
+<p><strong>Twenty-ninth law:</strong> Cryptographic agility is easier to design before an emergency migration.</p>
+<p><strong>Thirtieth law:</strong> A theoretical result must be interpreted under its actual model.</p>
+<p><strong>Thirty-first law:</strong> Constant-time behavior cannot be established merely by naming a function <code>constant_time</code>.</p>
+<p><strong>Thirty-second law:</strong> A variable named <code>secure_random</code> has not thereby become secure.</p>
+<p><strong>Thirty-third law:</strong> A passing test vector establishes agreement with that test vector.</p>
+<p><strong>Thirty-fourth law:</strong> A backup of encrypted data requires a viable recovery arrangement.</p>
+<p><strong>Thirty-fifth law:</strong> Cryptography cannot protect information that the application deliberately discloses.</p>
+<p><strong>Thirty-sixth law:</strong> Cryptography cannot make an inherently revealing computation result private.</p>
+<p><strong>Thirty-seventh law:</strong> The algorithm should remain secure even when its design is public, under the relevant assumptions.</p>
+<p><strong>Thirty-eighth law:</strong> Secrecy of implementation is not a substitute for cryptographic security.</p>
+<p><strong>Thirty-ninth law:</strong> The correct cryptographic library is frequently preferable to the correct-looking cryptographic implementation.</p>
+<p><strong>Fortieth law:</strong> Do not invent your own cryptographic protocol merely because the individual mathematical operations appear straightforward.</p>
+<hr />
+<p>Humanity has developed cryptographic systems capable of establishing secrets across public communication channels.</p>
+<p>We can prove statements without revealing their witnesses.</p>
+<p>We can perform computations on encrypted information.</p>
+<p>We can distribute confidential authority among mutually suspicious participants.</p>
+<p>We can authenticate enormous collections of information using compact proofs.</p>
+<p>We have constructed security assumptions from prime numbers, elliptic curves, high-dimensional lattices, error-correcting codes, polynomial equations, and the computational behavior of hash functions.</p>
+<p>We have developed cryptographic systems designed to withstand computational machinery that does not yet exist at the necessary scale.</p>
+<p>We have security reductions.</p>
+<p>We have formal verification.</p>
+<p>We have internationally standardized algorithms.</p>
+<p>We have hardware security modules.</p>
+<p>We have dedicated cryptographic processor instructions.</p>
+<p>We have entire academic conferences devoted to determining whether particular mathematical constructions satisfy particular definitions of security.</p>
+<p>And yet, somewhere, a software engineer is staring at a terminal.</p>
+<p>The application uses AES-256.</p>
+<p>The keys are generated securely.</p>
+<p>The encryption is authenticated.</p>
+<p>The key derivation is standardized.</p>
+<p>The transport uses TLS 1.3.</p>
+<p>The certificates are validated.</p>
+<p>The implementation uses a reputable cryptographic library.</p>
+<p>The deployment uses a dedicated key-management service.</p>
+<p>The security audit has been completed.</p>
+<p>The application enters production.</p>
+<p>The engineer enables debug logging.</p>
+<p>The application prints the plaintext.</p>
+<p><em>Secret. Established.</em></p>
+<p><em>Identity. Verified.</em></p>
+<p><em>Trust. Minimized.</em></p>
+<p><em>Logging. Verbose.</em></p></article><section class='box' id='comments' data-post='cryptography-but-paranoid'><noscript>comments need javascript.</noscript></section>
+<footer><hr>this page is best viewed in anything, at any resolution.<br>hand-made, no trackers. js only for the visitor counter and blog comments. &copy; 2026 riverxia &middot; <a href="https://github.com/TogiFerretFerret/Profile-Website">source</a></footer>
+</main>
+</div>
+<script>(function(){var P="riverxia-dev-portfolio",K="AIzaSyC1dC4f5h8_WeOQnvrblH3VJ8pdeU4Iey4",
+D="projects/"+P+"/databases/(default)/documents",U="https://firestore.googleapis.com/v1/",el=document.getElementById("hits");
+function show(n){el.textContent=String(n).padStart(7,"0")}
+function seen(){try{return sessionStorage.getItem("hit")}catch(x){return 1}}
+function mark(){try{sessionStorage.setItem("hit","1")}catch(x){}}
+if(seen()){fetch(U+D+"/counters/visits?key="+K).then(function(r){return r.json()}).then(function(d){show(d.fields.count.integerValue)}).catch(function(){})}
+else{fetch(U+D+":commit?key="+K,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({writes:[{transform:{document:D+"/counters/visits",fieldTransforms:[{fieldPath:"count",increment:{integerValue:"1"}}]}}]})})
+.then(function(r){return r.json()}).then(function(d){show(d.writeResults[0].transformResults[0].integerValue);mark()}).catch(function(){})}})();</script>
+<script type="module" src="comments.js"></script>
+</body></html>
