@@ -3,6 +3,18 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>i deleted 14 gb from my vps in one sitting - riverxia</title>
 <meta name="description" content="a login banner said the disk was 21% full and i asked &quot;what&#x27;s using 20%?&quot;. the answer was one log database, some docker layers, an old stack and two gigabytes of journal. how i found it, what i checked before deleting, and what i backed up first.">
+<script>(() => {
+  const choice = new URLSearchParams(location.search).get("view");
+  let tv = choice === "tv";
+  try {
+    if (choice === "tv" || choice === "standard") {
+      localStorage.setItem("riverxia-view", choice);
+    } else {
+      tv = localStorage.getItem("riverxia-view") === "tv";
+    }
+  } catch {}
+  if (tv) document.documentElement.dataset.view = "tv";
+})();</script>
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon.png">
 <link rel="stylesheet" href="/style.css">
 </head><body>
@@ -101,7 +113,7 @@
 <li><strong>verify after every step.</strong> a deletion that quietly breaks something is much cheaper to catch immediately than ten steps later.</li>
 <li><strong>trim your journal.</strong> i didn't know mine had quietly grown to 2 GB, because journald never complains.</li>
 </ol></article><section class='box' id='comments' data-post='deleted-14gb-from-vps'><noscript>comments need javascript.</noscript></section>
-<footer><hr>this page is best viewed in anything, at any resolution.<br>hand-made, no trackers. js only for the visitor counter and blog comments. &copy; 2026 riverxia &middot; <a href="https://github.com/TogiFerretFerret/Profile-Website">source</a></footer>
+<footer><hr>this page is best viewed in anything, at any resolution.<br>hand-made, no trackers. &copy; 2026 riverxia &middot; <a href="https://github.com/TogiFerretFerret/Profile-Website">source</a> &middot; <a class="tv-on" href="?view=tv">TV view</a><a class="tv-off" href="?view=standard">Standard view</a></footer>
 </main>
 <aside class="site-extras" aria-label="Elsewhere and site extras">
 <div class="box"><h3>elsewhere</h3><div class="btns"><a class="b88" style="background:#000;color:#fff" href="https://github.com/TogiFerretFerret">GitHub</a><a class="b88" style="background:#900;color:#fff" href="https://ctftime.org/user/249194">CTFtime</a><a class="b88" style="background:#e4a;color:#fff" href="https://osu.ppy.sh/users/34415790">osu!</a><a class="b88" style="background:#900;color:#fc9" href="https://archiveofourown.org/users/Riverxia">AO3</a></div></div>

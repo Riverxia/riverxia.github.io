@@ -3,6 +3,18 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>curl riverxia.sh | bash — a terminal version of my site, a dotfiles installer, and a pastebin - riverxia</title>
 <meta name="description" content="how the old cloudflare deployment served a bash tui, a one-line dotfiles installer, and a tiny pastebin. includes the current github pages commands. plus the dumb thing i found in my fish config.">
+<script>(() => {
+  const choice = new URLSearchParams(location.search).get("view");
+  let tv = choice === "tv";
+  try {
+    if (choice === "tv" || choice === "standard") {
+      localStorage.setItem("riverxia-view", choice);
+    } else {
+      tv = localStorage.getItem("riverxia-view") === "tv";
+    }
+  } catch {}
+  if (tv) document.documentElement.dataset.view = "tv";
+})();</script>
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon.png">
 <link rel="stylesheet" href="/style.css">
 </head><body>
@@ -102,7 +114,7 @@ curl<span style="color: #666"> </span>-T<span style="color: #666"> </span>notes.
 <li>steal my dots (carefully): <code>curl -fsSL https://togiferretferret.github.io/dots/dots.sh | bash -s -- --dry-run</code></li>
 </ul>
 <p>and <a href="https://togiferretferret.github.io/riverxia.sh">read the scripts</a> before you pipe them into your shell. you should do that for everyone, including me.</p></article><section class='box' id='comments' data-post='curl-riverxia-sh-bash'><noscript>comments need javascript.</noscript></section>
-<footer><hr>this page is best viewed in anything, at any resolution.<br>hand-made, no trackers. js only for the visitor counter and blog comments. &copy; 2026 riverxia &middot; <a href="https://github.com/TogiFerretFerret/Profile-Website">source</a></footer>
+<footer><hr>this page is best viewed in anything, at any resolution.<br>hand-made, no trackers. &copy; 2026 riverxia &middot; <a href="https://github.com/TogiFerretFerret/Profile-Website">source</a> &middot; <a class="tv-on" href="?view=tv">TV view</a><a class="tv-off" href="?view=standard">Standard view</a></footer>
 </main>
 <aside class="site-extras" aria-label="Elsewhere and site extras">
 <div class="box"><h3>elsewhere</h3><div class="btns"><a class="b88" style="background:#000;color:#fff" href="https://github.com/TogiFerretFerret">GitHub</a><a class="b88" style="background:#900;color:#fff" href="https://ctftime.org/user/249194">CTFtime</a><a class="b88" style="background:#e4a;color:#fff" href="https://osu.ppy.sh/users/34415790">osu!</a><a class="b88" style="background:#900;color:#fc9" href="https://archiveofourown.org/users/Riverxia">AO3</a></div></div>
