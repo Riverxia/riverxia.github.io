@@ -1,0 +1,1325 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Filesystems, but Existential - riverxia</title>
+<meta name="description" content="An unnecessarily disrespectful investigation into the persistence of information.">
+<link rel="stylesheet" href="/style.css">
+</head><body>
+<div class="top"><div class="logo"><a href="/">riverxia<span>.sh</span></a></div>
+<div class="marq"><span>welcome to riverxia.sh &#9733; CTF player &#9733; competitive programmer &#9733; osu! enjoyer &#9733; rust haver &#9733; thanks for visiting &#9733; welcome to riverxia.sh &#9733; CTF player &#9733; competitive programmer &#9733; osu! enjoyer &#9733; rust haver &#9733; thanks for visiting</span></div></div>
+<div class="frame">
+<aside>
+<div class="box"><h3>~ menu ~</h3><ul class="menu"><li><a class="" href="/">home</a></li><li><a class="on" href="/blog/">blog</a></li><li><a class="" href="/projects/">projects</a></li><li><a class="" href="/uses/">uses</a></li><li><a class="" href="/dots/">dots</a></li><li><a class="" href="/guestbook/">guestbook</a></li></ul></div>
+<div class="box"><h3>email me</h3><p class="mailme"><a href="mailto:river&#64;riverxia.sh">river&#64;riverxia.sh</a></p></div>
+<div class="box"><h3>elsewhere</h3><div class="btns"><a class="b88" style="background:#000;color:#fff" href="https://github.com/TogiFerretFerret">GitHub</a><a class="b88" style="background:#900;color:#fff" href="https://ctftime.org/user/249194">CTFtime</a><a class="b88" style="background:#e4a;color:#fff" href="https://osu.ppy.sh/users/34415790">osu!</a><a class="b88" style="background:#900;color:#fc9" href="https://archiveofourown.org/users/Riverxia">AO3</a></div></div>
+<div class="box mybtn"><h3>link to me</h3><p><picture><source media="(prefers-reduced-motion: reduce)" srcset="/riverxia.png"><img src="/riverxia.gif" width="88" height="31" alt="riverxia.sh"></picture></p>
+<details><summary class="dim">copy the html</summary><textarea readonly rows="5" onfocus="this.select()">&lt;a href=&quot;https://riverxia.sh/&quot;&gt;&lt;img src=&quot;https://riverxia.sh/riverxia.gif&quot; width=&quot;88&quot; height=&quot;31&quot; alt=&quot;riverxia.sh&quot;&gt;&lt;/a&gt;</textarea></details></div>
+<div class="box"><h3>stats</h3><p class="cnt">you are visitor<br><b id="hits">???????</b></p></div>
+</aside>
+<main>
+<p><a href='/blog/'>&lt;&lt; back to blog</a></p><h1>Filesystems, but Existential</h1><p class='dim'>2026-12-01 &middot; 16 min read <a class='tag' href='/blog/?tag=linux'>linux</a> <a class='tag' href='/blog/?tag=filesystems'>filesystems</a> <a class='tag' href='/blog/?tag=storage'>storage</a> <a class='tag' href='/blog/?tag=humor'>humor</a></p><nav class="box" aria-label="Series"><p><a href="series-computing-but-disrespectful.html">Computing, but Disrespectful</a> <span class="dim">(4 of 8)</span></p><ul><li>Previous: <a href="protocols-but-passive-aggressive.html">Protocols, but Passive-Aggressive</a></li><li>Next: <a href="operating-systems-but-religious.html">Operating Systems, but Religious</a></li></ul></nav><article class='box'><p><em>An unnecessarily disrespectful investigation into the persistence of information.</em></p>
+<p>What is a file?</p>
+<p>Is it a sequence of bytes? An inode? A directory entry? A collection of extents? An object with metadata? A temporary representation of kernel state?</p>
+<p>Can a file exist without a name? Can two names refer to the same file? Can a file continue to exist after being deleted?</p>
+<p>Unix has answered all of these questions.</p>
+<p>Unfortunately, the answers have generated additional questions.</p>
+<h2>I. The Major Filesystems</h2>
+<table>
+<thead>
+<tr>
+<th>Filesystem</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>FAT12</td>
+<td>We have approximately seven bytes of storage. Let's organize them.</td>
+</tr>
+<tr>
+<td>FAT16</td>
+<td>FAT12 has discovered larger numbers.</td>
+</tr>
+<tr>
+<td>FAT32</td>
+<td>Your file is too large. It is 1996.</td>
+</tr>
+<tr>
+<td>exFAT</td>
+<td>FAT32 has discovered even larger numbers.</td>
+</tr>
+<tr>
+<td>NTFS</td>
+<td>Your files have permissions you didn't know existed.</td>
+</tr>
+<tr>
+<td>ReFS</td>
+<td>NTFS has developed concerns about its long-term health.</td>
+</tr>
+<tr>
+<td>ext2</td>
+<td>Files.</td>
+</tr>
+<tr>
+<td>ext3</td>
+<td>Files, with a diary.</td>
+</tr>
+<tr>
+<td>ext4</td>
+<td>Files, with a better diary. It works. Go away.</td>
+</tr>
+<tr>
+<td>XFS</td>
+<td>Large files. Serious business.</td>
+</tr>
+<tr>
+<td>Btrfs</td>
+<td>What if your filesystem was also a time machine?</td>
+</tr>
+<tr>
+<td>ZFS</td>
+<td>Your filesystem has become a storage philosophy.</td>
+</tr>
+<tr>
+<td>Bcachefs</td>
+<td>What if we combined several excellent ideas and an enormous amount of ambition?</td>
+</tr>
+<tr>
+<td>F2FS</td>
+<td>The storage medium is flash. Perhaps we should acknowledge that.</td>
+</tr>
+<tr>
+<td>HFS+</td>
+<td>Your Mac remembers the twentieth century.</td>
+</tr>
+<tr>
+<td>APFS</td>
+<td>Your Mac has several volumes. You can see approximately one of them.</td>
+</tr>
+<tr>
+<td>UFS</td>
+<td>Unix has been doing this since before you were born.</td>
+</tr>
+<tr>
+<td>JFS</td>
+<td>IBM has entered the filesystem discussion.</td>
+</tr>
+<tr>
+<td>ReiserFS</td>
+<td>A fascinating historical artifact with an exceptionally unfortunate history.</td>
+</tr>
+<tr>
+<td>MINIX FS</td>
+<td>A filesystem small enough to explain in a textbook.</td>
+</tr>
+<tr>
+<td>ISO 9660</td>
+<td>Your files have been engraved onto a shiny circle.</td>
+</tr>
+<tr>
+<td>UDF</td>
+<td>The shiny circle has become considerably more sophisticated.</td>
+</tr>
+<tr>
+<td>SquashFS</td>
+<td>Your files have been compressed into a small, immutable brick.</td>
+</tr>
+<tr>
+<td>EROFS</td>
+<td>SquashFS, but we have additional performance considerations.</td>
+</tr>
+<tr>
+<td>tmpfs</td>
+<td>Your files are a temporary philosophical construct.</td>
+</tr>
+</tbody>
+</table>
+<p>The ideal filesystem is fast, reliable, space-efficient, portable, resilient, easy to recover, and supported everywhere.</p>
+<p>Please select approximately four of these properties.</p>
+<h2>II. FAT: The Cockroach of Computing</h2>
+<p>FAT is technologically ancient.</p>
+<p>It lacks many features considered fundamental to modern filesystems. It has limited metadata capabilities, no native Unix permissions, and, in its FAT32 incarnation, a maximum individual file size of just under 4 GiB.</p>
+<p>It is also supported by practically everything.</p>
+<table>
+<thead>
+<tr>
+<th>Technology</th>
+<th>Relationship with FAT</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Windows</td>
+<td>Of course.</td>
+</tr>
+<tr>
+<td>Linux</td>
+<td>Naturally.</td>
+</tr>
+<tr>
+<td>macOS</td>
+<td>Fine.</td>
+</tr>
+<tr>
+<td>Digital cameras</td>
+<td>Absolutely.</td>
+</tr>
+<tr>
+<td>UEFI firmware</td>
+<td>Welcome aboard.</td>
+</tr>
+<tr>
+<td>Car stereos</td>
+<td>Probably.</td>
+</tr>
+<tr>
+<td>Printers</td>
+<td>Somehow.</td>
+</tr>
+<tr>
+<td>Embedded devices</td>
+<td>We have 32 KB of RAM. Thank you.</td>
+</tr>
+</tbody>
+</table>
+<p>FAT32 is the filesystem equivalent of a Nokia 3310.</p>
+<p>Nobody is particularly impressed by its capabilities, but it will probably outlive several of its replacements.</p>
+<p><strong>exFAT:</strong> What if we kept the interoperability and stopped pretending that 4 GiB was an unreasonable amount of data?</p>
+<h2>III. Unix: Everything Is a File</h2>
+<p>Unix famously embraces the philosophy that everything is a file.</p>
+<p>This is not strictly true, but it is sufficiently true to cause considerable confusion.</p>
+<table>
+<thead>
+<tr>
+<th>Path</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>/</code></td>
+<td>Everything begins here.</td>
+</tr>
+<tr>
+<td><code>/home</code></td>
+<td>Your stuff.</td>
+</tr>
+<tr>
+<td><code>/root</code></td>
+<td>God's stuff.</td>
+</tr>
+<tr>
+<td><code>/etc</code></td>
+<td>Configuration files and historical naming decisions.</td>
+</tr>
+<tr>
+<td><code>/usr</code></td>
+<td>Most of the operating system, despite what the name might suggest.</td>
+</tr>
+<tr>
+<td><code>/bin</code></td>
+<td>Programs. Possibly a symlink to more programs.</td>
+</tr>
+<tr>
+<td><code>/sbin</code></td>
+<td>Programs with administrative ambitions.</td>
+</tr>
+<tr>
+<td><code>/lib</code></td>
+<td>Things your programs cannot emotionally function without.</td>
+</tr>
+<tr>
+<td><code>/var</code></td>
+<td>Things that keep changing.</td>
+</tr>
+<tr>
+<td><code>/tmp</code></td>
+<td>Things that shouldn't become emotionally attached to existence.</td>
+</tr>
+<tr>
+<td><code>/opt</code></td>
+<td>Third-party software has been granted its own territory.</td>
+</tr>
+<tr>
+<td><code>/boot</code></td>
+<td>The reason your computer might turn on tomorrow.</td>
+</tr>
+<tr>
+<td><code>/mnt</code></td>
+<td>Something is visiting.</td>
+</tr>
+<tr>
+<td><code>/media</code></td>
+<td>Something is visiting, automatically.</td>
+</tr>
+<tr>
+<td><code>/srv</code></td>
+<td>Things we provide to other computers.</td>
+</tr>
+<tr>
+<td><code>/run</code></td>
+<td>The operating system's short-term memory.</td>
+</tr>
+<tr>
+<td><code>/lost+found</code></td>
+<td>Your filesystem has recovered something. It would prefer not to discuss the circumstances.</td>
+</tr>
+</tbody>
+</table>
+<p>Windows assigns letters to drives.</p>
+<p>Unix takes an entire storage device and attaches it to an arbitrary directory.</p>
+<p>The directory may already contain files. Mounting another filesystem there temporarily obscures them.</p>
+<p>They still exist.</p>
+<p>You just cannot see them.</p>
+<p>Welcome to philosophy.</p>
+<h2>IV. Linux Pseudo-Filesystems: The Files Are a Lie</h2>
+<table>
+<thead>
+<tr>
+<th>Filesystem</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>procfs</td>
+<td>The kernel has published its internal monologue.</td>
+</tr>
+<tr>
+<td>sysfs</td>
+<td>Your hardware has become a directory structure.</td>
+</tr>
+<tr>
+<td>devtmpfs</td>
+<td>Your devices have become files.</td>
+</tr>
+<tr>
+<td>tmpfs</td>
+<td>RAM wearing a filesystem costume.</td>
+</tr>
+<tr>
+<td>ramfs</td>
+<td>RAM wearing a filesystem costume without an inherent size limit.</td>
+</tr>
+<tr>
+<td>debugfs</td>
+<td>The kernel has stopped pretending its internals are private.</td>
+</tr>
+<tr>
+<td>tracefs</td>
+<td>The kernel has started documenting its every movement.</td>
+</tr>
+<tr>
+<td>configfs</td>
+<td>Create a directory. Configure a kernel object. Somehow.</td>
+</tr>
+<tr>
+<td>cgroupfs</td>
+<td>Your processes have been assigned a resource budget.</td>
+</tr>
+<tr>
+<td>securityfs</td>
+<td>Security mechanisms have requested their own administrative office.</td>
+</tr>
+<tr>
+<td>efivarfs</td>
+<td>Your motherboard's firmware variables are now accessible from Linux. Consider the implications.</td>
+</tr>
+<tr>
+<td>overlayfs</td>
+<td>Two filesystems in a trench coat pretending to be one filesystem.</td>
+</tr>
+<tr>
+<td>FUSE</td>
+<td>What if the filesystem was just some guy in userspace?</td>
+</tr>
+</tbody>
+</table>
+<p>The contents of <code>/proc/cpuinfo</code> are not stored in a conventional file on your SSD.</p>
+<p>The kernel generates them when requested.</p>
+<p>You are reading a file that is not really a file, from a filesystem that is not really storing files.</p>
+<p>It works with <code>cat</code>.</p>
+<p>Unix considers this sufficient justification.</p>
+<h2>V. Special Devices: Applied Metaphysics</h2>
+<table>
+<thead>
+<tr>
+<th>Device</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>/dev/null</code></td>
+<td>Your data has achieved enlightenment.</td>
+</tr>
+<tr>
+<td><code>/dev/zero</code></td>
+<td>An infinite supply of nothing.</td>
+</tr>
+<tr>
+<td><code>/dev/full</code></td>
+<td>An infinite supply of administrative rejection.</td>
+</tr>
+<tr>
+<td><code>/dev/random</code></td>
+<td>The kernel has provided unpredictability.</td>
+</tr>
+<tr>
+<td><code>/dev/urandom</code></td>
+<td>The kernel has provided unpredictability, without most of the historical waiting.</td>
+</tr>
+<tr>
+<td><code>/dev/tty</code></td>
+<td>Your terminal would like to speak directly.</td>
+</tr>
+<tr>
+<td><code>/dev/pts</code></td>
+<td>Your terminal is a simulation of a terminal.</td>
+</tr>
+<tr>
+<td><code>/dev/loop0</code></td>
+<td>A file has become a disk.</td>
+</tr>
+<tr>
+<td><code>/dev/sda</code></td>
+<td>A disk has become a file.</td>
+</tr>
+<tr>
+<td><code>/dev/nvme0n1</code></td>
+<td>A very fast disk has become a very long filename.</td>
+</tr>
+<tr>
+<td><code>/dev/mapper</code></td>
+<td>Your disk is actually several layers of abstraction.</td>
+</tr>
+</tbody>
+</table>
+<p><code>/dev/null</code> accepts an unlimited amount of data without storing any of it.</p>
+<p><code>/dev/zero</code> produces an unlimited amount of zero bytes without storing any of them.</p>
+<p>Linux has successfully implemented both a bottomless pit and an infinite fountain.</p>
+<p>They have permissions.</p>
+<h2>VI. Links: The Ship of Theseus, but Inodes</h2>
+<table>
+<thead>
+<tr>
+<th>Concept</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Inode</td>
+<td>The file's actual identity, minus its name.</td>
+</tr>
+<tr>
+<td>Directory entry</td>
+<td>A name associated with an inode.</td>
+</tr>
+<tr>
+<td>Hard link</td>
+<td>One file. Two names. Neither is the original.</td>
+</tr>
+<tr>
+<td>Symbolic link</td>
+<td>A file whose contents are directions to another file.</td>
+</tr>
+<tr>
+<td>Broken symlink</td>
+<td>Directions to somewhere that no longer exists.</td>
+</tr>
+<tr>
+<td>Bind mount</td>
+<td>This directory is also over there.</td>
+</tr>
+<tr>
+<td>Reflink</td>
+<td>Two files sharing the same underlying data until one develops independent ambitions.</td>
+</tr>
+<tr>
+<td>Unlink</td>
+<td>Remove the name. We'll discuss existence later.</td>
+</tr>
+<tr>
+<td>Open file descriptor</td>
+<td>I know the file personally. I do not require its name.</td>
+</tr>
+</tbody>
+</table>
+<p>Consider a file called <code>a.txt</code>.</p>
+<p>Create a hard link called <code>b.txt</code>.</p>
+<p>Delete <code>a.txt</code>.</p>
+<pre class="codehilite"><code class="language-sh">ln a.txt b.txt
+rm a.txt
+</code></pre>
+
+<p>Has the original file been deleted?</p>
+<p>No.</p>
+<p>Which name was the original file?</p>
+<p>Neither name possesses a privileged relationship with the inode.</p>
+<p>Now delete <code>b.txt</code> while a process still has the file open.</p>
+<p>Does the file exist?</p>
+<p>Yes, for the process holding it open.</p>
+<p>Can you find it through its former directory entries?</p>
+<p>No.</p>
+<p>Does it still consume storage?</p>
+<p>Yes.</p>
+<p>The file has no name, cannot be reached through its previous paths, and has been explicitly deleted.</p>
+<p>It continues to exist.</p>
+<p>Unix has accidentally implemented a graduate-level philosophy seminar.</p>
+<h2>VII. Permissions: Administrative Existentialism</h2>
+<table>
+<thead>
+<tr>
+<th>Permission</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Read</td>
+<td>You may observe the file.</td>
+</tr>
+<tr>
+<td>Write</td>
+<td>You may alter the file.</td>
+</tr>
+<tr>
+<td>Execute</td>
+<td>You may ask the kernel to interpret the file as instructions.</td>
+</tr>
+<tr>
+<td>Owner</td>
+<td>The file's designated responsible adult.</td>
+</tr>
+<tr>
+<td>Group</td>
+<td>Collective administrative responsibility.</td>
+</tr>
+<tr>
+<td>Other</td>
+<td>Everyone else.</td>
+</tr>
+<tr>
+<td>ACL</td>
+<td>The basic permission model was insufficiently bureaucratic.</td>
+</tr>
+<tr>
+<td>Extended attributes</td>
+<td>The file has additional personal information.</td>
+</tr>
+<tr>
+<td>SUID</td>
+<td>This program has acquired its owner's effective identity.</td>
+</tr>
+<tr>
+<td>SGID</td>
+<td>Group identity has entered the conversation.</td>
+</tr>
+<tr>
+<td>Sticky bit</td>
+<td>You may participate in this directory, but you may not casually remove everyone else's files.</td>
+</tr>
+<tr>
+<td>Immutable attribute</td>
+<td>The file has declined further modification.</td>
+</tr>
+<tr>
+<td>SELinux</td>
+<td>Your permissions say yes. An additional security policy says no.</td>
+</tr>
+<tr>
+<td>AppArmor</td>
+<td>Your application has been issued a behavioral contract.</td>
+</tr>
+</tbody>
+</table>
+<h3>Octal permissions</h3>
+<table>
+<thead>
+<tr>
+<th>Mode</th>
+<th>Translation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>644</td>
+<td>You may look. I may edit.</td>
+</tr>
+<tr>
+<td>755</td>
+<td>Everyone may execute. I retain editorial control.</td>
+</tr>
+<tr>
+<td>600</td>
+<td>This is none of your business.</td>
+</tr>
+<tr>
+<td>700</td>
+<td>This is none of your business, but executable.</td>
+</tr>
+<tr>
+<td>777</td>
+<td>The administrator has chosen to postpone understanding permissions.</td>
+</tr>
+<tr>
+<td>000</td>
+<td>Nobody gets anything through ordinary discretionary permissions.</td>
+</tr>
+</tbody>
+</table>
+<p>The Unix permission model is elegantly compact.</p>
+<p>Unfortunately, a complete answer to whether a process can access a file may involve ownership, group membership, mode bits, ACLs, capabilities, mount options, namespaces, mandatory access controls, and whether the filesystem is feeling cooperative.</p>
+<p><code>Permission denied</code></p>
+<p>Thank you for the comprehensive diagnostic information.</p>
+<h2>VIII. Journaling: Filesystems with Diaries</h2>
+<p>A journaling filesystem records information about pending changes so that it can recover a consistent state after an interruption.</p>
+<p>In other words, the filesystem has learned that it cannot trust the power supply.</p>
+<table>
+<thead>
+<tr>
+<th>Mechanism</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Metadata journaling</td>
+<td>I remember what I was doing to the organizational structure.</td>
+</tr>
+<tr>
+<td>Data journaling</td>
+<td>I remember what I was doing to the contents, too.</td>
+</tr>
+<tr>
+<td>Write-ahead logging</td>
+<td>Before I do something, I write down what I intend to do.</td>
+</tr>
+<tr>
+<td>Journal replay</td>
+<td>Something happened. Let's consult the diary.</td>
+</tr>
+<tr>
+<td>Checkpoint</td>
+<td>We have reached a point at which the paperwork can be consolidated.</td>
+</tr>
+<tr>
+<td>fsck</td>
+<td>Your filesystem has been summoned for questioning.</td>
+</tr>
+<tr>
+<td>Dirty bit</td>
+<td>Something may have happened.</td>
+</tr>
+<tr>
+<td>Clean unmount</td>
+<td>Nothing happened that requires an investigation.</td>
+</tr>
+</tbody>
+</table>
+<p>A journal helps maintain filesystem consistency.</p>
+<p>It does not guarantee that every unsaved document survives a power interruption.</p>
+<p>The filesystem remembers its administrative responsibilities.</p>
+<p>Your word processor's responsibilities are a separate matter.</p>
+<h2>IX. Copy-on-Write: The Past Refuses to Die</h2>
+<p>Traditional in-place updates overwrite existing storage locations.</p>
+<p>Copy-on-write filesystems take a different approach.</p>
+<p>Instead of immediately replacing the old data, they write the modified data elsewhere and update the references.</p>
+<p>The old data may remain accessible through snapshots or other references.</p>
+<table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Copy-on-write</td>
+<td>I have changed, but my previous self may still exist.</td>
+</tr>
+<tr>
+<td>Snapshot</td>
+<td>The filesystem remembers who it used to be.</td>
+</tr>
+<tr>
+<td>Read-only snapshot</td>
+<td>The past is not accepting amendments.</td>
+</tr>
+<tr>
+<td>Writable snapshot</td>
+<td>We have created an alternate timeline.</td>
+</tr>
+<tr>
+<td>Reflink</td>
+<td>Two files share a childhood.</td>
+</tr>
+<tr>
+<td>Deduplication</td>
+<td>These bytes are identical. Why are we paying rent twice?</td>
+</tr>
+<tr>
+<td>Compression</td>
+<td>Your data has been encouraged to occupy less physical space.</td>
+</tr>
+<tr>
+<td>Checksum</td>
+<td>Your data has been issued a mathematical identity document.</td>
+</tr>
+<tr>
+<td>Scrub</td>
+<td>The filesystem is conducting a wellness check on its stored data.</td>
+</tr>
+<tr>
+<td>Rollback</td>
+<td>We have reconsidered the present.</td>
+</tr>
+<tr>
+<td>Send/receive</td>
+<td>I would like to export this particular timeline.</td>
+</tr>
+</tbody>
+</table>
+<h3>Btrfs</h3>
+<p>Btrfs offers subvolumes, snapshots, compression, checksumming, reflinks, and integrated multi-device storage.</p>
+<p>An Arch Linux user can spend three hours configuring a snapshot system that allows them to recover from the consequences of spending three hours configuring Arch Linux.</p>
+<h3>ZFS</h3>
+<p>ZFS is not merely a filesystem.</p>
+<p>ZFS is a worldview.</p>
+<table>
+<thead>
+<tr>
+<th>ZFS concept</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>zpool</td>
+<td>Your disks have formed a collective.</td>
+</tr>
+<tr>
+<td>vdev</td>
+<td>A smaller collective within the collective.</td>
+</tr>
+<tr>
+<td>Dataset</td>
+<td>A filesystem with its own administrative preferences.</td>
+</tr>
+<tr>
+<td>Zvol</td>
+<td>The filesystem has decided to become a block device.</td>
+</tr>
+<tr>
+<td>ARC</td>
+<td>RAM has been recruited into the storage department.</td>
+</tr>
+<tr>
+<td>L2ARC</td>
+<td>The cache has acquired a cache.</td>
+</tr>
+<tr>
+<td>ZIL</td>
+<td>Synchronous writes have requested formal documentation.</td>
+</tr>
+<tr>
+<td>SLOG</td>
+<td>The synchronous-write documentation has acquired dedicated hardware.</td>
+</tr>
+<tr>
+<td>RAID-Z</td>
+<td>Parity, but integrated into the storage philosophy.</td>
+</tr>
+</tbody>
+</table>
+<p>You do not simply install ZFS.</p>
+<p>You begin having opinions about ECC memory, record sizes, storage topology, and whether hardware RAID controllers should be permitted near your server.</p>
+<h2>X. Storage Abstraction: A Disk Is Never Just a Disk</h2>
+<table>
+<thead>
+<tr>
+<th>Technology</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>MBR</td>
+<td>We have four primary partition slots. Surely that's enough.</td>
+</tr>
+<tr>
+<td>Extended partition</td>
+<td>We have discovered that it wasn't enough.</td>
+</tr>
+<tr>
+<td>GPT</td>
+<td>We have abandoned the previous numerical assumptions.</td>
+</tr>
+<tr>
+<td>LVM</td>
+<td>Your partitions have become negotiable.</td>
+</tr>
+<tr>
+<td>LVM thin provisioning</td>
+<td>We have promised storage that does not necessarily exist yet.</td>
+</tr>
+<tr>
+<td>Device mapper</td>
+<td>This block device is a mathematical interpretation of another block device.</td>
+</tr>
+<tr>
+<td>LUKS</td>
+<td>Your disk has secrets.</td>
+</tr>
+<tr>
+<td>dm-crypt</td>
+<td>Your secrets are being encrypted at the block layer.</td>
+</tr>
+<tr>
+<td>dm-verity</td>
+<td>Your block device has been asked to prove its integrity.</td>
+</tr>
+<tr>
+<td>dm-cache</td>
+<td>Your slow disk has acquired a fast assistant.</td>
+</tr>
+<tr>
+<td>Loop device</td>
+<td>Your file has become a disk. Again.</td>
+</tr>
+<tr>
+<td>VHDX</td>
+<td>Your disk is a Windows file.</td>
+</tr>
+<tr>
+<td>QCOW2</td>
+<td>Your disk is a file with alternate timelines.</td>
+</tr>
+<tr>
+<td>Raw disk image</td>
+<td>Disk. But file.</td>
+</tr>
+</tbody>
+</table>
+<p>A perfectly ordinary Linux installation may consist of:</p>
+<pre class="codehilite"><code class="language-text">Physical SSD
+  -&gt; GPT partition
+     -&gt; LUKS container
+        -&gt; LVM physical volume
+           -&gt; Volume group
+              -&gt; Logical volume
+                 -&gt; Filesystem
+                    -&gt; Subvolume
+                       -&gt; Directory
+                          -&gt; File
+</code></pre>
+
+<p>You wanted to store a JPEG.</p>
+<p>The storage stack would like to discuss ontology.</p>
+<h2>XI. RAID: Collective Responsibility</h2>
+<table>
+<thead>
+<tr>
+<th>RAID level</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>RAID 0</td>
+<td>Two disks. Twice the opportunities for everything to go wrong.</td>
+</tr>
+<tr>
+<td>RAID 1</td>
+<td>Two disks have agreed to remember the same thing.</td>
+</tr>
+<tr>
+<td>RAID 5</td>
+<td>We can tolerate one disk developing other plans.</td>
+</tr>
+<tr>
+<td>RAID 6</td>
+<td>We have made allowances for a second disk developing other plans.</td>
+</tr>
+<tr>
+<td>RAID 10</td>
+<td>Mirroring and striping have entered a mutually beneficial arrangement.</td>
+</tr>
+<tr>
+<td>JBOD</td>
+<td>Disks. Plural.</td>
+</tr>
+<tr>
+<td>Hot spare</td>
+<td>A disk waiting for its colleague to disappoint management.</td>
+</tr>
+<tr>
+<td>Rebuild</td>
+<td>Everyone is working overtime. Please do not introduce additional problems.</td>
+</tr>
+<tr>
+<td>Degraded array</td>
+<td>We are still operational, but the atmosphere is tense.</td>
+</tr>
+<tr>
+<td>Hardware RAID</td>
+<td>Your storage controller has opinions and proprietary metadata.</td>
+</tr>
+<tr>
+<td>Software RAID</td>
+<td>Your operating system has opinions and source code.</td>
+</tr>
+</tbody>
+</table>
+<p>RAID is not a backup.</p>
+<p>A redundant filesystem is not a backup.</p>
+<p>A snapshot on the same storage pool is not an independent backup.</p>
+<p>A second copy of a file in a different directory on the same disk is not a backup against disk failure.</p>
+<p>Storage engineers have spent decades repeating these statements.</p>
+<p>Someone will nevertheless discover them experimentally.</p>
+<h2>XII. Network Filesystems: Your Files Live Elsewhere</h2>
+<table>
+<thead>
+<tr>
+<th>Filesystem or protocol</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>NFS</td>
+<td>Your files live elsewhere. Unix would prefer you didn't notice.</td>
+</tr>
+<tr>
+<td>SMB</td>
+<td>Your files live elsewhere. Windows would like your credentials.</td>
+</tr>
+<tr>
+<td>SSHFS</td>
+<td>Your SSH connection has become a directory.</td>
+</tr>
+<tr>
+<td>WebDAV</td>
+<td>HTTP is attempting to become a filesystem.</td>
+</tr>
+<tr>
+<td>CephFS</td>
+<td>Your files live across an entire distributed storage cluster.</td>
+</tr>
+<tr>
+<td>GlusterFS</td>
+<td>Several servers have agreed to present a unified identity.</td>
+</tr>
+<tr>
+<td>Lustre</td>
+<td>The supercomputer has extremely ambitious storage requirements.</td>
+</tr>
+<tr>
+<td>AFS</td>
+<td>Your files have an institutional affiliation.</td>
+</tr>
+<tr>
+<td>9P</td>
+<td>Everything is a file, including things on other computers.</td>
+</tr>
+<tr>
+<td>virtio-fs</td>
+<td>Your virtual machine would like to borrow your directory.</td>
+</tr>
+<tr>
+<td>rclone mount</td>
+<td>The cloud is now pretending to be a local disk.</td>
+</tr>
+</tbody>
+</table>
+<p>The most entertaining property of a network filesystem is that a directory listing can become a networking problem.</p>
+<p>You typed <code>ls</code>.</p>
+<p>The kernel is waiting for a server in another building.</p>
+<p>Your terminal has entered a philosophical state known as uninterruptible sleep.</p>
+<h2>XIII. Filesystem Utilities: Administrative Tools of Judgment</h2>
+<table>
+<thead>
+<tr>
+<th>Utility</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>ls</code></td>
+<td>What exists here?</td>
+</tr>
+<tr>
+<td><code>ls -a</code></td>
+<td>What exists here that you weren't telling me about?</td>
+</tr>
+<tr>
+<td><code>stat</code></td>
+<td>I would like the file's complete biography.</td>
+</tr>
+<tr>
+<td><code>file</code></td>
+<td>What are you, really?</td>
+</tr>
+<tr>
+<td><code>find</code></td>
+<td>I know you're somewhere.</td>
+</tr>
+<tr>
+<td><code>locate</code></td>
+<td>I remember where you were.</td>
+</tr>
+<tr>
+<td><code>du</code></td>
+<td>How much storage are these things occupying?</td>
+</tr>
+<tr>
+<td><code>df</code></td>
+<td>How much storage does the filesystem believe is available?</td>
+</tr>
+<tr>
+<td><code>lsblk</code></td>
+<td>How many layers of storage abstraction have I created?</td>
+</tr>
+<tr>
+<td><code>blkid</code></td>
+<td>Identify yourself.</td>
+</tr>
+<tr>
+<td><code>mount</code></td>
+<td>You belong here now.</td>
+</tr>
+<tr>
+<td><code>umount</code></td>
+<td>Please leave.</td>
+</tr>
+<tr>
+<td><code>lsof</code></td>
+<td>Who is still holding onto this thing?</td>
+</tr>
+<tr>
+<td><code>sync</code></td>
+<td>Please finish what you said you had done.</td>
+</tr>
+<tr>
+<td><code>fsync</code></td>
+<td>Specifically this thing.</td>
+</tr>
+<tr>
+<td><code>fstrim</code></td>
+<td>These storage blocks are no longer required.</td>
+</tr>
+<tr>
+<td><code>mkfs</code></td>
+<td>We are beginning a new civilization.</td>
+</tr>
+<tr>
+<td><code>fsck</code></td>
+<td>We are investigating the remains of the previous civilization.</td>
+</tr>
+<tr>
+<td><code>testdisk</code></td>
+<td>The previous civilization may have left archaeological evidence.</td>
+</tr>
+<tr>
+<td><code>photorec</code></td>
+<td>We have abandoned the directory structure and begun excavating the bytes.</td>
+</tr>
+<tr>
+<td><code>dd</code></td>
+<td>Bytes. From here to there. I will not question your intentions.</td>
+</tr>
+</tbody>
+</table>
+<h3>The eternal <code>df</code> versus <code>du</code> dispute</h3>
+<pre class="codehilite"><code class="language-text">df:   The disk is full.
+du:   I cannot find enough files to explain that.
+lsof: Have you considered the files that no longer have names?
+df:   Thank you.
+</code></pre>
+
+<p>The storage was occupied by a deleted log file that a process still had open.</p>
+<p>The file was gone.</p>
+<p>The file was there.</p>
+<p>Both utilities were correct.</p>
+<h2>XIV. Error Messages: The Filesystem Expresses Its Feelings</h2>
+<table>
+<thead>
+<tr>
+<th>Error</th>
+<th>Translation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ENOENT</td>
+<td>That thing does not exist. Or something on the way to it doesn't.</td>
+</tr>
+<tr>
+<td>EEXIST</td>
+<td>That thing already exists.</td>
+</tr>
+<tr>
+<td>EACCES</td>
+<td>You are not authorized to interact with that thing.</td>
+</tr>
+<tr>
+<td>EPERM</td>
+<td>That operation is not permitted, for reasons beyond ordinary access checks.</td>
+</tr>
+<tr>
+<td>ENOSPC</td>
+<td>We have run out of something necessary. Not necessarily bytes.</td>
+</tr>
+<tr>
+<td>EDQUOT</td>
+<td>We have space. You personally do not.</td>
+</tr>
+<tr>
+<td>EROFS</td>
+<td>You may observe reality, but you may not alter it.</td>
+</tr>
+<tr>
+<td>EIO</td>
+<td>Something went wrong at a lower level. Good luck.</td>
+</tr>
+<tr>
+<td>EBUSY</td>
+<td>Someone is still using this.</td>
+</tr>
+<tr>
+<td>EXDEV</td>
+<td>Your request has crossed a filesystem boundary.</td>
+</tr>
+<tr>
+<td>ELOOP</td>
+<td>Your symbolic links have become excessively philosophical.</td>
+</tr>
+<tr>
+<td>ENOTDIR</td>
+<td>That is not a directory.</td>
+</tr>
+<tr>
+<td>EISDIR</td>
+<td>That is, in fact, a directory.</td>
+</tr>
+<tr>
+<td>ENOTEMPTY</td>
+<td>The directory has unresolved attachments.</td>
+</tr>
+<tr>
+<td>ESTALE</td>
+<td>The file you remember is no longer the file we recognize.</td>
+</tr>
+<tr>
+<td>EFBIG</td>
+<td>Your file has exceeded the applicable ambitions of this system.</td>
+</tr>
+</tbody>
+</table>
+<p>The most beautiful filesystem error is <code>ENOSPC</code>.</p>
+<p>You can have gigabytes of available storage and still receive it because you have exhausted your inodes or some other allocation resource.</p>
+<p>You have space.</p>
+<p>You have no space.</p>
+<p>Both statements are simultaneously true.</p>
+<h2>XV. Flash Storage: The Hardware Is Also Lying</h2>
+<p>An SSD does not generally overwrite physical flash cells in the straightforward manner suggested by a block device interface.</p>
+<p>Instead, it uses a flash translation layer, wear leveling, garbage collection, and other mechanisms to manage the underlying medium.</p>
+<table>
+<thead>
+<tr>
+<th>Mechanism</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>FTL</td>
+<td>The physical location of your data is none of your business.</td>
+</tr>
+<tr>
+<td>Wear leveling</td>
+<td>All flash cells deserve an equitable distribution of suffering.</td>
+</tr>
+<tr>
+<td>Garbage collection</td>
+<td>The SSD is reorganizing its personal belongings.</td>
+</tr>
+<tr>
+<td>TRIM</td>
+<td>The operating system has informed the SSD that certain memories are no longer necessary.</td>
+</tr>
+<tr>
+<td>Overprovisioning</td>
+<td>The SSD has storage it did not tell you about.</td>
+</tr>
+<tr>
+<td>SLC cache</td>
+<td>The SSD is temporarily pretending to be more expensive storage.</td>
+</tr>
+<tr>
+<td>TLC</td>
+<td>Three bits per cell.</td>
+</tr>
+<tr>
+<td>QLC</td>
+<td>Four bits per cell. The cell has additional responsibilities.</td>
+</tr>
+<tr>
+<td>Write amplification</td>
+<td>You wrote one thing. The SSD wrote several things.</td>
+</tr>
+<tr>
+<td>SMART</td>
+<td>The disk has provided a self-assessment. This is not a guarantee of its future behavior.</td>
+</tr>
+<tr>
+<td>NVMe</td>
+<td>Storage has finally escaped the architectural assumptions of spinning metal.</td>
+</tr>
+</tbody>
+</table>
+<p>An SSD may retain old physical data after the logical contents have changed.</p>
+<p>The filesystem does not necessarily know where those physical bytes reside.</p>
+<p>The operating system has delegated that knowledge to the controller.</p>
+<p>The controller has declined to elaborate.</p>
+<h2>XVI. The Cloud: Files, but Someone Else's</h2>
+<table>
+<thead>
+<tr>
+<th>Technology</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>S3</td>
+<td>Your file is an object. Your directory is a naming convention.</td>
+</tr>
+<tr>
+<td>Object storage</td>
+<td>Stop asking for POSIX semantics.</td>
+</tr>
+<tr>
+<td>Block storage</td>
+<td>Here is a disk. Please ignore the fact that it is in a data center.</td>
+</tr>
+<tr>
+<td>Cloud file storage</td>
+<td>A network filesystem with a billing department.</td>
+</tr>
+<tr>
+<td>Versioning</td>
+<td>Your mistakes have become billable historical artifacts.</td>
+</tr>
+<tr>
+<td>Lifecycle policy</td>
+<td>Your data has been issued a retirement plan.</td>
+</tr>
+<tr>
+<td>Cold storage</td>
+<td>Your files are available, in a geological sense.</td>
+</tr>
+<tr>
+<td>Egress fees</td>
+<td>You are welcome to have your data back. For a fee.</td>
+</tr>
+<tr>
+<td>Eventual consistency</td>
+<td>We will agree on reality eventually.</td>
+</tr>
+<tr>
+<td>Strong consistency</td>
+<td>We have made a more substantial commitment to agreeing on reality.</td>
+</tr>
+</tbody>
+</table>
+<p>Cloud storage solves the problem of having insufficient physical storage in your immediate vicinity.</p>
+<p>It replaces this problem with the considerably more abstract problem of having insufficient money.</p>
+<h2>XVII. Backups: Regret, Preventatively Managed</h2>
+<table>
+<thead>
+<tr>
+<th>Mechanism</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Full backup</td>
+<td>Remember everything.</td>
+</tr>
+<tr>
+<td>Incremental backup</td>
+<td>Remember what has changed since the previous backup.</td>
+</tr>
+<tr>
+<td>Differential backup</td>
+<td>Remember what has changed since the last full backup.</td>
+</tr>
+<tr>
+<td>Versioned backup</td>
+<td>Remember my previous mistakes, too.</td>
+</tr>
+<tr>
+<td>Off-site backup</td>
+<td>Remember everything somewhere else.</td>
+</tr>
+<tr>
+<td>Immutable backup</td>
+<td>The past has acquired legal protection.</td>
+</tr>
+<tr>
+<td>Deduplicated backup</td>
+<td>We have already remembered that particular sequence of bytes.</td>
+</tr>
+<tr>
+<td>Restore</td>
+<td>We would like the past to become the present.</td>
+</tr>
+<tr>
+<td>Restore test</td>
+<td>We would like evidence that this is actually possible.</td>
+</tr>
+</tbody>
+</table>
+<p>A backup that has never been tested is a hypothesis.</p>
+<p>A successful restore is experimental confirmation.</p>
+<p>The difference between these two states becomes particularly important at approximately 2:00 AM.</p>
+<h2>XVIII. The Fundamental Laws of Storage</h2>
+<p><strong>First law:</strong> A file is not necessarily its name.</p>
+<p><strong>Second law:</strong> A directory is not necessarily where its contents physically reside.</p>
+<p><strong>Third law:</strong> Deleting a file does not necessarily cause its data to immediately cease existing.</p>
+<p><strong>Fourth law:</strong> Saving a file does not necessarily mean its contents have reached persistent storage.</p>
+<p><strong>Fifth law:</strong> Free storage space does not necessarily imply the ability to create a file.</p>
+<p><strong>Sixth law:</strong> Redundancy is not a backup.</p>
+<p><strong>Seventh law:</strong> Compression makes data smaller. Deduplication makes repeated data less repetitive. Neither makes your storage requirements stop growing.</p>
+<p><strong>Eighth law:</strong> Every sufficiently advanced filesystem eventually becomes a volume manager.</p>
+<p><strong>Ninth law:</strong> Every sufficiently advanced volume manager eventually becomes a philosophical problem.</p>
+<p><strong>Tenth law:</strong> The importance of a file is inversely proportional to the number of verified backups that exist.</p>
+<p><strong>Eleventh law:</strong> The filesystem's definition of available space and the user's definition of available space are separate academic disciplines.</p>
+<p><strong>Twelfth law:</strong> Everything is a file, except the things that aren't, many of which can nevertheless be accessed through files.</p>
+<p><strong>Thirteenth law:</strong> The storage medium is replaceable. The data may not be.</p>
+<p><strong>Fourteenth law:</strong> A successful write proves considerably less than you think it does.</p>
+<hr />
+<p>Humanity has developed storage systems capable of retaining petabytes of information, verifying data integrity through mathematical checksums, recovering from hardware failures, maintaining historical snapshots, and distributing files across continents.</p>
+<p>And yet, somewhere, an Arch Linux user is staring at a terminal displaying:</p>
+<pre class="codehilite"><code class="language-text">No space left on device
+</code></pre>
+
+<p>There are 87 GiB free.</p>
+<p><em>Bytes. Allegedly.</em></p></article><section class='box' id='comments' data-post='filesystems-but-existential'><noscript>comments need javascript.</noscript></section>
+<footer><hr>this page is best viewed in anything, at any resolution.<br>hand-made, no trackers. js only for the visitor counter and blog comments. &copy; 2026 riverxia &middot; <a href="https://github.com/TogiFerretFerret/Profile-Website">source</a></footer>
+</main>
+</div>
+<script>(function(){var P="riverxia-dev-portfolio",K="AIzaSyC1dC4f5h8_WeOQnvrblH3VJ8pdeU4Iey4",
+D="projects/"+P+"/databases/(default)/documents",U="https://firestore.googleapis.com/v1/",el=document.getElementById("hits");
+function show(n){el.textContent=String(n).padStart(7,"0")}
+function seen(){try{return sessionStorage.getItem("hit")}catch(x){return 1}}
+function mark(){try{sessionStorage.setItem("hit","1")}catch(x){}}
+if(seen()){fetch(U+D+"/counters/visits?key="+K).then(function(r){return r.json()}).then(function(d){show(d.fields.count.integerValue)}).catch(function(){})}
+else{fetch(U+D+":commit?key="+K,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({writes:[{transform:{document:D+"/counters/visits",fieldTransforms:[{fieldPath:"count",increment:{integerValue:"1"}}]}}]})})
+.then(function(r){return r.json()}).then(function(d){show(d.writeResults[0].transformResults[0].integerValue);mark()}).catch(function(){})}})();</script>
+<script type="module" src="comments.js"></script>
+</body></html>

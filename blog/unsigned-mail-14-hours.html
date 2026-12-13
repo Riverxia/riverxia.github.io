@@ -17,7 +17,7 @@
 <div class="box"><h3>stats</h3><p class="cnt">you are visitor<br><b id="hits">???????</b></p></div>
 </aside>
 <main>
-<p><a href='/blog/'>&lt;&lt; back to blog</a></p><h1>my email went out unsigned for 14 hours and nothing complained</h1><p class='dim'>2026-10-24 <a class='tag' href='/blog/?tag=email'>email</a> <a class='tag' href='/blog/?tag=postfix'>postfix</a> <a class='tag' href='/blog/?tag=dkim'>dkim</a> <a class='tag' href='/blog/?tag=debugging'>debugging</a> <a class='tag' href='/blog/?tag=devops'>devops</a></p><article class='box'><h1>my email went out unsigned for 14 hours and nothing complained</h1>
+<p><a href='/blog/'>&lt;&lt; back to blog</a></p><h1>my email went out unsigned for 14 hours and nothing complained</h1><p class='dim'>2026-10-24 &middot; 4 min read <a class='tag' href='/blog/?tag=email'>email</a> <a class='tag' href='/blog/?tag=postfix'>postfix</a> <a class='tag' href='/blog/?tag=dkim'>dkim</a> <a class='tag' href='/blog/?tag=debugging'>debugging</a> <a class='tag' href='/blog/?tag=devops'>devops</a></p><article class='box'><h1>my email went out unsigned for 14 hours and nothing complained</h1>
 <p>a quick refresher on the setup, because the bug only makes sense with it: my mail server is postfix, dovecot, opendkim for signing and (new that day) rspamd for spam filtering, and everything below uses <code>example.com</code> as a placeholder.</p>
 <p>i added rspamd. i tested it. spam got rejected, normal mail got through, mail sent from the server itself still came out signed. i wrote "done" in my notes and went to bed.</p>
 <p>what i did not notice: <strong>everything sent through webmail and mail clients was now going out with no dkim signature at all.</strong> for about 14 hours.</p>

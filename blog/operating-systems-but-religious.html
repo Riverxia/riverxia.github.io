@@ -1,0 +1,1962 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Operating Systems, but Religious - riverxia</title>
+<meta name="description" content="An unnecessarily disrespectful examination of computational belief systems.">
+<link rel="stylesheet" href="/style.css">
+</head><body>
+<div class="top"><div class="logo"><a href="/">riverxia<span>.sh</span></a></div>
+<div class="marq"><span>welcome to riverxia.sh &#9733; CTF player &#9733; competitive programmer &#9733; osu! enjoyer &#9733; rust haver &#9733; thanks for visiting &#9733; welcome to riverxia.sh &#9733; CTF player &#9733; competitive programmer &#9733; osu! enjoyer &#9733; rust haver &#9733; thanks for visiting</span></div></div>
+<div class="frame">
+<aside>
+<div class="box"><h3>~ menu ~</h3><ul class="menu"><li><a class="" href="/">home</a></li><li><a class="on" href="/blog/">blog</a></li><li><a class="" href="/projects/">projects</a></li><li><a class="" href="/uses/">uses</a></li><li><a class="" href="/dots/">dots</a></li><li><a class="" href="/guestbook/">guestbook</a></li></ul></div>
+<div class="box"><h3>email me</h3><p class="mailme"><a href="mailto:river&#64;riverxia.sh">river&#64;riverxia.sh</a></p></div>
+<div class="box"><h3>elsewhere</h3><div class="btns"><a class="b88" style="background:#000;color:#fff" href="https://github.com/TogiFerretFerret">GitHub</a><a class="b88" style="background:#900;color:#fff" href="https://ctftime.org/user/249194">CTFtime</a><a class="b88" style="background:#e4a;color:#fff" href="https://osu.ppy.sh/users/34415790">osu!</a><a class="b88" style="background:#900;color:#fc9" href="https://archiveofourown.org/users/Riverxia">AO3</a></div></div>
+<div class="box mybtn"><h3>link to me</h3><p><picture><source media="(prefers-reduced-motion: reduce)" srcset="/riverxia.png"><img src="/riverxia.gif" width="88" height="31" alt="riverxia.sh"></picture></p>
+<details><summary class="dim">copy the html</summary><textarea readonly rows="5" onfocus="this.select()">&lt;a href=&quot;https://riverxia.sh/&quot;&gt;&lt;img src=&quot;https://riverxia.sh/riverxia.gif&quot; width=&quot;88&quot; height=&quot;31&quot; alt=&quot;riverxia.sh&quot;&gt;&lt;/a&gt;</textarea></details></div>
+<div class="box"><h3>stats</h3><p class="cnt">you are visitor<br><b id="hits">???????</b></p></div>
+</aside>
+<main>
+<p><a href='/blog/'>&lt;&lt; back to blog</a></p><h1>Operating Systems, but Religious</h1><p class='dim'>2026-12-02 &middot; 24 min read <a class='tag' href='/blog/?tag=operating systems'>operating systems</a> <a class='tag' href='/blog/?tag=linux'>linux</a> <a class='tag' href='/blog/?tag=humor'>humor</a></p><nav class="box" aria-label="Series"><p><a href="series-computing-but-disrespectful.html">Computing, but Disrespectful</a> <span class="dim">(5 of 8)</span></p><ul><li>Previous: <a href="filesystems-but-existential.html">Filesystems, but Existential</a></li><li>Next: <a href="programming-languages-but-personal.html">Programming Languages, but Personal</a></li></ul></nav><article class='box'><p><em>An unnecessarily disrespectful examination of computational belief systems.</em></p>
+<p>An operating system is responsible for managing hardware resources, scheduling processes, enforcing security boundaries, and providing abstractions through which applications can interact with a computer.</p>
+<p>Naturally, people have made this their entire personality.</p>
+<h2>I. The Major Denominations</h2>
+<table>
+<thead>
+<tr>
+<th>Operating system</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Windows</td>
+<td>Your computer belongs to you, subject to periodic administrative clarification.</td>
+</tr>
+<tr>
+<td>macOS</td>
+<td>Unix, but the interior designer has root privileges.</td>
+</tr>
+<tr>
+<td>Linux</td>
+<td>Here are the components. Establish your own civilization.</td>
+</tr>
+<tr>
+<td>FreeBSD</td>
+<td>Unix, but we would like the components to have been designed together.</td>
+</tr>
+<tr>
+<td>OpenBSD</td>
+<td>No. It's a security feature.</td>
+</tr>
+<tr>
+<td>NetBSD</td>
+<td>Does it have a processor? We can probably install an operating system on it.</td>
+</tr>
+<tr>
+<td>DragonFly BSD</td>
+<td>FreeBSD, but we have architectural disagreements.</td>
+</tr>
+<tr>
+<td>Android</td>
+<td>Linux underneath several layers of corporate interpretation.</td>
+</tr>
+<tr>
+<td>iOS</td>
+<td>Unix, but the user is a guest.</td>
+</tr>
+<tr>
+<td>ChromeOS</td>
+<td>Your computer is a browser with hardware responsibilities.</td>
+</tr>
+<tr>
+<td>Solaris</td>
+<td>Unix wearing an enterprise lanyard.</td>
+</tr>
+<tr>
+<td>illumos</td>
+<td>Solaris has escaped corporate custody.</td>
+</tr>
+<tr>
+<td>Haiku</td>
+<td>What if desktop computing had taken a different evolutionary path?</td>
+</tr>
+<tr>
+<td>Plan 9</td>
+<td>Unix was insufficiently Unix.</td>
+</tr>
+<tr>
+<td>Inferno</td>
+<td>Plan 9 was insufficiently portable.</td>
+</tr>
+<tr>
+<td>GNU Hurd</td>
+<td>The operating system is theoretically very interesting.</td>
+</tr>
+<tr>
+<td>MINIX</td>
+<td>Your operating system is an educational resource.</td>
+</tr>
+<tr>
+<td>QNX</td>
+<td>Your operating system has a deadline. An actual deadline.</td>
+</tr>
+<tr>
+<td>TempleOS</td>
+<td>The title of this article has become unexpectedly literal.</td>
+</tr>
+<tr>
+<td>MS-DOS</td>
+<td>One program at a time. Please organize your ambitions accordingly.</td>
+</tr>
+</tbody>
+</table>
+<p>The fundamental disagreement between operating systems is not whether the computer should perform useful work.</p>
+<p>It is how much authority the user should have over the process.</p>
+<h2>II. Linux Distributions: The Great Schism</h2>
+<p>Linux is a kernel.</p>
+<p>A Linux distribution is an opinion about what should surround that kernel.</p>
+<p>There are many opinions.</p>
+<table>
+<thead>
+<tr>
+<th>Distribution</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Debian</td>
+<td>We have tested this software extensively. It is from another era.</td>
+</tr>
+<tr>
+<td>Ubuntu</td>
+<td>Debian, but your grandmother can install it.</td>
+</tr>
+<tr>
+<td>Linux Mint</td>
+<td>Ubuntu, but we have concerns about Ubuntu.</td>
+</tr>
+<tr>
+<td>Fedora</td>
+<td>Tomorrow's Linux, available this afternoon.</td>
+</tr>
+<tr>
+<td>RHEL</td>
+<td>Linux with contractual obligations.</td>
+</tr>
+<tr>
+<td>Rocky Linux</td>
+<td>RHEL without the invoice, with historical grievances.</td>
+</tr>
+<tr>
+<td>AlmaLinux</td>
+<td>Enterprise Linux, but compatibility has become a community project.</td>
+</tr>
+<tr>
+<td>CentOS Stream</td>
+<td>The enterprise software is approaching.</td>
+</tr>
+<tr>
+<td>Arch Linux</td>
+<td>Here are the parts. The wiki is over there.</td>
+</tr>
+<tr>
+<td>EndeavourOS</td>
+<td>Arch, but we have assembled the initial parts for you.</td>
+</tr>
+<tr>
+<td>Manjaro</td>
+<td>Arch, but the packages have been asked to wait outside.</td>
+</tr>
+<tr>
+<td>Gentoo</td>
+<td>Your processor has been assigned homework.</td>
+</tr>
+<tr>
+<td>Slackware</td>
+<td>We have been doing this correctly since 1993.</td>
+</tr>
+<tr>
+<td>Alpine</td>
+<td>Linux has been placed on a strict binary-size budget.</td>
+</tr>
+<tr>
+<td>Void Linux</td>
+<td>We have rejected several prevailing theological doctrines.</td>
+</tr>
+<tr>
+<td>NixOS</td>
+<td>Your operating system is a mathematical expression.</td>
+</tr>
+<tr>
+<td>Guix System</td>
+<td>Your operating system is a mathematical expression, but Lisp.</td>
+</tr>
+<tr>
+<td>openSUSE Tumbleweed</td>
+<td>Rolling release, but someone is conducting quality assurance.</td>
+</tr>
+<tr>
+<td>openSUSE Leap</td>
+<td>We would prefer not to roll quite so aggressively.</td>
+</tr>
+<tr>
+<td>Kali Linux</td>
+<td>Debian with an unusually suspicious application menu.</td>
+</tr>
+<tr>
+<td>Parrot OS</td>
+<td>Security tooling, but the bird is different.</td>
+</tr>
+<tr>
+<td>Tails</td>
+<td>Your operating system would prefer not to remember you.</td>
+</tr>
+<tr>
+<td>Qubes OS</td>
+<td>Your applications have been placed in separate jurisdictions.</td>
+</tr>
+<tr>
+<td>Linux From Scratch</td>
+<td>You have been given a textbook instead of an operating system.</td>
+</tr>
+<tr>
+<td>Puppy Linux</td>
+<td>Your entire civilization fits on a USB stick.</td>
+</tr>
+<tr>
+<td>Tiny Core Linux</td>
+<td>We have reduced civilization to its essential components.</td>
+</tr>
+</tbody>
+</table>
+<h3>The Arch Linux experience</h3>
+<p>Install the operating system.</p>
+<p>Configure the bootloader.</p>
+<p>Configure networking.</p>
+<p>Configure audio.</p>
+<p>Configure the display server.</p>
+<p>Configure the window manager.</p>
+<p>Configure the compositor.</p>
+<p>Configure the terminal emulator.</p>
+<p>Configure the shell.</p>
+<p>Configure the editor.</p>
+<p>Discover that you have spent six hours creating an environment in which to edit configuration files.</p>
+<p><strong>I use Arch, btw.</strong></p>
+<h3>The Gentoo experience</h3>
+<p>Arch users believe that selecting their own packages constitutes freedom.</p>
+<p>Gentoo users believe that selecting their own compiler flags constitutes freedom.</p>
+<p>Their processors have not been consulted.</p>
+<h3>The NixOS experience</h3>
+<p>Your operating system is reproducible.</p>
+<p>Your dependencies are isolated.</p>
+<p>Your configuration is declarative.</p>
+<p>Your configuration language has introduced an entirely new category of problems.</p>
+<p>You can reproduce the problem perfectly.</p>
+<h2>III. Kernel Architecture: Theological Foundations</h2>
+<table>
+<thead>
+<tr>
+<th>Architecture</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Monolithic kernel</td>
+<td>Everything important lives together. Please behave.</td>
+</tr>
+<tr>
+<td>Modular monolithic kernel</td>
+<td>Everything important lives together, but some residents can move in and out.</td>
+</tr>
+<tr>
+<td>Microkernel</td>
+<td>We have evicted most of the kernel into userspace.</td>
+</tr>
+<tr>
+<td>Hybrid kernel</td>
+<td>We have developed a nuanced interpretation of the previous two positions.</td>
+</tr>
+<tr>
+<td>Exokernel</td>
+<td>Here is the hardware. Please develop your own abstractions.</td>
+</tr>
+<tr>
+<td>Unikernel</td>
+<td>What if the application and operating system were the same thing?</td>
+</tr>
+<tr>
+<td>Multikernel</td>
+<td>Your CPU cores have become a distributed system.</td>
+</tr>
+<tr>
+<td>Library OS</td>
+<td>Your application has brought its own operating system.</td>
+</tr>
+</tbody>
+</table>
+<h3>The monolithic kernel</h3>
+<p>Drivers, filesystems, networking, memory management, and scheduling operate within a shared privileged environment.</p>
+<p>This is extremely efficient.</p>
+<p>It is also an arrangement in which a badly behaved driver can introduce its problems to the entire computer.</p>
+<h3>The microkernel</h3>
+<p>Move as much functionality as possible into isolated userspace services.</p>
+<p>Communicate through message passing.</p>
+<p>Improve fault isolation.</p>
+<p>Develop exceptionally strong opinions about IPC overhead.</p>
+<h3>The hybrid kernel</h3>
+<p>The architecture is somewhere between the previous two approaches.</p>
+<p>The terminology is sufficiently flexible that everyone can continue arguing.</p>
+<h2>IV. Privilege Levels: The Computational Social Hierarchy</h2>
+<table>
+<thead>
+<tr>
+<th>Concept</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ring 0</td>
+<td>The hardware has granted you considerable authority.</td>
+</tr>
+<tr>
+<td>Ring 1</td>
+<td>An architectural feature most mainstream operating systems politely ignore.</td>
+</tr>
+<tr>
+<td>Ring 2</td>
+<td>See Ring 1.</td>
+</tr>
+<tr>
+<td>Ring 3</td>
+<td>You are an application. Know your place.</td>
+</tr>
+<tr>
+<td>Hypervisor mode</td>
+<td>The operating system itself has been placed under supervision.</td>
+</tr>
+<tr>
+<td>SMM</td>
+<td>The firmware has requested a private meeting with the processor.</td>
+</tr>
+<tr>
+<td>ARM EL0</td>
+<td>Applications.</td>
+</tr>
+<tr>
+<td>ARM EL1</td>
+<td>The operating system.</td>
+</tr>
+<tr>
+<td>ARM EL2</td>
+<td>The operating system's landlord.</td>
+</tr>
+<tr>
+<td>ARM EL3</td>
+<td>The secure monitor has entered the conversation.</td>
+</tr>
+<tr>
+<td>Secure enclave</td>
+<td>A separate security domain with considerable trust issues.</td>
+</tr>
+</tbody>
+</table>
+<p>A userspace application cannot ordinarily execute privileged instructions.</p>
+<p>It must request that the kernel perform certain operations on its behalf.</p>
+<p>This is the computational equivalent of discovering that you need administrative approval to access your own filing cabinet.</p>
+<h2>V. System Calls: Petitioning a Higher Authority</h2>
+<table>
+<thead>
+<tr>
+<th>System call</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>read()</code></td>
+<td>May I have some bytes?</td>
+</tr>
+<tr>
+<td><code>write()</code></td>
+<td>Please accept these bytes.</td>
+</tr>
+<tr>
+<td><code>open()</code></td>
+<td>I would like access to this thing.</td>
+</tr>
+<tr>
+<td><code>close()</code></td>
+<td>I am no longer interested in this thing.</td>
+</tr>
+<tr>
+<td><code>fork()</code></td>
+<td>I have become two people.</td>
+</tr>
+<tr>
+<td><code>execve()</code></td>
+<td>I have become someone else.</td>
+</tr>
+<tr>
+<td><code>clone()</code></td>
+<td>I would like to specify precisely which aspects of myself are shared.</td>
+</tr>
+<tr>
+<td><code>waitpid()</code></td>
+<td>I am waiting for my child to conclude its affairs.</td>
+</tr>
+<tr>
+<td><code>exit()</code></td>
+<td>My affairs have concluded.</td>
+</tr>
+<tr>
+<td><code>mmap()</code></td>
+<td>I would like this thing to become part of my address space.</td>
+</tr>
+<tr>
+<td><code>munmap()</code></td>
+<td>I have reconsidered that arrangement.</td>
+</tr>
+<tr>
+<td><code>mprotect()</code></td>
+<td>These pages have been issued new permissions.</td>
+</tr>
+<tr>
+<td><code>brk()</code></td>
+<td>I require additional heap territory.</td>
+</tr>
+<tr>
+<td><code>ioctl()</code></td>
+<td>I would like to ask the device something extremely specific.</td>
+</tr>
+<tr>
+<td><code>poll()</code></td>
+<td>Is anything happening yet?</td>
+</tr>
+<tr>
+<td><code>epoll()</code></td>
+<td>Tell me when something happens. I have other things to do.</td>
+</tr>
+<tr>
+<td><code>io_uring</code></td>
+<td>We have constructed shared queues because entering the kernel repeatedly was getting expensive.</td>
+</tr>
+<tr>
+<td><code>futex()</code></td>
+<td>We would prefer to resolve this synchronization problem without involving you.</td>
+</tr>
+<tr>
+<td><code>ptrace()</code></td>
+<td>I would like to supervise another process's existence.</td>
+</tr>
+<tr>
+<td><code>getpid()</code></td>
+<td>Who am I?</td>
+</tr>
+<tr>
+<td><code>getppid()</code></td>
+<td>Who is responsible for me?</td>
+</tr>
+<tr>
+<td><code>getuid()</code></td>
+<td>Under whose authority do I exist?</td>
+</tr>
+</tbody>
+</table>
+<p>Unix process creation is particularly entertaining.</p>
+<p>First, create a child process that is substantially identical to the parent.</p>
+<p>Then replace the child's program image with something completely different.</p>
+<p><strong><code>fork()</code> + <code>execve()</code>:</strong> Reproduction followed by an immediate career change.</p>
+<h2>VI. Processes and Threads: Identity Is Complicated</h2>
+<table>
+<thead>
+<tr>
+<th>Concept</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Process</td>
+<td>A program has been granted its own address space and administrative identity.</td>
+</tr>
+<tr>
+<td>Thread</td>
+<td>Several execution contexts have agreed to share a household.</td>
+</tr>
+<tr>
+<td>PID</td>
+<td>Your temporary government-issued identity number.</td>
+</tr>
+<tr>
+<td>TID</td>
+<td>Your identity within the household.</td>
+</tr>
+<tr>
+<td>Context switch</td>
+<td>The CPU has temporarily lost interest in you.</td>
+</tr>
+<tr>
+<td>Preemption</td>
+<td>The CPU has lost interest in you without asking permission.</td>
+</tr>
+<tr>
+<td>Cooperative multitasking</td>
+<td>Please voluntarily stop using the CPU occasionally.</td>
+</tr>
+<tr>
+<td>Zombie process</td>
+<td>The process has finished, but the paperwork remains.</td>
+</tr>
+<tr>
+<td>Orphan process</td>
+<td>The parent has left. Administrative responsibility will be reassigned.</td>
+</tr>
+<tr>
+<td>Daemon</td>
+<td>A background process with medieval branding.</td>
+</tr>
+<tr>
+<td>Kernel thread</td>
+<td>The kernel has its own employees.</td>
+</tr>
+<tr>
+<td>Process group</td>
+<td>Several processes have formed an association.</td>
+</tr>
+<tr>
+<td>Session</td>
+<td>Several process groups have formed a larger association.</td>
+</tr>
+<tr>
+<td>Namespace</td>
+<td>Your association has been given its own interpretation of reality.</td>
+</tr>
+</tbody>
+</table>
+<p>A zombie process is not consuming CPU time by continuing to execute.</p>
+<p>It has already terminated.</p>
+<p>Its parent simply hasn't collected its termination status.</p>
+<p>The operating system is retaining a small amount of administrative information because someone has neglected to complete a form.</p>
+<p>Even computers have bureaucracy.</p>
+<h2>VII. Scheduling: The CPU Has Favorites</h2>
+<table>
+<thead>
+<tr>
+<th>Algorithm or mechanism</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>FCFS</td>
+<td>Whoever arrived first gets served first. We have not considered the consequences.</td>
+</tr>
+<tr>
+<td>SJF</td>
+<td>Small jobs receive preferential treatment.</td>
+</tr>
+<tr>
+<td>SRTF</td>
+<td>Small jobs receive preferential treatment, even if someone else has already started.</td>
+</tr>
+<tr>
+<td>Round robin</td>
+<td>Everyone gets a turn. Please stop when the timer expires.</td>
+</tr>
+<tr>
+<td>Priority scheduling</td>
+<td>Some processes are more important than others.</td>
+</tr>
+<tr>
+<td>MLFQ</td>
+<td>Your scheduling privileges depend on your historical behavior.</td>
+</tr>
+<tr>
+<td>CFS</td>
+<td>We have developed a mathematical interpretation of fairness.</td>
+</tr>
+<tr>
+<td>EEVDF</td>
+<td>Fairness has acquired eligibility criteria and virtual deadlines.</td>
+</tr>
+<tr>
+<td>EDF</td>
+<td>Whoever has the nearest deadline gets priority.</td>
+</tr>
+<tr>
+<td>Rate-monotonic scheduling</td>
+<td>Whoever needs to work more frequently gets priority.</td>
+</tr>
+<tr>
+<td>CPU affinity</td>
+<td>You have been assigned a particular desk.</td>
+</tr>
+<tr>
+<td>Load balancing</td>
+<td>Some desks are busier than others.</td>
+</tr>
+<tr>
+<td>Work stealing</td>
+<td>Your colleague has finished their work and would like some of yours.</td>
+</tr>
+<tr>
+<td>Nice value</td>
+<td>Please be considerate of the other processes.</td>
+</tr>
+<tr>
+<td>Real-time scheduling</td>
+<td>This process's deadline is not a suggestion.</td>
+</tr>
+<tr>
+<td>Priority inversion</td>
+<td>Management is waiting for an intern who is waiting for everyone else.</td>
+</tr>
+<tr>
+<td>Priority inheritance</td>
+<td>The intern has temporarily been promoted.</td>
+</tr>
+</tbody>
+</table>
+<h3>Scheduling and competitive programming</h3>
+<p>The scheduling problem looks deceptively familiar.</p>
+<p>You have jobs, processing times, priorities, deadlines, and a limited number of machines.</p>
+<p>Surely this is just a greedy algorithm.</p>
+<p>Unfortunately, the jobs can arrive dynamically, block on I/O, contend for locks, migrate between cores, interfere with caches, and acquire new priorities.</p>
+<p>The judge is the physical universe.</p>
+<p>There is no editorial.</p>
+<h2>VIII. Virtual Memory: The Address Is a Lie</h2>
+<table>
+<thead>
+<tr>
+<th>Concept</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Virtual address</td>
+<td>Where your program believes something lives.</td>
+</tr>
+<tr>
+<td>Physical address</td>
+<td>Where something actually lives.</td>
+</tr>
+<tr>
+<td>MMU</td>
+<td>The department responsible for reconciling these beliefs.</td>
+</tr>
+<tr>
+<td>Page table</td>
+<td>The official correspondence between imagined and physical locations.</td>
+</tr>
+<tr>
+<td>TLB</td>
+<td>A cache of the correspondence.</td>
+</tr>
+<tr>
+<td>TLB miss</td>
+<td>We must consult the paperwork.</td>
+</tr>
+<tr>
+<td>TLB shootdown</td>
+<td>Everyone must discard their outdated paperwork. Immediately.</td>
+</tr>
+<tr>
+<td>Page fault</td>
+<td>Your requested memory requires administrative attention.</td>
+</tr>
+<tr>
+<td>Minor page fault</td>
+<td>The memory is available without reading it from storage. We still have paperwork.</td>
+</tr>
+<tr>
+<td>Major page fault</td>
+<td>We need to retrieve something from storage. Please wait.</td>
+</tr>
+<tr>
+<td>Demand paging</td>
+<td>We will allocate resources when you actually need them.</td>
+</tr>
+<tr>
+<td>Copy-on-write</td>
+<td>You and your child may share this memory until one of you changes it.</td>
+</tr>
+<tr>
+<td>Huge pages</td>
+<td>The paperwork was becoming excessive.</td>
+</tr>
+<tr>
+<td>Swap</td>
+<td>Your RAM has acquired a storage-based retirement facility.</td>
+</tr>
+<tr>
+<td>zram</td>
+<td>Your RAM has acquired a compressed section of itself.</td>
+</tr>
+<tr>
+<td>zswap</td>
+<td>Your swap system has acquired a compressed waiting room.</td>
+</tr>
+<tr>
+<td>Memory overcommit</td>
+<td>We have promised more memory than we necessarily possess.</td>
+</tr>
+<tr>
+<td>OOM killer</td>
+<td>Management has determined that not everyone can remain employed.</td>
+</tr>
+</tbody>
+</table>
+<p>Every process is presented with a largely independent virtual address space.</p>
+<p>Multiple processes can use the same virtual addresses while referring to entirely different physical memory.</p>
+<p>Two programs can therefore disagree about what exists at address <code>0x400000</code>.</p>
+<p>Both are correct.</p>
+<p>The operating system is maintaining multiple simultaneous interpretations of reality.</p>
+<h3>The page fault</h3>
+<p>A page fault is not necessarily an error.</p>
+<p>It may be a completely ordinary part of demand paging.</p>
+<p>A segmentation fault, on the other hand, is your program's interpretation of memory being formally rejected.</p>
+<h2>IX. Memory Allocation: Who Owns This?</h2>
+<table>
+<thead>
+<tr>
+<th>Mechanism</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Stack</td>
+<td>Temporary storage organized according to your current call hierarchy.</td>
+</tr>
+<tr>
+<td>Heap</td>
+<td>Storage whose administrative arrangements are more complicated.</td>
+</tr>
+<tr>
+<td><code>malloc()</code></td>
+<td>I would like some memory.</td>
+</tr>
+<tr>
+<td><code>calloc()</code></td>
+<td>I would like some memory that has been tidied up first.</td>
+</tr>
+<tr>
+<td><code>realloc()</code></td>
+<td>I have underestimated my requirements.</td>
+</tr>
+<tr>
+<td><code>free()</code></td>
+<td>I relinquish ownership.</td>
+</tr>
+<tr>
+<td>Double free</td>
+<td>I relinquish ownership again, despite no longer possessing it.</td>
+</tr>
+<tr>
+<td>Use-after-free</td>
+<td>I continue using something after relinquishing ownership.</td>
+</tr>
+<tr>
+<td>Memory leak</td>
+<td>I possess something, but have forgotten how to find or release it.</td>
+</tr>
+<tr>
+<td>Fragmentation</td>
+<td>We have sufficient space, distributed inconveniently.</td>
+</tr>
+<tr>
+<td>Buddy allocator</td>
+<td>Memory blocks have been assigned mathematically convenient siblings.</td>
+</tr>
+<tr>
+<td>Slab allocator</td>
+<td>Frequently used kernel objects have been granted prearranged accommodation.</td>
+</tr>
+<tr>
+<td>SLUB</td>
+<td>Slab allocation with different administrative arrangements.</td>
+</tr>
+<tr>
+<td>jemalloc</td>
+<td>Your heap allocator has developed performance ambitions.</td>
+</tr>
+<tr>
+<td>tcmalloc</td>
+<td>Your threads would prefer not to argue over every allocation.</td>
+</tr>
+<tr>
+<td>Garbage collection</td>
+<td>The runtime has volunteered to manage your abandoned possessions.</td>
+</tr>
+<tr>
+<td>Reference counting</td>
+<td>Your objects must maintain a record of their social relationships.</td>
+</tr>
+<tr>
+<td>Rust ownership</td>
+<td>Your memory allocation decisions must survive judicial review before execution.</td>
+</tr>
+</tbody>
+</table>
+<p>A C programmer manually manages memory.</p>
+<p>A Java programmer delegates much of the responsibility to the runtime.</p>
+<p>A Rust programmer argues with the compiler until the compiler is satisfied that the responsibility has been assigned correctly.</p>
+<p>A Python programmer discovers that the actual memory management is happening in C.</p>
+<h2>X. Interrupts: Excuse Me</h2>
+<table>
+<thead>
+<tr>
+<th>Mechanism</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hardware interrupt</td>
+<td>Excuse me. Something has happened.</td>
+</tr>
+<tr>
+<td>Timer interrupt</td>
+<td>Excuse me. Your time is up.</td>
+</tr>
+<tr>
+<td>Software interrupt</td>
+<td>Excuse me. I have deliberately interrupted myself.</td>
+</tr>
+<tr>
+<td>Exception</td>
+<td>Excuse me. Your current instruction requires attention.</td>
+</tr>
+<tr>
+<td>NMI</td>
+<td>Excuse me is not optional.</td>
+</tr>
+<tr>
+<td>IRQ</td>
+<td>Something would like the processor's attention.</td>
+</tr>
+<tr>
+<td>APIC</td>
+<td>The processor's attention has become a managed resource.</td>
+</tr>
+<tr>
+<td>MSI</td>
+<td>The device has submitted its interrupt electronically.</td>
+</tr>
+<tr>
+<td>MSI-X</td>
+<td>The device has several reasons to interrupt you.</td>
+</tr>
+<tr>
+<td>DMA</td>
+<td>The device would like to move data without involving the CPU in every byte.</td>
+</tr>
+<tr>
+<td>IOMMU</td>
+<td>The device's freedom to access memory has been administratively restricted.</td>
+</tr>
+<tr>
+<td>Interrupt coalescing</td>
+<td>Please collect your interruptions into a single email.</td>
+</tr>
+<tr>
+<td>Polling</td>
+<td>Has anything happened? Has anything happened?</td>
+</tr>
+<tr>
+<td>NAPI</td>
+<td>We have decided that interrupts and polling should cooperate.</td>
+</tr>
+</tbody>
+</table>
+<p>The processor is attempting to execute a program.</p>
+<p>The timer, network card, storage controller, keyboard, and various other devices would all like to discuss unrelated matters.</p>
+<p>This is modern computing.</p>
+<h2>XI. Init Systems: The Protestant Reformation</h2>
+<table>
+<thead>
+<tr>
+<th>Init system</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SysVinit</td>
+<td>Here is a directory of shell scripts. Execute them in the prescribed order.</td>
+</tr>
+<tr>
+<td>systemd</td>
+<td>What if the init system coordinated most of userspace?</td>
+</tr>
+<tr>
+<td>OpenRC</td>
+<td>We would prefer the init system to remain primarily an init system.</td>
+</tr>
+<tr>
+<td>runit</td>
+<td>Start the process. Keep it running. Why are we still discussing this?</td>
+</tr>
+<tr>
+<td>s6</td>
+<td>Process supervision has become an engineering discipline.</td>
+</tr>
+<tr>
+<td>dinit</td>
+<td>Dependency-aware service management without the surrounding empire.</td>
+</tr>
+<tr>
+<td>Upstart</td>
+<td>An event-driven interpretation of initialization, now largely historical.</td>
+</tr>
+<tr>
+<td>launchd</td>
+<td>Apple has developed its own interpretation of service management.</td>
+</tr>
+</tbody>
+</table>
+<h3>The systemd debate</h3>
+<p><strong>Position A:</strong> An integrated service manager provides consistent interfaces, dependency resolution, socket activation, logging, and resource management.</p>
+<p><strong>Position B:</strong> Why does PID 1 have an ecosystem?</p>
+<p>Both positions have generated substantial quantities of mailing-list traffic.</p>
+<p>Meanwhile, the service you actually wanted to start has failed because you forgot to reload the unit configuration.</p>
+<h3>The systemd extended universe</h3>
+<table>
+<thead>
+<tr>
+<th>Component</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>systemd</td>
+<td>The service manager.</td>
+</tr>
+<tr>
+<td>systemctl</td>
+<td>Petition the service manager.</td>
+</tr>
+<tr>
+<td>journald</td>
+<td>The service manager has acquired a diary.</td>
+</tr>
+<tr>
+<td>journalctl</td>
+<td>Read the diary.</td>
+</tr>
+<tr>
+<td>logind</td>
+<td>Your login session has acquired an administrator.</td>
+</tr>
+<tr>
+<td>networkd</td>
+<td>The network has joined the ecosystem.</td>
+</tr>
+<tr>
+<td>resolved</td>
+<td>DNS has joined the ecosystem.</td>
+</tr>
+<tr>
+<td>timedated</td>
+<td>Time has joined the ecosystem.</td>
+</tr>
+<tr>
+<td>homed</td>
+<td>Your home directory has joined the ecosystem.</td>
+</tr>
+<tr>
+<td>boot</td>
+<td>The ecosystem has arrived before the kernel.</td>
+</tr>
+</tbody>
+</table>
+<p>At some point, a sufficiently integrated init system begins to resemble an operating system's operating system.</p>
+<h2>XII. Display Servers: The Windowing Schism</h2>
+<table>
+<thead>
+<tr>
+<th>Technology</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>X11</td>
+<td>We have designed a network-transparent windowing system. It is 1987.</td>
+</tr>
+<tr>
+<td>Xorg</td>
+<td>X11 has survived long enough to acquire historical obligations.</td>
+</tr>
+<tr>
+<td>Wayland</td>
+<td>We have reconsidered several decades of architectural decisions.</td>
+</tr>
+<tr>
+<td>XWayland</td>
+<td>We have reconsidered them, but your application hasn't.</td>
+</tr>
+<tr>
+<td>Mir</td>
+<td>Ubuntu once had additional ambitions.</td>
+</tr>
+<tr>
+<td>DRM</td>
+<td>The kernel would like to manage graphics hardware. Not that DRM.</td>
+</tr>
+<tr>
+<td>KMS</td>
+<td>Display modes have become a kernel responsibility.</td>
+</tr>
+<tr>
+<td>GBM</td>
+<td>Graphics buffers require standardized accommodation.</td>
+</tr>
+<tr>
+<td>EGL</td>
+<td>Your graphics API would like to communicate with the surrounding platform.</td>
+</tr>
+<tr>
+<td>PipeWire</td>
+<td>Screen sharing and multimedia routing have entered a common infrastructure.</td>
+</tr>
+<tr>
+<td>xdg-desktop-portal</td>
+<td>Your sandboxed application has submitted a request to interact with the outside world.</td>
+</tr>
+</tbody>
+</table>
+<h3>X11</h3>
+<p>An application can communicate with a display server, potentially over a network.</p>
+<p>The application and the display server have distinct responsibilities.</p>
+<p>Historically, applications connected to the same display server have enjoyed considerable visibility into one another's activities.</p>
+<p>The architecture is remarkably flexible.</p>
+<p>So is its interpretation of trust.</p>
+<h3>Wayland</h3>
+<p>The compositor has assumed a more central role.</p>
+<p>Applications submit buffers.</p>
+<p>The compositor decides how they appear on the screen.</p>
+<p>Screen capture, global shortcuts, and input handling require different arrangements.</p>
+<p>A desktop user discovers that a utility they have used since 2009 no longer works.</p>
+<p>A new protocol extension is proposed.</p>
+<p>The mailing lists awaken.</p>
+<h2>XIII. Desktop Environments: Interior Decorating as Ideology</h2>
+<table>
+<thead>
+<tr>
+<th>Desktop environment or WM</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GNOME</td>
+<td>We have decided what a desktop should look like.</td>
+</tr>
+<tr>
+<td>KDE Plasma</td>
+<td>You may decide what every individual pixel should look like.</td>
+</tr>
+<tr>
+<td>Xfce</td>
+<td>Your desktop should not be the most demanding application on your computer.</td>
+</tr>
+<tr>
+<td>LXQt</td>
+<td>Your desktop has been assigned a modest resource budget.</td>
+</tr>
+<tr>
+<td>Cinnamon</td>
+<td>We would like the desktop to remain recognizably desktop-shaped.</td>
+</tr>
+<tr>
+<td>MATE</td>
+<td>GNOME 2 has refused to cease existing.</td>
+</tr>
+<tr>
+<td>i3</td>
+<td>Your windows have been assigned rectangular territories.</td>
+</tr>
+<tr>
+<td>Sway</td>
+<td>i3, but the underlying theological position has changed.</td>
+</tr>
+<tr>
+<td>Hyprland</td>
+<td>Your windows have been assigned rectangular territories with elaborate animations.</td>
+</tr>
+<tr>
+<td>dwm</td>
+<td>Your configuration is C source code.</td>
+</tr>
+<tr>
+<td>awesome</td>
+<td>Your configuration is Lua.</td>
+</tr>
+<tr>
+<td>Qtile</td>
+<td>Your configuration is Python.</td>
+</tr>
+<tr>
+<td>XMonad</td>
+<td>Your configuration is a functional programming exercise.</td>
+</tr>
+<tr>
+<td>bspwm</td>
+<td>Your windows are a binary tree. Competitive programmers rejoice.</td>
+</tr>
+<tr>
+<td>Openbox</td>
+<td>Windows. Manage them.</td>
+</tr>
+<tr>
+<td>FVWM</td>
+<td>Your desktop remembers an earlier civilization.</td>
+</tr>
+<tr>
+<td>Windows Explorer</td>
+<td>Your file manager is also part of your desktop infrastructure.</td>
+</tr>
+<tr>
+<td>Aqua</td>
+<td>Your desktop has been professionally art-directed.</td>
+</tr>
+</tbody>
+</table>
+<p>The tiling window manager community has successfully converted opening a web browser into a tree-partitioning problem.</p>
+<p>This is not a criticism.</p>
+<h2>XIV. Audio: The Sound of Abstraction</h2>
+<table>
+<thead>
+<tr>
+<th>Technology</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>OSS</td>
+<td>The original Unix sound-system experience.</td>
+</tr>
+<tr>
+<td>ALSA</td>
+<td>Your sound card has been exposed through a Linux audio interface.</td>
+</tr>
+<tr>
+<td>PulseAudio</td>
+<td>We would like several applications to use the sound card simultaneously without negotiating directly.</td>
+</tr>
+<tr>
+<td>JACK</td>
+<td>Your audio applications have become a low-latency directed graph.</td>
+</tr>
+<tr>
+<td>PipeWire</td>
+<td>What if audio, video, and their routing graphs shared an infrastructure?</td>
+</tr>
+<tr>
+<td>WirePlumber</td>
+<td>The graph has acquired a policy manager.</td>
+</tr>
+<tr>
+<td>Core Audio</td>
+<td>Apple has provided a sophisticated multimedia infrastructure.</td>
+</tr>
+<tr>
+<td>WASAPI</td>
+<td>Windows has provided a modern audio interface.</td>
+</tr>
+<tr>
+<td>ASIO</td>
+<td>Musicians would like Windows to stop introducing unnecessary latency.</td>
+</tr>
+<tr>
+<td>DirectSound</td>
+<td>Your audio remembers an earlier Windows gaming ecosystem.</td>
+</tr>
+</tbody>
+</table>
+<h3>The Linux audio stack</h3>
+<pre class="codehilite"><code class="language-text">Application -&gt; Audio API -&gt; PipeWire -&gt; ALSA
+            -&gt; Kernel driver -&gt; Hardware
+</code></pre>
+
+<p>The user hears nothing.</p>
+<p>Every component reports that it is functioning correctly.</p>
+<p>The default sink is an HDMI monitor that does not contain speakers.</p>
+<h2>XV. Executable Formats and ABIs: The Passport Office</h2>
+<table>
+<thead>
+<tr>
+<th>Format or mechanism</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ELF</td>
+<td>Here are the segments, sections, symbols, and several opportunities for confusion.</td>
+</tr>
+<tr>
+<td>PE</td>
+<td>Windows would like your executable to carry the appropriate paperwork.</td>
+</tr>
+<tr>
+<td>Mach-O</td>
+<td>Apple has selected a different binary container.</td>
+</tr>
+<tr>
+<td>Fat binary</td>
+<td>Your executable contains several architectural identities.</td>
+</tr>
+<tr>
+<td>a.out</td>
+<td>Executables before we developed more elaborate expectations.</td>
+</tr>
+<tr>
+<td>COFF</td>
+<td>Executables have acquired standardized administrative structure.</td>
+</tr>
+<tr>
+<td>ABI</td>
+<td>We have agreed on how compiled programs interact. Do not change your mind.</td>
+</tr>
+<tr>
+<td>Calling convention</td>
+<td>Here is where the arguments go. Please remember who preserves the registers.</td>
+</tr>
+<tr>
+<td>Symbol table</td>
+<td>Here are the names of things.</td>
+</tr>
+<tr>
+<td>Relocation</td>
+<td>Some addresses were provisional.</td>
+</tr>
+<tr>
+<td>PLT</td>
+<td>The function lives elsewhere. Please consult the intermediary.</td>
+</tr>
+<tr>
+<td>GOT</td>
+<td>Here is where elsewhere currently is.</td>
+</tr>
+<tr>
+<td>Dynamic linker</td>
+<td>Your executable has dependencies it would like to meet at runtime.</td>
+</tr>
+<tr>
+<td>Static linking</td>
+<td>Your executable has brought its dependencies with it.</td>
+</tr>
+<tr>
+<td>PIE</td>
+<td>Your executable would prefer not to live at a predictable address.</td>
+</tr>
+<tr>
+<td>ASLR</td>
+<td>Your address space has been rearranged for security reasons.</td>
+</tr>
+<tr>
+<td>NX</td>
+<td>These bytes are data. They are not instructions.</td>
+</tr>
+<tr>
+<td>Stack canary</td>
+<td>The stack has been issued a tamper-evident seal.</td>
+</tr>
+<tr>
+<td>RELRO</td>
+<td>Certain relocation-related structures have been placed under additional protection.</td>
+</tr>
+<tr>
+<td>CFI</td>
+<td>Your indirect control transfers must remain within an approved interpretation of the program.</td>
+</tr>
+</tbody>
+</table>
+<p>The executable is not simply a collection of machine instructions.</p>
+<p>It is a formally structured document explaining to the operating system how those instructions would like to exist.</p>
+<p>The operating system reserves the right to reject the application.</p>
+<pre class="codehilite"><code class="language-text">Exec format error
+</code></pre>
+
+<p>Your passport is invalid.</p>
+<h2>XVI. Compatibility Layers: Theological Translation</h2>
+<table>
+<thead>
+<tr>
+<th>Technology</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Wine</td>
+<td>Windows applications, without Windows. Please stop calling it an emulator.</td>
+</tr>
+<tr>
+<td>Proton</td>
+<td>Wine has been granted a gaming department.</td>
+</tr>
+<tr>
+<td>DXVK</td>
+<td>Direct3D has learned to speak Vulkan.</td>
+</tr>
+<tr>
+<td>VKD3D-Proton</td>
+<td>Direct3D 12 has learned to speak Vulkan, with considerable effort.</td>
+</tr>
+<tr>
+<td>Rosetta 2</td>
+<td>Your processor speaks ARM. Your application has not received the memo.</td>
+</tr>
+<tr>
+<td>FEX</td>
+<td>Your x86 application has arrived in an ARM environment.</td>
+</tr>
+<tr>
+<td>Box64</td>
+<td>Your application has brought the wrong instruction set. We can discuss this.</td>
+</tr>
+<tr>
+<td>WSL 1</td>
+<td>Linux system calls have been introduced to Windows infrastructure.</td>
+</tr>
+<tr>
+<td>WSL 2</td>
+<td>Windows has installed a Linux kernel in a lightweight virtual machine.</td>
+</tr>
+<tr>
+<td>Cygwin</td>
+<td>Windows has acquired a POSIX accent.</td>
+</tr>
+<tr>
+<td>MSYS2</td>
+<td>Windows has acquired a Unix-like development environment and a package manager.</td>
+</tr>
+<tr>
+<td>Darling</td>
+<td>Wine, but the applications are from a different denomination.</td>
+</tr>
+</tbody>
+</table>
+<p>A compatibility layer is an engineering effort to convince an application that it is running somewhere it isn't.</p>
+<p>The application may never know the difference.</p>
+<p>The user will know the difference when the application opens a file dialog.</p>
+<h2>XVII. Virtualization: Computers All the Way Down</h2>
+<table>
+<thead>
+<tr>
+<th>Technology</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Type 1 hypervisor</td>
+<td>The hardware has been assigned a landlord.</td>
+</tr>
+<tr>
+<td>Type 2 hypervisor</td>
+<td>The landlord is renting from another landlord.</td>
+</tr>
+<tr>
+<td>KVM</td>
+<td>The Linux kernel has acquired virtualization responsibilities.</td>
+</tr>
+<tr>
+<td>QEMU</td>
+<td>Your computer is another computer's software project.</td>
+</tr>
+<tr>
+<td>Xen</td>
+<td>Several operating systems have agreed to coexist under supervision.</td>
+</tr>
+<tr>
+<td>Hyper-V</td>
+<td>Windows has entered the property management business.</td>
+</tr>
+<tr>
+<td>VMware</td>
+<td>Your virtual infrastructure has a licensing department.</td>
+</tr>
+<tr>
+<td>VirtualBox</td>
+<td>Your laptop contains another laptop.</td>
+</tr>
+<tr>
+<td>Virtio</td>
+<td>The virtual hardware would prefer not to impersonate obsolete physical hardware.</td>
+</tr>
+<tr>
+<td>PCI passthrough</td>
+<td>This virtual machine has been granted exclusive use of a physical possession.</td>
+</tr>
+<tr>
+<td>Nested virtualization</td>
+<td>The tenant has become a landlord.</td>
+</tr>
+<tr>
+<td>Live migration</td>
+<td>Your computer has moved to another computer without stopping being your computer.</td>
+</tr>
+<tr>
+<td>Snapshot</td>
+<td>Your entire computer has become a historical artifact.</td>
+</tr>
+</tbody>
+</table>
+<p>A virtual machine is a computer running inside another computer.</p>
+<p>A nested virtual machine is a computer running inside a computer running inside another computer.</p>
+<p>Eventually, someone will attempt to run Docker inside WSL inside a Windows virtual machine hosted by Linux.</p>
+<p>The physical processor would like to know what the original task was.</p>
+<h2>XVIII. Containers: Shared-Kernel Apartment Complexes</h2>
+<table>
+<thead>
+<tr>
+<th>Technology</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>chroot</td>
+<td>Your process has been given a different interpretation of <code>/</code>.</td>
+</tr>
+<tr>
+<td>PID namespace</td>
+<td>Your process believes it is the first process in existence.</td>
+</tr>
+<tr>
+<td>Mount namespace</td>
+<td>Your process has its own filesystem geography.</td>
+</tr>
+<tr>
+<td>Network namespace</td>
+<td>Your process has its own networking infrastructure.</td>
+</tr>
+<tr>
+<td>User namespace</td>
+<td>Your process's identity is context-dependent.</td>
+</tr>
+<tr>
+<td>cgroups</td>
+<td>Your process has been issued a resource allowance.</td>
+</tr>
+<tr>
+<td>seccomp</td>
+<td>Your process has been given a restricted system-call vocabulary.</td>
+</tr>
+<tr>
+<td>Linux capabilities</td>
+<td>Root privileges have been divided into smaller administrative permissions.</td>
+</tr>
+<tr>
+<td>Docker</td>
+<td>Your application has brought its own apartment.</td>
+</tr>
+<tr>
+<td>Podman</td>
+<td>Docker-like apartment management without requiring a central daemon.</td>
+</tr>
+<tr>
+<td>LXC</td>
+<td>Your apartment resembles an entire operating system.</td>
+</tr>
+<tr>
+<td>Kubernetes</td>
+<td>The apartment complex has become a municipality.</td>
+</tr>
+<tr>
+<td>Helm</td>
+<td>The municipality has developed standardized construction plans.</td>
+</tr>
+<tr>
+<td>OCI</td>
+<td>We have standardized the apartments and their management interfaces.</td>
+</tr>
+</tbody>
+</table>
+<p>Containers are not virtual machines.</p>
+<p>They generally share the host kernel while isolating aspects of userspace.</p>
+<p>This distinction is very important.</p>
+<p>It will nevertheless be explained incorrectly in several corporate presentations.</p>
+<h2>XIX. Security Models: Original Sin</h2>
+<table>
+<thead>
+<tr>
+<th>Technology</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Unix DAC</td>
+<td>You own the file. You decide who can access it, within applicable constraints.</td>
+</tr>
+<tr>
+<td>MAC</td>
+<td>An additional authority has opinions about your decisions.</td>
+</tr>
+<tr>
+<td>SELinux</td>
+<td>The operation has violated a formally defined security policy.</td>
+</tr>
+<tr>
+<td>AppArmor</td>
+<td>Your application has violated its behavioral profile.</td>
+</tr>
+<tr>
+<td>Landlock</td>
+<td>Your process would like to restrict its own future behavior.</td>
+</tr>
+<tr>
+<td>pledge</td>
+<td>Your program has promised not to do certain things.</td>
+</tr>
+<tr>
+<td>unveil</td>
+<td>Your program has been granted a limited view of the filesystem.</td>
+</tr>
+<tr>
+<td>UAC</td>
+<td>Windows would like you to confirm that you meant to do that.</td>
+</tr>
+<tr>
+<td>SIP</td>
+<td>macOS has decided that even root should not be permitted to modify certain things.</td>
+</tr>
+<tr>
+<td>Gatekeeper</td>
+<td>Apple would like additional information about this application.</td>
+</tr>
+<tr>
+<td>Secure Boot</td>
+<td>Your boot chain must present acceptable credentials.</td>
+</tr>
+<tr>
+<td>Measured Boot</td>
+<td>Your boot chain's components have been recorded for subsequent verification.</td>
+</tr>
+<tr>
+<td>TPM</td>
+<td>Cryptographic trust has acquired dedicated hardware.</td>
+</tr>
+<tr>
+<td>Sandbox</td>
+<td>Your application has been placed in a supervised play area.</td>
+</tr>
+</tbody>
+</table>
+<p>OpenBSD's security philosophy is particularly refreshing.</p>
+<p>Instead of providing every conceivable feature and subsequently attempting to secure them, it frequently begins by asking whether the feature needs to exist.</p>
+<p>This is a difficult question for software companies.</p>
+<h2>XX. Booting: The Creation Myth</h2>
+<table>
+<thead>
+<tr>
+<th>Stage</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Power-on</td>
+<td>Let there be voltage.</td>
+</tr>
+<tr>
+<td>CPU reset</td>
+<td>The processor has been assigned an initial location from which to contemplate existence.</td>
+</tr>
+<tr>
+<td>POST</td>
+<td>Do the essential components appear to exist?</td>
+</tr>
+<tr>
+<td>BIOS</td>
+<td>Firmware from the ancient scriptures.</td>
+</tr>
+<tr>
+<td>UEFI</td>
+<td>Firmware has developed a filesystem, executable formats, networking capabilities, and considerable ambition.</td>
+</tr>
+<tr>
+<td>Boot manager</td>
+<td>Which operating system would you like to believe in today?</td>
+</tr>
+<tr>
+<td>GRUB</td>
+<td>Your bootloader has its own command line and configuration language.</td>
+</tr>
+<tr>
+<td>systemd-boot</td>
+<td>We would like the boot menu to be less of an undertaking.</td>
+</tr>
+<tr>
+<td>rEFInd</td>
+<td>Your bootloader has acquired graphic design.</td>
+</tr>
+<tr>
+<td>initramfs</td>
+<td>A temporary userspace has arrived to locate the permanent userspace.</td>
+</tr>
+<tr>
+<td>Kernel initialization</td>
+<td>The hardware is being introduced to the operating system.</td>
+</tr>
+<tr>
+<td>PID 1</td>
+<td>The first ordinary userspace process has arrived.</td>
+</tr>
+<tr>
+<td>Display manager</td>
+<td>Please identify yourself.</td>
+</tr>
+<tr>
+<td>Desktop</td>
+<td>Civilization has been established.</td>
+</tr>
+</tbody>
+</table>
+<h3>An Arch Linux boot sequence</h3>
+<p>The firmware successfully loads the bootloader.</p>
+<p>The bootloader successfully loads the kernel.</p>
+<p>The kernel successfully loads the initramfs.</p>
+<p>The initramfs successfully locates the root filesystem.</p>
+<p>The root filesystem successfully provides userspace.</p>
+<p>The service manager successfully starts the display manager.</p>
+<p>The display manager successfully launches the compositor.</p>
+<p>The compositor displays a black screen.</p>
+<p>We have successfully established approximately seven layers of infrastructure beneath the problem.</p>
+<h2>XXI. Signals: Passive-Aggressive Interprocess Communication</h2>
+<table>
+<thead>
+<tr>
+<th>Signal</th>
+<th>Translation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SIGINT</td>
+<td>The user would like you to stop.</td>
+</tr>
+<tr>
+<td>SIGTERM</td>
+<td>Please conclude your affairs.</td>
+</tr>
+<tr>
+<td>SIGKILL</td>
+<td>The discussion has concluded.</td>
+</tr>
+<tr>
+<td>SIGSTOP</td>
+<td>Stop executing. This is not negotiable.</td>
+</tr>
+<tr>
+<td>SIGCONT</td>
+<td>You may resume your affairs.</td>
+</tr>
+<tr>
+<td>SIGSEGV</td>
+<td>Your interpretation of memory is unacceptable.</td>
+</tr>
+<tr>
+<td>SIGBUS</td>
+<td>Your memory access has encountered a more specific architectural objection.</td>
+</tr>
+<tr>
+<td>SIGILL</td>
+<td>That is not an instruction you may execute.</td>
+</tr>
+<tr>
+<td>SIGFPE</td>
+<td>Your arithmetic has encountered an exceptional circumstance.</td>
+</tr>
+<tr>
+<td>SIGABRT</td>
+<td>The program has formally rejected its own current state.</td>
+</tr>
+<tr>
+<td>SIGPIPE</td>
+<td>The other end of the pipe has lost interest in receiving data.</td>
+</tr>
+<tr>
+<td>SIGHUP</td>
+<td>Your terminal has left. Alternatively, please reconsider your configuration.</td>
+</tr>
+<tr>
+<td>SIGCHLD</td>
+<td>Your child has experienced a change in status.</td>
+</tr>
+<tr>
+<td>SIGUSR1</td>
+<td>Something has happened. Consult the application documentation.</td>
+</tr>
+<tr>
+<td>SIGUSR2</td>
+<td>Something else has happened. Consult the application documentation again.</td>
+</tr>
+</tbody>
+</table>
+<p><code>SIGTERM</code> is a request.</p>
+<p><code>SIGKILL</code> is a kernel decision.</p>
+<p>Neither guarantees that a task stuck in certain forms of uninterruptible kernel sleep will immediately disappear.</p>
+<p>Even administrative authority has to wait for I/O.</p>
+<h2>XXII. Shells: The Language of Prayer</h2>
+<table>
+<thead>
+<tr>
+<th>Shell</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>sh</td>
+<td>The ancient scriptures.</td>
+</tr>
+<tr>
+<td>Bash</td>
+<td>The ancient scriptures, with extensive annotations.</td>
+</tr>
+<tr>
+<td>Zsh</td>
+<td>Bash-like interaction with additional customization ambitions.</td>
+</tr>
+<tr>
+<td>Fish</td>
+<td>What if the shell was pleasant to use without six configuration files?</td>
+</tr>
+<tr>
+<td>Dash</td>
+<td>We would like the scripts to start quickly.</td>
+</tr>
+<tr>
+<td>Ksh</td>
+<td>Enterprise Unix remembers.</td>
+</tr>
+<tr>
+<td>Tcsh</td>
+<td>What if shell syntax resembled C just enough to cause problems?</td>
+</tr>
+<tr>
+<td>Nushell</td>
+<td>Your command output has become structured data.</td>
+</tr>
+<tr>
+<td>PowerShell</td>
+<td>Your command output has become an object graph.</td>
+</tr>
+<tr>
+<td>CMD</td>
+<td>Windows remembers DOS.</td>
+</tr>
+<tr>
+<td>BusyBox ash</td>
+<td>Your shell and approximately one hundred utilities share accommodation.</td>
+</tr>
+</tbody>
+</table>
+<h3>The Unix pipeline</h3>
+<p>One program produces bytes.</p>
+<p>Another program consumes bytes.</p>
+<p>The programs need not know anything about each other's internal implementation.</p>
+<p>This is a remarkably elegant compositional abstraction.</p>
+<p>It is also why a systems administrator can construct a seven-stage pipeline to extract a number from a text file that could have been represented as structured data in the first place.</p>
+<h2>XXIII. Package Managers: Ecclesiastical Administration</h2>
+<table>
+<thead>
+<tr>
+<th>Package manager</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>APT</td>
+<td>Your dependencies have been reviewed by a committee.</td>
+</tr>
+<tr>
+<td>dpkg</td>
+<td>Here is the package. Dependencies are a separate administrative matter.</td>
+</tr>
+<tr>
+<td>pacman</td>
+<td>We have updated everything. Please read the announcements.</td>
+</tr>
+<tr>
+<td>AUR</td>
+<td>Someone on the internet has provided a recipe.</td>
+</tr>
+<tr>
+<td>yay</td>
+<td>The recipe collection has acquired a convenient interface.</td>
+</tr>
+<tr>
+<td>paru</td>
+<td>The recipe collection has acquired a Rust implementation of a convenient interface.</td>
+</tr>
+<tr>
+<td>DNF</td>
+<td>RPM dependency resolution has developed modern administrative capabilities.</td>
+</tr>
+<tr>
+<td>RPM</td>
+<td>Your package has arrived with metadata and institutional expectations.</td>
+</tr>
+<tr>
+<td>Portage</td>
+<td>Your software has arrived as an assignment for your compiler.</td>
+</tr>
+<tr>
+<td>XBPS</td>
+<td>Package management without several layers of ceremony.</td>
+</tr>
+<tr>
+<td>APK</td>
+<td>Package management on a modest resource budget.</td>
+</tr>
+<tr>
+<td>Nix</td>
+<td>Your dependencies have become an immutable graph.</td>
+</tr>
+<tr>
+<td>Guix</td>
+<td>Your dependencies have become an immutable graph described using Scheme.</td>
+</tr>
+<tr>
+<td>Flatpak</td>
+<td>Your application has brought a runtime and a sandbox.</td>
+</tr>
+<tr>
+<td>Snap</td>
+<td>Your application has brought a compressed filesystem and an ecosystem.</td>
+</tr>
+<tr>
+<td>AppImage</td>
+<td>Your application has brought its luggage.</td>
+</tr>
+<tr>
+<td>Homebrew</td>
+<td>macOS has acquired a community-maintained software repository.</td>
+</tr>
+<tr>
+<td>winget</td>
+<td>Windows has remembered that command-line package management is useful.</td>
+</tr>
+<tr>
+<td>Chocolatey</td>
+<td>Windows software installation, with confectionery branding.</td>
+</tr>
+</tbody>
+</table>
+<p>Package managers solve the problem of manually installing software.</p>
+<p>They introduce the problem of understanding why a package that depends on another package cannot be installed because a third package requires a different version of the second package.</p>
+<p>USACO would classify this as a graph problem.</p>
+<p>The package manager would classify it as Tuesday.</p>
+<h2>XXIV. Operating System Updates: Divine Intervention</h2>
+<table>
+<thead>
+<tr>
+<th>Operating system</th>
+<th>Update philosophy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Windows</td>
+<td>We have scheduled an update. Your schedule has been considered.</td>
+</tr>
+<tr>
+<td>macOS</td>
+<td>Please allocate sufficient storage, time, and emotional resources.</td>
+</tr>
+<tr>
+<td>Debian Stable</td>
+<td>We have selected carefully considered changes.</td>
+</tr>
+<tr>
+<td>Fedora</td>
+<td>The future is now, within a supported release cycle.</td>
+</tr>
+<tr>
+<td>Arch</td>
+<td>The future is now. All of it.</td>
+</tr>
+<tr>
+<td>Gentoo</td>
+<td>The future will arrive after compilation.</td>
+</tr>
+<tr>
+<td>NixOS</td>
+<td>The future is a new generation. The past remains selectable.</td>
+</tr>
+<tr>
+<td>Android</td>
+<td>The update exists. Please consult your device manufacturer.</td>
+</tr>
+<tr>
+<td>iOS</td>
+<td>The update exists. Your device may or may not be invited.</td>
+</tr>
+<tr>
+<td>FreeBSD</td>
+<td>The base system and third-party packages have distinct administrative arrangements.</td>
+</tr>
+</tbody>
+</table>
+<h3>The rolling-release paradox</h3>
+<p>An Arch user installs the latest kernel, compiler, graphics stack, libraries, desktop environment, and applications.</p>
+<p>Everything works.</p>
+<p>The user becomes concerned.</p>
+<p>Surely something should have happened.</p>
+<h2>XXV. The Fundamental Laws of Operating Systems</h2>
+<p><strong>First law:</strong> The operating system exists to abstract the hardware. Debugging the operating system requires understanding the hardware.</p>
+<p><strong>Second law:</strong> Everything is a file until it becomes an ioctl.</p>
+<p><strong>Third law:</strong> Root is not necessarily the highest authority.</p>
+<p><strong>Fourth law:</strong> A process can have terminated without ceasing to exist administratively.</p>
+<p><strong>Fifth law:</strong> A page fault is not necessarily a fault.</p>
+<p><strong>Sixth law:</strong> Free memory is not necessarily wasted memory, but useful memory is not necessarily reported as free.</p>
+<p><strong>Seventh law:</strong> The fastest context switch is the one you didn't need.</p>
+<p><strong>Eighth law:</strong> An application is portable until it encounters a platform.</p>
+<p><strong>Ninth law:</strong> The kernel ABI is sacred. The internal kernel API is subject to theological revision.</p>
+<p><strong>Tenth law:</strong> Containers are not virtual machines, regardless of the diagram in the sales presentation.</p>
+<p><strong>Eleventh law:</strong> Every sufficiently ambitious desktop environment eventually develops its own ecosystem.</p>
+<p><strong>Twelfth law:</strong> Every sufficiently ambitious init system eventually develops its own mailing-list controversy.</p>
+<p><strong>Thirteenth law:</strong> The Unix philosophy is simple. Its accumulated implementations are not.</p>
+<p><strong>Fourteenth law:</strong> Reproducible configuration does not imply correct configuration.</p>
+<p><strong>Fifteenth law:</strong> Given enough abstraction, every computer can contain another computer.</p>
+<p><strong>Sixteenth law:</strong> The operating system that gives you the most freedom also gives you the most opportunities to exercise that freedom incorrectly.</p>
+<p><strong>Seventeenth law:</strong> The number of hours spent customizing a development environment is not necessarily correlated with the number of lines of code subsequently written.</p>
+<p><strong>Eighteenth law:</strong> Every operating system is terrible in a sufficiently specific context.</p>
+<hr />
+<p>Humanity has developed operating systems capable of scheduling thousands of concurrent processes, virtualizing physical hardware, isolating mutually untrusted applications, managing terabytes of memory, and providing sophisticated abstractions over nearly every component of a modern computer.</p>
+<p>And yet, somewhere, a Linux user is reading a forum thread from 2014.</p>
+<p>The thread describes their exact problem.</p>
+<p>The final post reads:</p>
+<blockquote>
+<p><em>Never mind, fixed it.</em></p>
+</blockquote>
+<p>No solution is provided.</p>
+<p><em>Kernel. Sacred.</em></p></article><section class='box' id='comments' data-post='operating-systems-but-religious'><noscript>comments need javascript.</noscript></section>
+<footer><hr>this page is best viewed in anything, at any resolution.<br>hand-made, no trackers. js only for the visitor counter and blog comments. &copy; 2026 riverxia &middot; <a href="https://github.com/TogiFerretFerret/Profile-Website">source</a></footer>
+</main>
+</div>
+<script>(function(){var P="riverxia-dev-portfolio",K="AIzaSyC1dC4f5h8_WeOQnvrblH3VJ8pdeU4Iey4",
+D="projects/"+P+"/databases/(default)/documents",U="https://firestore.googleapis.com/v1/",el=document.getElementById("hits");
+function show(n){el.textContent=String(n).padStart(7,"0")}
+function seen(){try{return sessionStorage.getItem("hit")}catch(x){return 1}}
+function mark(){try{sessionStorage.setItem("hit","1")}catch(x){}}
+if(seen()){fetch(U+D+"/counters/visits?key="+K).then(function(r){return r.json()}).then(function(d){show(d.fields.count.integerValue)}).catch(function(){})}
+else{fetch(U+D+":commit?key="+K,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({writes:[{transform:{document:D+"/counters/visits",fieldTransforms:[{fieldPath:"count",increment:{integerValue:"1"}}]}}]})})
+.then(function(r){return r.json()}).then(function(d){show(d.writeResults[0].transformResults[0].integerValue);mark()}).catch(function(){})}})();</script>
+<script type="module" src="comments.js"></script>
+</body></html>

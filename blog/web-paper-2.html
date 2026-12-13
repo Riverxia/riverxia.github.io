@@ -18,7 +18,7 @@
 <div class="box"><h3>stats</h3><p class="cnt">you are visitor<br><b id="hits">???????</b></p></div>
 </aside>
 <main>
-<p><a href='/blog/'>&lt;&lt; back to blog</a></p><h1>web: paper 2</h1><p class='dim'>2026-03-22 <a class='tag' href='/blog/?tag=ctf'>ctf</a> <a class='tag' href='/blog/?tag=web'>web</a> <a class='tag' href='/blog/?tag=writeup'>writeup</a></p><article class='box'><h1>paper 2</h1>
+<p><a href='/blog/'>&lt;&lt; back to blog</a></p><h1>web: paper 2</h1><p class='dim'>2026-03-22 &middot; 4 min read <a class='tag' href='/blog/?tag=ctf'>ctf</a> <a class='tag' href='/blog/?tag=web'>web</a> <a class='tag' href='/blog/?tag=writeup'>writeup</a></p><article class='box'><h1>paper 2</h1>
 <p>500 points, @ehhthing. web app where you upload files and have a headless chrome bot visit them. bot sets a 32-char hex secret as an attribute on <code>&lt;body&gt;</code> and i need to steal it to get the flag from <code>/flag</code>. catch: <code>script-src 'none'</code> CSP, URLBlocklist blocks everything except the challenge origin. no js, no exfil to external servers. pure css side-channel.</p>
 <p>also this challenge made me realize i'm pansexual. anyways.</p>
 <p>server: bun + redis (512MB, <code>allkeys-lru</code>, <code>maxmemory-samples=5</code>). uploaded files live in redis with 10-min TTL. <code>/secret</code> renders <code>&lt;body secret="${secret}"&gt;PAYLOAD&lt;/body&gt;</code> where i control PAYLOAD. <code>/flag</code> uses <code>getdel</code> — one guess, 60-second expiry.</p>

@@ -1,0 +1,2749 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Programming Languages, but Personal - riverxia</title>
+<meta name="description" content="An unnecessarily disrespectful examination of humanity&#x27;s methods of instructing silicon.">
+<link rel="stylesheet" href="/style.css">
+</head><body>
+<div class="top"><div class="logo"><a href="/">riverxia<span>.sh</span></a></div>
+<div class="marq"><span>welcome to riverxia.sh &#9733; CTF player &#9733; competitive programmer &#9733; osu! enjoyer &#9733; rust haver &#9733; thanks for visiting &#9733; welcome to riverxia.sh &#9733; CTF player &#9733; competitive programmer &#9733; osu! enjoyer &#9733; rust haver &#9733; thanks for visiting</span></div></div>
+<div class="frame">
+<aside>
+<div class="box"><h3>~ menu ~</h3><ul class="menu"><li><a class="" href="/">home</a></li><li><a class="on" href="/blog/">blog</a></li><li><a class="" href="/projects/">projects</a></li><li><a class="" href="/uses/">uses</a></li><li><a class="" href="/dots/">dots</a></li><li><a class="" href="/guestbook/">guestbook</a></li></ul></div>
+<div class="box"><h3>email me</h3><p class="mailme"><a href="mailto:river&#64;riverxia.sh">river&#64;riverxia.sh</a></p></div>
+<div class="box"><h3>elsewhere</h3><div class="btns"><a class="b88" style="background:#000;color:#fff" href="https://github.com/TogiFerretFerret">GitHub</a><a class="b88" style="background:#900;color:#fff" href="https://ctftime.org/user/249194">CTFtime</a><a class="b88" style="background:#e4a;color:#fff" href="https://osu.ppy.sh/users/34415790">osu!</a><a class="b88" style="background:#900;color:#fc9" href="https://archiveofourown.org/users/Riverxia">AO3</a></div></div>
+<div class="box mybtn"><h3>link to me</h3><p><picture><source media="(prefers-reduced-motion: reduce)" srcset="/riverxia.png"><img src="/riverxia.gif" width="88" height="31" alt="riverxia.sh"></picture></p>
+<details><summary class="dim">copy the html</summary><textarea readonly rows="5" onfocus="this.select()">&lt;a href=&quot;https://riverxia.sh/&quot;&gt;&lt;img src=&quot;https://riverxia.sh/riverxia.gif&quot; width=&quot;88&quot; height=&quot;31&quot; alt=&quot;riverxia.sh&quot;&gt;&lt;/a&gt;</textarea></details></div>
+<div class="box"><h3>stats</h3><p class="cnt">you are visitor<br><b id="hits">???????</b></p></div>
+</aside>
+<main>
+<p><a href='/blog/'>&lt;&lt; back to blog</a></p><h1>Programming Languages, but Personal</h1><p class='dim'>2026-12-03 &middot; 36 min read <a class='tag' href='/blog/?tag=programming languages'>programming languages</a> <a class='tag' href='/blog/?tag=compilers'>compilers</a> <a class='tag' href='/blog/?tag=humor'>humor</a></p><nav class="box" aria-label="Series"><p><a href="series-computing-but-disrespectful.html">Computing, but Disrespectful</a> <span class="dim">(6 of 8)</span></p><ul><li>Previous: <a href="operating-systems-but-religious.html">Operating Systems, but Religious</a></li><li>Next: <a href="compilers-but-judgmental.html">Compilers, but Judgmental</a></li></ul></nav><article class='box'><p><em>An unnecessarily disrespectful examination of humanity's methods of instructing silicon.</em></p>
+<p>A programming language is a formal system through which humans express computational intent.</p>
+<p>Ideally, this system should be expressive, efficient, predictable, readable, portable, and resistant to human error.</p>
+<p>Unfortunately, every programming language was designed by humans.</p>
+<p>The result is several thousand languages, each representing a different interpretation of which mistakes the programmer should be permitted to make.</p>
+<h2>I. The Major Offenders</h2>
+<table>
+<thead>
+<tr>
+<th>Language</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>C</td>
+<td>Trust the programmer.</td>
+</tr>
+<tr>
+<td>C++</td>
+<td>Trust the programmer, subject to several thousand pages of contractual obligations.</td>
+</tr>
+<tr>
+<td>Rust</td>
+<td>We have reviewed the programmer's request and cannot approve it.</td>
+</tr>
+<tr>
+<td>Python</td>
+<td>Trust the programmer until runtime.</td>
+</tr>
+<tr>
+<td>Java</td>
+<td>The programmer must establish an organizational hierarchy first.</td>
+</tr>
+<tr>
+<td>C#</td>
+<td>Java, but Microsoft has opinions and a surprisingly competent language design team.</td>
+</tr>
+<tr>
+<td>JavaScript</td>
+<td>Trust is a loosely typed concept.</td>
+</tr>
+<tr>
+<td>TypeScript</td>
+<td>We have introduced compile-time trust issues to JavaScript.</td>
+</tr>
+<tr>
+<td>Go</td>
+<td>Your problem does not require that many language features.</td>
+</tr>
+<tr>
+<td>Zig</td>
+<td>We trust the programmer, but would prefer that they explicitly acknowledge the consequences.</td>
+</tr>
+<tr>
+<td>Swift</td>
+<td>Objective-C has been subjected to a comprehensive modernization initiative.</td>
+</tr>
+<tr>
+<td>Objective-C</td>
+<td>C has developed a messaging system and an enthusiasm for square brackets.</td>
+</tr>
+<tr>
+<td>Kotlin</td>
+<td>Java, but someone has been listening to the complaints.</td>
+</tr>
+<tr>
+<td>Ruby</td>
+<td>Programming should make the programmer happy. Performance is a separate conversation.</td>
+</tr>
+<tr>
+<td>PHP</td>
+<td>The website works. Please do not investigate why.</td>
+</tr>
+<tr>
+<td>Perl</td>
+<td>Your regular expression has acquired a programming language.</td>
+</tr>
+<tr>
+<td>Lua</td>
+<td>A programming language small enough to accidentally embed in something.</td>
+</tr>
+<tr>
+<td>Haskell</td>
+<td>The programmer must demonstrate mathematical purity.</td>
+</tr>
+<tr>
+<td>OCaml</td>
+<td>Functional programming, but we occasionally have things to do.</td>
+</tr>
+<tr>
+<td>F#</td>
+<td>OCaml has acquired a Microsoft employee badge.</td>
+</tr>
+<tr>
+<td>Scala</td>
+<td>Java and Haskell have entered a complicated relationship.</td>
+</tr>
+<tr>
+<td>Julia</td>
+<td>Python users would like their numerical computations to finish.</td>
+</tr>
+<tr>
+<td>R</td>
+<td>Statistics has acquired a programming language, reluctantly.</td>
+</tr>
+<tr>
+<td>MATLAB</td>
+<td>Linear algebra with a licensing department.</td>
+</tr>
+<tr>
+<td>Fortran</td>
+<td>Your language is fashionable. Mine is simulating the atmosphere.</td>
+</tr>
+<tr>
+<td>COBOL</td>
+<td>The programmer retired in 1998. The bank is still operational.</td>
+</tr>
+<tr>
+<td>Ada</td>
+<td>Your program must survive a formal administrative review.</td>
+</tr>
+<tr>
+<td>D</td>
+<td>C++ has been reconsidered. Adoption remains under consideration.</td>
+</tr>
+<tr>
+<td>Nim</td>
+<td>Python syntax has acquired systems programming ambitions.</td>
+</tr>
+<tr>
+<td>Crystal</td>
+<td>Ruby has developed concerns about performance.</td>
+</tr>
+<tr>
+<td>V</td>
+<td>We have made simplicity a central marketing proposition.</td>
+</tr>
+<tr>
+<td>Dart</td>
+<td>Your programming language has been issued a UI framework.</td>
+</tr>
+<tr>
+<td>Elixir</td>
+<td>Ruby syntax has discovered distributed fault tolerance.</td>
+</tr>
+<tr>
+<td>Erlang</td>
+<td>The telephone exchange must remain operational. Your feelings are irrelevant.</td>
+</tr>
+<tr>
+<td>Clojure</td>
+<td>Lisp has acquired a JVM.</td>
+</tr>
+<tr>
+<td>Common Lisp</td>
+<td>Your programming language is also a programming language construction kit.</td>
+</tr>
+<tr>
+<td>Scheme</td>
+<td>Lisp, but we have removed the furniture.</td>
+</tr>
+<tr>
+<td>Racket</td>
+<td>Scheme has developed an educational institution.</td>
+</tr>
+<tr>
+<td>Prolog</td>
+<td>Tell me what is true. I'll decide what to do about it.</td>
+</tr>
+<tr>
+<td>APL</td>
+<td>The mathematician has seized control of Unicode.</td>
+</tr>
+<tr>
+<td>J</td>
+<td>APL, but your keyboard has not been consulted.</td>
+</tr>
+<tr>
+<td>Assembly</td>
+<td>The programmer has waived their right to complain.</td>
+</tr>
+</tbody>
+</table>
+<p>There is no universally superior programming language.</p>
+<p>There are only languages whose disadvantages you have become accustomed to defending.</p>
+<h2>II. C: The Original Trust Exercise</h2>
+<p>C provides a relatively small language, direct memory access, predictable low-level abstractions, and considerable control over the underlying machine.</p>
+<p>It assumes that the programmer knows what they are doing.</p>
+<p>This assumption has generated an entire cybersecurity industry.</p>
+<table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Pointer</td>
+<td>Here is an address. Behave.</td>
+</tr>
+<tr>
+<td>Pointer arithmetic</td>
+<td>Here is an address. Move responsibly.</td>
+</tr>
+<tr>
+<td>Array</td>
+<td>Several objects occupying consecutive territory. Bounds are your problem.</td>
+</tr>
+<tr>
+<td>C string</td>
+<td>Characters followed by a zero byte. Please remember the zero byte.</td>
+</tr>
+<tr>
+<td><code>malloc()</code></td>
+<td>Here is some memory. Possibly. Check.</td>
+</tr>
+<tr>
+<td><code>free()</code></td>
+<td>Your memory privileges have concluded.</td>
+</tr>
+<tr>
+<td><code>void *</code></td>
+<td>Here is an address. We have declined to specify what lives there.</td>
+</tr>
+<tr>
+<td><code>struct</code></td>
+<td>Several related objects have been granted shared accommodation.</td>
+</tr>
+<tr>
+<td><code>union</code></td>
+<td>Several interpretations of the same accommodation.</td>
+</tr>
+<tr>
+<td><code>typedef</code></td>
+<td>This thing has acquired an alias.</td>
+</tr>
+<tr>
+<td><code>volatile</code></td>
+<td>Certain accesses must remain observable. This is not a synchronization primitive.</td>
+</tr>
+<tr>
+<td><code>restrict</code></td>
+<td>I promise these pointers obey the applicable aliasing restrictions. Please optimize accordingly.</td>
+</tr>
+<tr>
+<td>Preprocessor</td>
+<td>Text substitution with constitutional authority.</td>
+</tr>
+<tr>
+<td>Header file</td>
+<td>Here is a description of something that may exist elsewhere.</td>
+</tr>
+<tr>
+<td>Undefined behavior</td>
+<td>The language standard has concluded its involvement.</td>
+</tr>
+</tbody>
+</table>
+<p>C is often described as a portable assembly language.</p>
+<p>This description is attractive, provided you do not investigate the C abstract machine, aliasing rules, integer promotions, object lifetimes, or the optimizer's interpretation of your intentions.</p>
+<p>C is a high-level language that gives you enough low-level control to discover why high-level languages were invented.</p>
+<h3>The C string</h3>
+<p>Other languages store strings with associated length information.</p>
+<p>C has selected a different arrangement.</p>
+<p>Continue reading memory until you encounter a zero byte.</p>
+<p>The zero byte is an essential component of this agreement.</p>
+<p>Please include it.</p>
+<h2>III. C++: Backward Compatibility as a Constitutional Crisis</h2>
+<p>C++ began as an effort to extend C with additional abstractions.</p>
+<p>It subsequently developed object-oriented programming, generic programming, compile-time programming, functional programming facilities, concepts, coroutines, modules, and several competing methods of initializing an integer.</p>
+<p>The language is no longer merely a tool.</p>
+<p>It is a jurisdiction.</p>
+<table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Class</td>
+<td>Your data has acquired an organizational structure.</td>
+</tr>
+<tr>
+<td>Constructor</td>
+<td>An object has been introduced to existence.</td>
+</tr>
+<tr>
+<td>Destructor</td>
+<td>An object is concluding its administrative responsibilities.</td>
+</tr>
+<tr>
+<td>RAII</td>
+<td>Resource management has been attached to object lifetimes.</td>
+</tr>
+<tr>
+<td>Reference</td>
+<td>An alias with additional contractual obligations.</td>
+</tr>
+<tr>
+<td>Rvalue reference</td>
+<td>This object may be prepared to relinquish its possessions.</td>
+</tr>
+<tr>
+<td>Move semantics</td>
+<td>We would prefer not to duplicate the furniture.</td>
+</tr>
+<tr>
+<td><code>std::move</code></td>
+<td>I hereby authorize this expression to be treated as movable. Whether anything moves is a separate matter.</td>
+</tr>
+<tr>
+<td>Perfect forwarding</td>
+<td>Preserve the expression's relevant value-category properties throughout the administrative process.</td>
+</tr>
+<tr>
+<td>Template</td>
+<td>A program that generates a program.</td>
+</tr>
+<tr>
+<td>Template specialization</td>
+<td>Except in this particular circumstance.</td>
+</tr>
+<tr>
+<td>SFINAE</td>
+<td>Failure is acceptable, provided it occurs in the correct jurisdiction.</td>
+</tr>
+<tr>
+<td>Concepts</td>
+<td>Templates have acquired admission requirements.</td>
+</tr>
+<tr>
+<td><code>constexpr</code></td>
+<td>This computation may happen before the program runs.</td>
+</tr>
+<tr>
+<td><code>consteval</code></td>
+<td>This computation must happen during compilation.</td>
+</tr>
+<tr>
+<td><code>constinit</code></td>
+<td>This initialization must satisfy static-initialization requirements.</td>
+</tr>
+<tr>
+<td><code>auto</code></td>
+<td>The compiler knows.</td>
+</tr>
+<tr>
+<td><code>decltype</code></td>
+<td>I would like to know what the compiler knows.</td>
+</tr>
+<tr>
+<td><code>decltype(auto)</code></td>
+<td>I would like to know precisely what the compiler knows, including the inconvenient reference semantics.</td>
+</tr>
+<tr>
+<td>Lambda</td>
+<td>A function has arrived without establishing a permanent identity.</td>
+</tr>
+<tr>
+<td>Coroutine</td>
+<td>A function has requested permission to suspend its existence.</td>
+</tr>
+<tr>
+<td>Multiple inheritance</td>
+<td>Your object has a complicated family history.</td>
+</tr>
+<tr>
+<td>Virtual inheritance</td>
+<td>The family history has required legal intervention.</td>
+</tr>
+<tr>
+<td>Operator overloading</td>
+<td>Addition is now subject to local interpretation.</td>
+</tr>
+<tr>
+<td>Exception</td>
+<td>Normal control flow has been suspended pending investigation.</td>
+</tr>
+<tr>
+<td><code>noexcept</code></td>
+<td>I have made a commitment regarding exceptional circumstances.</td>
+</tr>
+<tr>
+<td><code>std::optional</code></td>
+<td>There may be a thing.</td>
+</tr>
+<tr>
+<td><code>std::variant</code></td>
+<td>There is one of several things.</td>
+</tr>
+<tr>
+<td><code>std::any</code></td>
+<td>There is a thing. We will investigate its identity later.</td>
+</tr>
+<tr>
+<td><code>std::expected</code></td>
+<td>There is either a result or a documented disappointment.</td>
+</tr>
+</tbody>
+</table>
+<h3>The C++ initialization problem</h3>
+<p>There are several ways to initialize an object in C++.</p>
+<p>They are not interchangeable.</p>
+<p>Some invoke constructors.</p>
+<p>Some perform aggregate initialization.</p>
+<p>Some reject narrowing conversions.</p>
+<p>Some prefer initializer-list overloads.</p>
+<p>Some declarations that look like object initialization are actually function declarations.</p>
+<p>The language has developed a named grammatical phenomenon called the <em>most vexing parse</em>.</p>
+<p>This is not a joke.</p>
+<p>The joke is that the phenomenon required a name.</p>
+<h3>The value category problem</h3>
+<table>
+<thead>
+<tr>
+<th>Category</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>lvalue</td>
+<td>A glvalue that is not an xvalue.</td>
+</tr>
+<tr>
+<td>xvalue</td>
+<td>A glvalue whose resources may be reused.</td>
+</tr>
+<tr>
+<td>prvalue</td>
+<td>An expression that computes a value or initializes an object.</td>
+</tr>
+<tr>
+<td>glvalue</td>
+<td>An expression that determines the identity of an object or function.</td>
+</tr>
+<tr>
+<td>rvalue</td>
+<td>A prvalue or an xvalue.</td>
+</tr>
+</tbody>
+</table>
+<p>These definitions are technically meaningful.</p>
+<p>They also resemble a legal dispute over whether an expression possesses an identity, whether that identity is about to expire, and whether its possessions can be reassigned.</p>
+<p>You wanted to avoid copying a vector.</p>
+<h3>The C++ standards committee</h3>
+<p>C++98 established the original international standard.</p>
+<p>C++11 substantially modernized the language.</p>
+<p>C++14 refined the modernization.</p>
+<p>C++17 added further refinements.</p>
+<p>C++20 introduced major architectural features.</p>
+<p>C++23 continued the process.</p>
+<p>At no point did the language become smaller.</p>
+<h3>Competitive programming C++</h3>
+<table>
+<thead>
+<tr>
+<th>Construct</th>
+<th>Competitive programming interpretation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>#include &lt;bits/stdc++.h&gt;</code></td>
+<td>I would like the entire GNU standard-library header ecosystem, please.</td>
+</tr>
+<tr>
+<td><code>using namespace std;</code></td>
+<td>Namespace collisions are tomorrow's problem.</td>
+</tr>
+<tr>
+<td><code>using ll = long long;</code></td>
+<td>We have been hurt by integer overflow before.</td>
+</tr>
+<tr>
+<td><code>vector</code></td>
+<td>Array, but my initial estimate was wrong.</td>
+</tr>
+<tr>
+<td><code>pair</code></td>
+<td>Two things.</td>
+</tr>
+<tr>
+<td><code>tuple</code></td>
+<td>Several things. Naming them would take too long.</td>
+</tr>
+<tr>
+<td><code>map</code></td>
+<td>Red-black tree, usually, with respectable administrative overhead.</td>
+</tr>
+<tr>
+<td><code>unordered_map</code></td>
+<td>Expected constant time. The word <em>expected</em> is doing considerable work.</td>
+</tr>
+<tr>
+<td><code>set</code></td>
+<td>I would like my existential questions answered in logarithmic time.</td>
+</tr>
+<tr>
+<td><code>multiset</code></td>
+<td>Several identical things are permitted to exist.</td>
+</tr>
+<tr>
+<td><code>priority_queue</code></td>
+<td>Management has established an ordering.</td>
+</tr>
+<tr>
+<td><code>bitset</code></td>
+<td>We have converted sixty-four Boolean operations into one machine-word operation, approximately.</td>
+</tr>
+<tr>
+<td><code>lower_bound</code></td>
+<td>Find the first thing that is not smaller than this thing.</td>
+</tr>
+<tr>
+<td><code>upper_bound</code></td>
+<td>Find the first thing that is strictly larger than this thing.</td>
+</tr>
+<tr>
+<td><code>__int128</code></td>
+<td>We have been hurt by integer overflow again.</td>
+</tr>
+<tr>
+<td><code>ios::sync_with_stdio(false)</code></td>
+<td>Input and output have been released from certain historical obligations.</td>
+</tr>
+</tbody>
+</table>
+<p>A competitive programmer will happily implement a persistent segment tree with lazy propagation, custom hashing, and coordinate compression.</p>
+<p>They will then lose twenty minutes because they forgot that <code>priority_queue</code> is a max-heap by default.</p>
+<h2>IV. Rust: The Programmer Is Under Investigation</h2>
+<p>Rust's central proposition is that many classes of memory-safety and concurrency errors can be prevented through static analysis without requiring a tracing garbage collector.</p>
+<p>This is an excellent proposition.</p>
+<p>It does, however, require the programmer to demonstrate that their code satisfies the relevant rules.</p>
+<table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ownership</td>
+<td>Who is responsible for this object?</td>
+</tr>
+<tr>
+<td>Borrowing</td>
+<td>You may temporarily use someone else's object.</td>
+</tr>
+<tr>
+<td>Shared reference</td>
+<td>Several people may observe this object, subject to interior-mutability rules.</td>
+</tr>
+<tr>
+<td>Mutable reference</td>
+<td>Exclusive access has been granted.</td>
+</tr>
+<tr>
+<td>Lifetime</td>
+<td>How long does this arrangement remain valid?</td>
+</tr>
+<tr>
+<td>Borrow checker</td>
+<td>Please provide evidence.</td>
+</tr>
+<tr>
+<td><code>Copy</code></td>
+<td>This object may be duplicated implicitly.</td>
+</tr>
+<tr>
+<td><code>Clone</code></td>
+<td>This object may be duplicated explicitly.</td>
+</tr>
+<tr>
+<td><code>Drop</code></td>
+<td>This object's affairs are being concluded.</td>
+</tr>
+<tr>
+<td><code>Option&lt;T&gt;</code></td>
+<td>There may not be a thing. Please acknowledge this.</td>
+</tr>
+<tr>
+<td><code>Result&lt;T, E&gt;</code></td>
+<td>Something may go wrong. Please acknowledge this as well.</td>
+</tr>
+<tr>
+<td><code>unwrap()</code></td>
+<td>I have decided not to acknowledge this.</td>
+</tr>
+<tr>
+<td><code>expect()</code></td>
+<td>I have decided not to acknowledge this, but have prepared a statement.</td>
+</tr>
+<tr>
+<td><code>unsafe</code></td>
+<td>The compiler has delegated certain safety obligations to you.</td>
+</tr>
+<tr>
+<td>Trait</td>
+<td>This type has demonstrated particular capabilities.</td>
+</tr>
+<tr>
+<td>Trait bound</td>
+<td>Applicants must demonstrate these capabilities.</td>
+</tr>
+<tr>
+<td><code>dyn Trait</code></td>
+<td>The applicant's concrete identity is not currently relevant.</td>
+</tr>
+<tr>
+<td><code>Send</code></td>
+<td>This value may cross a thread boundary.</td>
+</tr>
+<tr>
+<td><code>Sync</code></td>
+<td>Shared references to this value may cross thread boundaries.</td>
+</tr>
+<tr>
+<td><code>Rc&lt;T&gt;</code></td>
+<td>Several owners, within one thread.</td>
+</tr>
+<tr>
+<td><code>Arc&lt;T&gt;</code></td>
+<td>Several owners, with atomic administrative paperwork.</td>
+</tr>
+<tr>
+<td><code>RefCell&lt;T&gt;</code></td>
+<td>Borrow checking has been rescheduled for runtime.</td>
+</tr>
+<tr>
+<td><code>Pin&lt;P&gt;</code></td>
+<td>This pointee has acquired restrictions on relocation.</td>
+</tr>
+<tr>
+<td><code>Box&lt;T&gt;</code></td>
+<td>This value has been granted heap accommodation.</td>
+</tr>
+</tbody>
+</table>
+<h3>The Rust development cycle</h3>
+<ol>
+<li>Write code.</li>
+<li>Receive a detailed compiler diagnostic.</li>
+<li>Understand the diagnostic.</li>
+<li>Discover that understanding the diagnostic does not immediately imply knowing how to restructure the program.</li>
+<li>Restructure the program.</li>
+<li>Compile successfully.</li>
+<li>Discover that the original design was unnecessarily complicated.</li>
+</ol>
+<p>The compiler was right.</p>
+<p>This does not necessarily improve your mood.</p>
+<h3>Rust versus C++</h3>
+<p><strong>C++:</strong> You may do this, but the consequences depend on whether you have satisfied the language's requirements.</p>
+<p><strong>Rust:</strong> Please demonstrate that you have satisfied the requirements.</p>
+<p><strong>C++ programmer:</strong> I know what I'm doing.</p>
+<p><strong>Rust compiler:</strong> That is not a proof.</p>
+<h2>V. Python: We Have Delegated the Details</h2>
+<p>Python emphasizes readability, expressiveness, and rapid development.</p>
+<p>It allows programmers to describe sophisticated computations with relatively little source code.</p>
+<p>The underlying computational work has not necessarily become smaller.</p>
+<p>It has simply become someone else's responsibility.</p>
+<table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dynamic typing</td>
+<td>We will investigate the object's capabilities when required.</td>
+</tr>
+<tr>
+<td>Duck typing</td>
+<td>If it behaves appropriately, its ancestry is irrelevant.</td>
+</tr>
+<tr>
+<td>Type hints</td>
+<td>We have provided advisory documentation for static analysis.</td>
+</tr>
+<tr>
+<td>Indentation</td>
+<td>Whitespace has acquired grammatical authority.</td>
+</tr>
+<tr>
+<td>List comprehension</td>
+<td>A loop has become a sentence.</td>
+</tr>
+<tr>
+<td>Generator</td>
+<td>I will produce the values when you ask for them.</td>
+</tr>
+<tr>
+<td>Decorator</td>
+<td>This function has been administratively wrapped.</td>
+</tr>
+<tr>
+<td>Metaclass</td>
+<td>Your class has a class.</td>
+</tr>
+<tr>
+<td>Descriptor</td>
+<td>Attribute access has acquired programmable behavior.</td>
+</tr>
+<tr>
+<td><code>__init__</code></td>
+<td>Your newly created object requires initialization.</td>
+</tr>
+<tr>
+<td><code>__new__</code></td>
+<td>Your object requires creation.</td>
+</tr>
+<tr>
+<td><code>__getattr__</code></td>
+<td>We couldn't find that attribute. Perhaps you have an alternative interpretation.</td>
+</tr>
+<tr>
+<td><code>__getattribute__</code></td>
+<td>All ordinary attribute access is now subject to your intervention.</td>
+</tr>
+<tr>
+<td><code>*args</code></td>
+<td>An unspecified number of things.</td>
+</tr>
+<tr>
+<td><code>**kwargs</code></td>
+<td>An unspecified number of named things.</td>
+</tr>
+<tr>
+<td><code>None</code></td>
+<td>There is no value. This absence is itself an object.</td>
+</tr>
+<tr>
+<td>GIL</td>
+<td>In traditional CPython builds, Python bytecode execution has a global administrative bottleneck.</td>
+</tr>
+<tr>
+<td>NumPy</td>
+<td>Python has delegated arithmetic to compiled code.</td>
+</tr>
+<tr>
+<td>PyTorch</td>
+<td>Python has delegated arithmetic to a graphics card.</td>
+</tr>
+<tr>
+<td>Cython</td>
+<td>Python has developed performance-related ambitions.</td>
+</tr>
+<tr>
+<td>PyPy</td>
+<td>Python has acquired a different runtime philosophy.</td>
+</tr>
+<tr>
+<td><code>pip</code></td>
+<td>Someone on the internet has written the code already.</td>
+</tr>
+<tr>
+<td>Virtual environment</td>
+<td>Your dependencies have been granted their own jurisdiction.</td>
+</tr>
+</tbody>
+</table>
+<h3>Python performance</h3>
+<p><strong>Python:</strong> This computation requires several billion floating-point operations.</p>
+<p><strong>NumPy:</strong> Fine.</p>
+<p><strong>Python:</strong> I have implemented the inner loop myself.</p>
+<p><strong>NumPy:</strong> Why?</p>
+<h3>The Python type system</h3>
+<p>A variable may refer to an integer.</p>
+<p>It may subsequently refer to a string.</p>
+<p>It may subsequently refer to a function.</p>
+<p>The variable is not particularly concerned.</p>
+<p>The function that receives it may become concerned later.</p>
+<h3>The mutable default argument</h3>
+<p>Python evaluates default argument expressions when the function is defined.</p>
+<p>A mutable default object can therefore persist across multiple calls.</p>
+<pre class="codehilite"><code class="language-pycon">&gt;&gt;&gt; def remember(item, history=[]):
+...     history.append(item)
+...     return history
+...
+&gt;&gt;&gt; remember(&quot;first&quot;)
+['first']
+&gt;&gt;&gt; remember(&quot;second&quot;)
+['first', 'second']
+</code></pre>
+
+<p>The programmer expected a new list.</p>
+<p>The list remembers.</p>
+<p>Python has introduced historical continuity to a function that was not supposed to have historical continuity.</p>
+<h2>VI. Java: Object-Oriented Bureaucracy</h2>
+<p>Java was designed around portability, managed memory, static typing, and a virtual machine.</p>
+<p>It also inspired an enterprise software ecosystem in which the number of classes required to perform an operation can exceed the number of operations being performed.</p>
+<table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>JVM</td>
+<td>Your program has brought its own abstract computer.</td>
+</tr>
+<tr>
+<td>Bytecode</td>
+<td>Machine instructions for a machine that may not physically exist.</td>
+</tr>
+<tr>
+<td>JIT</td>
+<td>We have observed your program long enough to begin making assumptions.</td>
+</tr>
+<tr>
+<td>Garbage collector</td>
+<td>Abandoned objects will be collected according to administrative policy.</td>
+</tr>
+<tr>
+<td>Interface</td>
+<td>A contractual obligation without a complete implementation.</td>
+</tr>
+<tr>
+<td>Abstract class</td>
+<td>A partially constructed organizational structure.</td>
+</tr>
+<tr>
+<td>Factory</td>
+<td>An object responsible for creating objects.</td>
+</tr>
+<tr>
+<td>Abstract factory</td>
+<td>An abstraction over objects responsible for creating objects.</td>
+</tr>
+<tr>
+<td>Dependency injection</td>
+<td>Your dependencies will be assigned externally.</td>
+</tr>
+<tr>
+<td>Reflection</td>
+<td>The program would like to inspect its own administrative structure.</td>
+</tr>
+<tr>
+<td>Annotation</td>
+<td>Metadata has been attached to the paperwork.</td>
+</tr>
+<tr>
+<td>Checked exception</td>
+<td>Your function must declare certain categories of possible disappointment.</td>
+</tr>
+<tr>
+<td>Type erasure</td>
+<td>Your generic type information has undergone partial administrative removal.</td>
+</tr>
+<tr>
+<td>Record</td>
+<td>We have rediscovered the convenience of a small data container.</td>
+</tr>
+<tr>
+<td>Sealed class</td>
+<td>Inheritance has been restricted to approved applicants.</td>
+</tr>
+<tr>
+<td>Virtual thread</td>
+<td>We would like concurrency without allocating an operating-system thread to every task.</td>
+</tr>
+<tr>
+<td><code>NullPointerException</code></td>
+<td>The reference was a promise without an object.</td>
+</tr>
+<tr>
+<td>Spring</td>
+<td>Your application has become an ecosystem of managed dependencies.</td>
+</tr>
+<tr>
+<td>Maven</td>
+<td>XML has acquired responsibility for your build.</td>
+</tr>
+<tr>
+<td>Gradle</td>
+<td>Your build system has become programmable enough to require debugging.</td>
+</tr>
+</tbody>
+</table>
+<p>Java is a reasonably elegant language in many respects.</p>
+<p>Unfortunately, some of its users have interpreted object-oriented programming as a requirement to introduce an intermediary object between every two existing objects.</p>
+<h3>Enterprise architecture</h3>
+<p>You need to send an email.</p>
+<p>First, define an interface representing the capability to send an email.</p>
+<p>Then implement the interface.</p>
+<p>Then configure the implementation.</p>
+<p>Then inject the implementation into the service.</p>
+<p>Then expose the service through a controller.</p>
+<p>Then configure the controller.</p>
+<p>Then write an integration test that starts the application context.</p>
+<p>The email has not been sent.</p>
+<p>The architecture is excellent.</p>
+<h2>VII. JavaScript: Reality Is Subject to Coercion</h2>
+<p>JavaScript was originally created to provide scripting capabilities within web browsers.</p>
+<p>It subsequently escaped the browser, acquired server runtimes, desktop application frameworks, mobile application frameworks, build systems, and an enormous dependency ecosystem.</p>
+<p>The escape was successful.</p>
+<p>Containment remains impossible.</p>
+<table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>var</code></td>
+<td>Function scope and historical consequences.</td>
+</tr>
+<tr>
+<td><code>let</code></td>
+<td>Block scope. We have learned something.</td>
+</tr>
+<tr>
+<td><code>const</code></td>
+<td>The binding is constant. The object may have other plans.</td>
+</tr>
+<tr>
+<td><code>undefined</code></td>
+<td>A value has not been provided.</td>
+</tr>
+<tr>
+<td><code>null</code></td>
+<td>The absence of a value has been explicitly provided.</td>
+</tr>
+<tr>
+<td><code>NaN</code></td>
+<td>A number that is not a number.</td>
+</tr>
+<tr>
+<td><code>typeof NaN</code></td>
+<td>Number.</td>
+</tr>
+<tr>
+<td><code>typeof null</code></td>
+<td>Object. Historical circumstances.</td>
+</tr>
+<tr>
+<td><code>==</code></td>
+<td>Let's negotiate whether these things are equal.</td>
+</tr>
+<tr>
+<td><code>===</code></td>
+<td>Let's not negotiate.</td>
+</tr>
+<tr>
+<td>Prototype</td>
+<td>Your object has inherited behavioral arrangements.</td>
+</tr>
+<tr>
+<td>Closure</td>
+<td>Your function remembers the environment in which it was created.</td>
+</tr>
+<tr>
+<td>Promise</td>
+<td>I will provide a result later, or formally disappoint you.</td>
+</tr>
+<tr>
+<td><code>async</code></td>
+<td>This function returns a promise.</td>
+</tr>
+<tr>
+<td><code>await</code></td>
+<td>Please suspend this function until the relevant promise settles.</td>
+</tr>
+<tr>
+<td>Event loop</td>
+<td>Everything will happen in an order. Understanding the order is your responsibility.</td>
+</tr>
+<tr>
+<td>Microtask</td>
+<td>This task has acquired preferential scheduling within the event loop.</td>
+</tr>
+<tr>
+<td><code>this</code></td>
+<td>Context-dependent identity.</td>
+</tr>
+<tr>
+<td>Arrow function</td>
+<td>The surrounding <code>this</code> arrangement has been retained.</td>
+</tr>
+<tr>
+<td>Destructuring</td>
+<td>Your object has been administratively disassembled.</td>
+</tr>
+<tr>
+<td>Spread syntax</td>
+<td>Your collection has been encouraged to distribute itself.</td>
+</tr>
+</tbody>
+</table>
+<h3>JavaScript arithmetic</h3>
+<pre class="codehilite"><code class="language-js">0.1 + 0.2; // 0.30000000000000004
+</code></pre>
+
+<p>This is not uniquely JavaScript's fault.</p>
+<p>IEEE 754 has entered the conversation.</p>
+<p>JavaScript receives considerable blame for floating-point behavior shared by numerous other languages.</p>
+<p>It has, admittedly, provided enough independent reasons for concern.</p>
+<h3>JavaScript equality</h3>
+<p>JavaScript provides an abstract equality operation that can perform type coercion.</p>
+<p>The rules are formally specified.</p>
+<p>The fact that a behavior is formally specified does not guarantee that a human being will find it intuitive.</p>
+<h3>TypeScript</h3>
+<p>TypeScript introduces a structural static type system to JavaScript.</p>
+<table>
+<thead>
+<tr>
+<th>TypeScript feature</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>any</code></td>
+<td>We have temporarily suspended the purpose of TypeScript.</td>
+</tr>
+<tr>
+<td><code>unknown</code></td>
+<td>There is a thing. Investigate before using it.</td>
+</tr>
+<tr>
+<td><code>never</code></td>
+<td>There cannot be a thing.</td>
+</tr>
+<tr>
+<td>Union type</td>
+<td>One of several possible realities.</td>
+</tr>
+<tr>
+<td>Intersection type</td>
+<td>Several contractual obligations must be satisfied simultaneously.</td>
+</tr>
+<tr>
+<td>Conditional type</td>
+<td>The type system has acquired control flow.</td>
+</tr>
+<tr>
+<td>Mapped type</td>
+<td>The type system has acquired iteration.</td>
+</tr>
+<tr>
+<td>Template literal type</td>
+<td>The type system has acquired string construction.</td>
+</tr>
+<tr>
+<td>Type assertion</td>
+<td>I have provided a statement that the compiler will largely take on trust.</td>
+</tr>
+<tr>
+<td><code>as const</code></td>
+<td>Please preserve the literal nature of these values.</td>
+</tr>
+<tr>
+<td><code>satisfies</code></td>
+<td>Verify the contract without unnecessarily changing the inferred identity.</td>
+</tr>
+</tbody>
+</table>
+<p>Eventually, a sufficiently ambitious TypeScript developer stops writing JavaScript and begins writing programs that execute inside the type checker.</p>
+<p>The original application displays a button.</p>
+<h2>VIII. Go: The Feature Request Has Been Denied</h2>
+<p>Go was designed to provide simplicity, efficient compilation, concurrency, and practical software engineering facilities.</p>
+<p>Its designers have repeatedly demonstrated a willingness to reject features that other language communities consider essential.</p>
+<table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Goroutine</td>
+<td>A concurrent task with relatively inexpensive accommodation.</td>
+</tr>
+<tr>
+<td>Channel</td>
+<td>Your goroutines have established a communications protocol.</td>
+</tr>
+<tr>
+<td><code>select</code></td>
+<td>Several communication operations are competing for your attention.</td>
+</tr>
+<tr>
+<td>Interface</td>
+<td>Implement the required methods. No formal declaration of allegiance necessary.</td>
+</tr>
+<tr>
+<td>Struct embedding</td>
+<td>Composition has been granted additional conveniences.</td>
+</tr>
+<tr>
+<td><code>defer</code></td>
+<td>Please do this when the surrounding function concludes.</td>
+</tr>
+<tr>
+<td><code>panic</code></td>
+<td>Normal operations have been suspended.</td>
+</tr>
+<tr>
+<td><code>recover</code></td>
+<td>Normal operations may be administratively restored.</td>
+</tr>
+<tr>
+<td>Error return</td>
+<td>Something went wrong. Here is a value representing it.</td>
+</tr>
+<tr>
+<td>Generics</td>
+<td>We have reconsidered a longstanding position.</td>
+</tr>
+<tr>
+<td><code>gofmt</code></td>
+<td>Your formatting opinions are no longer required.</td>
+</tr>
+<tr>
+<td><code>go mod</code></td>
+<td>Your dependencies have acquired a standardized administrative process.</td>
+</tr>
+<tr>
+<td>Unused import</td>
+<td>The compiler has noticed that you are untidy.</td>
+</tr>
+<tr>
+<td>Unused local variable</td>
+<td>The compiler has noticed that you are still untidy.</td>
+</tr>
+</tbody>
+</table>
+<h3>Go error handling</h3>
+<p>An operation may return an error.</p>
+<p>Check the error.</p>
+<p>Perform another operation.</p>
+<p>Check the error.</p>
+<p>Perform another operation.</p>
+<p>Check the error.</p>
+<p>The resulting program is explicit, predictable, and approximately thirty percent administrative acknowledgment.</p>
+<h3>Go formatting</h3>
+<p>Most programming languages allow teams to argue about formatting conventions.</p>
+<p>Go provides a canonical formatter.</p>
+<p>The argument has been resolved by removing the decision from the participants.</p>
+<p>Other language communities could learn something from this.</p>
+<p>They will instead develop additional formatter configuration options.</p>
+<h2>IX. Zig: Explicit Consequences</h2>
+<p>Zig aims to provide low-level control with a modern language design, explicit allocation, compile-time execution, and relatively little hidden control flow.</p>
+<p>It does not attempt to prevent every mistake.</p>
+<p>It would, however, appreciate it if the programmer could see where the mistakes might occur.</p>
+<table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Explicit allocator</td>
+<td>Your function must know where its memory is coming from.</td>
+</tr>
+<tr>
+<td><code>comptime</code></td>
+<td>The compiler has been assigned computational work.</td>
+</tr>
+<tr>
+<td>Error union</td>
+<td>This operation may succeed or provide a documented failure.</td>
+</tr>
+<tr>
+<td><code>try</code></td>
+<td>If this failed, return the disappointment to management.</td>
+</tr>
+<tr>
+<td><code>catch</code></td>
+<td>We will handle the disappointment locally.</td>
+</tr>
+<tr>
+<td><code>defer</code></td>
+<td>This responsibility will be fulfilled when the scope ends.</td>
+</tr>
+<tr>
+<td><code>errdefer</code></td>
+<td>This responsibility will be fulfilled if things go wrong.</td>
+</tr>
+<tr>
+<td>Optional type</td>
+<td>There may not be a value.</td>
+</tr>
+<tr>
+<td>Sentinel-terminated pointer</td>
+<td>The sequence has been issued an agreed stopping condition.</td>
+</tr>
+<tr>
+<td>Cross-compilation</td>
+<td>Your target architecture is a configuration choice, not necessarily a weekend project.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>C:</strong> Here is the memory.</p>
+<p><strong>Rust:</strong> Prove that you can use the memory safely.</p>
+<p><strong>Zig:</strong> Please specify where the memory comes from and acknowledge what you intend to do with it.</p>
+<h2>X. Functional Programming: Mathematical Purity</h2>
+<p>Functional programming emphasizes expressions, function composition, immutable data, and various methods of reasoning about computation.</p>
+<p>Its practitioners have discovered that many complicated software engineering problems can be expressed elegantly through mathematical abstractions.</p>
+<p>They have also discovered that explaining these abstractions to other programmers is a separate computational problem.</p>
+<table>
+<thead>
+<tr>
+<th>Concept</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Pure function</td>
+<td>Your function has agreed not to interfere with the outside world.</td>
+</tr>
+<tr>
+<td>Referential transparency</td>
+<td>Replacing an expression with its value should not introduce surprises.</td>
+</tr>
+<tr>
+<td>Immutability</td>
+<td>The object has declined further modification.</td>
+</tr>
+<tr>
+<td>Higher-order function</td>
+<td>Your function accepts or returns other functions.</td>
+</tr>
+<tr>
+<td>Currying</td>
+<td>A multi-argument function has become a sequence of single-argument negotiations.</td>
+</tr>
+<tr>
+<td>Partial application</td>
+<td>We have supplied some of the arguments. The remaining arguments are someone else's responsibility.</td>
+</tr>
+<tr>
+<td>Composition</td>
+<td>Several functions have formed a pipeline.</td>
+</tr>
+<tr>
+<td>Functor</td>
+<td>Apply a transformation within a context.</td>
+</tr>
+<tr>
+<td>Applicative</td>
+<td>Functions and values have both acquired contexts.</td>
+</tr>
+<tr>
+<td>Monad</td>
+<td>Contextual computations can be composed according to certain laws.</td>
+</tr>
+<tr>
+<td>Monoid</td>
+<td>An associative operation and an identity element have established a formal arrangement.</td>
+</tr>
+<tr>
+<td>Semigroup</td>
+<td>The identity element was apparently unnecessary.</td>
+</tr>
+<tr>
+<td>Fold</td>
+<td>Reduce a structure according to an agreed procedure.</td>
+</tr>
+<tr>
+<td>Catamorphism</td>
+<td>The fold has acquired a category-theoretic passport.</td>
+</tr>
+<tr>
+<td>Anamorphism</td>
+<td>Generate a structure from a seed.</td>
+</tr>
+<tr>
+<td>Hylomorphism</td>
+<td>We have combined generation and reduction into a single conceptual undertaking.</td>
+</tr>
+<tr>
+<td>Fixed point</td>
+<td>Apply the function. Nothing changes. Excellent.</td>
+</tr>
+</tbody>
+</table>
+<h3>Haskell</h3>
+<p>Haskell offers a pure functional language with non-strict evaluation and a powerful static type system.</p>
+<p>A Haskell programmer can describe an infinite list without immediately constructing every element.</p>
+<p>This is elegant.</p>
+<p>They can also accidentally retain enough unevaluated expressions to consume considerably more memory than anticipated.</p>
+<p>This is educational.</p>
+<table>
+<thead>
+<tr>
+<th>Haskell feature</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Lazy evaluation</td>
+<td>We will calculate that when it becomes necessary.</td>
+</tr>
+<tr>
+<td>Thunk</td>
+<td>An outstanding computational obligation.</td>
+</tr>
+<tr>
+<td><code>IO</code></td>
+<td>Interacting with the outside world has been given a type.</td>
+</tr>
+<tr>
+<td><code>Maybe</code></td>
+<td>There may be a thing.</td>
+</tr>
+<tr>
+<td><code>Either</code></td>
+<td>There is one of two things, often a result or a problem.</td>
+</tr>
+<tr>
+<td>Typeclass</td>
+<td>Types must demonstrate particular operations.</td>
+</tr>
+<tr>
+<td>GADT</td>
+<td>Algebraic data types have acquired more sophisticated admission criteria.</td>
+</tr>
+<tr>
+<td>Higher-kinded type</td>
+<td>Your type constructor is itself an abstraction parameter.</td>
+</tr>
+<tr>
+<td>Monad transformer</td>
+<td>Your computational contexts have been stacked.</td>
+</tr>
+<tr>
+<td>Space leak</td>
+<td>Laziness has accumulated administrative debt.</td>
+</tr>
+</tbody>
+</table>
+<h3>The monad tutorial</h3>
+<p>A programmer learns what a monad is.</p>
+<p>They experience a moment of conceptual clarity.</p>
+<p>They become convinced that they can explain monads better than every existing monad tutorial.</p>
+<p>They write another monad tutorial.</p>
+<p>The number of monad tutorials increases.</p>
+<p>The number of programmers who understand monads remains a subject of investigation.</p>
+<h2>XI. Lisp: Code Is Data, Data Is Code, Parentheses Are Everything</h2>
+<p>Lisp's central insight is that programs can be represented using structures that the language itself can manipulate.</p>
+<p>This gives Lisp macros remarkable expressive power.</p>
+<p>It also means that a sufficiently ambitious Lisp programmer can solve a problem by developing a new language in which the problem is easier to express.</p>
+<table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>S-expression</td>
+<td>Parentheses have become a universal representational format.</td>
+</tr>
+<tr>
+<td>Cons cell</td>
+<td>Two references. An entire civilization can be constructed from them.</td>
+</tr>
+<tr>
+<td><code>car</code></td>
+<td>The first thing. Historical IBM terminology.</td>
+</tr>
+<tr>
+<td><code>cdr</code></td>
+<td>The remaining thing. More historical IBM terminology.</td>
+</tr>
+<tr>
+<td><code>lambda</code></td>
+<td>A function without permanent identification.</td>
+</tr>
+<tr>
+<td><code>quote</code></td>
+<td>Please treat this expression as data rather than instructions.</td>
+</tr>
+<tr>
+<td><code>eval</code></td>
+<td>Please reconsider the previous arrangement.</td>
+</tr>
+<tr>
+<td>Macro</td>
+<td>Your source code has become input to another program.</td>
+</tr>
+<tr>
+<td>Homoiconicity</td>
+<td>The program's representation is conveniently manipulable within the language.</td>
+</tr>
+<tr>
+<td>REPL</td>
+<td>Programming as an ongoing conversation with the runtime.</td>
+</tr>
+<tr>
+<td>Tail recursion</td>
+<td>Recursion without necessarily accumulating an increasingly ambitious call stack.</td>
+</tr>
+</tbody>
+</table>
+<p>Lisp programmers frequently claim that parentheses become invisible after sufficient experience.</p>
+<p>This is probably true.</p>
+<p>Unfortunately, the parentheses remain visible to everyone reviewing their code.</p>
+<h2>XII. Logic Programming: You Figure It Out</h2>
+<p>Imperative programming tells the computer what to do.</p>
+<p>Functional programming describes computations through expressions and transformations.</p>
+<p>Logic programming describes relationships and asks the computer to find solutions satisfying them.</p>
+<table>
+<thead>
+<tr>
+<th>Concept</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Fact</td>
+<td>This is true.</td>
+</tr>
+<tr>
+<td>Rule</td>
+<td>This is true under these circumstances.</td>
+</tr>
+<tr>
+<td>Query</td>
+<td>Is this true?</td>
+</tr>
+<tr>
+<td>Unification</td>
+<td>Can these expressions be made to agree?</td>
+</tr>
+<tr>
+<td>Backtracking</td>
+<td>That interpretation didn't work. Consider another one.</td>
+</tr>
+<tr>
+<td>Cut</td>
+<td>Stop considering alternative interpretations beyond the relevant choice point.</td>
+</tr>
+<tr>
+<td>Constraint logic programming</td>
+<td>Search, but we have supplied mathematical restrictions.</td>
+</tr>
+<tr>
+<td>Negation as failure</td>
+<td>We could not prove it. Under this operational interpretation, that is sufficient.</td>
+</tr>
+</tbody>
+</table>
+<p>Prolog can express certain search problems with extraordinary elegance.</p>
+<p>It can also enter an infinite search because you placed two logically related clauses in an operationally unfortunate order.</p>
+<p>The program is logically reasonable.</p>
+<p>The execution strategy has objections.</p>
+<h2>XIII. Numerical Languages: The Mathematicians Have Arrived</h2>
+<table>
+<thead>
+<tr>
+<th>Language</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Fortran</td>
+<td>Multidimensional arrays have been receiving serious engineering attention since before your favorite language existed.</td>
+</tr>
+<tr>
+<td>MATLAB</td>
+<td>Everything is a matrix, including several things that were not originally matrices.</td>
+</tr>
+<tr>
+<td>Octave</td>
+<td>MATLAB-like numerical computing without the same licensing conversation.</td>
+</tr>
+<tr>
+<td>Julia</td>
+<td>Dynamic numerical programming with multiple dispatch and specialization ambitions.</td>
+</tr>
+<tr>
+<td>R</td>
+<td>Your statistical model has been granted a programming environment.</td>
+</tr>
+<tr>
+<td>APL</td>
+<td>A matrix operation has been compressed into several Unicode glyphs.</td>
+</tr>
+<tr>
+<td>J</td>
+<td>A matrix operation has been compressed into punctuation.</td>
+</tr>
+<tr>
+<td>K</td>
+<td>Your entire financial data pipeline has been compressed into a line that frightens new employees.</td>
+</tr>
+<tr>
+<td>Wolfram Language</td>
+<td>Your programming language has acquired a considerable quantity of mathematical knowledge.</td>
+</tr>
+<tr>
+<td>Maple</td>
+<td>Symbolic mathematics has acquired an interactive workspace.</td>
+</tr>
+<tr>
+<td>SAS</td>
+<td>Statistics has acquired an enterprise procurement department.</td>
+</tr>
+</tbody>
+</table>
+<p>Numerical programming languages are particularly entertaining because their users frequently care more about cache behavior, vectorization, memory layout, and numerical stability than developers who describe themselves as systems programmers.</p>
+<p>The Fortran programmer has been quietly multiplying matrices for forty years.</p>
+<p>They are not interested in your new JavaScript framework.</p>
+<h2>XIV. Array Programming: The Keyboard Has Become Insufficient</h2>
+<p>APL treats arrays as fundamental computational objects.</p>
+<p>Operations can apply across entire arrays without requiring the programmer to explicitly write conventional loops.</p>
+<p>The resulting programs can be astonishingly concise.</p>
+<table>
+<thead>
+<tr>
+<th>Concept</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Reduction</td>
+<td>Apply an operation across a collection.</td>
+</tr>
+<tr>
+<td>Scan</td>
+<td>Reduction, but retain the intermediate historical records.</td>
+</tr>
+<tr>
+<td>Outer product</td>
+<td>Every element would like to meet every other element.</td>
+</tr>
+<tr>
+<td>Inner product</td>
+<td>The meeting has acquired an aggregation procedure.</td>
+</tr>
+<tr>
+<td>Rank</td>
+<td>Operations have been assigned dimensional jurisdictions.</td>
+</tr>
+<tr>
+<td>Broadcasting</td>
+<td>Smaller arrays have agreed to participate in larger arrangements.</td>
+</tr>
+<tr>
+<td>Tacit programming</td>
+<td>Functions have been composed without explicitly naming their arguments.</td>
+</tr>
+</tbody>
+</table>
+<p>An APL programmer can solve a problem in twelve characters.</p>
+<p>A C++ programmer can solve the same problem in forty lines.</p>
+<p>Both programmers will spend approximately the same amount of time explaining their solution.</p>
+<h2>XV. Type Systems: Administrative Identity</h2>
+<table>
+<thead>
+<tr>
+<th>Type-system concept</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Static typing</td>
+<td>Establish the relevant identities before execution.</td>
+</tr>
+<tr>
+<td>Dynamic typing</td>
+<td>Establish the relevant identities during execution.</td>
+</tr>
+<tr>
+<td>Nominal typing</td>
+<td>Your declared ancestry matters.</td>
+</tr>
+<tr>
+<td>Structural typing</td>
+<td>Your capabilities matter.</td>
+</tr>
+<tr>
+<td>Duck typing</td>
+<td>We will investigate your capabilities when necessary.</td>
+</tr>
+<tr>
+<td>Type inference</td>
+<td>The compiler will complete the paperwork.</td>
+</tr>
+<tr>
+<td>Explicit typing</td>
+<td>The programmer will complete the paperwork.</td>
+</tr>
+<tr>
+<td>Subtyping</td>
+<td>This thing may substitute for that thing under specified conditions.</td>
+</tr>
+<tr>
+<td>Parametric polymorphism</td>
+<td>We can perform this operation without caring about the concrete type.</td>
+</tr>
+<tr>
+<td>Ad hoc polymorphism</td>
+<td>We care about the concrete type and have prepared separate arrangements.</td>
+</tr>
+<tr>
+<td>Covariance</td>
+<td>The subtype relationship has been preserved.</td>
+</tr>
+<tr>
+<td>Contravariance</td>
+<td>The subtype relationship has been reversed.</td>
+</tr>
+<tr>
+<td>Invariance</td>
+<td>We have declined to extend the subtype relationship.</td>
+</tr>
+<tr>
+<td>Algebraic data type</td>
+<td>Your possible values have been described using sums and products.</td>
+</tr>
+<tr>
+<td>Dependent type</td>
+<td>Your type has developed an interest in values.</td>
+</tr>
+<tr>
+<td>Refinement type</td>
+<td>Your type has acquired additional logical restrictions.</td>
+</tr>
+<tr>
+<td>Linear type</td>
+<td>This resource must be used according to a strict accounting discipline.</td>
+</tr>
+<tr>
+<td>Affine type</td>
+<td>This resource may be used at most once.</td>
+</tr>
+<tr>
+<td>Bottom type</td>
+<td>There are no inhabitants.</td>
+</tr>
+<tr>
+<td>Top type</td>
+<td>Everyone is invited.</td>
+</tr>
+</tbody>
+</table>
+<h3>The strong versus weak typing debate</h3>
+<p>People frequently classify programming languages as strongly or weakly typed.</p>
+<p>Unfortunately, these terms do not have a single universally accepted technical definition.</p>
+<p>The resulting arguments often involve several participants using different definitions while insisting that everyone else is incorrect.</p>
+<p>The type-system discussion itself has become dynamically typed.</p>
+<h2>XVI. Evaluation Strategies: When Are We Doing This?</h2>
+<table>
+<thead>
+<tr>
+<th>Strategy</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Eager evaluation</td>
+<td>Calculate it now.</td>
+</tr>
+<tr>
+<td>Lazy evaluation</td>
+<td>Calculate it when required. Remember the result where appropriate.</td>
+</tr>
+<tr>
+<td>Call by value</td>
+<td>Evaluate the argument and pass the resulting value.</td>
+</tr>
+<tr>
+<td>Call by reference</td>
+<td>The parameter refers to the caller's variable or storage.</td>
+</tr>
+<tr>
+<td>Call by name</td>
+<td>Evaluate the argument expression when used, under the relevant substitution semantics.</td>
+</tr>
+<tr>
+<td>Call by need</td>
+<td>Evaluate when required, but don't unnecessarily repeat the work.</td>
+</tr>
+<tr>
+<td>Call by sharing</td>
+<td>The object is shared. Reassigning your local binding does not reassign mine.</td>
+</tr>
+<tr>
+<td>Short-circuit evaluation</td>
+<td>We have enough information. Stop calculating.</td>
+</tr>
+<tr>
+<td>Speculative execution</td>
+<td>Calculate something before establishing whether it was necessary.</td>
+</tr>
+</tbody>
+</table>
+<p>The evaluation strategy determines when expressions are evaluated and how their results are supplied.</p>
+<p>This is particularly important when expressions have side effects.</p>
+<p>A programmer who does not understand the applicable evaluation rules may write code whose behavior depends on an ordering that the language never promised.</p>
+<p>The programmer remembers writing the expressions in a particular order.</p>
+<p>The standard remembers making no such commitment.</p>
+<h2>XVII. Memory Management: Whose Problem Is It?</h2>
+<table>
+<thead>
+<tr>
+<th>Strategy</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Manual allocation</td>
+<td>Your memory. Your problem.</td>
+</tr>
+<tr>
+<td>RAII</td>
+<td>Your object's lifetime determines its resource responsibilities.</td>
+</tr>
+<tr>
+<td>Ownership</td>
+<td>Every resource has an accountable owner.</td>
+</tr>
+<tr>
+<td>Reference counting</td>
+<td>Your object maintains a record of its social relationships.</td>
+</tr>
+<tr>
+<td>Tracing GC</td>
+<td>We will investigate which objects remain reachable.</td>
+</tr>
+<tr>
+<td>Mark and sweep</td>
+<td>Identify the relevant objects. Remove the others.</td>
+</tr>
+<tr>
+<td>Mark and compact</td>
+<td>Identify the relevant objects. Rearrange the furniture.</td>
+</tr>
+<tr>
+<td>Generational GC</td>
+<td>Younger objects are statistically more likely to become irrelevant.</td>
+</tr>
+<tr>
+<td>Concurrent GC</td>
+<td>The cleanup crew would prefer to work while the application remains operational.</td>
+</tr>
+<tr>
+<td>Stop-the-world GC</td>
+<td>Everyone stop. We are cleaning.</td>
+</tr>
+<tr>
+<td>Arena allocation</td>
+<td>All these objects share a common retirement date.</td>
+</tr>
+<tr>
+<td>Region-based allocation</td>
+<td>Memory has been organized into territories with related lifetimes.</td>
+</tr>
+<tr>
+<td>Escape analysis</td>
+<td>Does this object actually need to leave the function?</td>
+</tr>
+<tr>
+<td>Stack allocation</td>
+<td>Your temporary accommodation is tied to a call frame.</td>
+</tr>
+</tbody>
+</table>
+<p>There are two major schools of thought regarding memory management.</p>
+<p>One believes that the programmer should explicitly manage memory.</p>
+<p>The other believes that the runtime should manage memory automatically.</p>
+<p>Both will eventually inspect a heap profiler.</p>
+<h2>XVIII. Undefined Behavior: The Standard Has Left the Building</h2>
+<p>Programming languages distinguish between several categories of behavior.</p>
+<p>The distinction matters.</p>
+<table>
+<thead>
+<tr>
+<th>Category</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Well-defined behavior</td>
+<td>The standard has made a commitment.</td>
+</tr>
+<tr>
+<td>Implementation-defined behavior</td>
+<td>The implementation must choose and document an allowed interpretation.</td>
+</tr>
+<tr>
+<td>Unspecified behavior</td>
+<td>Several interpretations are permitted. We need not tell you which was selected.</td>
+</tr>
+<tr>
+<td>Undefined behavior</td>
+<td>The standard imposes no requirements on the resulting behavior.</td>
+</tr>
+<tr>
+<td>Ill-formed program</td>
+<td>Your program does not satisfy the language's requirements.</td>
+</tr>
+<tr>
+<td>Ill-formed, no diagnostic required</td>
+<td>Your program does not satisfy the requirements, and the implementation may decline to tell you.</td>
+</tr>
+<tr>
+<td>Undefined value</td>
+<td>We need to discuss the precise language or intermediate-representation semantics before proceeding.</td>
+</tr>
+</tbody>
+</table>
+<h3>The optimization dispute</h3>
+<p>The programmer believes that their source code describes a particular sequence of machine instructions.</p>
+<p>The compiler believes that their source code describes a program in an abstract machine, subject to the language's semantic rules.</p>
+<p>The compiler is responsible for preserving the required observable behavior of valid programs.</p>
+<p>The programmer is responsible for providing a valid program.</p>
+<p>The disagreement is particularly entertaining when the programmer examines optimized assembly and concludes that the compiler has removed a check they considered essential.</p>
+<p>The language standard would like to know whether the preceding operation was valid.</p>
+<h3>Signed integer overflow</h3>
+<p>In ordinary C and C++, overflowing signed integer arithmetic generally invokes undefined behavior.</p>
+<p>Unsigned arithmetic follows modular rules.</p>
+<p>This is a distinction with significant optimization consequences.</p>
+<p>The competitive programmer has selected <code>long long</code>.</p>
+<p>The competitive programmer has subsequently selected <code>__int128</code>.</p>
+<p>The competitive programmer is beginning to develop concerns about the constraints.</p>
+<h2>XIX. Error Handling: Documented Disappointment</h2>
+<table>
+<thead>
+<tr>
+<th>Mechanism</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Error code</td>
+<td>Something went wrong. Here is a number.</td>
+</tr>
+<tr>
+<td><code>errno</code></td>
+<td>Something went wrong. Consult the relevant administrative variable.</td>
+</tr>
+<tr>
+<td>Exception</td>
+<td>Normal control flow has been interrupted.</td>
+</tr>
+<tr>
+<td>Checked exception</td>
+<td>We have documented certain possible interruptions in advance.</td>
+</tr>
+<tr>
+<td>Result type</td>
+<td>The outcome is either success or a structured failure.</td>
+</tr>
+<tr>
+<td>Optional type</td>
+<td>The outcome may not exist.</td>
+</tr>
+<tr>
+<td>Panic</td>
+<td>The program has encountered a circumstance it is unwilling to handle normally.</td>
+</tr>
+<tr>
+<td>Assertion</td>
+<td>This must be true.</td>
+</tr>
+<tr>
+<td>Contract</td>
+<td>This operation has formal preconditions or postconditions.</td>
+</tr>
+<tr>
+<td>Sentinel value</td>
+<td>This particular otherwise representable value has been assigned additional meaning.</td>
+</tr>
+<tr>
+<td>NaN</td>
+<td>Floating-point arithmetic has produced a special non-numeric result.</td>
+</tr>
+<tr>
+<td>Null</td>
+<td>We have represented absence using a value that can itself cause problems.</td>
+</tr>
+</tbody>
+</table>
+<p>A robust program handles failures.</p>
+<p>An exceptionally robust program handles failures that occur while handling failures.</p>
+<p>An enterprise program logs the failure, retries it, wraps it in another exception, sends it to a monitoring system, and eventually returns HTTP 500.</p>
+<h2>XX. Metaprogramming: The Program Has Started Writing Programs</h2>
+<table>
+<thead>
+<tr>
+<th>Mechanism</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>C preprocessor</td>
+<td>Your source code is text. We will modify the text.</td>
+</tr>
+<tr>
+<td>C++ templates</td>
+<td>Your types and values have become parameters to code generation.</td>
+</tr>
+<tr>
+<td>Template metaprogramming</td>
+<td>Compilation has become a computational environment.</td>
+</tr>
+<tr>
+<td>Rust declarative macros</td>
+<td>Source transformations have acquired pattern-matching rules.</td>
+</tr>
+<tr>
+<td>Rust procedural macros</td>
+<td>Your compiler has recruited additional Rust programs.</td>
+</tr>
+<tr>
+<td>Lisp macros</td>
+<td>Code is data. We have decided to take this seriously.</td>
+</tr>
+<tr>
+<td>Python metaclasses</td>
+<td>Class construction has become programmable.</td>
+</tr>
+<tr>
+<td>Java reflection</td>
+<td>Your program can investigate aspects of its own structure.</td>
+</tr>
+<tr>
+<td>Java annotation processing</td>
+<td>Compilation has acquired administrative document generation.</td>
+</tr>
+<tr>
+<td>TypeScript type-level programming</td>
+<td>The type checker has become an execution environment for elaborate computations.</td>
+</tr>
+<tr>
+<td>Zig <code>comptime</code></td>
+<td>We have incorporated compile-time computation into the ordinary language.</td>
+</tr>
+<tr>
+<td>Nim macros</td>
+<td>The abstract syntax tree is available for reconsideration.</td>
+</tr>
+<tr>
+<td>Code generation</td>
+<td>We have written a program because writing the original program was becoming repetitive.</td>
+</tr>
+</tbody>
+</table>
+<p>Metaprogramming is an exceptionally powerful technique.</p>
+<p>It allows programmers to eliminate repetition, generate specialized implementations, enforce abstractions, and move work from runtime to compile time.</p>
+<p>It also allows a programmer to turn a twenty-line function into a reusable framework requiring several thousand lines of infrastructure.</p>
+<p>The original function was never reused.</p>
+<h2>XXI. Build Systems: Before the Program Can Exist</h2>
+<table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Make</td>
+<td>Your build is a dependency graph with historically significant whitespace.</td>
+</tr>
+<tr>
+<td>CMake</td>
+<td>Your build system generates another build system.</td>
+</tr>
+<tr>
+<td>Ninja</td>
+<td>We would like the generated build system to stop having opinions and execute quickly.</td>
+</tr>
+<tr>
+<td>Meson</td>
+<td>Build configuration should be readable by human beings.</td>
+</tr>
+<tr>
+<td>Autotools</td>
+<td>We have developed a portable system for discovering which historical Unix features exist.</td>
+</tr>
+<tr>
+<td>Bazel</td>
+<td>Your build graph has acquired industrial-scale infrastructure.</td>
+</tr>
+<tr>
+<td>Buck</td>
+<td>Your build graph has acquired a different industrial-scale infrastructure.</td>
+</tr>
+<tr>
+<td>Cargo</td>
+<td>The language has brought a competent package manager and build tool.</td>
+</tr>
+<tr>
+<td>Maven</td>
+<td>Your build has become an XML document.</td>
+</tr>
+<tr>
+<td>Gradle</td>
+<td>Your build has become a program.</td>
+</tr>
+<tr>
+<td>setuptools</td>
+<td>Python packaging has accumulated historical obligations.</td>
+</tr>
+<tr>
+<td>Poetry</td>
+<td>Python dependency management has acquired literary branding.</td>
+</tr>
+<tr>
+<td>uv</td>
+<td>Python tooling would like to finish before you lose interest.</td>
+</tr>
+<tr>
+<td>npm scripts</td>
+<td>Your package metadata has acquired shell commands.</td>
+</tr>
+<tr>
+<td>Webpack</td>
+<td>Your frontend has become a graph of transformable modules.</td>
+</tr>
+<tr>
+<td>Vite</td>
+<td>Your development server would like to start this century.</td>
+</tr>
+<tr>
+<td>esbuild</td>
+<td>We have reconsidered how long JavaScript tooling should take.</td>
+</tr>
+</tbody>
+</table>
+<p>The programmer writes a program.</p>
+<p>The build system determines how to compile the program.</p>
+<p>The package manager determines which dependencies the build system can access.</p>
+<p>The environment determines which tools the package manager can execute.</p>
+<p>The continuous integration system determines whether any of these arrangements can be reproduced.</p>
+<p>The programmer has modified one line.</p>
+<h2>XXII. Programming Paradigms: Ideological Commitments</h2>
+<table>
+<thead>
+<tr>
+<th>Paradigm</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Imperative</td>
+<td>Do this. Then do that.</td>
+</tr>
+<tr>
+<td>Procedural</td>
+<td>Put the instructions into reusable groups.</td>
+</tr>
+<tr>
+<td>Object-oriented</td>
+<td>The instructions belong to objects.</td>
+</tr>
+<tr>
+<td>Functional</td>
+<td>Describe the computation through functions and expressions.</td>
+</tr>
+<tr>
+<td>Declarative</td>
+<td>Describe the desired outcome.</td>
+</tr>
+<tr>
+<td>Logic</td>
+<td>Describe the relationships that must hold.</td>
+</tr>
+<tr>
+<td>Constraint programming</td>
+<td>Here are the restrictions. Find an acceptable reality.</td>
+</tr>
+<tr>
+<td>Reactive</td>
+<td>Something changed. Propagate the consequences.</td>
+</tr>
+<tr>
+<td>Event-driven</td>
+<td>Something happened. Find the appropriate handler.</td>
+</tr>
+<tr>
+<td>Data-oriented</td>
+<td>Organize the data according to how the machine actually processes it.</td>
+</tr>
+<tr>
+<td>Aspect-oriented</td>
+<td>This concern affects everything. We would prefer not to write it everywhere.</td>
+</tr>
+<tr>
+<td>Generic</td>
+<td>We would like this implementation to accommodate several types.</td>
+</tr>
+<tr>
+<td>Concurrent</td>
+<td>Several things are in progress.</td>
+</tr>
+<tr>
+<td>Parallel</td>
+<td>Several things are actually executing simultaneously.</td>
+</tr>
+<tr>
+<td>Actor model</td>
+<td>Every component has its own mailbox and administrative independence.</td>
+</tr>
+<tr>
+<td>Stack-oriented</td>
+<td>Put things on the stack. Take things off the stack.</td>
+</tr>
+<tr>
+<td>Concatenative</td>
+<td>Function composition has become juxtaposition.</td>
+</tr>
+</tbody>
+</table>
+<p>The most successful programming languages generally support several paradigms.</p>
+<p>This allows programmers to select the most appropriate abstraction for a problem.</p>
+<p>It also allows teams to disagree about the appropriate abstraction without changing languages.</p>
+<h2>XXIII. Esoteric Languages: Open Hostility</h2>
+<table>
+<thead>
+<tr>
+<th>Language</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Brainfuck</td>
+<td>We have reduced programming to eight instructions and increased suffering proportionally.</td>
+</tr>
+<tr>
+<td>Malbolge</td>
+<td>The language designer has expressed open hostility toward the programmer.</td>
+</tr>
+<tr>
+<td>INTERCAL</td>
+<td>We have reconsidered every reasonable programming convention.</td>
+</tr>
+<tr>
+<td>Befunge</td>
+<td>Your instruction pointer has discovered two-dimensional movement.</td>
+</tr>
+<tr>
+<td>Whitespace</td>
+<td>The source code is invisible. Your editor has become an adversary.</td>
+</tr>
+<tr>
+<td>Piet</td>
+<td>Your program is a painting.</td>
+</tr>
+<tr>
+<td>LOLCODE</td>
+<td>Programming language design has encountered internet culture.</td>
+</tr>
+<tr>
+<td>Shakespeare</td>
+<td>Your program is a theatrical production.</td>
+</tr>
+<tr>
+<td>Chef</td>
+<td>Your program is a recipe.</td>
+</tr>
+<tr>
+<td>ArnoldC</td>
+<td>Your program communicates through action-movie references.</td>
+</tr>
+<tr>
+<td>Ook!</td>
+<td>Brainfuck has acquired a primate-themed lexical representation.</td>
+</tr>
+<tr>
+<td>Unlambda</td>
+<td>We have removed several conveniences from functional programming.</td>
+</tr>
+<tr>
+<td>GolfScript</td>
+<td>Your program has been placed on a character budget.</td>
+</tr>
+<tr>
+<td>Jelly</td>
+<td>Code golf has acquired an extraordinarily dense vocabulary.</td>
+</tr>
+<tr>
+<td>05AB1E</td>
+<td>The character budget has become an ideological commitment.</td>
+</tr>
+</tbody>
+</table>
+<p>Esoteric programming languages demonstrate that Turing completeness is not necessarily an indication of usability.</p>
+<p>Given sufficient patience, many absurd computational systems can simulate general-purpose computation.</p>
+<p>The programmer's patience is not included in the formal definition.</p>
+<h2>XXIV. Assembly: No More Intermediaries</h2>
+<table>
+<thead>
+<tr>
+<th>Instruction or concept</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>mov</code></td>
+<td>Copy this thing to that place.</td>
+</tr>
+<tr>
+<td><code>lea</code></td>
+<td>Calculate an effective address. Potentially use it for arithmetic because the hardware allows it.</td>
+</tr>
+<tr>
+<td><code>add</code></td>
+<td>Addition. Finally.</td>
+</tr>
+<tr>
+<td><code>sub</code></td>
+<td>Addition's disappointed sibling.</td>
+</tr>
+<tr>
+<td><code>xor</code></td>
+<td>Bits disagreeing with one another.</td>
+</tr>
+<tr>
+<td><code>cmp</code></td>
+<td>Compare these values and update the relevant flags.</td>
+</tr>
+<tr>
+<td><code>test</code></td>
+<td>Perform a bitwise examination without retaining the ordinary result.</td>
+</tr>
+<tr>
+<td><code>jmp</code></td>
+<td>We are going elsewhere.</td>
+</tr>
+<tr>
+<td>Conditional jump</td>
+<td>We are going elsewhere, subject to the current flags.</td>
+</tr>
+<tr>
+<td><code>call</code></td>
+<td>We are going elsewhere and would like to return.</td>
+</tr>
+<tr>
+<td><code>ret</code></td>
+<td>We would like to return.</td>
+</tr>
+<tr>
+<td><code>push</code></td>
+<td>The stack has acquired another responsibility.</td>
+</tr>
+<tr>
+<td><code>pop</code></td>
+<td>The stack has relinquished a responsibility.</td>
+</tr>
+<tr>
+<td><code>nop</code></td>
+<td>Nothing. Deliberately.</td>
+</tr>
+<tr>
+<td><code>ud2</code></td>
+<td>An explicitly invalid x86 instruction.</td>
+</tr>
+<tr>
+<td>SIMD</td>
+<td>Several values have agreed to undergo the same operation simultaneously.</td>
+</tr>
+<tr>
+<td>Calling convention</td>
+<td>Please do not destroy the registers that someone else was relying on.</td>
+</tr>
+</tbody>
+</table>
+<p>Assembly programming removes many of the abstractions found in high-level languages.</p>
+<p>The programmer can directly express machine-level operations.</p>
+<p>This provides extraordinary control.</p>
+<p>It also means that implementing a function to print an integer can become an afternoon.</p>
+<h3>Instruction set architectures</h3>
+<table>
+<thead>
+<tr>
+<th>Architecture</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>x86</td>
+<td>Several decades of backward compatibility have become silicon.</td>
+</tr>
+<tr>
+<td>x86-64</td>
+<td>We have expanded the address space and acquired additional registers. The history remains.</td>
+</tr>
+<tr>
+<td>AArch64</td>
+<td>A relatively clean architectural vocabulary with modern ambitions.</td>
+</tr>
+<tr>
+<td>RISC-V</td>
+<td>The instruction set has become an open standard with optional extensions.</td>
+</tr>
+<tr>
+<td>MIPS</td>
+<td>The architecture has become an educational institution.</td>
+</tr>
+<tr>
+<td>PowerPC</td>
+<td>RISC with substantial historical ambitions.</td>
+</tr>
+<tr>
+<td>6502</td>
+<td>Several registers and an extraordinary amount of ingenuity.</td>
+</tr>
+<tr>
+<td>Z80</td>
+<td>Your retrocomputer has considerable historical significance.</td>
+</tr>
+<tr>
+<td>8051</td>
+<td>The embedded system has refused to retire.</td>
+</tr>
+<tr>
+<td>AVR</td>
+<td>Your microcontroller has acquired a generation of Arduino users.</td>
+</tr>
+</tbody>
+</table>
+<p>The distinction between RISC and CISC is fascinating.</p>
+<p>It becomes considerably more complicated once you begin investigating how modern processors actually execute instructions.</p>
+<p>The architectural instruction set is the interface.</p>
+<p>The microarchitecture is where the manufacturer has hidden several decades of engineering.</p>
+<h2>XXV. Language Runtimes: The Other Program</h2>
+<table>
+<thead>
+<tr>
+<th>Runtime</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CPython</td>
+<td>Python's reference implementation, largely written in C.</td>
+</tr>
+<tr>
+<td>JVM</td>
+<td>Your bytecode has entered a managed computational environment.</td>
+</tr>
+<tr>
+<td>CLR</td>
+<td>Your managed code has entered a Microsoft-managed computational environment.</td>
+</tr>
+<tr>
+<td>V8</td>
+<td>JavaScript has acquired an extremely ambitious optimization pipeline.</td>
+</tr>
+<tr>
+<td>SpiderMonkey</td>
+<td>JavaScript has acquired another extremely ambitious optimization pipeline.</td>
+</tr>
+<tr>
+<td>JavaScriptCore</td>
+<td>JavaScript has acquired an Apple-maintained optimization pipeline.</td>
+</tr>
+<tr>
+<td>LuaJIT</td>
+<td>Lua has developed remarkable performance ambitions.</td>
+</tr>
+<tr>
+<td>BEAM</td>
+<td>Lightweight processes, message passing, and the expectation that components will fail.</td>
+</tr>
+<tr>
+<td>WebAssembly</td>
+<td>A portable low-level instruction format with explicitly defined execution semantics.</td>
+</tr>
+<tr>
+<td>WASI</td>
+<td>WebAssembly would like standardized access to capabilities outside its computational environment.</td>
+</tr>
+<tr>
+<td>GraalVM</td>
+<td>Several languages have been invited into a common runtime infrastructure.</td>
+</tr>
+</tbody>
+</table>
+<p>A runtime can provide garbage collection, dynamic dispatch, exception handling, scheduling, optimization, and access to external services.</p>
+<p>The programmer may never explicitly interact with most of these mechanisms.</p>
+<p>Until something becomes slow.</p>
+<p>Then the programmer becomes a runtime engineer against their original intentions.</p>
+<h2>XXVI. Language Ecosystems: Dependency-Based Civilization</h2>
+<table>
+<thead>
+<tr>
+<th>Ecosystem</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>PyPI</td>
+<td>Someone has probably written a Python package for that.</td>
+</tr>
+<tr>
+<td>npm</td>
+<td>Someone has probably written a JavaScript package for that, depending on several other packages.</td>
+</tr>
+<tr>
+<td>crates.io</td>
+<td>Someone has probably written a Rust crate for that, with considerable documentation.</td>
+</tr>
+<tr>
+<td>Maven Central</td>
+<td>Your dependency has an organizational identity, an artifact identity, and a version.</td>
+</tr>
+<tr>
+<td>NuGet</td>
+<td>Your .NET application has acquired external administrative components.</td>
+</tr>
+<tr>
+<td>RubyGems</td>
+<td>Your Ruby application has acquired additional gems.</td>
+</tr>
+<tr>
+<td>CPAN</td>
+<td>Perl's package ecosystem has been doing this since before several competitors existed.</td>
+</tr>
+<tr>
+<td>Hackage</td>
+<td>Your mathematical abstractions have acquired a distribution mechanism.</td>
+</tr>
+<tr>
+<td>Stackage</td>
+<td>We have selected package versions that are supposed to coexist.</td>
+</tr>
+<tr>
+<td>Conan</td>
+<td>C++ dependencies have acquired package management.</td>
+</tr>
+<tr>
+<td>vcpkg</td>
+<td>C++ dependencies have acquired another package management arrangement.</td>
+</tr>
+<tr>
+<td>Go modules</td>
+<td>Dependency identities are associated with module paths and versions.</td>
+</tr>
+<tr>
+<td>Zig packages</td>
+<td>The build system has acquired dependency-management responsibilities.</td>
+</tr>
+</tbody>
+</table>
+<p>A modern programmer can construct an application using relatively little original code.</p>
+<p>This is an extraordinary achievement in software reuse.</p>
+<p>It also means that the application may depend on thousands of files written by hundreds of people whom the programmer has never met.</p>
+<p>The programmer updates one dependency.</p>
+<p>The ecosystem responds.</p>
+<h2>XXVII. Syntax: The Least Important Thing Everyone Argues About</h2>
+<table>
+<thead>
+<tr>
+<th>Syntax decision</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Semicolons</td>
+<td>This statement has concluded.</td>
+</tr>
+<tr>
+<td>Automatic semicolon insertion</td>
+<td>The language has inferred where the statement concluded.</td>
+</tr>
+<tr>
+<td>Curly braces</td>
+<td>This block has defined boundaries.</td>
+</tr>
+<tr>
+<td>Significant indentation</td>
+<td>The boundaries have become a formatting obligation.</td>
+</tr>
+<tr>
+<td><code>begin</code> / <code>end</code></td>
+<td>The boundaries have been documented in English.</td>
+</tr>
+<tr>
+<td>Parentheses</td>
+<td>The boundaries have become recursive.</td>
+</tr>
+<tr>
+<td>Prefix notation</td>
+<td>The operation announces itself before its operands.</td>
+</tr>
+<tr>
+<td>Infix notation</td>
+<td>The operation sits between its operands, subject to precedence rules.</td>
+</tr>
+<tr>
+<td>Postfix notation</td>
+<td>The operation arrives after the operands have assembled.</td>
+</tr>
+<tr>
+<td>Pattern matching</td>
+<td>The value must satisfy one of several structural descriptions.</td>
+</tr>
+<tr>
+<td>Operator precedence</td>
+<td>The language has selected an interpretation of your missing parentheses.</td>
+</tr>
+<tr>
+<td>Operator associativity</td>
+<td>The language has selected an interpretation of your other missing parentheses.</td>
+</tr>
+</tbody>
+</table>
+<p>Programming language syntax is an interface between human thought and formal computation.</p>
+<p>It is important.</p>
+<p>It is not generally as important as memory semantics, type-system expressiveness, runtime behavior, tooling, or ecosystem quality.</p>
+<p>Nevertheless, a discussion about tabs and spaces can outlive the project in which the disagreement originated.</p>
+<h2>XXVIII. Programming Language Diagnostics: Preliminary Judgment</h2>
+<p>The next installment will examine compilers in considerably greater detail.</p>
+<p>For now, consider their primary methods of communicating with programmers.</p>
+<table>
+<thead>
+<tr>
+<th>Diagnostic</th>
+<th>Translation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Syntax error</td>
+<td>Your statement is not grammatically acceptable.</td>
+</tr>
+<tr>
+<td>Type mismatch</td>
+<td>These things are not compatible under the applicable rules.</td>
+</tr>
+<tr>
+<td>Undeclared identifier</td>
+<td>Who?</td>
+</tr>
+<tr>
+<td>Ambiguous overload</td>
+<td>Several interpretations are plausible. Please make a decision.</td>
+</tr>
+<tr>
+<td>Undefined reference</td>
+<td>You promised that this thing existed.</td>
+</tr>
+<tr>
+<td>Multiple definition</td>
+<td>Several people have claimed responsibility for the same thing.</td>
+</tr>
+<tr>
+<td>Unreachable code</td>
+<td>Why did you write this?</td>
+</tr>
+<tr>
+<td>Unused variable</td>
+<td>Why did you declare this?</td>
+</tr>
+<tr>
+<td>Deprecated feature</td>
+<td>Please stop doing this. Eventually.</td>
+</tr>
+<tr>
+<td>Internal compiler error</td>
+<td>We have encountered a problem on our side of the arrangement.</td>
+</tr>
+<tr>
+<td>Segmentation fault</td>
+<td>Your program's interpretation of memory has been rejected.</td>
+</tr>
+<tr>
+<td>Stack overflow</td>
+<td>Your recursive ambitions have exceeded the available accommodation.</td>
+</tr>
+<tr>
+<td>Out of memory</td>
+<td>Your computational ambitions have exceeded the available resources.</td>
+</tr>
+<tr>
+<td>Assertion failed</td>
+<td>Your program has discovered that one of its fundamental beliefs is incorrect.</td>
+</tr>
+</tbody>
+</table>
+<p>The most comforting diagnostic is a compilation error.</p>
+<p>The compiler has discovered a problem before the program has had an opportunity to introduce that problem to the outside world.</p>
+<p>The most concerning diagnostic is sometimes no diagnostic at all.</p>
+<h2>XXIX. Programming Language Communities: Tribal Identity</h2>
+<table>
+<thead>
+<tr>
+<th>Community</th>
+<th>Recurring position</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>C</td>
+<td>Abstraction has a cost.</td>
+</tr>
+<tr>
+<td>C++</td>
+<td>Our abstractions can have zero additional runtime cost.</td>
+</tr>
+<tr>
+<td>Rust</td>
+<td>Memory safety should not require sacrificing low-level control.</td>
+</tr>
+<tr>
+<td>Python</td>
+<td>Developer time is valuable.</td>
+</tr>
+<tr>
+<td>Java</td>
+<td>Maintainability at enterprise scale is valuable.</td>
+</tr>
+<tr>
+<td>Go</td>
+<td>Simplicity is valuable.</td>
+</tr>
+<tr>
+<td>Haskell</td>
+<td>Mathematical correctness is valuable.</td>
+</tr>
+<tr>
+<td>JavaScript</td>
+<td>Being able to run the application everywhere is valuable.</td>
+</tr>
+<tr>
+<td>Lisp</td>
+<td>Your language should allow you to extend the language.</td>
+</tr>
+<tr>
+<td>Zig</td>
+<td>Explicit control and predictable behavior are valuable.</td>
+</tr>
+<tr>
+<td>Fortran</td>
+<td>The simulation has finished.</td>
+</tr>
+<tr>
+<td>COBOL</td>
+<td>The transaction has cleared.</td>
+</tr>
+<tr>
+<td>Assembly</td>
+<td>I know exactly which instruction caused the problem.</td>
+</tr>
+<tr>
+<td>Competitive programmers</td>
+<td>It passed in 0.93 seconds.</td>
+</tr>
+</tbody>
+</table>
+<p>Each community has identified a legitimate engineering concern.</p>
+<p>Each community has occasionally mistaken its preferred concern for the only legitimate engineering concern.</p>
+<p>Programming language discourse is therefore a recurring debate between people optimizing different objective functions.</p>
+<p>The arguments rarely specify the objective functions.</p>
+<h2>XXX. The Fundamental Laws of Programming Languages</h2>
+<p><strong>First law:</strong> Every programming language makes certain problems easier by making certain other problems someone else's responsibility.</p>
+<p><strong>Second law:</strong> A language's simplicity is not necessarily proportional to the simplicity of programs written in it.</p>
+<p><strong>Third law:</strong> Static typing moves certain failures earlier. It does not eliminate the possibility of failure.</p>
+<p><strong>Fourth law:</strong> Dynamic typing does not mean the absence of types. It means the administrative arrangements are different.</p>
+<p><strong>Fifth law:</strong> Garbage collection does not eliminate memory-management problems. It changes their nature.</p>
+<p><strong>Sixth law:</strong> Zero-cost abstraction does not imply zero-cost compilation, zero-cost comprehension, or zero-cost debugging.</p>
+<p><strong>Seventh law:</strong> Every sufficiently powerful type system eventually becomes a programming language of its own.</p>
+<p><strong>Eighth law:</strong> Every sufficiently ambitious macro system eventually becomes a compiler construction exercise.</p>
+<p><strong>Ninth law:</strong> A language feature that eliminates boilerplate will eventually be used to construct a framework that introduces different boilerplate.</p>
+<p><strong>Tenth law:</strong> The more configurable the formatter, the longer the formatting discussion.</p>
+<p><strong>Eleventh law:</strong> A program that compiles is a program that compiles.</p>
+<p><strong>Twelfth law:</strong> A program that passes its tests is a program that passes its tests.</p>
+<p><strong>Thirteenth law:</strong> The absence of observed undefined behavior does not establish the absence of undefined behavior.</p>
+<p><strong>Fourteenth law:</strong> Backward compatibility is the process by which historical decisions become contemporary obligations.</p>
+<p><strong>Fifteenth law:</strong> The programmer's mental model is not part of the language specification.</p>
+<p><strong>Sixteenth law:</strong> A benchmark measures a particular workload under particular conditions. The internet will interpret it as a universal ranking.</p>
+<p><strong>Seventeenth law:</strong> Every programming language is fast enough for something and too slow for something else.</p>
+<p><strong>Eighteenth law:</strong> The best language for a task depends on the task. This will not prevent someone from recommending Rust.</p>
+<p><strong>Nineteenth law:</strong> Every sufficiently experienced programmer eventually learns to appreciate a feature they previously considered unnecessary.</p>
+<p><strong>Twentieth law:</strong> Every sufficiently experienced programmer eventually encounters a feature they wish had never been invented.</p>
+<p><strong>Twenty-first law:</strong> The language you know best is frequently the language whose flaws you can describe most precisely.</p>
+<p><strong>Twenty-second law:</strong> The programmer is capable of producing incorrect software in any Turing-complete language.</p>
+<hr />
+<p>Humanity has developed programming languages capable of expressing complex mathematical structures, verifying sophisticated properties at compile time, automatically managing memory, generating specialized machine code, and coordinating enormous distributed computational systems.</p>
+<p>We have developed type systems, ownership models, formal semantics, optimizing runtimes, and decades of software engineering methodology.</p>
+<p>And yet, somewhere, a USACO Platinum contestant has written an asymptotically optimal algorithm using a carefully constructed data structure, custom memory allocation, and several sophisticated mathematical observations.</p>
+<p>The submission receives:</p>
+<pre class="codehilite"><code class="language-text">Wrong Answer
+</code></pre>
+
+<p>The loop should have started at one.</p>
+<p><em>Silicon. Instructed. Incorrectly.</em></p></article><section class='box' id='comments' data-post='programming-languages-but-personal'><noscript>comments need javascript.</noscript></section>
+<footer><hr>this page is best viewed in anything, at any resolution.<br>hand-made, no trackers. js only for the visitor counter and blog comments. &copy; 2026 riverxia &middot; <a href="https://github.com/TogiFerretFerret/Profile-Website">source</a></footer>
+</main>
+</div>
+<script>(function(){var P="riverxia-dev-portfolio",K="AIzaSyC1dC4f5h8_WeOQnvrblH3VJ8pdeU4Iey4",
+D="projects/"+P+"/databases/(default)/documents",U="https://firestore.googleapis.com/v1/",el=document.getElementById("hits");
+function show(n){el.textContent=String(n).padStart(7,"0")}
+function seen(){try{return sessionStorage.getItem("hit")}catch(x){return 1}}
+function mark(){try{sessionStorage.setItem("hit","1")}catch(x){}}
+if(seen()){fetch(U+D+"/counters/visits?key="+K).then(function(r){return r.json()}).then(function(d){show(d.fields.count.integerValue)}).catch(function(){})}
+else{fetch(U+D+":commit?key="+K,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({writes:[{transform:{document:D+"/counters/visits",fieldTransforms:[{fieldPath:"count",increment:{integerValue:"1"}}]}}]})})
+.then(function(r){return r.json()}).then(function(d){show(d.writeResults[0].transformResults[0].integerValue);mark()}).catch(function(){})}})();</script>
+<script type="module" src="comments.js"></script>
+</body></html>

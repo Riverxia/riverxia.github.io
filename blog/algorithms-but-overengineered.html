@@ -1,0 +1,2457 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Algorithms, but Overengineered - riverxia</title>
+<meta name="description" content="An unnecessarily disrespectful examination of humanity&#x27;s attempts to perform fewer operations.">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="katex/katex.min.css">
+</head><body>
+<div class="top"><div class="logo"><a href="/">riverxia<span>.sh</span></a></div>
+<div class="marq"><span>welcome to riverxia.sh &#9733; CTF player &#9733; competitive programmer &#9733; osu! enjoyer &#9733; rust haver &#9733; thanks for visiting &#9733; welcome to riverxia.sh &#9733; CTF player &#9733; competitive programmer &#9733; osu! enjoyer &#9733; rust haver &#9733; thanks for visiting</span></div></div>
+<div class="frame">
+<aside>
+<div class="box"><h3>~ menu ~</h3><ul class="menu"><li><a class="" href="/">home</a></li><li><a class="on" href="/blog/">blog</a></li><li><a class="" href="/projects/">projects</a></li><li><a class="" href="/uses/">uses</a></li><li><a class="" href="/dots/">dots</a></li><li><a class="" href="/guestbook/">guestbook</a></li></ul></div>
+<div class="box"><h3>email me</h3><p class="mailme"><a href="mailto:river&#64;riverxia.sh">river&#64;riverxia.sh</a></p></div>
+<div class="box"><h3>elsewhere</h3><div class="btns"><a class="b88" style="background:#000;color:#fff" href="https://github.com/TogiFerretFerret">GitHub</a><a class="b88" style="background:#900;color:#fff" href="https://ctftime.org/user/249194">CTFtime</a><a class="b88" style="background:#e4a;color:#fff" href="https://osu.ppy.sh/users/34415790">osu!</a><a class="b88" style="background:#900;color:#fc9" href="https://archiveofourown.org/users/Riverxia">AO3</a></div></div>
+<div class="box mybtn"><h3>link to me</h3><p><picture><source media="(prefers-reduced-motion: reduce)" srcset="/riverxia.png"><img src="/riverxia.gif" width="88" height="31" alt="riverxia.sh"></picture></p>
+<details><summary class="dim">copy the html</summary><textarea readonly rows="5" onfocus="this.select()">&lt;a href=&quot;https://riverxia.sh/&quot;&gt;&lt;img src=&quot;https://riverxia.sh/riverxia.gif&quot; width=&quot;88&quot; height=&quot;31&quot; alt=&quot;riverxia.sh&quot;&gt;&lt;/a&gt;</textarea></details></div>
+<div class="box"><h3>stats</h3><p class="cnt">you are visitor<br><b id="hits">???????</b></p></div>
+</aside>
+<main>
+<p><a href='/blog/'>&lt;&lt; back to blog</a></p><h1>Algorithms, but Overengineered</h1><p class='dim'>2026-12-05 &middot; 36 min read <a class='tag' href='/blog/?tag=algorithms'>algorithms</a> <a class='tag' href='/blog/?tag=competitive programming'>competitive programming</a> <a class='tag' href='/blog/?tag=humor'>humor</a></p><nav class="box" aria-label="Series"><p><a href="series-computing-but-disrespectful.html">Computing, but Disrespectful</a> <span class="dim">(8 of 8)</span></p><ul><li>Previous: <a href="compilers-but-judgmental.html">Compilers, but Judgmental</a></li></ul></nav><article class='box'><p><em>An unnecessarily disrespectful examination of humanity's attempts to perform fewer operations.</em></p>
+<p>An algorithm is a finite procedure for solving a computational problem.</p>
+<p>A good algorithm solves the problem correctly.</p>
+<p>An efficient algorithm solves the problem without consuming an unreasonable quantity of resources.</p>
+<p>A competitive programming algorithm solves the problem within two seconds on a machine whose specifications have been communicated through an approximately worded sentence.</p>
+<p>These are related objectives.</p>
+<p>They are not identical.</p>
+<h2>I. Asymptotic Complexity: Financial Planning for Operations</h2>
+<table>
+<thead>
+<tr>
+<th>Complexity</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>O</mi><mo stretchy="false">(</mo><mn>1</mn><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">O(1)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">O</span><span class="mopen">(</span><span class="mord">1</span><span class="mclose">)</span></span></span></span></td>
+<td>The input size is not invited into the discussion.</td>
+</tr>
+<tr>
+<td><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>O</mi><mo stretchy="false">(</mo><mi>log</mi><mo>⁡</mo><mi>log</mi><mo>⁡</mo><mi>n</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">O(\log\log n)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">O</span><span class="mopen">(</span><span class="mop">lo<span style="margin-right:0.0139em;">g</span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mop">lo<span style="margin-right:0.0139em;">g</span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">n</span><span class="mclose">)</span></span></span></span></td>
+<td>We have logarithmically reduced an already logarithmic inconvenience.</td>
+</tr>
+<tr>
+<td><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>O</mi><mo stretchy="false">(</mo><mi>log</mi><mo>⁡</mo><mi>n</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">O(\log n)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">O</span><span class="mopen">(</span><span class="mop">lo<span style="margin-right:0.0139em;">g</span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">n</span><span class="mclose">)</span></span></span></span></td>
+<td>Repeatedly eliminate a substantial portion of your problems.</td>
+</tr>
+<tr>
+<td><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>O</mi><mo stretchy="false">(</mo><msqrt><mi>n</mi></msqrt><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">O(\sqrt{n})</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1.0503em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">O</span><span class="mopen">(</span><span class="mord sqrt"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8003em;"><span class="svg-align" style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord" style="padding-left:0.833em;"><span class="mord mathnormal">n</span></span></span><span style="top:-2.7603em;"><span class="pstrut" style="height:3em;"></span><span class="hide-tail" style="min-width:0.853em;height:1.08em;"><svg xmlns="http://www.w3.org/2000/svg" width="400em" height="1.08em" viewBox="0 0 400000 1080" preserveAspectRatio="xMinYMin slice"><path d="M95,702
+c-2.7,0,-7.17,-2.7,-13.5,-8c-5.8,-5.3,-9.5,-10,-9.5,-14
+c0,-2,0.3,-3.3,1,-4c1.3,-2.7,23.83,-20.7,67.5,-54
+c44.2,-33.3,65.8,-50.3,66.5,-51c1.3,-1.3,3,-2,5,-2c4.7,0,8.7,3.3,12,10
+s173,378,173,378c0.7,0,35.3,-71,104,-213c68.7,-142,137.5,-285,206.5,-429
+c69,-144,104.5,-217.7,106.5,-221
+l0 -0
+c5.3,-9.3,12,-14,20,-14
+H400000v40H845.2724
+s-225.272,467,-225.272,467s-235,486,-235,486c-2.7,4.7,-9,7,-19,7
+c-6,0,-10,-1,-12,-3s-194,-422,-194,-422s-65,47,-65,47z
+M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2397em;"><span></span></span></span></span></span><span class="mclose">)</span></span></span></span></td>
+<td>We have negotiated a compromise with the input size.</td>
+</tr>
+<tr>
+<td><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>O</mi><mo stretchy="false">(</mo><mi>n</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">O(n)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">O</span><span class="mopen">(</span><span class="mord mathnormal">n</span><span class="mclose">)</span></span></span></span></td>
+<td>Everyone receives exactly one administrative visit.</td>
+</tr>
+<tr>
+<td><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>O</mi><mo stretchy="false">(</mo><mi>n</mi><mi>log</mi><mo>⁡</mo><mi>n</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">O(n\log n)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">O</span><span class="mopen">(</span><span class="mord mathnormal">n</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mop">lo<span style="margin-right:0.0139em;">g</span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">n</span><span class="mclose">)</span></span></span></span></td>
+<td>Everyone receives a logarithmic quantity of administrative attention.</td>
+</tr>
+<tr>
+<td><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>O</mi><mo stretchy="false">(</mo><mi>n</mi><msup><mrow><mi>log</mi><mo>⁡</mo></mrow><mn>2</mn></msup><mi>n</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">O(n\log^2 n)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1.1484em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">O</span><span class="mopen">(</span><span class="mord mathnormal">n</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mop"><span class="mop">lo<span style="margin-right:0.0139em;">g</span></span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8984em;"><span style="top:-3.1473em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">n</span><span class="mclose">)</span></span></span></span></td>
+<td>There was a data structure inside the data structure.</td>
+</tr>
+<tr>
+<td><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>O</mi><mo stretchy="false">(</mo><mi>n</mi><msqrt><mi>n</mi></msqrt><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">O(n\sqrt{n})</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1.0503em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">O</span><span class="mopen">(</span><span class="mord mathnormal">n</span><span class="mord sqrt"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8003em;"><span class="svg-align" style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord" style="padding-left:0.833em;"><span class="mord mathnormal">n</span></span></span><span style="top:-2.7603em;"><span class="pstrut" style="height:3em;"></span><span class="hide-tail" style="min-width:0.853em;height:1.08em;"><svg xmlns="http://www.w3.org/2000/svg" width="400em" height="1.08em" viewBox="0 0 400000 1080" preserveAspectRatio="xMinYMin slice"><path d="M95,702
+c-2.7,0,-7.17,-2.7,-13.5,-8c-5.8,-5.3,-9.5,-10,-9.5,-14
+c0,-2,0.3,-3.3,1,-4c1.3,-2.7,23.83,-20.7,67.5,-54
+c44.2,-33.3,65.8,-50.3,66.5,-51c1.3,-1.3,3,-2,5,-2c4.7,0,8.7,3.3,12,10
+s173,378,173,378c0.7,0,35.3,-71,104,-213c68.7,-142,137.5,-285,206.5,-429
+c69,-144,104.5,-217.7,106.5,-221
+l0 -0
+c5.3,-9.3,12,-14,20,-14
+H400000v40H845.2724
+s-225.272,467,-225.272,467s-235,486,-235,486c-2.7,4.7,-9,7,-19,7
+c-6,0,-10,-1,-12,-3s-194,-422,-194,-422s-65,47,-65,47z
+M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2397em;"><span></span></span></span></span></span><span class="mclose">)</span></span></span></span></td>
+<td>The constraints have been carefully selected to permit this.</td>
+</tr>
+<tr>
+<td><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>O</mi><mo stretchy="false">(</mo><msup><mi>n</mi><mn>2</mn></msup><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">O(n^2)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1.0641em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">O</span><span class="mopen">(</span><span class="mord"><span class="mord mathnormal">n</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span><span class="mclose">)</span></span></span></span></td>
+<td>Everyone would like to meet everyone else.</td>
+</tr>
+<tr>
+<td><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>O</mi><mo stretchy="false">(</mo><msup><mi>n</mi><mn>3</mn></msup><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">O(n^3)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1.0641em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">O</span><span class="mopen">(</span><span class="mord"><span class="mord mathnormal">n</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">3</span></span></span></span></span></span></span></span><span class="mclose">)</span></span></span></span></td>
+<td>Three nested loops have acquired mathematical legitimacy.</td>
+</tr>
+<tr>
+<td><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>O</mi><mo stretchy="false">(</mo><msup><mn>2</mn><mi>n</mi></msup><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">O(2^n)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">O</span><span class="mopen">(</span><span class="mord"><span class="mord">2</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6644em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">n</span></span></span></span></span></span></span></span><span class="mclose">)</span></span></span></span></td>
+<td>Every subset has been granted representation.</td>
+</tr>
+<tr>
+<td><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>O</mi><mo stretchy="false">(</mo><msup><mn>3</mn><mi>n</mi></msup><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">O(3^n)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">O</span><span class="mopen">(</span><span class="mord"><span class="mord">3</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6644em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">n</span></span></span></span></span></span></span></span><span class="mclose">)</span></span></span></span></td>
+<td>Every subset has brought its own subsets.</td>
+</tr>
+<tr>
+<td><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>O</mi><mo stretchy="false">(</mo><mi>n</mi><mo stretchy="false">!</mo><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">O(n!)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">O</span><span class="mopen">(</span><span class="mord mathnormal">n</span><span class="mclose">!)</span></span></span></span></td>
+<td>Every possible organizational hierarchy must be investigated.</td>
+</tr>
+<tr>
+<td><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>O</mi><mo stretchy="false">(</mo><msup><mi>n</mi><mi>n</mi></msup><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">O(n^n)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">O</span><span class="mopen">(</span><span class="mord"><span class="mord mathnormal">n</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6644em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">n</span></span></span></span></span></span></span></span><span class="mclose">)</span></span></span></span></td>
+<td>The constraints are presumably decorative.</td>
+</tr>
+<tr>
+<td><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>O</mi><mo stretchy="false">(</mo><mi>α</mi><mo stretchy="false">(</mo><mi>n</mi><mo stretchy="false">)</mo><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">O(\alpha(n))</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">O</span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.0037em;">α</span><span class="mopen">(</span><span class="mord mathnormal">n</span><span class="mclose">))</span></span></span></span></td>
+<td>Technically not constant. Administratively constant.</td>
+</tr>
+<tr>
+<td>Pseudopolynomial</td>
+<td>Polynomial in a number rather than the number of bits required to represent it. Surprise.</td>
+</tr>
+</tbody>
+</table>
+<h3>Asymptotic notation</h3>
+<table>
+<thead>
+<tr>
+<th>Notation</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>O</td>
+<td>An asymptotic upper bound.</td>
+</tr>
+<tr>
+<td>Ω</td>
+<td>An asymptotic lower bound.</td>
+</tr>
+<tr>
+<td>Θ</td>
+<td>We have established both contractual limits.</td>
+</tr>
+<tr>
+<td>o</td>
+<td>Eventually, my growth becomes negligible compared with yours.</td>
+</tr>
+<tr>
+<td>ω</td>
+<td>Eventually, your growth becomes negligible compared with mine.</td>
+</tr>
+<tr>
+<td>Amortized complexity</td>
+<td>Individual operations may behave irresponsibly. The sequence has a budget.</td>
+</tr>
+<tr>
+<td>Expected complexity</td>
+<td>Probability has accepted partial responsibility.</td>
+</tr>
+<tr>
+<td>Worst-case complexity</td>
+<td>Assume the input has developed personal objections to your implementation.</td>
+</tr>
+</tbody>
+</table>
+<p>Big-O notation deliberately ignores constant factors.</p>
+<p>The online judge does not.</p>
+<h2>II. Sorting: Establishing an Administrative Hierarchy</h2>
+<table>
+<thead>
+<tr>
+<th>Algorithm</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Bubble sort</td>
+<td>Adjacent elements repeatedly express dissatisfaction with their arrangement.</td>
+</tr>
+<tr>
+<td>Selection sort</td>
+<td>Find the smallest thing. Promote it. Repeat.</td>
+</tr>
+<tr>
+<td>Insertion sort</td>
+<td>Every new arrival must find its appropriate social position.</td>
+</tr>
+<tr>
+<td>Merge sort</td>
+<td>Divide society into manageable groups, organize them, and reunite them.</td>
+</tr>
+<tr>
+<td>Quicksort</td>
+<td>Select a representative. Divide everyone according to their relationship with it.</td>
+</tr>
+<tr>
+<td>Heapsort</td>
+<td>Management repeatedly removes the most important employee.</td>
+</tr>
+<tr>
+<td>Counting sort</td>
+<td>Comparisons have been replaced by an attendance register.</td>
+</tr>
+<tr>
+<td>Radix sort</td>
+<td>Numbers have been organized one digit at a time.</td>
+</tr>
+<tr>
+<td>Bucket sort</td>
+<td>Distribute the problem into smaller problems and hope the distribution is reasonable.</td>
+</tr>
+<tr>
+<td>Shellsort</td>
+<td>Insertion sort has developed long-distance relationships.</td>
+</tr>
+<tr>
+<td>Timsort</td>
+<td>The input may already possess organizational structure. Exploit it.</td>
+</tr>
+<tr>
+<td>Introsort</td>
+<td>Quicksort has been given a contingency plan.</td>
+</tr>
+<tr>
+<td>Bogo sort</td>
+<td>Probability has been assigned responsibilities it did not request.</td>
+</tr>
+<tr>
+<td>Sorting network</td>
+<td>Every comparison has been scheduled before the input arrives.</td>
+</tr>
+</tbody>
+</table>
+<h3>Merge sort</h3>
+<pre class="codehilite"><code class="language-cpp">void msort(vector&lt;int&gt;&amp; a, int l, int r) {
+    if (r-l &lt;= 1) return;
+    int m = (l+r)/2;
+    msort(a,l,m);
+    msort(a,m,r);
+    inplace_merge(a.begin()+l,
+                  a.begin()+m,
+                  a.begin()+r);
+}
+</code></pre>
+
+<p>The recursive decomposition is elegant.</p>
+<p>The standard library has been assigned the inconvenient part.</p>
+<h3>Counting sort</h3>
+<pre class="codehilite"><code class="language-cpp">void csort(vector&lt;int&gt;&amp; a, int K) {
+    vector&lt;int&gt; cnt(K+1);
+    for (int x : a) ++cnt[x];
+    int p = 0;
+    for (int x=0; x&lt;=K; ++x)
+        while (cnt[x]--) a[p++] = x;
+}
+</code></pre>
+
+<p>Assumes every value belongs to <code>[0,K]</code>.</p>
+<p>Complexity: O(n+K).</p>
+<p>The comparison-sorting lower bound has not been violated.</p>
+<p>We have simply declined to participate in the comparison model.</p>
+<h2>III. Binary Search: Systematic Doubt</h2>
+<p>Binary search repeatedly eliminates portions of a search space using a monotone predicate.</p>
+<p>It is conceptually straightforward.</p>
+<p>It has nevertheless generated several competing templates, countless off-by-one errors, and an entire category of competitive programming problems in which the difficult part is establishing what should be searched.</p>
+<table>
+<thead>
+<tr>
+<th>Technique</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Binary search</td>
+<td>Repeatedly express doubt about half the possibilities.</td>
+</tr>
+<tr>
+<td>Lower bound</td>
+<td>Find the first acceptable applicant.</td>
+</tr>
+<tr>
+<td>Upper bound</td>
+<td>Find the first applicant who strictly exceeds expectations.</td>
+</tr>
+<tr>
+<td>Binary search on answer</td>
+<td>We cannot construct the optimum directly, but we can interrogate proposed optima.</td>
+</tr>
+<tr>
+<td>Ternary search</td>
+<td>The objective function has agreed to be unimodal.</td>
+</tr>
+<tr>
+<td>Exponential search</td>
+<td>We do not know where the search space ends. Expand our jurisdiction.</td>
+</tr>
+<tr>
+<td>Parallel binary search</td>
+<td>Several searches have agreed to share administrative expenses.</td>
+</tr>
+<tr>
+<td>Fractional cascading</td>
+<td>Subsequent searches have been given directions from the previous search.</td>
+</tr>
+</tbody>
+</table>
+<h3>First true</h3>
+<pre class="codehilite"><code class="language-cpp">template&lt;class F&gt;
+ll first_true(ll l, ll r, F ok) {
+    while (l &lt; r) {
+        ll m = l + (r-l)/2;
+        if (ok(m)) r = m;
+        else l = m+1;
+    }
+    return l;
+}
+</code></pre>
+
+<p>Assumes a false-to-true monotone predicate, a true upper endpoint, and representable interval arithmetic.</p>
+<p>The implementation is approximately six lines.</p>
+<p>Proving the predicate is monotone may require two pages.</p>
+<h3>Binary search on answer</h3>
+<p>The problem asks for the minimum possible maximum.</p>
+<p>This is a suspicious phrase.</p>
+<p>The competitive programmer has already started writing <code>check(mid)</code>.</p>
+<h2>IV. Two Pointers and Sliding Windows: Coordinated Movement</h2>
+<table>
+<thead>
+<tr>
+<th>Technique</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Two pointers</td>
+<td>Two indices have agreed not to reconsider their previous locations.</td>
+</tr>
+<tr>
+<td>Sliding window</td>
+<td>The relevant portion of the array has become geographically mobile.</td>
+</tr>
+<tr>
+<td>Monotonic queue</td>
+<td>Candidates that can no longer win have been dismissed.</td>
+</tr>
+<tr>
+<td>Monotonic stack</td>
+<td>Previous elements have been retained according to their future usefulness.</td>
+</tr>
+<tr>
+<td>Sweep line</td>
+<td>Geometry has been converted into chronological administration.</td>
+</tr>
+<tr>
+<td>Rotating calipers</td>
+<td>Two pointers have acquired a convex polygon.</td>
+</tr>
+</tbody>
+</table>
+<h3>Longest subarray with sum at most K</h3>
+<pre class="codehilite"><code class="language-cpp">int longest(vector&lt;int&gt;&amp; a, ll K) {
+    int ans=0, l=0;
+    ll sum=0;
+    for (int r=0; r&lt;(int)a.size(); ++r) {
+        sum += a[r];
+        while (l&lt;=r &amp;&amp; sum&gt;K)
+            sum -= a[l++];
+        ans=max(ans,r-l+1);
+    }
+    return ans;
+}
+</code></pre>
+
+<p>Requires nonnegative array elements and K ≥ 0.</p>
+<p>The monotonicity is the algorithm.</p>
+<p>The pointers are merely its employees.</p>
+<h3>Next strictly greater element</h3>
+<pre class="codehilite"><code class="language-cpp">vector&lt;int&gt; nxt(vector&lt;int&gt;&amp; a) {
+    int n=a.size();
+    vector&lt;int&gt; ans(n,-1), st;
+    for (int i=0; i&lt;n; ++i) {
+        while (!st.empty() &amp;&amp; a[st.back()]&lt;a[i]) {
+            ans[st.back()]=i;
+            st.pop_back();
+        }
+        st.push_back(i);
+    }
+    return ans;
+}
+</code></pre>
+
+<p>Every index enters the stack once.</p>
+<p>Every index leaves at most once.</p>
+<p>The nested loop has been acquitted of quadratic complexity.</p>
+<h2>V. Prefix Sums: Remembering Arithmetic</h2>
+<table>
+<thead>
+<tr>
+<th>Technique</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Prefix sum</td>
+<td>We have calculated the historical total in advance.</td>
+</tr>
+<tr>
+<td>Suffix sum</td>
+<td>The same historical total, but facing the other direction.</td>
+</tr>
+<tr>
+<td>Difference array</td>
+<td>Record where the changes begin and end. Reconstruct the consequences later.</td>
+</tr>
+<tr>
+<td>Prefix XOR</td>
+<td>Arithmetic has been replaced by parity disagreements.</td>
+</tr>
+<tr>
+<td>2D prefix sum</td>
+<td>Rectangular accounting through inclusion-exclusion.</td>
+</tr>
+<tr>
+<td>Imos method</td>
+<td>Range updates have been converted into boundary events.</td>
+</tr>
+<tr>
+<td>SOS DP</td>
+<td>Every bitmask would like information about its submasks.</td>
+</tr>
+</tbody>
+</table>
+<h3>Prefix sums</h3>
+<pre class="codehilite"><code class="language-cpp">vector&lt;ll&gt; p(n+1);
+for (int i=0; i&lt;n; ++i)
+    p[i+1]=p[i]+a[i];
+
+auto sum = [&amp;](int l,int r) {
+    return p[r]-p[l];
+};
+</code></pre>
+
+<p>The interval is half-open.</p>
+<p>This is a deliberate architectural decision intended to reduce future suffering.</p>
+<h3>Range additions</h3>
+<pre class="codehilite"><code class="language-cpp">vector&lt;ll&gt; d(n+1);
+
+auto add = [&amp;](int l,int r,ll x) {
+    d[l]+=x;
+    d[r]-=x;
+};
+
+for (int i=1; i&lt;n; ++i)
+    d[i]+=d[i-1];
+</code></pre>
+
+<p>Range updates on <code>[l,r)</code> are constant time before reconstruction.</p>
+<p>The array has deferred its administrative obligations.</p>
+<h3>SOS DP</h3>
+<pre class="codehilite"><code class="language-cpp">for (int b=0; b&lt;k; ++b)
+    for (int m=0; m&lt;(1&lt;&lt;k); ++m)
+        if (m&amp;(1&lt;&lt;b))
+            f[m]+=f[m^(1&lt;&lt;b)];
+</code></pre>
+
+<p>Afterward, <code>f[m]</code> contains the sum of the original values over all submasks of <code>m</code>.</p>
+<p>Complexity: O(k·2ᵏ).</p>
+<p>The naive submask enumeration has been informed that its O(3ᵏ) budget is unacceptable.</p>
+<h2>VI. Greedy Algorithms: Confidence with a Proof</h2>
+<p>A greedy algorithm makes locally optimal decisions.</p>
+<p>Sometimes these decisions produce a globally optimal solution.</p>
+<p>Sometimes they produce a very convincing wrong answer.</p>
+<p>The distinction is generally established through mathematics rather than enthusiasm.</p>
+<table>
+<thead>
+<tr>
+<th>Technique</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Exchange argument</td>
+<td>Replace part of an optimal solution with my decision. Observe that nothing became worse.</td>
+</tr>
+<tr>
+<td>Staying ahead</td>
+<td>My solution remains at least as respectable as yours throughout the process.</td>
+</tr>
+<tr>
+<td>Cut property</td>
+<td>The cheapest appropriate connection across this boundary is safe to select.</td>
+</tr>
+<tr>
+<td>Matroid greedy</td>
+<td>Your independence system has satisfied sufficiently sophisticated admission requirements.</td>
+</tr>
+<tr>
+<td>Huffman coding</td>
+<td>Frequently occurring symbols have been granted shorter administrative identities.</td>
+</tr>
+<tr>
+<td>Interval scheduling</td>
+<td>Finish early. Leave room for other appointments.</td>
+</tr>
+<tr>
+<td>Kruskal</td>
+<td>Cheapest acceptable edge first.</td>
+</tr>
+<tr>
+<td>Prim</td>
+<td>Expand the existing territory using the cheapest available connection.</td>
+</tr>
+</tbody>
+</table>
+<h3>Interval scheduling</h3>
+<pre class="codehilite"><code class="language-cpp">sort(seg.begin(),seg.end(),[](auto a,auto b) {
+    return a.second&lt;b.second;
+});
+
+ll last=LLONG_MIN;
+int ans=0;
+for (auto [l,r] : seg)
+    if (l&gt;=last)
+        ++ans,last=r;
+</code></pre>
+
+<p>Select the maximum number of compatible half-open intervals.</p>
+<p>The earliest finishing interval has the least objectionable effect on the future.</p>
+<h3>The greedy development cycle</h3>
+<p>Observe a pattern.</p>
+<p>Implement the pattern.</p>
+<p>Pass the samples.</p>
+<p>Develop a proof.</p>
+<p>Discover that the proof is actually a counterexample.</p>
+<p>Begin dynamic programming.</p>
+<h2>VII. Graph Traversal: Social Network Investigation</h2>
+<table>
+<thead>
+<tr>
+<th>Algorithm</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>DFS</td>
+<td>Pursue one relationship until further investigation becomes impossible.</td>
+</tr>
+<tr>
+<td>BFS</td>
+<td>Investigate everyone at the current social distance before expanding outward.</td>
+</tr>
+<tr>
+<td>Multi-source BFS</td>
+<td>Several investigations have been launched simultaneously.</td>
+</tr>
+<tr>
+<td>Bidirectional BFS</td>
+<td>Both endpoints have agreed to meet somewhere in the middle.</td>
+</tr>
+<tr>
+<td>Flood fill</td>
+<td>Determine the full extent of this geographically connected problem.</td>
+</tr>
+<tr>
+<td>Topological sort</td>
+<td>Establish an ordering that satisfies everyone's prerequisites.</td>
+</tr>
+<tr>
+<td>Euler tour</td>
+<td>The tree has been assigned a chronological representation.</td>
+</tr>
+</tbody>
+</table>
+<h3>BFS</h3>
+<pre class="codehilite"><code class="language-cpp">vector&lt;int&gt; d(n,-1);
+queue&lt;int&gt; q;
+d[s]=0;
+q.push(s);
+
+while (!q.empty()) {
+    int u=q.front(); q.pop();
+    for (int v:g[u])
+        if (d[v]==-1)
+            d[v]=d[u]+1,q.push(v);
+}
+</code></pre>
+
+<p>Shortest paths in an unweighted graph.</p>
+<p>The queue has become a distance-based administrative institution.</p>
+<h3>Kahn's algorithm</h3>
+<pre class="codehilite"><code class="language-cpp">queue&lt;int&gt; q;
+vector&lt;int&gt; order;
+
+for (int i=0; i&lt;n; ++i)
+    if (!indeg[i]) q.push(i);
+
+while (!q.empty()) {
+    int u=q.front(); q.pop();
+    order.push_back(u);
+    for (int v:g[u])
+        if (--indeg[v]==0) q.push(v);
+}
+</code></pre>
+
+<p>If fewer than n vertices are processed, the graph contains a cycle.</p>
+<p>Bazel would like to know who declared these dependencies.</p>
+<h2>VIII. Shortest Paths: Transportation Economics</h2>
+<table>
+<thead>
+<tr>
+<th>Algorithm</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>BFS</td>
+<td>Every journey costs the same.</td>
+</tr>
+<tr>
+<td>0-1 BFS</td>
+<td>Certain journeys are free. The queue has acquired two entrances.</td>
+</tr>
+<tr>
+<td>Dijkstra</td>
+<td>Greedy, but legally justified.</td>
+</tr>
+<tr>
+<td>Bellman–Ford</td>
+<td>Dijkstra has encountered negative emotions.</td>
+</tr>
+<tr>
+<td>SPFA</td>
+<td>Bellman–Ford has acquired a queue and unreliable performance expectations.</td>
+</tr>
+<tr>
+<td>Floyd–Warshall</td>
+<td>Three nested loops. Surprisingly legitimate.</td>
+</tr>
+<tr>
+<td>Johnson</td>
+<td>Negative edge weights have undergone financial restructuring.</td>
+</tr>
+<tr>
+<td>A*</td>
+<td>Dijkstra has been given an informed opinion about the destination.</td>
+</tr>
+<tr>
+<td>DAG shortest path</td>
+<td>The graph has already agreed on the order in which its problems should be solved.</td>
+</tr>
+<tr>
+<td>Dial's algorithm</td>
+<td>The priority queue has been replaced by appropriately indexed buckets.</td>
+</tr>
+</tbody>
+</table>
+<h3>Dijkstra</h3>
+<pre class="codehilite"><code class="language-cpp">vector&lt;ll&gt; d(n,LLONG_MAX);
+priority_queue&lt;pair&lt;ll,int&gt;,
+    vector&lt;pair&lt;ll,int&gt;&gt;,
+    greater&lt;pair&lt;ll,int&gt;&gt;&gt; pq;
+
+d[s]=0;
+pq.emplace(0,s);
+
+while (!pq.empty()) {
+    auto [du,u]=pq.top(); pq.pop();
+    if (du!=d[u]) continue;
+    for (auto [v,w]:g[u])
+        if (du+w&lt;d[v])
+            pq.emplace(d[v]=du+w,v);
+}
+</code></pre>
+
+<p>Requires nonnegative edge weights and representable distance arithmetic.</p>
+<p>The priority queue contains outdated information.</p>
+<p>We have decided that removing it proactively is unnecessary.</p>
+<h3>0-1 BFS</h3>
+<pre class="codehilite"><code class="language-cpp">vector&lt;int&gt; d(n,INT_MAX);
+deque&lt;int&gt; q;
+d[s]=0;
+q.push_front(s);
+
+while (!q.empty()) {
+    int u=q.front(); q.pop_front();
+    for (auto [v,w]:g[u]) {
+        if (d[u]+w&gt;=d[v]) continue;
+        d[v]=d[u]+w;
+        if (w) q.push_back(v);
+        else q.push_front(v);
+    }
+}
+</code></pre>
+
+<p>Requires weights in <code>{0,1}</code>.</p>
+<p>The heap has been dismissed because the edge weights agreed to cooperate.</p>
+<h3>Floyd–Warshall</h3>
+<pre class="codehilite"><code class="language-cpp">for (int k=0; k&lt;n; ++k)
+    for (int i=0; i&lt;n; ++i)
+        for (int j=0; j&lt;n; ++j)
+            if (d[i][k]!=INF &amp;&amp; d[k][j]!=INF)
+                d[i][j]=min(d[i][j],
+                            d[i][k]+d[k][j]);
+</code></pre>
+
+<p>Initialize diagonal entries to zero and absent edges to INF. Finite sums must remain representable.</p>
+<p>The intermediate vertex loop must be outermost.</p>
+<p>The programmer has changed the loop order because it looked more natural.</p>
+<p>The recurrence has objections.</p>
+<h2>IX. Connectivity: Graphs with Relationship Problems</h2>
+<table>
+<thead>
+<tr>
+<th>Algorithm</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>DSU</td>
+<td>These individuals belong to the same administrative organization.</td>
+</tr>
+<tr>
+<td>Path compression</td>
+<td>Everyone should report directly to senior management where possible.</td>
+</tr>
+<tr>
+<td>Union by size</td>
+<td>Smaller organizations are absorbed into larger ones.</td>
+</tr>
+<tr>
+<td>Kosaraju</td>
+<td>Investigate the graph. Reverse everyone's relationships. Investigate again.</td>
+</tr>
+<tr>
+<td>Tarjan SCC</td>
+<td>DFS has acquired a stack and sophisticated knowledge of social relationships.</td>
+</tr>
+<tr>
+<td>Bridge finding</td>
+<td>Identify connections whose removal would cause a diplomatic incident.</td>
+</tr>
+<tr>
+<td>Articulation points</td>
+<td>Identify individuals holding the organization together.</td>
+</tr>
+<tr>
+<td>Biconnected components</td>
+<td>Connectivity has acquired redundancy requirements.</td>
+</tr>
+<tr>
+<td>2-SAT</td>
+<td>Your Boolean implications have become a graph with existential concerns.</td>
+</tr>
+</tbody>
+</table>
+<h3>Disjoint set union</h3>
+<pre class="codehilite"><code class="language-cpp">struct DSU {
+    vector&lt;int&gt; p,sz;
+    DSU(int n):p(n),sz(n,1) {
+        iota(p.begin(),p.end(),0);
+    }
+    int find(int x) {
+        return p[x]==x ? x : p[x]=find(p[x]);
+    }
+    bool unite(int a,int b) {
+        a=find(a); b=find(b);
+        if (a==b) return false;
+        if (sz[a]&lt;sz[b]) swap(a,b);
+        p[b]=a; sz[a]+=sz[b];
+        return true;
+    }
+};
+</code></pre>
+
+<p>Amortized O(α(n)) per operation.</p>
+<p>The inverse Ackermann function has entered competitive programming primarily to explain why something that behaves like constant time is not technically constant time.</p>
+<h3>Tarjan SCC</h3>
+<pre class="codehilite"><code class="language-cpp">void dfs(int u) {
+    tin[u]=low[u]=++timer;
+    st.push_back(u);
+    on[u]=true;
+
+    for (int v:g[u]) {
+        if (!tin[v]) {
+            dfs(v);
+            low[u]=min(low[u],low[v]);
+        } else if (on[v])
+            low[u]=min(low[u],tin[v]);
+    }
+
+    if (low[u]==tin[u]) {
+        int v;
+        do {
+            v=st.back(); st.pop_back();
+            on[v]=false;
+            comp[v]=cc;
+        } while (v!=u);
+        ++cc;
+    }
+}
+</code></pre>
+
+<p>Assumes zero-initialized traversal state, an initially empty stack, and a DFS invocation for every unvisited vertex.</p>
+<p>The entire strongly connected component has been identified through a carefully maintained understanding of which vertices remain administratively unresolved.</p>
+<h2>X. Minimum Spanning Trees: Infrastructure Procurement</h2>
+<table>
+<thead>
+<tr>
+<th>Algorithm</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kruskal</td>
+<td>Sort the proposed infrastructure projects by cost. Reject unnecessary connections.</td>
+</tr>
+<tr>
+<td>Prim</td>
+<td>Expand the existing infrastructure one affordable connection at a time.</td>
+</tr>
+<tr>
+<td>Borůvka</td>
+<td>Every component independently identifies its cheapest diplomatic relationship.</td>
+</tr>
+<tr>
+<td>Manhattan MST</td>
+<td>Geometry has been subjected to enough transformations that most candidate edges become unnecessary.</td>
+</tr>
+<tr>
+<td>Euclidean MST</td>
+<td>The complete graph is enormous. Computational geometry would like to intervene.</td>
+</tr>
+</tbody>
+</table>
+<h3>Kruskal</h3>
+<pre class="codehilite"><code class="language-cpp">sort(edges.begin(),edges.end());
+DSU uf(n);
+ll cost=0;
+
+for (auto [w,u,v]:edges)
+    if (uf.unite(u,v))
+        cost+=w;
+</code></pre>
+
+<p>Assumes edges are tuples ordered by weight.</p>
+<p>For a disconnected graph, this produces a minimum spanning forest.</p>
+<p>The graph has acquired infrastructure without purchasing any redundant roads.</p>
+<h2>XI. Network Flow: Water Has Become Mathematics</h2>
+<table>
+<thead>
+<tr>
+<th>Algorithm</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ford–Fulkerson</td>
+<td>Find an augmenting path. Increase flow. Repeat until circumstances permit retirement.</td>
+</tr>
+<tr>
+<td>Edmonds–Karp</td>
+<td>Augmenting paths must satisfy a shortest-path preference.</td>
+</tr>
+<tr>
+<td>Dinic</td>
+<td>The flow network has acquired organizational levels.</td>
+</tr>
+<tr>
+<td>Push–relabel</td>
+<td>Water pressure has become an algorithm.</td>
+</tr>
+<tr>
+<td>Min-cost max-flow</td>
+<td>Water pressure has acquired an accounting department.</td>
+</tr>
+<tr>
+<td>Capacity scaling</td>
+<td>Deal with substantial opportunities before minor inconveniences.</td>
+</tr>
+<tr>
+<td>Residual graph</td>
+<td>Previous decisions remain partially reversible.</td>
+</tr>
+<tr>
+<td>Min-cut</td>
+<td>Identify the cheapest boundary separating two administrative populations.</td>
+</tr>
+<tr>
+<td>Circulation with demands</td>
+<td>Every vertex has contractual flow obligations.</td>
+</tr>
+</tbody>
+</table>
+<h3>Dinic's algorithm</h3>
+<pre class="codehilite"><code class="language-cpp">struct Dinic {
+    struct E { int v,rev; ll cap; };
+    vector&lt;vector&lt;E&gt;&gt; g;
+    vector&lt;int&gt; lv,it;
+
+    Dinic(int n):g(n),lv(n),it(n) {}
+
+    void add(int u,int v,ll c) {
+        int a=g[u].size(), b=g[v].size();
+        g[u].push_back({v,b+(u==v),c});
+        g[v].push_back({u,a,0});
+    }
+
+    bool bfs(int s,int t) {
+        fill(lv.begin(),lv.end(),-1);
+        queue&lt;int&gt; q;
+        lv[s]=0; q.push(s);
+        while (!q.empty()) {
+            int u=q.front(); q.pop();
+            for (auto&amp; e:g[u])
+                if (e.cap&gt;0 &amp;&amp; lv[e.v]&lt;0)
+                    lv[e.v]=lv[u]+1,q.push(e.v);
+        }
+        return lv[t]&gt;=0;
+    }
+
+    ll dfs(int u,int t,ll f) {
+        if (u==t) return f;
+        for (int&amp; i=it[u]; i&lt;(int)g[u].size(); ++i) {
+            auto&amp; e=g[u][i];
+            if (e.cap&lt;=0 || lv[e.v]!=lv[u]+1)
+                continue;
+            ll x=dfs(e.v,t,min(f,e.cap));
+            if (x) {
+                e.cap-=x;
+                g[e.v][e.rev].cap+=x;
+                return x;
+            }
+        }
+        return 0;
+    }
+
+    ll flow(int s,int t) {
+        ll ans=0;
+        while (bfs(s,t)) {
+            fill(it.begin(),it.end(),0);
+            while (ll f=dfs(s,t,LLONG_MAX))
+                ans+=f;
+        }
+        return ans;
+    }
+};
+</code></pre>
+
+<p>Assumes nonnegative capacities, distinct source and sink, and representable total flow.</p>
+<p>General worst-case complexity: O(V²E), with better bounds for important special cases.</p>
+<p>The reverse edges are not optional.</p>
+<p>They are the algorithm's mechanism for reconsidering previous administrative decisions.</p>
+<h3>The max-flow modeling experience</h3>
+<p>The problem contains employees, schedules, factories, or assignments.</p>
+<p>There is no mention of water.</p>
+<p>The competitive programmer has introduced water.</p>
+<h2>XII. Matching: Computational Human Resources</h2>
+<table>
+<thead>
+<tr>
+<th>Algorithm</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kuhn's algorithm</td>
+<td>Find someone an available partner, potentially reorganizing previous arrangements.</td>
+</tr>
+<tr>
+<td>Hopcroft–Karp</td>
+<td>Several compatible reorganizations have been scheduled simultaneously.</td>
+</tr>
+<tr>
+<td>Hungarian algorithm</td>
+<td>Management would like an optimal assignment of responsibilities.</td>
+</tr>
+<tr>
+<td>Edmonds' blossom</td>
+<td>Odd cycles have been administratively contracted.</td>
+</tr>
+<tr>
+<td>Stable marriage</td>
+<td>Everyone has preferences. We require the absence of mutually preferable unauthorized arrangements.</td>
+</tr>
+<tr>
+<td>Hall's theorem</td>
+<td>Every subset of applicants must have sufficient collective opportunities.</td>
+</tr>
+<tr>
+<td>Kőnig's theorem</td>
+<td>Bipartite matching and minimum vertex cover have established an unexpected equality.</td>
+</tr>
+</tbody>
+</table>
+<h3>Kuhn matching</h3>
+<pre class="codehilite"><code class="language-cpp">bool aug(int u) {
+    if (vis[u]) return false;
+    vis[u]=true;
+    for (int v:g[u])
+        if (mt[v]==-1 || aug(mt[v])) {
+            mt[v]=u;
+            return true;
+        }
+    return false;
+}
+</code></pre>
+
+<p>Initialize right-side matches to -1. Clear left-side visitation before attempting each unmatched left vertex.</p>
+<p>The matching is not necessarily permanent.</p>
+<p>Previous assignments may be reconsidered to accommodate another applicant.</p>
+<h2>XIII. Dynamic Programming: Remember Your Problems</h2>
+<p>Dynamic programming solves problems by combining solutions to related subproblems.</p>
+<p>The difficult part is identifying a state representation that retains precisely the information necessary for future decisions.</p>
+<p>Too little information produces incorrect answers.</p>
+<p>Too much information produces memory limit exceeded.</p>
+<table>
+<thead>
+<tr>
+<th>Technique</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Memoization</td>
+<td>We have answered this question before.</td>
+</tr>
+<tr>
+<td>Tabulation</td>
+<td>We have scheduled all the questions in advance.</td>
+</tr>
+<tr>
+<td>Knapsack DP</td>
+<td>Your resources have been assigned a budget.</td>
+</tr>
+<tr>
+<td>Interval DP</td>
+<td>Every contiguous neighborhood has its own administrative problem.</td>
+</tr>
+<tr>
+<td>Digit DP</td>
+<td>Numbers have been decomposed into digit-by-digit legal proceedings.</td>
+</tr>
+<tr>
+<td>Bitmask DP</td>
+<td>Subsets have acquired integer identities.</td>
+</tr>
+<tr>
+<td>Profile DP</td>
+<td>The boundary between processed and unprocessed territory contains the relevant paperwork.</td>
+</tr>
+<tr>
+<td>Tree DP</td>
+<td>Every subordinate reports information to management.</td>
+</tr>
+<tr>
+<td>Rerooting DP</td>
+<td>Everyone would like an opportunity to become management.</td>
+</tr>
+<tr>
+<td>DAG DP</td>
+<td>The dependency graph has agreed not to contain circular obligations.</td>
+</tr>
+<tr>
+<td>Probability DP</td>
+<td>Uncertainty has been organized into states.</td>
+</tr>
+<tr>
+<td>Expectation DP</td>
+<td>We are calculating the average consequences of uncertainty.</td>
+</tr>
+<tr>
+<td>Game DP</td>
+<td>Your opponent has been assumed to make inconveniently optimal decisions.</td>
+</tr>
+</tbody>
+</table>
+<h3>0-1 knapsack</h3>
+<pre class="codehilite"><code class="language-cpp">vector&lt;ll&gt; dp(W+1);
+
+for (auto [w,v]:items)
+    for (int j=W; j&gt;=w; --j)
+        dp[j]=max(dp[j],dp[j-w]+v);
+</code></pre>
+
+<p>Complexity: O(nW), pseudopolynomial.</p>
+<p>The loop runs backward.</p>
+<p>Running it forward gives the item permission to reproduce.</p>
+<h3>Longest increasing subsequence</h3>
+<pre class="codehilite"><code class="language-cpp">vector&lt;int&gt; t;
+for (int x:a) {
+    auto it=lower_bound(t.begin(),t.end(),x);
+    if (it==t.end()) t.push_back(x);
+    else *it=x;
+}
+int ans=t.size();
+</code></pre>
+
+<p>Complexity: O(n log n).</p>
+<p>The array <code>t</code> stores minimal achievable tail values, not necessarily an actual subsequence.</p>
+<p>The implementation is six lines.</p>
+<p>The invariant is the entire solution.</p>
+<h3>Bitmask TSP</h3>
+<pre class="codehilite"><code class="language-cpp">dp[1][0]=0;
+
+for (int m=1; m&lt;(1&lt;&lt;n); ++m)
+    for (int u=0; u&lt;n; ++u)
+        if ((m&gt;&gt;u&amp;1) &amp;&amp; dp[m][u]!=INF)
+            for (int v=0; v&lt;n; ++v)
+                if (!(m&gt;&gt;v&amp;1))
+                    dp[m|(1&lt;&lt;v)][v]=min(
+                        dp[m|(1&lt;&lt;v)][v],
+                        dp[m][u]+w[u][v]);
+</code></pre>
+
+<p>Initialize all other states to INF. This computes paths starting at vertex zero; add the return edge when evaluating a tour.</p>
+<p>Complexity: O(n²2ⁿ).</p>
+<p>The traveling salesperson has agreed to operate in a geographically small universe.</p>
+<h2>XIV. DP Optimization: Your Recurrence Has Hidden Potential</h2>
+<table>
+<thead>
+<tr>
+<th>Optimization</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Rolling array</td>
+<td>Previous states have exceeded their useful lifetimes.</td>
+</tr>
+<tr>
+<td>Prefix minima</td>
+<td>We have maintained the best historical decision.</td>
+</tr>
+<tr>
+<td>Monotonic queue optimization</td>
+<td>Inferior candidates have been dismissed before their formal interviews.</td>
+</tr>
+<tr>
+<td>Divide-and-conquer DP</td>
+<td>Optimal decisions have demonstrated monotonic behavior.</td>
+</tr>
+<tr>
+<td>Knuth optimization</td>
+<td>Your interval recurrence has satisfied specific mathematical admission requirements.</td>
+</tr>
+<tr>
+<td>Convex hull trick</td>
+<td>Your recurrence has unexpectedly become geometry.</td>
+</tr>
+<tr>
+<td>Li Chao tree</td>
+<td>Your geometry has acquired a segment tree.</td>
+</tr>
+<tr>
+<td>SMAWK</td>
+<td>Your matrix is totally monotone. We will decline to inspect most of it.</td>
+</tr>
+<tr>
+<td>Aliens trick</td>
+<td>Your cardinality constraint has been converted into a financial penalty.</td>
+</tr>
+<tr>
+<td>Bitset optimization</td>
+<td>Several Boolean transitions have agreed to share a machine instruction.</td>
+</tr>
+</tbody>
+</table>
+<h3>Divide-and-conquer optimization</h3>
+<p>For a recurrence of the form</p>
+<div class="math-display"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mrow><mi mathvariant="normal">d</mi><mi mathvariant="normal">p</mi></mrow><mo stretchy="false">[</mo><mi>m</mi><mo stretchy="false">]</mo><mo>=</mo><munder><mrow><mi>min</mi><mo>⁡</mo></mrow><mrow><mn>0</mn><mo>≤</mo><mi>k</mi><mo>&lt;</mo><mi>m</mi></mrow></munder><mo fence="true" stretchy="true" minsize="1.2em" maxsize="1.2em">(</mo><mrow><mi mathvariant="normal">p</mi><mi mathvariant="normal">r</mi><mi mathvariant="normal">e</mi><mi mathvariant="normal">v</mi></mrow><mo stretchy="false">[</mo><mi>k</mi><mo stretchy="false">]</mo><mo>+</mo><mrow><mi mathvariant="normal">c</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">s</mi><mi mathvariant="normal">t</mi></mrow><mo stretchy="false">(</mo><mi>k</mi><mo separator="true">,</mo><mi>m</mi><mo stretchy="false">)</mo><mo fence="true" stretchy="true" minsize="1.2em" maxsize="1.2em">)</mo></mrow><annotation encoding="application/x-tex">\mathrm{dp}[m] = \min_{0 \le k &lt; m}\bigl(\mathrm{prev}[k] + \mathrm{cost}(k,m)\bigr)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord"><span class="mord mathrm">dp</span></span><span class="mopen">[</span><span class="mord mathnormal">m</span><span class="mclose">]</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1.6973em;vertical-align:-0.8473em;"></span><span class="mop op-limits"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.6679em;"><span style="top:-2.3479em;margin-left:0em;"><span class="pstrut" style="height:3em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">0</span><span class="mrel mtight">≤</span><span class="mord mathnormal mtight" style="margin-right:0.0315em;">k</span><span class="mrel mtight">&lt;</span><span class="mord mathnormal mtight">m</span></span></span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span><span class="mop">min</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.8473em;"><span></span></span></span></span></span><span class="mopen"><span class="delimsizing size1">(</span></span><span class="mord"><span class="mord mathrm" style="margin-right:0.0139em;">prev</span></span><span class="mopen">[</span><span class="mord mathnormal" style="margin-right:0.0315em;">k</span><span class="mclose">]</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1.2em;vertical-align:-0.35em;"></span><span class="mord"><span class="mord mathrm">cost</span></span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.0315em;">k</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">m</span><span class="mclose">)</span><span class="mclose"><span class="delimsizing size1">)</span></span></span></span></span></span></div>
+<pre class="codehilite"><code class="language-cpp">void solve(int l,int r,int optl,int optr) {
+    if (l&gt;r) return;
+    int m=(l+r)/2, best=optl;
+    dp[m]=INF;
+
+    for (int k=optl; k&lt;=min(m-1,optr); ++k) {
+        if (prev[k]==INF) continue;
+        ll x=prev[k]+cost(k,m);
+        if (x&lt;dp[m])
+            dp[m]=x,best=k;
+    }
+
+    solve(l,m-1,optl,best);
+    solve(m+1,r,best,optr);
+}
+</code></pre>
+
+<p>Requires monotone optimal split points and valid candidate ranges. With constant-time cost evaluation, a standard layer takes O(n log n).</p>
+<p>The algorithm is not applicable merely because the recurrence contains two nested loops.</p>
+<p>The proof is mandatory.</p>
+<h3>Knuth optimization</h3>
+<p>For suitable interval recurrences:</p>
+<pre class="codehilite"><code class="language-cpp">for (int i=0; i&lt;n; ++i)
+    dp[i][i]=0,opt[i][i]=i;
+
+for (int len=2; len&lt;=n; ++len)
+    for (int l=0,r=len-1; r&lt;n; ++l,++r) {
+        dp[l][r]=INF;
+        for (int k=opt[l][r-1];
+             k&lt;=min(r-1,opt[l+1][r]); ++k) {
+            ll x=dp[l][k]+dp[k+1][r]+cost(l,r);
+            if (x&lt;=dp[l][r])
+                dp[l][r]=x,opt[l][r]=k;
+        }
+    }
+</code></pre>
+
+<p>Requires the appropriate monotonicity of optimal split points, typically established through conditions such as the quadrangle inequality and interval monotonicity.</p>
+<p>The O(n³) interval DP has been reduced to O(n²).</p>
+<p>Donald Knuth has once again made the programmer's implementation shorter and their proof longer.</p>
+<h3>Bitset subset sum</h3>
+<pre class="codehilite"><code class="language-cpp">bitset&lt;MAX_SUM+1&gt; dp;
+dp[0]=1;
+
+for (int x:a)
+    dp |= dp&lt;&lt;x;
+</code></pre>
+
+<p>Assumes nonnegative item weights.</p>
+<p>A substantial quantity of Boolean DP has been compressed into one expression.</p>
+<p>The hardware has finally been consulted.</p>
+<h2>XV. Offline Algorithms: Answering Questions Out of Order</h2>
+<table>
+<thead>
+<tr>
+<th>Algorithm</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Mo's algorithm</td>
+<td>We have reorganized the questions because answering them in order was inefficient.</td>
+</tr>
+<tr>
+<td>Mo with modifications</td>
+<td>The questions have acquired historical versions of the array.</td>
+</tr>
+<tr>
+<td>Mo on trees</td>
+<td>The tree has been flattened so that the questions can be reorganized.</td>
+</tr>
+<tr>
+<td>Hilbert ordering</td>
+<td>The query endpoints have acquired a space-filling curve.</td>
+</tr>
+<tr>
+<td>CDQ divide and conquer</td>
+<td>Time has become another dimension of the problem.</td>
+</tr>
+<tr>
+<td>Parallel binary search</td>
+<td>Several independent investigations have synchronized their rounds of questioning.</td>
+</tr>
+<tr>
+<td>Offline dynamic connectivity</td>
+<td>Connectivity changes have been reorganized into intervals of historical relevance.</td>
+</tr>
+<tr>
+<td>Sweep line</td>
+<td>Events have been sorted chronologically.</td>
+</tr>
+<tr>
+<td>Coordinate compression</td>
+<td>Large numbers have been stripped of everything except their relative ordering.</td>
+</tr>
+</tbody>
+</table>
+<h3>Mo's algorithm</h3>
+<pre class="codehilite"><code class="language-cpp">int B=max(1,(int)sqrt(n));
+
+sort(qs.begin(),qs.end(),[&amp;](auto a,auto b) {
+    int x=a.l/B,y=b.l/B;
+    if (x!=y) return x&lt;y;
+    return x&amp;1 ? a.r&gt;b.r : a.r&lt;b.r;
+});
+
+int l=0,r=-1;
+for (auto q:qs) {
+    while (l&gt;q.l) add(--l);
+    while (r&lt;q.r) add(++r);
+    while (l&lt;q.l) rem(l++);
+    while (r&gt;q.r) rem(r--);
+    ans[q.id]=get();
+}
+</code></pre>
+
+<p>For inclusive intervals and suitable constant-time update operations.</p>
+<p>Typical complexity with this block size: O(q log q + (n+q)√n).</p>
+<p>The original query order has been declared an unnecessary constraint.</p>
+<h3>Submask enumeration</h3>
+<pre class="codehilite"><code class="language-cpp">for (int s=m;;s=(s-1)&amp;m) {
+    process(s);
+    if (!s) break;
+}
+</code></pre>
+
+<p>Enumerating every submask of every k-bit mask takes O(3ᵏ).</p>
+<p>The programmer sees two nested loops over masks and assumes O(4ᵏ).</p>
+<p>Combinatorics has requested a correction.</p>
+<h2>XVI. Tree Algorithms: Graphs That Have Agreed to Behave</h2>
+<p>Trees are connected acyclic graphs.</p>
+<p>This restriction is extraordinarily useful.</p>
+<p>A significant portion of advanced competitive programming consists of transforming a problem until it resembles a tree, and then developing sophisticated machinery to compensate for the transformation.</p>
+<table>
+<thead>
+<tr>
+<th>Algorithm</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Euler tour flattening</td>
+<td>Subtrees have become contiguous intervals.</td>
+</tr>
+<tr>
+<td>Binary lifting</td>
+<td>We have established exponentially distant administrative superiors.</td>
+</tr>
+<tr>
+<td>LCA</td>
+<td>Identify the nearest shared ancestor in the organizational hierarchy.</td>
+</tr>
+<tr>
+<td>Heavy-light decomposition</td>
+<td>Important relationships have been organized into chains.</td>
+</tr>
+<tr>
+<td>Centroid decomposition</td>
+<td>Divide the tree without allowing any remaining component to become excessively large.</td>
+</tr>
+<tr>
+<td>DSU on tree</td>
+<td>Smaller administrative records have been merged into larger ones.</td>
+</tr>
+<tr>
+<td>Small-to-large merging</td>
+<td>Relocate each record only when the destination is sufficiently substantial.</td>
+</tr>
+<tr>
+<td>Rerooting</td>
+<td>Recalculate everyone's perspective on the organization.</td>
+</tr>
+<tr>
+<td>Virtual tree</td>
+<td>Most vertices are irrelevant to this particular meeting.</td>
+</tr>
+<tr>
+<td>Link-cut tree</td>
+<td>The organizational hierarchy may be modified dynamically.</td>
+</tr>
+<tr>
+<td>Top tree</td>
+<td>Dynamic forests have acquired hierarchical cluster abstractions.</td>
+</tr>
+<tr>
+<td>Prüfer sequence</td>
+<td>A labeled tree has been compressed into a sequence of length n−2.</td>
+</tr>
+</tbody>
+</table>
+<h3>Binary lifting</h3>
+<pre class="codehilite"><code class="language-cpp">for (int j=1; j&lt;LOG; ++j)
+    for (int u=0; u&lt;n; ++u)
+        up[j][u]=up[j-1][up[j-1][u]];
+
+int jump(int u,int k) {
+    for (int j=0; j&lt;LOG; ++j)
+        if (k&gt;&gt;j&amp;1) u=up[j][u];
+    return u;
+}
+</code></pre>
+
+<p>Initialize <code>up[0]</code> with parents, make the root its own parent, and choose LOG large enough for all supported jumps.</p>
+<p>The tree has acquired a sparse table for ancestry.</p>
+<h3>Lowest common ancestor</h3>
+<pre class="codehilite"><code class="language-cpp">int lca(int u,int v) {
+    if (dep[u]&lt;dep[v]) swap(u,v);
+    u=jump(u,dep[u]-dep[v]);
+    if (u==v) return u;
+
+    for (int j=LOG-1; j&gt;=0; --j)
+        if (up[j][u]!=up[j][v])
+            u=up[j][u],v=up[j][v];
+
+    return up[0][u];
+}
+</code></pre>
+
+<p>The two vertices have been promoted until their immediate administrative superior is identical.</p>
+<h3>Centroid decomposition</h3>
+<p>Find a vertex whose removal leaves no component larger than half the original component.</p>
+<p>Remove it.</p>
+<p>Recursively process the remaining components.</p>
+<p>Each vertex participates in O(log n) decomposition levels.</p>
+<p>The tree has been repeatedly subjected to organizational restructuring.</p>
+<h3>Heavy-light decomposition</h3>
+<p>Every non-leaf vertex identifies a largest child subtree.</p>
+<p>That edge becomes heavy.</p>
+<p>The remaining child edges become light.</p>
+<p>Any root-to-vertex path crosses only O(log n) light edges.</p>
+<p>The tree has established a preferred career trajectory for certain children.</p>
+<p>A conventional segment tree can now answer many path queries in O(log² n).</p>
+<p>The segment tree has acquired jurisdiction over an object that was not originally an array.</p>
+<h2>XVII. String Algorithms: Text Has Become Mathematics</h2>
+<table>
+<thead>
+<tr>
+<th>Algorithm</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>KMP</td>
+<td>A mismatch does not require forgetting everything we learned.</td>
+</tr>
+<tr>
+<td>Z-function</td>
+<td>How much of the original string appears again at this position?</td>
+</tr>
+<tr>
+<td>Rabin–Karp</td>
+<td>String equality has become a probabilistic arithmetic question.</td>
+</tr>
+<tr>
+<td>Aho–Corasick</td>
+<td>Several pattern searches have formed a cooperative institution.</td>
+</tr>
+<tr>
+<td>Suffix array</td>
+<td>Every suffix has been assigned a lexicographic position.</td>
+</tr>
+<tr>
+<td>LCP array</td>
+<td>Neighboring suffixes have documented their common history.</td>
+</tr>
+<tr>
+<td>Suffix tree</td>
+<td>Every suffix has acquired compressed tree accommodation.</td>
+</tr>
+<tr>
+<td>Suffix automaton</td>
+<td>Substrings have been grouped according to their ending-position behavior.</td>
+</tr>
+<tr>
+<td>Manacher</td>
+<td>Palindromes have been subjected to linear-time symmetry investigations.</td>
+</tr>
+<tr>
+<td>Eertree</td>
+<td>Palindromes have acquired a dedicated graph of relationships.</td>
+</tr>
+<tr>
+<td>Duval</td>
+<td>The string has been divided into Lyndon words.</td>
+</tr>
+<tr>
+<td>Booth</td>
+<td>The string would like its lexicographically smallest rotational identity.</td>
+</tr>
+<tr>
+<td>Ukkonen</td>
+<td>Suffix-tree construction has become an online process.</td>
+</tr>
+</tbody>
+</table>
+<h3>Prefix function</h3>
+<pre class="codehilite"><code class="language-cpp">vector&lt;int&gt; pi(s.size());
+
+for (int i=1; i&lt;(int)s.size(); ++i) {
+    int j=pi[i-1];
+    while (j &amp;&amp; s[i]!=s[j])
+        j=pi[j-1];
+    if (s[i]==s[j]) ++j;
+    pi[i]=j;
+}
+</code></pre>
+
+<p>The string has documented the longest proper border of every prefix.</p>
+<p>KMP uses this information to avoid reconsidering comparisons that have already been resolved.</p>
+<h3>Z-function</h3>
+<pre class="codehilite"><code class="language-cpp">int n=s.size();
+vector&lt;int&gt; z(n);
+
+for (int i=1,l=0,r=0; i&lt;n; ++i) {
+    if (i&lt;r) z[i]=min(r-i,z[i-l]);
+    while (i+z[i]&lt;n &amp;&amp; s[z[i]]==s[i+z[i]])
+        ++z[i];
+    if (i+z[i]&gt;r) l=i,r=i+z[i];
+}
+</code></pre>
+
+<p>The current matching interval has been reused as historical evidence.</p>
+<h3>Manacher: odd palindromes</h3>
+<pre class="codehilite"><code class="language-cpp">vector&lt;int&gt; d(n);
+
+for (int i=0,l=0,r=-1; i&lt;n; ++i) {
+    int k=i&gt;r ? 1 : min(d[l+r-i],r-i+1);
+    while (i-k&gt;=0 &amp;&amp; i+k&lt;n &amp;&amp; s[i-k]==s[i+k])
+        ++k;
+    d[i]=k--;
+    if (i+k&gt;r) l=i-k,r=i+k;
+}
+</code></pre>
+
+<p><code>d[i]</code> counts the odd palindrome radius including its center.</p>
+<p>Even palindromes require a corresponding pass or an appropriate transformed representation.</p>
+<p>Symmetry has been converted into reusable computational information.</p>
+<h2>XVIII. Number Theory: Arithmetic Has Developed Infrastructure</h2>
+<table>
+<thead>
+<tr>
+<th>Algorithm</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Euclidean algorithm</td>
+<td>Repeatedly replace the larger problem with its remainder.</td>
+</tr>
+<tr>
+<td>Extended Euclid</td>
+<td>The greatest common divisor has supplied documentation of its ancestry.</td>
+</tr>
+<tr>
+<td>Binary exponentiation</td>
+<td>Repeated multiplication has been reorganized according to binary representation.</td>
+</tr>
+<tr>
+<td>Modular inverse</td>
+<td>Division has acquired legal restrictions.</td>
+</tr>
+<tr>
+<td>Chinese remainder theorem</td>
+<td>Several modular jurisdictions have agreed on a common integer.</td>
+</tr>
+<tr>
+<td>Sieve of Eratosthenes</td>
+<td>Composite numbers have been systematically disqualified.</td>
+</tr>
+<tr>
+<td>Linear sieve</td>
+<td>Every composite receives a carefully controlled administrative visit.</td>
+</tr>
+<tr>
+<td>Segmented sieve</td>
+<td>The prime-number investigation has exceeded its contiguous memory allowance.</td>
+</tr>
+<tr>
+<td>Miller–Rabin</td>
+<td>A number must satisfy a series of increasingly suspicious primality interviews.</td>
+</tr>
+<tr>
+<td>Pollard rho</td>
+<td>Integer factorization has acquired a randomized cycle investigation.</td>
+</tr>
+<tr>
+<td>Baby-step giant-step</td>
+<td>The discrete logarithm has been divided into two differently sized walking schedules.</td>
+</tr>
+<tr>
+<td>Lucas' theorem</td>
+<td>Binomial coefficients have been decomposed according to base-p digits.</td>
+</tr>
+<tr>
+<td>Möbius inversion</td>
+<td>Inclusion-exclusion has acquired a number-theoretic identity.</td>
+</tr>
+<tr>
+<td>Euler's totient</td>
+<td>Count the integers with which this integer has a respectable coprimality relationship.</td>
+</tr>
+</tbody>
+</table>
+<h3>Binary exponentiation</h3>
+<pre class="codehilite"><code class="language-cpp">ll power(ll a,ll b,ll mod) {
+    ll r=1%mod;
+    while (b) {
+        if (b&amp;1) r=(__int128)r*a%mod;
+        a=(__int128)a*a%mod;
+        b&gt;&gt;=1;
+    }
+    return r;
+}
+</code></pre>
+
+<p>Assumes nonnegative base and exponent, positive modulus, and a compiler supporting <code>__int128</code>.</p>
+<p>The exponent has been reduced to its binary administrative structure.</p>
+<h3>Extended Euclid</h3>
+<pre class="codehilite"><code class="language-cpp">ll egcd(ll a,ll b,ll&amp; x,ll&amp; y) {
+    if (!b) {
+        x=1; y=0;
+        return a;
+    }
+    ll g=egcd(b,a%b,y,x);
+    y-=a/b*x;
+    return g;
+}
+</code></pre>
+
+<p>For nonnegative inputs and representable coefficient arithmetic, returns g such that <code>ax+by=g=gcd(a,b)</code>.</p>
+<p>The algorithm has not merely supplied an answer.</p>
+<p>It has supplied evidence.</p>
+<h3>Linear sieve</h3>
+<pre class="codehilite"><code class="language-cpp">vector&lt;int&gt; lp(n+1),pr;
+
+for (int i=2; i&lt;=n; ++i) {
+    if (!lp[i]) lp[i]=i,pr.push_back(i);
+    for (int p:pr) {
+        if (p&gt;lp[i] || 1LL*i*p&gt;n) break;
+        lp[i*p]=p;
+    }
+}
+</code></pre>
+
+<p>Each composite is assigned its smallest prime factor through one relevant inner-loop update.</p>
+<p>The ordinary sieve was already fast.</p>
+<p>We have nevertheless improved its asymptotic credentials.</p>
+<h2>XIX. Polynomial Algorithms: Multiplication Has Become Geometry</h2>
+<table>
+<thead>
+<tr>
+<th>Algorithm</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Naive convolution</td>
+<td>Every coefficient would like to meet every other coefficient.</td>
+</tr>
+<tr>
+<td>Karatsuba</td>
+<td>Four recursive multiplications have been reduced to three through algebraic manipulation.</td>
+</tr>
+<tr>
+<td>Toom–Cook</td>
+<td>Multiplication has acquired evaluation and interpolation stages.</td>
+</tr>
+<tr>
+<td>FFT</td>
+<td>Polynomial multiplication has become a discussion about complex numbers.</td>
+</tr>
+<tr>
+<td>NTT</td>
+<td>Polynomial multiplication has become a discussion about modular roots of unity.</td>
+</tr>
+<tr>
+<td>FWT</td>
+<td>Convolution has acquired bitwise organizational rules.</td>
+</tr>
+<tr>
+<td>Newton iteration</td>
+<td>Double the precision of our approximation through repeated mathematical reconsideration.</td>
+</tr>
+<tr>
+<td>Formal power series inversion</td>
+<td>An infinite algebraic object has been placed on a finite coefficient budget.</td>
+</tr>
+<tr>
+<td>Multipoint evaluation</td>
+<td>Many polynomial evaluations have agreed to share intermediate work.</td>
+</tr>
+<tr>
+<td>Berlekamp–Massey</td>
+<td>Your sequence has been investigated for an underlying linear recurrence.</td>
+</tr>
+<tr>
+<td>Kitamasa</td>
+<td>The recurrence's distant future has been calculated through polynomial reduction.</td>
+</tr>
+</tbody>
+</table>
+<h3>Iterative NTT</h3>
+<pre class="codehilite"><code class="language-cpp">const int MOD=998244353,G=3;
+
+void ntt(vector&lt;int&gt;&amp; a,bool inv) {
+    int n=a.size();
+
+    for (int i=1,j=0; i&lt;n; ++i) {
+        int b=n&gt;&gt;1;
+        for (;j&amp;b;b&gt;&gt;=1) j^=b;
+        j^=b;
+        if (i&lt;j) swap(a[i],a[j]);
+    }
+
+    for (int len=2; len&lt;=n; len&lt;&lt;=1) {
+        int w0=power(G,(MOD-1)/len,MOD);
+        if (inv) w0=power(w0,MOD-2,MOD);
+
+        for (int i=0; i&lt;n; i+=len) {
+            ll w=1;
+            for (int j=0; j&lt;len/2; ++j) {
+                int u=a[i+j];
+                int v=w*a[i+j+len/2]%MOD;
+                a[i+j]=(u+v)%MOD;
+                a[i+j+len/2]=(u-v+MOD)%MOD;
+                w=w*w0%MOD;
+            }
+        }
+    }
+
+    if (inv) {
+        ll z=power(n,MOD-2,MOD);
+        for (int&amp; x:a) x=x*z%MOD;
+    }
+}
+</code></pre>
+
+<p>Requires a positive power-of-two length no larger than 2²³ and normalized modular coefficients. Uses the modular exponentiation function from the preceding section.</p>
+<p>To multiply polynomials, pad both to a sufficient common length, transform, multiply pointwise, and inverse-transform.</p>
+<p>Complexity: O(n log n).</p>
+<p>998244353 is not merely a prime.</p>
+<p>It is a professional relationship.</p>
+<h3>The FFT versus NTT dispute</h3>
+<p><strong>FFT:</strong> We can multiply these polynomials efficiently using complex arithmetic.</p>
+<p><strong>NTT:</strong> I would prefer exact modular arithmetic.</p>
+<p><strong>FFT:</strong> Your modulus has requirements.</p>
+<p><strong>NTT:</strong> Your rounding error has consequences.</p>
+<p><strong>Competitive programmer:</strong> The problem conveniently uses 998244353.</p>
+<p>Both departments have been dismissed.</p>
+<h2>XX. Linear Algebra: Gaussian Administration</h2>
+<table>
+<thead>
+<tr>
+<th>Algorithm</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gaussian elimination</td>
+<td>Your equations have been systematically deprived of redundant variables.</td>
+</tr>
+<tr>
+<td>Gauss–Jordan</td>
+<td>We would like the administrative simplification to continue until the matrix is especially convenient.</td>
+</tr>
+<tr>
+<td>LU decomposition</td>
+<td>The matrix has been divided into triangular responsibilities.</td>
+</tr>
+<tr>
+<td>Matrix exponentiation</td>
+<td>A linear transformation has acquired binary exponentiation.</td>
+</tr>
+<tr>
+<td>XOR basis</td>
+<td>Linear algebra has migrated to the field with two elements.</td>
+</tr>
+<tr>
+<td>Strassen</td>
+<td>Matrix multiplication has exchanged one multiplication for additional arithmetic and complexity.</td>
+</tr>
+<tr>
+<td>Freivalds</td>
+<td>Verify matrix multiplication without repeating the entire multiplication. Probability has accepted a small responsibility.</td>
+</tr>
+</tbody>
+</table>
+<h3>XOR basis</h3>
+<pre class="codehilite"><code class="language-cpp">ull b[64]={};
+
+void insert(ull x) {
+    for (int i=63; i&gt;=0; --i) {
+        if (!(x&gt;&gt;i&amp;1)) continue;
+        if (!b[i]) {
+            b[i]=x;
+            return;
+        }
+        x^=b[i];
+    }
+}
+
+ull maximum() {
+    ull x=0;
+    for (int i=63; i&gt;=0; --i)
+        x=max(x,x^b[i]);
+    return x;
+}
+</code></pre>
+
+<p>Assumes <code>ull</code> is an unsigned 64-bit integer.</p>
+<p>Your subset-XOR problem has become Gaussian elimination over GF(2).</p>
+<p>The matrix is stored in sixty-four machine words.</p>
+<p>The hardware has been remarkably cooperative.</p>
+<h2>XXI. Computational Geometry: Floating-Point Disagreements</h2>
+<table>
+<thead>
+<tr>
+<th>Algorithm</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Orientation test</td>
+<td>Determine which side of this directed line the point has chosen.</td>
+</tr>
+<tr>
+<td>Segment intersection</td>
+<td>Two geometric arrangements may have incompatible territorial claims.</td>
+</tr>
+<tr>
+<td>Convex hull</td>
+<td>Place a conceptual rubber band around the relevant points.</td>
+</tr>
+<tr>
+<td>Graham scan</td>
+<td>Geometry has acquired an angular ordering and a stack.</td>
+</tr>
+<tr>
+<td>Andrew's monotone chain</td>
+<td>The convex hull has been divided into upper and lower administrative boundaries.</td>
+</tr>
+<tr>
+<td>Rotating calipers</td>
+<td>A convex polygon has been assigned coordinated moving pointers.</td>
+</tr>
+<tr>
+<td>Closest pair</td>
+<td>Divide and conquer has developed spatial awareness.</td>
+</tr>
+<tr>
+<td>Half-plane intersection</td>
+<td>Every inequality has claimed a portion of the plane.</td>
+</tr>
+<tr>
+<td>Voronoi diagram</td>
+<td>Every location has been assigned its nearest representative.</td>
+</tr>
+<tr>
+<td>Delaunay triangulation</td>
+<td>The Voronoi diagram has acquired a geometrically useful dual.</td>
+</tr>
+<tr>
+<td>Minkowski sum</td>
+<td>Two shapes have combined their possible positional arrangements.</td>
+</tr>
+<tr>
+<td>Pick's theorem</td>
+<td>Polygon area has been calculated through lattice-point accounting.</td>
+</tr>
+</tbody>
+</table>
+<h3>Orientation</h3>
+<pre class="codehilite"><code class="language-cpp">using P=pair&lt;ll,ll&gt;;
+
+__int128 cross(P a,P b,P c) {
+    return ((__int128)b.first-a.first)*
+           ((__int128)c.second-a.second)
+         - ((__int128)b.second-a.second)*
+           ((__int128)c.first-a.first);
+}
+</code></pre>
+
+<p>Positive means counterclockwise, negative means clockwise, and zero means collinear.</p>
+<p>Assumes coordinate differences and products fit the widened arithmetic.</p>
+<p>Computational geometry frequently begins by avoiding division.</p>
+<p>This is an excellent policy.</p>
+<h3>Convex hull</h3>
+<pre class="codehilite"><code class="language-cpp">vector&lt;P&gt; hull(vector&lt;P&gt; p) {
+    sort(p.begin(),p.end());
+    p.erase(unique(p.begin(),p.end()),p.end());
+    if (p.size()&lt;2) return p;
+
+    vector&lt;P&gt; h;
+    for (P x:p) {
+        while (h.size()&gt;1 &amp;&amp;
+               cross(h[h.size()-2],h.back(),x)&lt;=0)
+            h.pop_back();
+        h.push_back(x);
+    }
+
+    int k=h.size();
+    for (int i=(int)p.size()-2; i&gt;=0; --i) {
+        while ((int)h.size()&gt;k &amp;&amp;
+               cross(h[h.size()-2],h.back(),p[i])&lt;=0)
+            h.pop_back();
+        h.push_back(p[i]);
+    }
+
+    h.pop_back();
+    return h;
+}
+</code></pre>
+
+<p>Returns the extreme hull vertices, excluding intermediate collinear boundary points.</p>
+<p>Complexity: O(n log n).</p>
+<p>The monotonic stack has returned with coordinates.</p>
+<h2>XXII. Randomized Algorithms: Probability Has Signed the Contract</h2>
+<table>
+<thead>
+<tr>
+<th>Technique</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Monte Carlo</td>
+<td>The algorithm has a bounded probability of providing an incorrect result.</td>
+</tr>
+<tr>
+<td>Las Vegas</td>
+<td>The answer will be correct. The execution time has probabilistic arrangements.</td>
+</tr>
+<tr>
+<td>Randomized quicksort</td>
+<td>The input is not permitted to choose our pivot strategy deterministically.</td>
+</tr>
+<tr>
+<td>Randomized hashing</td>
+<td>Equality has been replaced by an extremely convincing approximation.</td>
+</tr>
+<tr>
+<td>Treap</td>
+<td>A binary search tree has assigned management positions randomly.</td>
+</tr>
+<tr>
+<td>Reservoir sampling</td>
+<td>Select a uniform sample without knowing how many applicants will arrive.</td>
+</tr>
+<tr>
+<td>Randomized incremental construction</td>
+<td>Geometry would like its input order randomized.</td>
+</tr>
+<tr>
+<td>Simulated annealing</td>
+<td>Your optimization algorithm has become thermodynamically emotional.</td>
+</tr>
+<tr>
+<td>Random restart</td>
+<td>The previous local optimum was disappointing. Begin somewhere else.</td>
+</tr>
+</tbody>
+</table>
+<h3>Reservoir sampling</h3>
+<pre class="codehilite"><code class="language-cpp">int chosen=-1;
+for (int i=0; i&lt;n; ++i)
+    if (uniform_int_distribution&lt;int&gt;(0,i)(rng)==0)
+        chosen=i;
+</code></pre>
+
+<p>Each item has equal probability of being selected.</p>
+<p>The algorithm remembers one applicant.</p>
+<p>It has nevertheless treated every applicant fairly.</p>
+<h3>Randomized hashing</h3>
+<p>The programmer would like expected constant-time dictionary operations.</p>
+<p>The input generator has developed a detailed understanding of the default hash implementation.</p>
+<p>The programmer has introduced a randomized hash.</p>
+<p>The hash is not a cryptographic authentication mechanism.</p>
+<p>It is a defensive engineering arrangement for the relevant computational model.</p>
+<h2>XXIII. Meet in the Middle: Exponential Compromise</h2>
+<p>When n is approximately forty, the naive subset enumeration is frequently too expensive.</p>
+<p>The competitive programmer divides the input into two halves.</p>
+<p>Each half contains approximately twenty elements.</p>
+<p>The two exponential computations have become substantially more affordable.</p>
+<pre class="codehilite"><code class="language-cpp">vector&lt;ll&gt; sums(vector&lt;ll&gt; a) {
+    vector&lt;ll&gt; s={0};
+    for (ll x:a) {
+        int k=s.size();
+        for (int i=0; i&lt;k; ++i)
+            s.push_back(s[i]+x);
+    }
+    return s;
+}
+</code></pre>
+
+<p>For subset sum, generate the sums of both halves, sort one collection, and binary-search for the required complement of each sum in the other collection.</p>
+<p>Typical complexity: O(n·2^(n/2)).</p>
+<p>The exponential function has not become polynomial.</p>
+<p>We have simply negotiated a much more respectable exponent.</p>
+<h2>XXIV. Game Theory: Your Opponent Is Inconveniently Competent</h2>
+<table>
+<thead>
+<tr>
+<th>Concept</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Minimax</td>
+<td>Assume your opponent will make the decision you least appreciate.</td>
+</tr>
+<tr>
+<td>Alpha-beta pruning</td>
+<td>Certain branches cannot affect the final decision. Stop investigating.</td>
+</tr>
+<tr>
+<td>Nim</td>
+<td>Several piles have been subjected to XOR-based diplomacy.</td>
+</tr>
+<tr>
+<td>Sprague–Grundy theorem</td>
+<td>Impartial games have acquired equivalent Nim identities.</td>
+</tr>
+<tr>
+<td>Mex</td>
+<td>Find the smallest nonnegative integer not currently represented.</td>
+</tr>
+<tr>
+<td>Winning state</td>
+<td>At least one move transfers the inconvenience to your opponent.</td>
+</tr>
+<tr>
+<td>Losing state</td>
+<td>Every legal move transfers the advantage to your opponent.</td>
+</tr>
+<tr>
+<td>Retrograde analysis</td>
+<td>Begin with established outcomes and propagate the consequences backward.</td>
+</tr>
+</tbody>
+</table>
+<h3>Grundy numbers on a DAG</h3>
+<pre class="codehilite"><code class="language-cpp">int grundy(int u) {
+    if (dp[u]!=-1) return dp[u];
+
+    vector&lt;bool&gt; seen(g[u].size()+1);
+    for (int v:g[u]) {
+        int x=grundy(v);
+        if (x&lt;(int)seen.size()) seen[x]=true;
+    }
+
+    int x=0;
+    while (seen[x]) ++x;
+    return dp[u]=x;
+}
+</code></pre>
+
+<p>Assumes a finite acyclic impartial normal-play game graph and memoization initialized to -1.</p>
+<p>The XOR of independent component Grundy numbers determines whether the combined position is winning.</p>
+<p>The game has been reduced to arithmetic.</p>
+<p>The original story about two players moving magical stones was unnecessary.</p>
+<h2>XXV. Computational Complexity: Your Problem May Be Fundamentally Unreasonable</h2>
+<table>
+<thead>
+<tr>
+<th>Class or concept</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>P</td>
+<td>We can solve the decision problem in polynomial time.</td>
+</tr>
+<tr>
+<td>NP</td>
+<td>We can verify suitable yes-certificates in polynomial time.</td>
+</tr>
+<tr>
+<td>co-NP</td>
+<td>The complement belongs to NP.</td>
+</tr>
+<tr>
+<td>NP-hard</td>
+<td>Your problem is at least as difficult as every problem in NP under the relevant reductions.</td>
+</tr>
+<tr>
+<td>NP-complete</td>
+<td>Your problem has satisfied both NP membership and NP-hardness requirements.</td>
+</tr>
+<tr>
+<td>PSPACE</td>
+<td>Polynomial memory has been granted an extensive computational budget.</td>
+</tr>
+<tr>
+<td>EXPTIME</td>
+<td>The computational budget has become exponential.</td>
+</tr>
+<tr>
+<td>Undecidable</td>
+<td>No algorithm solves every instance under the specified computational model.</td>
+</tr>
+<tr>
+<td>FPT</td>
+<td>The exponential inconvenience has been isolated into a parameter.</td>
+</tr>
+<tr>
+<td>Approximation algorithm</td>
+<td>Exact optimality has been exchanged for a provable quality guarantee.</td>
+</tr>
+<tr>
+<td>Heuristic</td>
+<td>We have developed a promising method without the same guarantee.</td>
+</tr>
+<tr>
+<td>Reduction</td>
+<td>Your problem has been disguised as someone else's problem.</td>
+</tr>
+</tbody>
+</table>
+<h3>P versus NP</h3>
+<p>Humanity has developed an extraordinary collection of sophisticated algorithms.</p>
+<p>It remains unknown whether every decision problem with efficiently verifiable yes-certificates also admits an efficient deterministic solution.</p>
+<p>The competitive programmer has examined the constraints.</p>
+<p>n ≤ 20.</p>
+<p>The theoretical crisis has been deferred.</p>
+<h2>XXVI. Algorithm Selection by Constraints</h2>
+<p>These are approximate competitive programming heuristics, not formal execution-time guarantees.</p>
+<table>
+<thead>
+<tr>
+<th>Input size</th>
+<th>Recurring suspicion</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>n ≤ 10</td>
+<td>Permutations, exhaustive search, backtracking.</td>
+</tr>
+<tr>
+<td>n ≤ 20</td>
+<td>Bitmask DP, subset enumeration.</td>
+</tr>
+<tr>
+<td>n ≤ 25</td>
+<td>Carefully optimized exponential algorithms.</td>
+</tr>
+<tr>
+<td>n ≤ 40</td>
+<td>Meet in the middle.</td>
+</tr>
+<tr>
+<td>n ≤ 100</td>
+<td>Cubic DP, Floyd–Warshall.</td>
+</tr>
+<tr>
+<td>n ≤ 500</td>
+<td>Cubic algorithms with considerable attention to constants.</td>
+</tr>
+<tr>
+<td>n ≤ 2,000</td>
+<td>Quadratic DP.</td>
+</tr>
+<tr>
+<td>n ≤ 10,000</td>
+<td>Quadratic may be questionable. Investigate.</td>
+</tr>
+<tr>
+<td>n ≤ 100,000</td>
+<td>O(n√n), O(n log² n), or better.</td>
+</tr>
+<tr>
+<td>n ≤ 1,000,000</td>
+<td>O(n log n) or linear.</td>
+</tr>
+<tr>
+<td>n ≤ 10⁷</td>
+<td>Linear, with memory and constant-factor concerns.</td>
+</tr>
+<tr>
+<td>n ≤ 10⁹</td>
+<td>Logarithmic methods, arithmetic, implicit representations.</td>
+</tr>
+<tr>
+<td>n ≤ 10¹⁸</td>
+<td>Number theory, digit DP, binary exponentiation, mathematical observations.</td>
+</tr>
+</tbody>
+</table>
+<h3>The suspicious constraints</h3>
+<p>The problem provides n ≤ 200,000.</p>
+<p>Your solution is quadratic.</p>
+<p>The intended observation is somewhere.</p>
+<p>You have read the statement seven times.</p>
+<p>The observation remains somewhere.</p>
+<h2>XXVII. Implementation Optimizations: The Constants Have Returned</h2>
+<table>
+<thead>
+<tr>
+<th>Technique</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cache locality</td>
+<td>Related data should occupy nearby physical accommodation.</td>
+</tr>
+<tr>
+<td>Flat arrays</td>
+<td>Pointer chasing has been administratively discouraged.</td>
+</tr>
+<tr>
+<td>Structure of arrays</td>
+<td>Fields have been organized according to their access patterns.</td>
+</tr>
+<tr>
+<td>Bit packing</td>
+<td>Memory has been subjected to more efficient occupancy regulations.</td>
+</tr>
+<tr>
+<td>SIMD</td>
+<td>Several values have agreed to undergo the same operation.</td>
+</tr>
+<tr>
+<td>Branch elimination</td>
+<td>The processor has been relieved of certain speculative responsibilities.</td>
+</tr>
+<tr>
+<td>Fast I/O</td>
+<td>Input parsing should not become the dominant algorithm.</td>
+</tr>
+<tr>
+<td>Preallocation</td>
+<td>We would prefer not to repeatedly renegotiate storage.</td>
+</tr>
+<tr>
+<td>Memory pool</td>
+<td>Allocations have acquired a communal management arrangement.</td>
+</tr>
+<tr>
+<td>Iterative DFS</td>
+<td>The operating system's call-stack allowance has been deemed insufficient.</td>
+</tr>
+<tr>
+<td>Coordinate compression</td>
+<td>Numerical magnitude has been replaced by relative position.</td>
+</tr>
+<tr>
+<td>Lazy initialization</td>
+<td>We will initialize only the states that become relevant.</td>
+</tr>
+</tbody>
+</table>
+<p>The programmer has improved their algorithm from O(n²) to O(n log n).</p>
+<p>It still receives TLE.</p>
+<p>They replace a tree-based map with a flat array.</p>
+<p>Accepted.</p>
+<p>The processor has been requesting attention throughout the entire discussion.</p>
+<h2>XXVIII. Algorithmic Proofs: Administrative Evidence</h2>
+<table>
+<thead>
+<tr>
+<th>Proof technique</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Induction</td>
+<td>Establish the initial arrangement. Demonstrate that the arrangement preserves itself.</td>
+</tr>
+<tr>
+<td>Loop invariant</td>
+<td>Something remains true despite the programmer repeatedly modifying everything.</td>
+</tr>
+<tr>
+<td>Exchange argument</td>
+<td>Replace your decision with mine without worsening the solution.</td>
+</tr>
+<tr>
+<td>Contradiction</td>
+<td>Assume the opposing interpretation. Investigate its unacceptable consequences.</td>
+</tr>
+<tr>
+<td>Potential method</td>
+<td>Assign mathematical debt to operations and demonstrate that the debt remains controlled.</td>
+</tr>
+<tr>
+<td>Accounting method</td>
+<td>Cheap operations have been charged extra to finance expensive operations.</td>
+</tr>
+<tr>
+<td>Probabilistic method</td>
+<td>A suitable object must exist because the probability of its existence is positive.</td>
+</tr>
+<tr>
+<td>Reduction</td>
+<td>Correctness has been transferred from a previously understood problem.</td>
+</tr>
+<tr>
+<td>Cut argument</td>
+<td>Investigate the boundary between two sets.</td>
+</tr>
+<tr>
+<td>Extremal argument</td>
+<td>Select the most extreme counterexample and make its existence administratively impossible.</td>
+</tr>
+</tbody>
+</table>
+<h3>The editorial proof</h3>
+<p>It is easy to see that the optimal split points are monotonic.</p>
+<p>The remainder follows immediately.</p>
+<p>The reader has spent forty minutes investigating the word "easy."</p>
+<h2>XXIX. The Algorithmic Problem-Solving Pipeline</h2>
+<ol>
+<li>Read the statement.</li>
+<li>Ignore the story.</li>
+<li>Read the constraints.</li>
+<li>Identify the mathematical object.</li>
+<li>Discover a naive solution.</li>
+<li>Identify the repeated work.</li>
+<li>Attempt to eliminate the repeated work.</li>
+<li>Discover an invariant.</li>
+<li>Prove the invariant.</li>
+<li>Select an appropriate data structure.</li>
+<li>Implement the algorithm.</li>
+<li>Generate counterexamples.</li>
+<li>Discover that the invariant was incomplete.</li>
+<li>Return to step eight.</li>
+<li>Submit.</li>
+<li>Discover an unrelated integer overflow.</li>
+</ol>
+<p>The algorithm was correct.</p>
+<p>The program was not.</p>
+<p>These are different achievements.</p>
+<h2>XXX. Algorithmic Failure Modes</h2>
+<table>
+<thead>
+<tr>
+<th>Failure</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Incorrect greedy choice</td>
+<td>Local confidence was mistaken for global correctness.</td>
+</tr>
+<tr>
+<td>Missing DP state</td>
+<td>The future required information that the past discarded.</td>
+</tr>
+<tr>
+<td>Excessive DP state</td>
+<td>The past retained information that the future did not require.</td>
+</tr>
+<tr>
+<td>Invalid binary search predicate</td>
+<td>The search space has declined to be monotone.</td>
+</tr>
+<tr>
+<td>Incorrect graph model</td>
+<td>We have efficiently solved a different problem.</td>
+</tr>
+<tr>
+<td>Invalid shortest-path assumption</td>
+<td>An edge weight has violated the algorithm's contractual requirements.</td>
+</tr>
+<tr>
+<td>Hash collision</td>
+<td>Two distinct objects have acquired the same administrative identity.</td>
+</tr>
+<tr>
+<td>Floating-point error</td>
+<td>Mathematical equality has encountered finite representation.</td>
+</tr>
+<tr>
+<td>Integer overflow</td>
+<td>The mathematical integer has exceeded its physical accommodation.</td>
+</tr>
+<tr>
+<td>Incorrect complexity analysis</td>
+<td>The inner loop had additional ambitions.</td>
+</tr>
+<tr>
+<td>Recursion depth</td>
+<td>The algorithm has exceeded the operating system's patience.</td>
+</tr>
+<tr>
+<td>Off-by-one error</td>
+<td>The boundary has been assigned to the wrong jurisdiction.</td>
+</tr>
+<tr>
+<td>Missing initialization</td>
+<td>A previous test case has retained political influence.</td>
+</tr>
+<tr>
+<td>Wrong tie-breaking</td>
+<td>Two equally good decisions were not equally useful later.</td>
+</tr>
+</tbody>
+</table>
+<h2>XXXI. The Fundamental Laws of Algorithms</h2>
+<p><strong>First law:</strong> An algorithm is not correct merely because its implementation passes the samples.</p>
+<p><strong>Second law:</strong> An asymptotic improvement does not guarantee a practical improvement at every input size.</p>
+<p><strong>Third law:</strong> Every sufficiently sophisticated greedy algorithm requires a proof that is less obvious than its implementation.</p>
+<p><strong>Fourth law:</strong> The difficult part of dynamic programming is deciding what to remember.</p>
+<p><strong>Fifth law:</strong> The difficult part of binary search is deciding what question to ask.</p>
+<p><strong>Sixth law:</strong> The difficult part of graph algorithms is frequently constructing the correct graph.</p>
+<p><strong>Seventh law:</strong> A nested loop is not necessarily quadratic.</p>
+<p><strong>Eighth law:</strong> A recursive function is not necessarily exponential.</p>
+<p><strong>Ninth law:</strong> An algorithm with logarithmic complexity may still perform an unreasonable amount of work inside each logarithmic step.</p>
+<p><strong>Tenth law:</strong> Every sufficiently difficult tree problem eventually becomes an array problem, a decomposition problem, or both.</p>
+<p><strong>Eleventh law:</strong> Every sufficiently ambitious range-query algorithm eventually develops an offline alternative.</p>
+<p><strong>Twelfth law:</strong> Every sufficiently structured DP recurrence eventually attracts someone with a convex hull.</p>
+<p><strong>Thirteenth law:</strong> A mathematical optimization is only applicable when its mathematical assumptions are satisfied.</p>
+<p><strong>Fourteenth law:</strong> The amortized bound is a property of the sequence, not a promise concerning every individual operation.</p>
+<p><strong>Fifteenth law:</strong> Expected complexity requires an appropriate probabilistic model.</p>
+<p><strong>Sixteenth law:</strong> A proof of correctness does not prove that the implementation corresponds to the proof.</p>
+<p><strong>Seventeenth law:</strong> The fastest operation is frequently the operation whose result was already known.</p>
+<p><strong>Eighteenth law:</strong> The most effective optimization is frequently a better mathematical representation of the problem.</p>
+<p><strong>Nineteenth law:</strong> Coordinate compression preserves order. It does not preserve distance.</p>
+<p><strong>Twentieth law:</strong> A modular inverse is a privilege, not an entitlement.</p>
+<p><strong>Twenty-first law:</strong> The residual graph remembers that previous decisions can be reconsidered.</p>
+<p><strong>Twenty-second law:</strong> Floating-point arithmetic is not real-number arithmetic with a slightly unusual syntax.</p>
+<p><strong>Twenty-third law:</strong> The input constraints are part of the problem statement, not decorative metadata.</p>
+<p><strong>Twenty-fourth law:</strong> The editorial's solution is obvious only after the editorial has explained it.</p>
+<p><strong>Twenty-fifth law:</strong> Every sufficiently advanced algorithm can be made incorrect by using the wrong integer type.</p>
+<p><strong>Twenty-sixth law:</strong> The optimal solution is frequently substantially simpler than the first complicated solution that almost works.</p>
+<p><strong>Twenty-seventh law:</strong> The existence of an advanced algorithm does not imply that the problem requires it.</p>
+<p><strong>Twenty-eighth law:</strong> Sometimes the intended solution really is a mathematical observation.</p>
+<p><strong>Twenty-ninth law:</strong> Sometimes the intended solution really is brute force.</p>
+<p><strong>Thirtieth law:</strong> Read the constraints again.</p>
+<hr />
+<p>Humanity has developed algorithms capable of solving enormous graph problems, multiplying polynomials in nearly linear time, reasoning about formal languages, optimizing resource allocation, and compressing exponential search spaces through mathematical insight.</p>
+<p>We have developed dynamic programming, computational geometry, amortized analysis, algebraic transformations, randomized algorithms, and sophisticated decomposition techniques.</p>
+<p>And yet, somewhere, a competitive programmer has implemented an offline algorithm combining coordinate compression, parallel binary search, a rollback DSU, and divide and conquer over time.</p>
+<p>The implementation is 240 lines.</p>
+<p>The complexity is acceptable.</p>
+<p>The proof is convincing.</p>
+<p>The submission passes.</p>
+<p>The programmer opens the editorial.</p>
+<blockquote>
+<p>Sort the array.</p>
+<p>The answer is the median.</p>
+</blockquote>
+<p><em>Problem. Overengineered.</em></p>
+<p><em>Observation. Missed.</em></p>
+<p><em>Rating. Decreased.</em></p></article><section class='box' id='comments' data-post='algorithms-but-overengineered'><noscript>comments need javascript.</noscript></section>
+<footer><hr>this page is best viewed in anything, at any resolution.<br>hand-made, no trackers. js only for the visitor counter and blog comments. &copy; 2026 riverxia &middot; <a href="https://github.com/TogiFerretFerret/Profile-Website">source</a></footer>
+</main>
+</div>
+<script>(function(){var P="riverxia-dev-portfolio",K="AIzaSyC1dC4f5h8_WeOQnvrblH3VJ8pdeU4Iey4",
+D="projects/"+P+"/databases/(default)/documents",U="https://firestore.googleapis.com/v1/",el=document.getElementById("hits");
+function show(n){el.textContent=String(n).padStart(7,"0")}
+function seen(){try{return sessionStorage.getItem("hit")}catch(x){return 1}}
+function mark(){try{sessionStorage.setItem("hit","1")}catch(x){}}
+if(seen()){fetch(U+D+"/counters/visits?key="+K).then(function(r){return r.json()}).then(function(d){show(d.fields.count.integerValue)}).catch(function(){})}
+else{fetch(U+D+":commit?key="+K,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({writes:[{transform:{document:D+"/counters/visits",fieldTransforms:[{fieldPath:"count",increment:{integerValue:"1"}}]}}]})})
+.then(function(r){return r.json()}).then(function(d){show(d.writeResults[0].transformResults[0].integerValue);mark()}).catch(function(){})}})();</script>
+<script type="module" src="comments.js"></script>
+</body></html>

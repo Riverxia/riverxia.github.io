@@ -17,7 +17,7 @@
 <div class="box"><h3>stats</h3><p class="cnt">you are visitor<br><b id="hits">???????</b></p></div>
 </aside>
 <main>
-<p><a href='/blog/'>&lt;&lt; back to blog</a></p><h1>reversing kryptonplus: tearing apart a minecraft rat</h1><p class='dim'>2026-05-02 <a class='tag' href='/blog/?tag=reversing'>reversing</a> <a class='tag' href='/blog/?tag=malware'>malware</a> <a class='tag' href='/blog/?tag=writeup'>writeup</a></p><article class='box'><h1>krypton plus</h1>
+<p><a href='/blog/'>&lt;&lt; back to blog</a></p><h1>reversing kryptonplus: tearing apart a minecraft rat</h1><p class='dim'>2026-05-02 &middot; 6 min read <a class='tag' href='/blog/?tag=reversing'>reversing</a> <a class='tag' href='/blog/?tag=malware'>malware</a> <a class='tag' href='/blog/?tag=writeup'>writeup</a></p><article class='box'><h1>krypton plus</h1>
 <p>zemi tried to crack a paid minecraft hacked client called "KryptonPlus." the jar looked legitimate: proper fabric mod structure, <code>fabric.mod.json</code> identifying it as BetterF3, all the right metadata. he ran it. he got ratted.</p>
 <p>i got the jar. i tore it apart.</p>
 <p>not a skid's first malware project. full-featured cheat client (20+ modules, custom render pipeline, 45 mixin hooks) with a dual-channel C2 RAT, all compiled through a custom Java-to-native transpiler called JNT3. every string encrypted. every class name obfuscated. entire codebase AOT-compiled into platform-specific native libraries using zig.</p>

@@ -17,7 +17,7 @@
 <div class="box"><h3>stats</h3><p class="cnt">you are visitor<br><b id="hits">???????</b></p></div>
 </aside>
 <main>
-<p><a href='/blog/'>&lt;&lt; back to blog</a></p><h1>reversing my school&#x27;s lms login with mitmproxy</h1><p class='dim'>2026-09-30 <a class='tag' href='/blog/?tag=reversing'>reversing</a> <a class='tag' href='/blog/?tag=mitmproxy'>mitmproxy</a> <a class='tag' href='/blog/?tag=python'>python</a> <a class='tag' href='/blog/?tag=writeup'>writeup</a></p><article class='box'><h1>reversing my school's lms login</h1>
+<p><a href='/blog/'>&lt;&lt; back to blog</a></p><h1>reversing my school&#x27;s lms login with mitmproxy</h1><p class='dim'>2026-09-30 &middot; 6 min read <a class='tag' href='/blog/?tag=reversing'>reversing</a> <a class='tag' href='/blog/?tag=mitmproxy'>mitmproxy</a> <a class='tag' href='/blog/?tag=python'>python</a> <a class='tag' href='/blog/?tag=writeup'>writeup</a></p><article class='box'><h1>reversing my school's lms login</h1>
 <p>my school's lms (a blackbaud k-12 deployment) changed its sign-in endpoints one day, and my hand-written client for it just... died. the old endpoints <code>azureadb2c/state</code> and <code>azureadb2c/callback/bbid/B2C_1A_OIDC</code> started returning 404.</p>
 <p>so i did what you do when someone changes an api on you without telling you: i recorded a real browser session and read the dump.</p>
 <p>(i'll write <code>&lt;school&gt;</code> for my school's hostname and <code>&lt;user&gt;</code> for my username. no tokens, cookies, ids or emails in here, and the raw captures stay on my machine because they contain my live session.)</p>

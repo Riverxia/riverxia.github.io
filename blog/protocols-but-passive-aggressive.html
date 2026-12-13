@@ -1,0 +1,1126 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Protocols, but Passive-Aggressive - riverxia</title>
+<meta name="description" content="An unnecessarily disrespectful compendium of computers attempting to communicate.">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="katex/katex.min.css">
+</head><body>
+<div class="top"><div class="logo"><a href="/">riverxia<span>.sh</span></a></div>
+<div class="marq"><span>welcome to riverxia.sh &#9733; CTF player &#9733; competitive programmer &#9733; osu! enjoyer &#9733; rust haver &#9733; thanks for visiting &#9733; welcome to riverxia.sh &#9733; CTF player &#9733; competitive programmer &#9733; osu! enjoyer &#9733; rust haver &#9733; thanks for visiting</span></div></div>
+<div class="frame">
+<aside>
+<div class="box"><h3>~ menu ~</h3><ul class="menu"><li><a class="" href="/">home</a></li><li><a class="on" href="/blog/">blog</a></li><li><a class="" href="/projects/">projects</a></li><li><a class="" href="/uses/">uses</a></li><li><a class="" href="/dots/">dots</a></li><li><a class="" href="/guestbook/">guestbook</a></li></ul></div>
+<div class="box"><h3>email me</h3><p class="mailme"><a href="mailto:river&#64;riverxia.sh">river&#64;riverxia.sh</a></p></div>
+<div class="box"><h3>elsewhere</h3><div class="btns"><a class="b88" style="background:#000;color:#fff" href="https://github.com/TogiFerretFerret">GitHub</a><a class="b88" style="background:#900;color:#fff" href="https://ctftime.org/user/249194">CTFtime</a><a class="b88" style="background:#e4a;color:#fff" href="https://osu.ppy.sh/users/34415790">osu!</a><a class="b88" style="background:#900;color:#fc9" href="https://archiveofourown.org/users/Riverxia">AO3</a></div></div>
+<div class="box mybtn"><h3>link to me</h3><p><picture><source media="(prefers-reduced-motion: reduce)" srcset="/riverxia.png"><img src="/riverxia.gif" width="88" height="31" alt="riverxia.sh"></picture></p>
+<details><summary class="dim">copy the html</summary><textarea readonly rows="5" onfocus="this.select()">&lt;a href=&quot;https://riverxia.sh/&quot;&gt;&lt;img src=&quot;https://riverxia.sh/riverxia.gif&quot; width=&quot;88&quot; height=&quot;31&quot; alt=&quot;riverxia.sh&quot;&gt;&lt;/a&gt;</textarea></details></div>
+<div class="box"><h3>stats</h3><p class="cnt">you are visitor<br><b id="hits">???????</b></p></div>
+</aside>
+<main>
+<p><a href='/blog/'>&lt;&lt; back to blog</a></p><h1>Protocols, but Passive-Aggressive</h1><p class='dim'>2026-11-30 &middot; 13 min read <a class='tag' href='/blog/?tag=networking'>networking</a> <a class='tag' href='/blog/?tag=protocols'>protocols</a> <a class='tag' href='/blog/?tag=humor'>humor</a></p><nav class="box" aria-label="Series"><p><a href="series-computing-but-disrespectful.html">Computing, but Disrespectful</a> <span class="dim">(3 of 8)</span></p><ul><li>Previous: <a href="plugs-but-geopolitical.html">Plugs, but Geopolitical</a></li><li>Next: <a href="filesystems-but-existential.html">Filesystems, but Existential</a></li></ul></nav><article class='box'><p><em>An unnecessarily disrespectful compendium of computers attempting to communicate.</em></p>
+<p>Computers are extraordinarily capable machines. They can perform billions of calculations per second, simulate physical phenomena, and communicate across continents in milliseconds.</p>
+<p>Unfortunately, before two computers can communicate, they must agree on how to communicate.</p>
+<p>This has resulted in approximately half a century of RFCs, several layers of abstraction, and an entire profession dedicated to determining why two machines cannot see each other.</p>
+<h2>I. The OSI Model: Seven Layers of Blame</h2>
+<table>
+<thead>
+<tr>
+<th>Layer</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>7 — Application</td>
+<td>The user's problem.</td>
+</tr>
+<tr>
+<td>6 — Presentation</td>
+<td>Your bytes are formatted incorrectly.</td>
+</tr>
+<tr>
+<td>5 — Session</td>
+<td>Are we still talking?</td>
+</tr>
+<tr>
+<td>4 — Transport</td>
+<td>Did you get that?</td>
+</tr>
+<tr>
+<td>3 — Network</td>
+<td>Where are you?</td>
+</tr>
+<tr>
+<td>2 — Data Link</td>
+<td>Who are you?</td>
+</tr>
+<tr>
+<td>1 — Physical</td>
+<td>Wire.</td>
+</tr>
+</tbody>
+</table>
+<p>The OSI model is particularly useful because it provides seven distinct departments to which responsibility can be delegated.</p>
+<p>There is also Layer 8: the user.</p>
+<p>And Layer 9: management.</p>
+<p>Neither is adequately documented.</p>
+<h2>II. Transport: Commitment Issues</h2>
+<table>
+<thead>
+<tr>
+<th>Protocol</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>TCP</td>
+<td>Did you get that? Did you get that? Did you get that?</td>
+</tr>
+<tr>
+<td>UDP</td>
+<td>Sent. Not my problem.</td>
+</tr>
+<tr>
+<td>QUIC</td>
+<td>UDP has attended therapy and developed a sense of responsibility.</td>
+</tr>
+<tr>
+<td>SCTP</td>
+<td>TCP, but we have several conversations going simultaneously.</td>
+</tr>
+<tr>
+<td>MPTCP</td>
+<td>TCP, but we have abandonment issues and require multiple network connections.</td>
+</tr>
+<tr>
+<td>ICMP</td>
+<td>Network infrastructure expressing its dissatisfaction.</td>
+</tr>
+<tr>
+<td>RTP</td>
+<td>Here's your audio. Whether it arrives on time is between you and the universe.</td>
+</tr>
+<tr>
+<td>RTCP</td>
+<td>A performance review for RTP.</td>
+</tr>
+</tbody>
+</table>
+<h3>The TCP three-way handshake</h3>
+<pre class="codehilite"><code class="language-text">Client  -&gt; Server  SYN
+Client &lt;-  Server  SYN-ACK
+Client  -&gt; Server  ACK
+</code></pre>
+
+<p>Congratulations. Two computers have successfully established that they exist.</p>
+<p>They may now begin discussing the actual problem.</p>
+<h3>UDP</h3>
+<pre class="codehilite"><code class="language-text">Client: Here.
+Server:
+Client: Excellent.
+</code></pre>
+
+<p>UDP is particularly attractive for real-time gaming because information that arrives too late is frequently less useful than information that never arrives at all.</p>
+<p>Your packet has been lost. Your character has teleported. The protocol has fulfilled its contractual obligations.</p>
+<h2>III. Addressing: Where Do You Live?</h2>
+<table>
+<thead>
+<tr>
+<th>Protocol</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>IPv4</td>
+<td>Four numbers. We ran out.</td>
+</tr>
+<tr>
+<td>IPv6</td>
+<td>We will never run out again, and you will never memorize your address again.</td>
+</tr>
+<tr>
+<td>ARP</td>
+<td>WHO HAS THIS IP ADDRESS?</td>
+</tr>
+<tr>
+<td>NDP</td>
+<td>ARP, but IPv6 has developed a committee.</td>
+</tr>
+<tr>
+<td>DHCP</td>
+<td>You live here now.</td>
+</tr>
+<tr>
+<td>DHCPv6</td>
+<td>You live here now, unless you've already figured it out yourself.</td>
+</tr>
+<tr>
+<td>SLAAC</td>
+<td>Find your own accommodation.</td>
+</tr>
+<tr>
+<td>NAT</td>
+<td>An entire household pretending to be one person.</td>
+</tr>
+<tr>
+<td>CGNAT</td>
+<td>An entire neighborhood pretending to be one person.</td>
+</tr>
+<tr>
+<td>STUN</td>
+<td>What do I look like from outside?</td>
+</tr>
+<tr>
+<td>TURN</td>
+<td>Fine. I'll carry your packets myself.</td>
+</tr>
+<tr>
+<td>ICE</td>
+<td>We have assembled several possible ways of talking. Surely one of them works.</td>
+</tr>
+</tbody>
+</table>
+<p>IPv4 provides <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>2</mn><mn>32</mn></msup><mo>=</mo><mn>4,294,967,296</mn></mrow><annotation encoding="application/x-tex">2^{32} = 4{,}294{,}967{,}296</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8141em;"></span><span class="mord"><span class="mord">2</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">32</span></span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8389em;vertical-align:-0.1944em;"></span><span class="mord">4</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">294</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">967</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">296</span></span></span></span> addresses.</p>
+<p>Humanity responded to exhausting this address space by developing IPv6, an extraordinarily elegant solution.</p>
+<p>Humanity then spent decades developing increasingly elaborate methods of avoiding using it.</p>
+<h2>IV. Routing: International Relations, but Packets</h2>
+<table>
+<thead>
+<tr>
+<th>Protocol</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>BGP</td>
+<td>Trust me, I know where the internet is.</td>
+</tr>
+<tr>
+<td>OSPF</td>
+<td>I have constructed a map of the neighborhood.</td>
+</tr>
+<tr>
+<td>IS-IS</td>
+<td>OSPF's cousin who works at an internet service provider.</td>
+</tr>
+<tr>
+<td>RIP</td>
+<td>That destination is only fourteen routers away. We are still optimistic.</td>
+</tr>
+<tr>
+<td>EIGRP</td>
+<td>Routing, but Cisco has entered the conversation.</td>
+</tr>
+<tr>
+<td>MPLS</td>
+<td>Put a sticker on the packet and stop asking questions.</td>
+</tr>
+<tr>
+<td>VRRP</td>
+<td>If I disappear, pretend to be me.</td>
+</tr>
+<tr>
+<td>HSRP</td>
+<td>If I disappear, pretend to be me. Cisco edition.</td>
+</tr>
+<tr>
+<td>STP</td>
+<td>We have detected a loop. One of these cables must be emotionally disconnected.</td>
+</tr>
+<tr>
+<td>RSTP</td>
+<td>STP, but we have somewhere to be.</td>
+</tr>
+</tbody>
+</table>
+<p>The internet is fundamentally a collection of independently operated networks exchanging reachability information.</p>
+<p>BGP facilitates this arrangement through a sophisticated system of route advertisements, policies, and trust.</p>
+<p>The word <em>trust</em> is doing considerable work here.</p>
+<h2>V. DNS: I Know a Guy</h2>
+<table>
+<thead>
+<tr>
+<th>Protocol or mechanism</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>DNS</td>
+<td>I know a guy.</td>
+</tr>
+<tr>
+<td>Recursive DNS</td>
+<td>I'll ask a guy who knows a guy.</td>
+</tr>
+<tr>
+<td>Authoritative DNS</td>
+<td>I am the guy.</td>
+</tr>
+<tr>
+<td>DNSSEC</td>
+<td>The guy has provided identification.</td>
+</tr>
+<tr>
+<td>DoH</td>
+<td>I asked the guy over HTTPS.</td>
+</tr>
+<tr>
+<td>DoT</td>
+<td>I asked the guy over TLS.</td>
+</tr>
+<tr>
+<td>mDNS</td>
+<td>DOES ANYONE IN THIS ROOM KNOW THE GUY?</td>
+</tr>
+<tr>
+<td>LLMNR</td>
+<td>Does anyone know the guy? DNS isn't answering.</td>
+</tr>
+<tr>
+<td>Dynamic DNS</td>
+<td>The guy keeps moving.</td>
+</tr>
+</tbody>
+</table>
+<h3>DNS record types</h3>
+<table>
+<thead>
+<tr>
+<th>Record</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td>He lives here.</td>
+</tr>
+<tr>
+<td>AAAA</td>
+<td>He lives here, but the address is enormous.</td>
+</tr>
+<tr>
+<td>CNAME</td>
+<td>He goes by another name.</td>
+</tr>
+<tr>
+<td>MX</td>
+<td>Send his mail here.</td>
+</tr>
+<tr>
+<td>TXT</td>
+<td>He has left a note.</td>
+</tr>
+<tr>
+<td>PTR</td>
+<td>Who lives here?</td>
+</tr>
+<tr>
+<td>NS</td>
+<td>Ask his landlord.</td>
+</tr>
+<tr>
+<td>SOA</td>
+<td>Administrative paperwork.</td>
+</tr>
+<tr>
+<td>SRV</td>
+<td>He's available at this particular establishment.</td>
+</tr>
+<tr>
+<td>CAA</td>
+<td>Only these people may issue his certificates.</td>
+</tr>
+<tr>
+<td>TTL</td>
+<td>Forget what I told you after this many seconds.</td>
+</tr>
+</tbody>
+</table>
+<p>DNS is a distributed hierarchical naming system that underpins nearly every modern internet service.</p>
+<p>It is also, statistically speaking, the first thing a systems administrator should suspect.</p>
+<p>It's always DNS.</p>
+<p>Except when it isn't.</p>
+<p>Then it's probably still DNS.</p>
+<h2>VI. HTTP: A Conversation with Customer Service</h2>
+<table>
+<thead>
+<tr>
+<th>Protocol</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>HTTP/1.0</td>
+<td>One request. One response. Goodbye.</td>
+</tr>
+<tr>
+<td>HTTP/1.1</td>
+<td>We can remain on the phone.</td>
+</tr>
+<tr>
+<td>HTTP/2</td>
+<td>We can discuss multiple problems simultaneously.</td>
+</tr>
+<tr>
+<td>HTTP/3</td>
+<td>We have moved the conversation to QUIC because TCP was holding up the queue.</td>
+</tr>
+<tr>
+<td>HTTPS</td>
+<td>Customer service, but nobody else gets to read the conversation.</td>
+</tr>
+<tr>
+<td>WebSocket</td>
+<td>What if we never hung up?</td>
+</tr>
+<tr>
+<td>SSE</td>
+<td>What if I kept talking and you just listened?</td>
+</tr>
+<tr>
+<td>WebTransport</td>
+<td>Web communication, but we would like more control over the transportation arrangements.</td>
+</tr>
+<tr>
+<td>REST</td>
+<td>HTTP has developed an architectural philosophy.</td>
+</tr>
+<tr>
+<td>SOAP</td>
+<td>XML has developed an enterprise sales department.</td>
+</tr>
+<tr>
+<td>GraphQL</td>
+<td>Please provide precisely what I asked for, in precisely this shape.</td>
+</tr>
+<tr>
+<td>gRPC</td>
+<td>Remote procedure calls wearing a protobuf suit.</td>
+</tr>
+</tbody>
+</table>
+<h3>HTTP status codes, translated</h3>
+<table>
+<thead>
+<tr>
+<th>Code</th>
+<th>Actual meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>100 Continue</td>
+<td>Go on.</td>
+</tr>
+<tr>
+<td>101 Switching Protocols</td>
+<td>We are having a different conversation now.</td>
+</tr>
+<tr>
+<td>200 OK</td>
+<td>Fine.</td>
+</tr>
+<tr>
+<td>201 Created</td>
+<td>I made the thing.</td>
+</tr>
+<tr>
+<td>202 Accepted</td>
+<td>I'll get around to it.</td>
+</tr>
+<tr>
+<td>204 No Content</td>
+<td>Done. Nothing further to discuss.</td>
+</tr>
+<tr>
+<td>301 Moved Permanently</td>
+<td>I moved. Update your contacts.</td>
+</tr>
+<tr>
+<td>302 Found</td>
+<td>I'm somewhere else right now.</td>
+</tr>
+<tr>
+<td>304 Not Modified</td>
+<td>You already have it. Stop asking.</td>
+</tr>
+<tr>
+<td>400 Bad Request</td>
+<td>What are you talking about?</td>
+</tr>
+<tr>
+<td>401 Unauthorized</td>
+<td>Who are you?</td>
+</tr>
+<tr>
+<td>403 Forbidden</td>
+<td>I know who you are. No.</td>
+</tr>
+<tr>
+<td>404 Not Found</td>
+<td>What thing?</td>
+</tr>
+<tr>
+<td>405 Method Not Allowed</td>
+<td>Not like that.</td>
+</tr>
+<tr>
+<td>408 Request Timeout</td>
+<td>You took too long.</td>
+</tr>
+<tr>
+<td>409 Conflict</td>
+<td>We have a disagreement.</td>
+</tr>
+<tr>
+<td>410 Gone</td>
+<td>It existed. It doesn't anymore. Move on.</td>
+</tr>
+<tr>
+<td>413 Content Too Large</td>
+<td>Absolutely not.</td>
+</tr>
+<tr>
+<td>418 I'm a Teapot</td>
+<td>The server has resigned from conventional computing.</td>
+</tr>
+<tr>
+<td>422 Unprocessable Content</td>
+<td>Grammatically correct. Conceptually upsetting.</td>
+</tr>
+<tr>
+<td>429 Too Many Requests</td>
+<td>Stop.</td>
+</tr>
+<tr>
+<td>451 Unavailable For Legal Reasons</td>
+<td>The lawyers have entered the chat.</td>
+</tr>
+<tr>
+<td>500 Internal Server Error</td>
+<td>Something has happened. We will not elaborate.</td>
+</tr>
+<tr>
+<td>501 Not Implemented</td>
+<td>We haven't written that part yet.</td>
+</tr>
+<tr>
+<td>502 Bad Gateway</td>
+<td>The other guy said something incomprehensible.</td>
+</tr>
+<tr>
+<td>503 Service Unavailable</td>
+<td>Not now.</td>
+</tr>
+<tr>
+<td>504 Gateway Timeout</td>
+<td>The other guy isn't answering.</td>
+</tr>
+<tr>
+<td>505 HTTP Version Not Supported</td>
+<td>We are not having this conversation in that dialect.</td>
+</tr>
+</tbody>
+</table>
+<p>The entire modern web can be reduced to a client asking for something and a server responding with a three-digit expression of its emotional state.</p>
+<h2>VII. Cryptography: Trust Issues, Formalized</h2>
+<table>
+<thead>
+<tr>
+<th>Protocol or mechanism</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SSL</td>
+<td>Encryption from a previous geological era.</td>
+</tr>
+<tr>
+<td>TLS</td>
+<td>We would like this conversation to remain private.</td>
+</tr>
+<tr>
+<td>TLS 1.3</td>
+<td>We would like this conversation to remain private without spending all afternoon establishing that fact.</td>
+</tr>
+<tr>
+<td>SSH</td>
+<td>A remote computer has granted you a terminal and a tremendous amount of responsibility.</td>
+</tr>
+<tr>
+<td>Telnet</td>
+<td>SSH, but everyone can read your password.</td>
+</tr>
+<tr>
+<td>IPsec</td>
+<td>Encryption, but the network administrators must attend several meetings first.</td>
+</tr>
+<tr>
+<td>WireGuard</td>
+<td>What if a VPN configuration file was actually readable?</td>
+</tr>
+<tr>
+<td>OpenVPN</td>
+<td>What if a VPN configuration file was an entire academic discipline?</td>
+</tr>
+<tr>
+<td>Kerberos</td>
+<td>You need a ticket to obtain a ticket.</td>
+</tr>
+<tr>
+<td>OAuth 2.0</td>
+<td>I authorize this application to do something on my behalf.</td>
+</tr>
+<tr>
+<td>OpenID Connect</td>
+<td>OAuth, but now we can establish who I actually am.</td>
+</tr>
+<tr>
+<td>SAML</td>
+<td>Corporate authentication, sponsored by XML.</td>
+</tr>
+<tr>
+<td>JWT</td>
+<td>Here are my credentials in a format that developers keep mistaking for encryption.</td>
+</tr>
+<tr>
+<td>mTLS</td>
+<td>Show me your identification. I'll show you mine.</td>
+</tr>
+<tr>
+<td>Certificate Authority</td>
+<td>A third party has confirmed that you are probably who you claim to be.</td>
+</tr>
+</tbody>
+</table>
+<p>Modern cryptography is largely the science of establishing trust between entities that have no reason to trust each other.</p>
+<p>Enterprise authentication is the science of making the user enter the same password into four different browser windows.</p>
+<h2>VIII. Email: Distributed Bureaucracy</h2>
+<table>
+<thead>
+<tr>
+<th>Protocol or mechanism</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SMTP</td>
+<td>Please deliver this letter.</td>
+</tr>
+<tr>
+<td>POP3</td>
+<td>Give me my letters. I may take them with me.</td>
+</tr>
+<tr>
+<td>IMAP</td>
+<td>My letters live here. I would like to look at them.</td>
+</tr>
+<tr>
+<td>MIME</td>
+<td>We have discovered attachments.</td>
+</tr>
+<tr>
+<td>SPF</td>
+<td>These servers are authorized to send my mail.</td>
+</tr>
+<tr>
+<td>DKIM</td>
+<td>I signed the letter.</td>
+</tr>
+<tr>
+<td>DMARC</td>
+<td>If the signature and sender don't satisfy my policy, here's what to do.</td>
+</tr>
+<tr>
+<td>STARTTLS</td>
+<td>This conversation is becoming private, assuming everyone cooperates.</td>
+</tr>
+<tr>
+<td>Exchange ActiveSync</td>
+<td>Email, calendars, contacts, and your employer's administrative ambitions.</td>
+</tr>
+</tbody>
+</table>
+<p>Email is an incredible technological achievement.</p>
+<p>A message can traverse multiple independent networks, cross international borders, undergo cryptographic verification, and arrive in your spam folder within seconds.</p>
+<h2>IX. File Transfer: Bytes Have Places to Be</h2>
+<table>
+<thead>
+<tr>
+<th>Protocol</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>FTP</td>
+<td>One connection for discussing files. Another for actually transferring them.</td>
+</tr>
+<tr>
+<td>FTPS</td>
+<td>FTP, but someone remembered encryption.</td>
+</tr>
+<tr>
+<td>SFTP</td>
+<td>SSH, but we are moving files. Not FTP. Please stop confusing them.</td>
+</tr>
+<tr>
+<td>SCP</td>
+<td>Copy, but the destination is over there.</td>
+</tr>
+<tr>
+<td>TFTP</td>
+<td>FTP without the emotional baggage or most of the features.</td>
+</tr>
+<tr>
+<td>SMB</td>
+<td>Your files live on another computer, and Windows has opinions about it.</td>
+</tr>
+<tr>
+<td>NFS</td>
+<td>Your files live on another computer, but Unix would prefer you didn't notice.</td>
+</tr>
+<tr>
+<td>WebDAV</td>
+<td>HTTP has become a filesystem. This will have consequences.</td>
+</tr>
+<tr>
+<td>rsync</td>
+<td>I refuse to transfer bytes you already possess.</td>
+</tr>
+<tr>
+<td>BitTorrent</td>
+<td>Everyone has a little bit of the thing. Let's cooperate.</td>
+</tr>
+<tr>
+<td>IPFS</td>
+<td>I don't care where the thing lives. Here is what the thing hashes to.</td>
+</tr>
+</tbody>
+</table>
+<p>The fastest file transfer is the one that doesn't happen.</p>
+<p>This is the fundamental philosophy of rsync, caching, deduplication, and employees who have discovered that their attachment exceeds the email size limit.</p>
+<h2>X. Wi-Fi: Wire, but Unreliable</h2>
+<table>
+<thead>
+<tr>
+<th>Standard or mechanism</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>802.11b</td>
+<td>Wireless networking has been invented. Please be patient.</td>
+</tr>
+<tr>
+<td>802.11g</td>
+<td>Wireless networking, but faster.</td>
+</tr>
+<tr>
+<td>802.11n</td>
+<td>What if we had more antennas?</td>
+</tr>
+<tr>
+<td>802.11ac</td>
+<td>What if we had wider channels and more antennas?</td>
+</tr>
+<tr>
+<td>802.11ax</td>
+<td>What if the devices could share the available airtime more intelligently?</td>
+</tr>
+<tr>
+<td>802.11be</td>
+<td>What if the devices used multiple links and the router cost as much as a computer?</td>
+</tr>
+<tr>
+<td>CSMA/CA</td>
+<td>Is anyone talking? No? Excellent. Oh, someone else had the same idea.</td>
+</tr>
+<tr>
+<td>WPA2</td>
+<td>We have agreed not to let everyone read the wireless traffic.</td>
+</tr>
+<tr>
+<td>WPA3</td>
+<td>We have improved the agreement.</td>
+</tr>
+<tr>
+<td>WPS</td>
+<td>Security, but the marketing department wanted a button.</td>
+</tr>
+<tr>
+<td>802.1X</td>
+<td>Please provide your credentials before using the network.</td>
+</tr>
+<tr>
+<td>Captive portal</td>
+<td>You are connected to the internet. This statement is administratively premature.</td>
+</tr>
+</tbody>
+</table>
+<p>Wi-Fi is a sophisticated system for transmitting information using electromagnetic waves.</p>
+<p>Its performance is determined by signal strength, channel utilization, interference, antenna design, and whether someone has closed a door.</p>
+<p><strong>Ethernet:</strong> Have you considered wire?</p>
+<h2>XI. Bluetooth: A Standards Committee with Attachment Issues</h2>
+<p>Bluetooth is not one protocol.</p>
+<p>Bluetooth is an ecosystem of protocols, profiles, codecs, transports, discovery mechanisms, and devices that insist they are connected while refusing to do anything useful.</p>
+<table>
+<thead>
+<tr>
+<th>Protocol or profile</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Bluetooth Classic</td>
+<td>Wireless connectivity, established through several formal introductions.</td>
+</tr>
+<tr>
+<td>BLE</td>
+<td>Bluetooth, but the battery has filed a complaint.</td>
+</tr>
+<tr>
+<td>SDP</td>
+<td>What exactly are you capable of doing?</td>
+</tr>
+<tr>
+<td>L2CAP</td>
+<td>Several conversations wearing the same Bluetooth connection.</td>
+</tr>
+<tr>
+<td>RFCOMM</td>
+<td>Serial. But the wire has been removed.</td>
+</tr>
+<tr>
+<td>ATT</td>
+<td>Your attributes are showing.</td>
+</tr>
+<tr>
+<td>GATT</td>
+<td>Your attributes have been organized into a hierarchy.</td>
+</tr>
+<tr>
+<td>GAP</td>
+<td>How do we meet?</td>
+</tr>
+<tr>
+<td>A2DP</td>
+<td>I would like to listen to music.</td>
+</tr>
+<tr>
+<td>AVRCP</td>
+<td>I would like to pause the music without touching the source device.</td>
+</tr>
+<tr>
+<td>HFP</td>
+<td>You have enabled your microphone. Your audio quality has been placed on administrative leave.</td>
+</tr>
+<tr>
+<td>HSP</td>
+<td>HFP's considerably less ambitious predecessor.</td>
+</tr>
+<tr>
+<td>SCO</td>
+<td>Audio has been granted a recurring appointment.</td>
+</tr>
+<tr>
+<td>eSCO</td>
+<td>Audio has been granted a recurring appointment with some allowance for mistakes.</td>
+</tr>
+<tr>
+<td>HID</td>
+<td>Your keyboard is now wireless. Please remember to charge it.</td>
+</tr>
+<tr>
+<td>HOGP</td>
+<td>Your keyboard is now wireless, but the battery has been consulted.</td>
+</tr>
+<tr>
+<td>PAN</td>
+<td>What if Bluetooth was also a network adapter?</td>
+</tr>
+<tr>
+<td>LE Audio</td>
+<td>We have decided that wireless audio could be architected better.</td>
+</tr>
+<tr>
+<td>Auracast</td>
+<td>What if Bluetooth audio was a radio station?</td>
+</tr>
+</tbody>
+</table>
+<h3>Bluetooth audio codecs</h3>
+<table>
+<thead>
+<tr>
+<th>Codec</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SBC</td>
+<td>The baseline. It works. Usually.</td>
+</tr>
+<tr>
+<td>AAC</td>
+<td>Your phone has opinions about psychoacoustics.</td>
+</tr>
+<tr>
+<td>aptX</td>
+<td>Bluetooth audio has acquired a trademark.</td>
+</tr>
+<tr>
+<td>aptX HD</td>
+<td>The trademark has acquired additional bits.</td>
+</tr>
+<tr>
+<td>aptX Adaptive</td>
+<td>The trademark adapts to its surroundings.</td>
+</tr>
+<tr>
+<td>LDAC</td>
+<td>We would like more bitrate, provided the radio environment cooperates.</td>
+</tr>
+<tr>
+<td>LC3</td>
+<td>We have become considerably more efficient about this.</td>
+</tr>
+<tr>
+<td>CVSD</td>
+<td>Telephone audio from the depths of history.</td>
+</tr>
+<tr>
+<td>mSBC</td>
+<td>Telephone audio, but the consonants have been partially restored.</td>
+</tr>
+</tbody>
+</table>
+<h3>A practical Bluetooth debugging session</h3>
+<ol>
+<li>Pair the device.</li>
+<li>Confirm the device is connected.</li>
+<li>Discover that connected does not mean operational.</li>
+<li>Inspect its advertised UUIDs.</li>
+<li>Query its SDP records.</li>
+<li>Capture the HCI traffic.</li>
+<li>Verify the HFP negotiation.</li>
+<li>Confirm the eSCO connection.</li>
+<li>Discover that the operating system has independently decided not to use the microphone.</li>
+<li>Purchase an adapter.</li>
+</ol>
+<p>The Bluetooth specification can tell you what two devices are capable of doing.</p>
+<p>It cannot necessarily persuade them to do it.</p>
+<h2>XII. Real-Time Communication: Time Is a Feature</h2>
+<table>
+<thead>
+<tr>
+<th>Protocol</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SIP</td>
+<td>Would you like to have a conversation?</td>
+</tr>
+<tr>
+<td>SDP — Session Description Protocol</td>
+<td>Here are the terms of the conversation. Not to be confused with Bluetooth SDP, because acronyms are apparently scarce.</td>
+</tr>
+<tr>
+<td>RTP</td>
+<td>Here is the conversation.</td>
+</tr>
+<tr>
+<td>SRTP</td>
+<td>Here is the conversation, privately.</td>
+</tr>
+<tr>
+<td>RTCP</td>
+<td>Here is a statistical analysis of the conversation.</td>
+</tr>
+<tr>
+<td>RTSP</td>
+<td>I would like to control the stream.</td>
+</tr>
+<tr>
+<td>WebRTC</td>
+<td>We have combined several networking standards so that two browsers can talk to each other.</td>
+</tr>
+<tr>
+<td>HLS</td>
+<td>Here is a playlist containing small pieces of the video.</td>
+</tr>
+<tr>
+<td>MPEG-DASH</td>
+<td>Here are several versions of those pieces. Choose according to your circumstances.</td>
+</tr>
+<tr>
+<td>RTMP</td>
+<td>The livestreaming industry refuses to let me retire.</td>
+</tr>
+</tbody>
+</table>
+<p>A real-time communications stack is an elaborate engineering effort to make a conversation feel as though two people are in the same room.</p>
+<p>It is defeated by someone joining the call with their speakers on.</p>
+<h2>XIII. Distributed Systems: Agreement Is Expensive</h2>
+<table>
+<thead>
+<tr>
+<th>Protocol or mechanism</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Raft</td>
+<td>We have elected someone to make decisions.</td>
+</tr>
+<tr>
+<td>Paxos</td>
+<td>We have developed a mathematically rigorous method of disagreeing about decisions.</td>
+</tr>
+<tr>
+<td>Two-phase commit</td>
+<td>Is everyone ready? Everyone? Excellent. Commit.</td>
+</tr>
+<tr>
+<td>Gossip</td>
+<td>I heard something. Tell the others.</td>
+</tr>
+<tr>
+<td>MQTT</td>
+<td>Subscribe to this topic and stop asking me directly.</td>
+</tr>
+<tr>
+<td>AMQP</td>
+<td>Your messages have entered a professionally managed queue.</td>
+</tr>
+<tr>
+<td>Kafka</td>
+<td>Your messages have become permanent historical records, subject to retention policy.</td>
+</tr>
+<tr>
+<td>Redis Pub/Sub</td>
+<td>I said something. You should have been listening.</td>
+</tr>
+<tr>
+<td>NTP</td>
+<td>What time is it, really?</td>
+</tr>
+<tr>
+<td>PTP</td>
+<td>What time is it, <em>really really?</em></td>
+</tr>
+</tbody>
+</table>
+<p>Distributed systems engineers have discovered that the following are surprisingly difficult:</p>
+<ul>
+<li>Knowing whether another computer is alive.</li>
+<li>Knowing whether another computer received a message.</li>
+<li>Knowing whether two computers agree.</li>
+<li>Knowing what time it is.</li>
+</ul>
+<p>These are also the fundamental problems of organizing a group project.</p>
+<h2>XIV. Monitoring: Is It Broken Yet?</h2>
+<table>
+<thead>
+<tr>
+<th>Protocol or mechanism</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SNMP</td>
+<td>Please provide your operational statistics.</td>
+</tr>
+<tr>
+<td>SNMPv3</td>
+<td>Please provide your operational statistics securely this time.</td>
+</tr>
+<tr>
+<td>Syslog</td>
+<td>Something happened. I have written it down.</td>
+</tr>
+<tr>
+<td>NetFlow</td>
+<td>I have been keeping track of who talks to whom.</td>
+</tr>
+<tr>
+<td>IPFIX</td>
+<td>NetFlow has acquired an international standard.</td>
+</tr>
+<tr>
+<td>LLDP</td>
+<td>Hello, neighbor. Here is my business card.</td>
+</tr>
+<tr>
+<td>CDP</td>
+<td>Hello, neighbor. Here is my Cisco business card.</td>
+</tr>
+<tr>
+<td>ICMP Echo</td>
+<td>Are you alive?</td>
+</tr>
+<tr>
+<td>Traceroute</td>
+<td>Which intermediary is responsible for my suffering?</td>
+</tr>
+<tr>
+<td>Prometheus exposition format</td>
+<td>Here are my numbers. Please scrape them.</td>
+</tr>
+<tr>
+<td>OpenTelemetry</td>
+<td>We would like all our observability data to agree on something.</td>
+</tr>
+</tbody>
+</table>
+<p>A monitoring system is a sophisticated infrastructure for detecting failures before users report them.</p>
+<p>Its primary purpose is occasionally to inform you that the monitoring system itself has failed.</p>
+<h2>XV. The Fundamental Laws of Networking</h2>
+<p><strong>First law:</strong> Connected does not imply communicating.</p>
+<p><strong>Second law:</strong> Communicating does not imply communicating correctly.</p>
+<p><strong>Third law:</strong> The packet will arrive eventually, unless it doesn't.</p>
+<p><strong>Fourth law:</strong> Every sufficiently complicated networking problem is initially blamed on DNS.</p>
+<p><strong>Fifth law:</strong> Every protocol designed to replace TCP will eventually rediscover why TCP has so many features.</p>
+<p><strong>Sixth law:</strong> The number of abstractions between two devices is inversely proportional to your ability to determine why they aren't communicating.</p>
+<p><strong>Seventh law:</strong> A successful ping proves that you can successfully ping something.</p>
+<p><strong>Eighth law:</strong> The existence of an RFC does not guarantee that anyone has read it.</p>
+<p><strong>Ninth law:</strong> The operating system reserves the right to disregard your perfectly valid hardware configuration.</p>
+<p><strong>Tenth law:</strong> Every wireless networking problem can be made considerably less interesting by introducing a wire.</p>
+<p><strong>Eleventh law:</strong> The documentation will describe what should happen. Wireshark will describe what did happen.</p>
+<p><strong>Twelfth law:</strong> Given enough encapsulation, every protocol can become a payload for another protocol.</p>
+<hr />
+<p>Humanity has developed systems capable of reliably exchanging information across oceans, through satellites, between billions of independently operated devices, with cryptographically authenticated identities and sophisticated congestion control.</p>
+<p>And yet, somewhere, an engineer is staring at a terminal displaying:</p>
+<pre class="codehilite"><code class="language-text">Connection refused
+</code></pre>
+
+<p><em>Wire. Negotiated.</em></p></article><section class='box' id='comments' data-post='protocols-but-passive-aggressive'><noscript>comments need javascript.</noscript></section>
+<footer><hr>this page is best viewed in anything, at any resolution.<br>hand-made, no trackers. js only for the visitor counter and blog comments. &copy; 2026 riverxia &middot; <a href="https://github.com/TogiFerretFerret/Profile-Website">source</a></footer>
+</main>
+</div>
+<script>(function(){var P="riverxia-dev-portfolio",K="AIzaSyC1dC4f5h8_WeOQnvrblH3VJ8pdeU4Iey4",
+D="projects/"+P+"/databases/(default)/documents",U="https://firestore.googleapis.com/v1/",el=document.getElementById("hits");
+function show(n){el.textContent=String(n).padStart(7,"0")}
+function seen(){try{return sessionStorage.getItem("hit")}catch(x){return 1}}
+function mark(){try{sessionStorage.setItem("hit","1")}catch(x){}}
+if(seen()){fetch(U+D+"/counters/visits?key="+K).then(function(r){return r.json()}).then(function(d){show(d.fields.count.integerValue)}).catch(function(){})}
+else{fetch(U+D+":commit?key="+K,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({writes:[{transform:{document:D+"/counters/visits",fieldTransforms:[{fieldPath:"count",increment:{integerValue:"1"}}]}}]})})
+.then(function(r){return r.json()}).then(function(d){show(d.writeResults[0].transformResults[0].integerValue);mark()}).catch(function(){})}})();</script>
+<script type="module" src="comments.js"></script>
+</body></html>
