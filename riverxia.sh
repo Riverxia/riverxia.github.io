@@ -69,6 +69,12 @@ TEXT_2='## ctf teams
 * Science Bowl MS 2024 - 9th place.'
 TEXT_3='## projects
 
+* Talon (2026) - a student workspace that pulls in school assignments, estimates the work, and fits study blocks around the rest of your day. built with Hawk². stack: TypeScript, Bun, PWA [repo: https://github.com/hawk-2/talonLMS-prod] [writeup: https://riverxia.github.io/blog/aluminum-prehistory-of-hawk2.html]
+
+* LMSpec (2026) - an open interoperability spec for learning management systems. providers expose assignments, grades, capabilities, and sync through a shared contract. stack: Protocol Buffers, gRPC, Buf [repo: https://github.com/hawk-2/LMSpec] [writeup: https://riverxia.github.io/blog/aluminum-prehistory-of-hawk2.html]
+
+* OpenShelf (2026, wip) - an open-source Droppy replacement for macOS with Droplet compatibility. stack: Swift, SwiftUI, AppKit, native macOS frameworks
+
 * cctf.rs (2026) - CTFd rebuilt from scratch in Rust. hand-rolled SMTP/JWT, rhai scripting, per-team k8s instancing. stack: Rust, Kubernetes [repo: https://github.com/Riverxia/cctf.rs] [writeup: https://riverxia.github.io/blog/cctf-rs.html]
 
 * Prosody Writer (2026) - realtime poetry editor: live stress, meter, rhyme, sound devices and form detection. an incremental DP over the full Prosodic library, so scansion never enumerates pronunciations. stack: Python, FastAPI, Prosodic, JavaScript [repo: https://github.com/Riverxia/prosody-writer] [writeup: https://riverxia.github.io/blog/prosody-writer.html]
