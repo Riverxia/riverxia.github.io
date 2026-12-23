@@ -125,7 +125,7 @@ the way i wanted, so i forked them.
   (/tmp/lazyspotify-lyrics.sock) as json: whether it's playing, and the
   previous, current and next lines.
   - lrcsnc is a tool that shows synced lyrics from .lrc files. my fork lives
-  at TogiFerretFerret/csync, wired to the same idea.
+  at Riverxia/csync, wired to the same idea.
   - quickshell has a LyricsProvider service that does socat against the
   lazyspotify socket and exposes prev2, prev, current, next, next2 as plain
   properties. any widget can bind to those. the media popup shows three
@@ -203,7 +203,7 @@ theme, shimmed in so the lock screen and the login screen look related.
   built from signed distance fields for smooth edges. the shader is named
   kitty.glsl because i started from a kitty shader and rewrote it, and never
   renamed the file.
-  - fish with the tide prompt. the repo is TogiFerretFerret/fish-config, 67
+  - fish with the tide prompt. the repo is Riverxia/fish-config, 67
   functions in functions/, and universal variables (where fish keeps
   anything set with set -Ux) are gitignored on purpose. the git ignore file
   has a comment about it. i have a few small helpers i use constantly:
@@ -252,8 +252,8 @@ and then, in no order:
 [1;93m8. installing it (if you hate yourself)[0m
 
 the dots have an installer: curl -fsSL
-https://togiferretferret.github.io/dots/dots.sh | bash. it shallow-clones
-each component repo and symlinks it into ~/.config. anything already at the
+https://riverxia.github.io/dots/dots.sh | bash. it shallow-clones each
+component repo and symlinks it into ~/.config. anything already at the
 target is moved, never deleted, into a timestamped backup folder, and it
 doesn't use sudo or install packages. --list shows components, --dry-run
 changes nothing, --only nvim,ghostty picks a few.

@@ -191,9 +191,9 @@ explicitly. now it's a real 404 with a tiny ascii cat on it.
 
 [1;93mso[0m
 
-  - try it: curl -fsSL https://togiferretferret.github.io/riverxia.sh | bash
+  - try it: curl -fsSL https://riverxia.github.io/riverxia.sh | bash
   - steal my dots (carefully): curl -fsSL
-  https://togiferretferret.github.io/dots/dots.sh | bash -s -- --dry-run
+  https://riverxia.github.io/dots/dots.sh | bash -s -- --dry-run
 
 and read the scripts before you pipe them into your shell. you should do
 that for everyone, including me.

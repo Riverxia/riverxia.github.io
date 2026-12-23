@@ -252,7 +252,7 @@ on fedora asahi (or any linux with python 3.12 and espeak-ng):
 
 [96m  sh[0m
   sudo dnf install python3.12 espeak-ng
-  git clone https://github.com/TogiFerretFerret/prosody-writer.git
+  git clone https://github.com/Riverxia/prosody-writer.git
   cd prosody-writer
   PYTHON_BIN=python3.12 bash scripts/setup.sh
   .venv/bin/python -m uvicorn prosody_writer.app:app --port 8000

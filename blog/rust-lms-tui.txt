@@ -15,7 +15,7 @@ work, topics, news, files, grades, people), feed, and files. mouse and
 keyboard both work. flags: --demo, --no-cache, --clear-cache.
 
 [96m  sh[0m
-  git clone https://github.com/TogiFerretFerret/blackbaud-tui
+  git clone https://github.com/Riverxia/blackbaud-tui
   cd blackbaud-tui
   cargo install --path bromine-tui
   bromine-tui --demo   # fake data, no account
